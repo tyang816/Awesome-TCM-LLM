@@ -2,9 +2,9 @@
 
 [全部方向](Papers.md) · [English](Papers-eval_EN.md) · [主站案例](https://tcmlm.cn/topics/tcm-assessment/)
 
-193 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
+194 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
 
-[2026 · 121](#year-2026) · [2025 · 37](#year-2025) · [2024 · 24](#year-2024) · [2023 · 11](#year-2023)
+[2026 · 121](#year-2026) · [2025 · 37](#year-2025) · [2024 · 24](#year-2024) · [2023 · 12](#year-2023)
 
 <a name="year-2026"></a>
 
@@ -188,6 +188,7 @@
 <summary>2024 · 24</summary>
 
 - [*Brain Sci*] **ViT-Based Face Diagnosis Images Analysis for Schizophrenia Detection** 作者使用 921 张望诊面部图像研究精神分裂症相关分类，并把不同面部区域对结果的贡献可视化。 [[DOI](https://doi.org/10.3390/brainsci15010030)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39851398/)] [[Europe PMC](https://europepmc.org/article/MED/39851398)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11763813/)]
+- [*대한한의학회지*] **Development of an LLM-based CPX Practicing Chatbot for Korean Medicine Education: Implementation of Automated Scoring and Feedback Generation Framework** 团队在此前的模拟问诊聊天机器人上增加评分和文字反馈，用三段预设对话反复比较模型与参考分数是否一致，并展示如何把反馈写具体、说清楚。 [Gachon University，Pusan National University] [[DOI](https://doi.org/10.13048/jkm.24067)] [[期刊](https://jkom.org/journal/view.php?doi=10.13048/jkm.24067)] [[期刊原文](https://jkom.org/upload/jkm-45-4-215.pdf)]
 - [*南京中医药大学学报*] **大语言模型在中医领域的标准化评估** 曹露等从标准化考试与教材中整理出 13 个学科的 29,506 道题，比较 3 个通用模型和 5 个中文医疗模型。 [成都中医药大学] [[原刊](https://xb.njucm.edu.cn/cn/article/doi/10.14148/j.issn.1672-0482.2024.1383)] [[论文首页](https://xb.njucm.edu.cn/cn/article/pdf/preview/10.14148/j.issn.1672-0482.2024.1383.pdf#page=1)] [[DOI](https://doi.org/10.14148/j.issn.1672-0482.2024.1383)] [[刊方题录](https://xb.njucm.edu.cn/article/doi/10.14148/j.issn.1672-0482.2024.1383)] [[第 12 期目录](https://xb.njucm.edu.cn/article/2024/12)]
 - [*Big Data Mining and Analytics*] **MedBench：中文医学大语言模型综合评测基准（相邻工作）** Liu 与 Hu 共同第一，Zhang 通讯。2024 年发表于 Big Data Mining and Analytics 的中文医学大模型评测基准与云平台，含 300,901 题、43 个临床专科，并采用题答隔离和循环洗牌。这不是中医或中药专评。正确 DOI 为 10.26599/BDMA.2024。 [上海人工智能实验室，上海交通大学医学院附属瑞金医院，香港中文大学（深圳），四川大学华西医院] [[DOI](https://doi.org/10.26599/BDMA.2024.9020044)] [[论文](https://www.sciopen.com/article/10.26599/BDMA.2024.9020044)] [[评测](https://medbench.opencompass.org.cn)]
 - [*Diagnostics (Basel)*] **Development of a Short-Form Hwa-Byung Symptom Scale Using Machine Learning Approaches** 研究用 500 名韩国成年人的问卷比较不同题目组合，从原来的 15 项中筛出心理和躯体症状各一项。该研究的结论适用于这份问卷的精简任务。 [[DOI](https://doi.org/10.3390/diagnostics14212419)] [[Europe PMC](https://europepmc.org/article/MED/39518385)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39518385/)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11545513/)]
@@ -207,7 +208,6 @@
 - [*IEEE International Conference on Medical Artificial Intelligence (MedAI)*] **Reunderstanding of the Classification of Syndromes in the Traditional Chinese Medicine Classic “Shang Han Lun” Based on Large Language Models** 作者从《伤寒论》三阳病条文中选取10条，用中英文ChatGLM4.0和ChatGPT-4.0按现代医学共识重新归类；四个结果里中文ChatGLM4.0最接近原书三阳分类，英文ChatGLM4.0偏离最大。 [Beijing University of Chinese Medicine，China Academy of Chinese Medical Sciences，Wangjing Hospital of China Academy of Chinese Medical Sciences，Institute of Basic Theory for Chinese Medicine] [[DOI](https://doi.org/10.1109/medai62885.2024.00052)]
 - [*Research Square（预印本）*] **Performance of GPT-4 and mainstream Chinese Large Language Models on the Chinese Postgraduate Examination dataset: Potential for AI-assisted Traditional Chinese Medicine** 预印本用中医研究生考试题比较 GPT-4 和中文大模型。除了按科目计分，还评价回答的逻辑和对内外部信息的使用。 [China Academy of Chinese Medical Science，中国中医科学院，北京中医药大学，Changchun University of Traditional Chinese Medicine] [[DOI](https://doi.org/10.21203/rs.3.rs-4392855/v1)] [[预印本](https://www.researchsquare.com/article/rs-4392855/v1)]
 - [*GitHub*] **神农中医选择题评测的早期代码副本** TCMBench 的分支保留早期神农评测说明。单题干有 1,600 题，198 组病例题对应 642 个子题，1,481 组配伍题对应 3,231 个子题。 [[固定版本](https://github.com/kermit3322/TCMEB/tree/6723615441547f8bccb9909406b2f8cfd6144111)] [[README.md](https://github.com/kermit3322/TCMEB/blob/6723615441547f8bccb9909406b2f8cfd6144111/README.md)] [[A12_bench.py](https://github.com/kermit3322/TCMEB/blob/6723615441547f8bccb9909406b2f8cfd6144111/evaluate/A12_bench.py)] [[A3-B1_bench.py](https://github.com/kermit3322/TCMEB/blob/6723615441547f8bccb9909406b2f8cfd6144111/evaluate/A3-B1_bench.py)] [[correct_analyse.py](https://github.com/kermit3322/TCMEB/blob/6723615441547f8bccb9909406b2f8cfd6144111/evaluate/correct_analyse.py)]
-- [*대한한의학회지*] **Development of an LLM-based CPX Practicing Chatbot for Korean Medicine Education: Implementation of Automated Scoring and Feedback Generation Framework** 研究者编写三段代表不同水平的练习对话，比较 GPT-4 与 Claude-3.5-Sonnet 自动打分和撰写反馈的表现。 [Gachon University，Pusan National University] [[DOI](https://doi.org/10.13048/jkm.24067)]
 - [*arXiv*] **ChatGPT 中医知识理解探究** ChatGPT 对中医知识理解能力的评测 [[论文](https://arxiv.org/abs/2403.09164)]
 - [*Chinese Medicine and Culture*] **ChatGPT 中医交互可行性研究** 以 ChatGPT 为例探讨交互式AI应用于中医的可行性与挑战 [上海中医药大学] [[DOI](https://doi.org/10.1097/MC9.0000000000000103)]
 - [*IEEE Access*] **ANeTCM: A Novel MRC Framework for Traditional Chinese Medicine Named Entity Recognition** 研究用中医医案继续训练 RoBERTa，再通过提问寻找不同类别的实体，并在两套数据上考察类别不均衡问题。 [[DOI](https://doi.org/10.1109/access.2024.3444772)]
@@ -218,10 +218,11 @@
 <a name="year-2023"></a>
 
 <details>
-<summary>2023 · 11</summary>
+<summary>2023 · 12</summary>
 
 - [*PLOS Digit Health*] **GPT-4 can pass the Korean National Licensing Examination for Korean Medicine Doctors** 研究比较多种提示方式下的考试成绩。论文于 2025 年更正作者姓名和研究者标识，引用时应采用更正后的署名。考试表现不能代替临床评价。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38100393/)] [[DOI](https://doi.org/10.1371/journal.pdig.0000416)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10723673/)] [[更正](https://doi.org/10.1371/journal.pdig.0001000)] [[Europe PMC](https://europepmc.org/article/MED/38100393)] [[更正题录](https://pubmed.ncbi.nlm.nih.gov/40901813/)] [[预印本 v2](https://arxiv.org/abs/2303.17807v2)] [[版本登记](https://api.datacite.org/dois/10.48550/arxiv.2303.17807)]
 - [*Chinese Medicine*] **A quality-comprehensive-evaluation-index-based model for evaluating traditional Chinese medicine quality** 作者以甘草为例，将产地、生长年限和采收季节相关指标纳入加权质量评价，并与单项指标的评价结果比较。 [[DOI](https://doi.org/10.1186/s13020-023-00782-0)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37501143/)] [[论文附表](https://doi.org/10.6084/m9.figshare.23797295.v1)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10375775/)]
+- [*Journal of Educational Evaluation for Health Professions*] **Implementation strategy for introducing a clinical skills examination to the Korean Oriental Medicine Licensing Examination: a mixed-method modified Delphi study** 21 名韩医教育专家通过三轮德尔菲调查，讨论资格考试应怎样考查临床技能。论文分别记录考站时长、评分安排等建议，以及未达成共识的实施年份。 [[DOI](https://doi.org/10.3352/jeehp.2023.20.23)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37455242/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10432826/)]
 - [*J Vis Exp*] **Objectification of Tongue Diagnosis in Traditional Medicine, Data Analysis, and Study Application** 比较多种图像分割模型。可对照像素准确率、召回率和平均交并比的不同含义，并关注复杂拍摄环境下的限制。PubMed 将这项工作列为视频资料。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37125807/)] [[DOI](https://doi.org/10.3791/65140)] [[Europe PMC](https://europepmc.org/article/MED/37125807)]
 - [*World Journal of Traditional Chinese Medicine*] **中医脉诊重测信度与评分者一致性** 两名印度中医执业者对300名受试者做双侧脉诊，评估重测信度和评分者之间是否一致。 [[DOI](https://doi.org/10.4103/2311-8571.388728)]
 - **中医新冠文献 LLM 命名实体识别** 大语言模型用于中医新冠文献命名实体识别的比较研究（预印本） [[DOI](https://doi.org/10.2196/preprints.54346)]

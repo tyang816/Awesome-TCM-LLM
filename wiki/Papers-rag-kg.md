@@ -2,9 +2,9 @@
 
 [全部方向](Papers.md) · [English](Papers-rag-kg_EN.md) · [主站案例](https://tcmlm.cn/topics/graph-versions/)
 
-144 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
+145 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
 
-[2026 · 54](#year-2026) · [2025 · 44](#year-2025) · [2024 · 32](#year-2024) · [2023 · 14](#year-2023)
+[2026 · 54](#year-2026) · [2025 · 45](#year-2025) · [2024 · 32](#year-2024) · [2023 · 14](#year-2023)
 
 <a name="year-2026"></a>
 
@@ -72,7 +72,7 @@
 <a name="year-2025"></a>
 
 <details>
-<summary>2025 · 44</summary>
+<summary>2025 · 45</summary>
 
 - [*Front Pharmacol*] **TCMRGAT: Relational graph attention networks for predicting stroke treatment efficacy of traditional Chinese medicine prescriptions** 研究从古今文献整理 2,301 首卒中相关方剂，将药物、代谢物和功效连成图。在类别平衡的数据上，模型准确率为 0.843，AUC 为 0.853。阅读结果时还要查看类别不平衡时的表现。 [[DOI](https://doi.org/10.3389/fphar.2025.1570094)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41409597/)] [[Europe PMC](https://europepmc.org/article/MED/41409597)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12705623/)]
 - [*Int J Ophthalmol*] **Knowledge graph for traditional Chinese medicine diagnosis and treatment of diabetic retinopathy: design, construction, and applications** 研究将文献和病历中的诊疗信息映射到同一套实体与关系，展示专病知识图谱的设计与应用。 [[DOI](https://doi.org/10.18240/ijo.2025.11.01)] [[Europe PMC](https://europepmc.org/article/MED/41158176)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41158176/)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12554528/)]
@@ -102,6 +102,7 @@
 - [*Digital Chinese Medicine*] **TCMLCM** 基于KG2TRAG的中医肺癌智能问答模型 [南京中医药大学] [[DOI](https://doi.org/10.1016/j.dcmed.2025.03.011)]
 - **TCM-Sage** 面向中医师的证据合成RAG助手（混合向量+知识图谱） [[代码](https://github.com/AndyZHENG0715/TCM-Sage)]
 - [*proceedings-article*] **Smart Virtual Patients for TCM: Combining Knowledge Graphs and Language Models** 该中医虚拟病人把大语言模型和知识图谱与束搜索、Sentence-BERT剪枝结合，症状一致性53.2%、召回率62.5%，均高于提示加知识图谱的基线。 [Universiti Sains Malaysia，Sultan Qaboos University] [[DOI](https://doi.org/10.1109/icitda68167.2025.11332301)]
+- [*韩国韩医学研究院*] **한의 지식 그래프와 리플넷 알고리즘 기반 처방 추천 시스템** 输入 DisGeNET 的英文病名和韩医学本体中的韩文方名，页面会给出这对名称的模型关联分值。该分值不能用来判断疗效。 [韩国韩医学研究院] [[工具页面](https://informatics.kiom.re.kr/ripple/ripple.do)] [[方法论文](https://doi.org/10.13048/jkm.25017)]
 - [*IEEE International Conference on Electrical, Automation and Computer Engineering*] **Research on the Organization and Application of Traditional Chinese Medicine Processing Knowledge in Lingnan Herbal Medicine Ancient Texts by Integrating Large Models and Knowledge Graph Technology** 作者用大语言模型和知识图谱整理岭南本草古籍中的药材、炮制方法、辅料和功效，在Neo4j中建图，并结合BERT-CAN-NER与大模型生成做自然语言问答。 [Guangzhou University of Chinese Medicine] [[DOI](https://doi.org/10.1109/iceace67491.2025.11439512)]
 - [*proceedings-article*] **Research on the Construction of a Traditional Chinese Medicine Coronary Heart Disease Question-Answering System Integrating Large Language Models and Knowledge Graphs** 作者用提示引导大语言模型从近十年8部冠心病中医或中西医结合指南中抽取实体和关系，建成含452个节点、690条关系的知识图谱，并以BERT+CNN做最优意图识别。 [China Academy of Chinese Medical Sciences，Tongji University] [[DOI](https://doi.org/10.1145/3777577.3777709)]
 - [*Pharmacological Research*] **Intelligent Chinese patent medicine (CPM) recommendation framework: Integrating large language models, retrieval-augmented generation, and the largest CPM dataset** RAG-CPMF 从中成药资料检索候选，再由多个模型核对推荐依据。想了解数据结构可先查项目的 15 项字段说明。示例库不能说明完整数据的覆盖率。 [[DOI](https://doi.org/10.1016/j.phrs.2025.107883)] [[数据](https://gitee.com/tcmdoc/cpm)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40714300/)] [[Europe PMC](https://europepmc.org/article/MED/40714300)]

@@ -2,14 +2,14 @@
 
 [全部方向](Papers.md) · [English](Papers-tool_EN.md) · [主站案例](https://tcmlm.cn/topics/source-map/)
 
-51 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
+52 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
 
-[2026 · 38](#year-2026) · [2025 · 7](#year-2025) · [2024 · 3](#year-2024) · [2023 · 3](#year-2023)
+[2026 · 39](#year-2026) · [2025 · 7](#year-2025) · [2024 · 3](#year-2024) · [2023 · 3](#year-2023)
 
 <a name="year-2026"></a>
 
 <details>
-<summary>2026 · 38</summary>
+<summary>2026 · 39</summary>
 
 - [*Zenodo*] **tcmnetpharma 网络药理学 R 工具包** 0.2.2 版公开了随包提供的 Shiny 前端源码，补充了构建校验和来源说明。R 代码适用 GPL-3.0-only，另行提供的 TCMNP 数据列 CC BY-NC-SA 4.0。 [[源码 DOI](https://doi.org/10.5281/zenodo.25825391)] [[更新说明](https://github.com/271705024/tcmnetpharma/blob/main/NEWS.md)] [[运行数据](https://doi.org/10.5281/zenodo.23681366)] [[历史 使用说明](https://github.com/271705024/tcmnetpharma/blob/eeb86b2f8c13c2e4cfac9532740c841a7e9c04e8/README.md)] [[历史 代码版本](https://github.com/271705024/tcmnetpharma/tree/eeb86b2f8c13c2e4cfac9532740c841a7e9c04e8)] [[历史 DATA-README.md](https://github.com/271705024/tcmnetpharma/blob/eeb86b2f8c13c2e4cfac9532740c841a7e9c04e8/inst/extdata/DATA-README.md)] [[历史 NEWS.md](https://github.com/271705024/tcmnetpharma/blob/eeb86b2f8c13c2e4cfac9532740c841a7e9c04e8/NEWS.md)] [[历史 代码许可](https://github.com/271705024/tcmnetpharma/blob/eeb86b2f8c13c2e4cfac9532740c841a7e9c04e8/LICENSE)] [[版本页](https://zenodo.org/records/25825391)] [[系列 DOI](https://doi.org/10.5281/zenodo.23688902)]
 - [*Zenodo*] **SafeKG 如何统计知识图谱遗漏的信息** 这份代码用越南传统医学知识图谱研究已导出的排序和分数，复算不同阅读量下可能遗漏多少信息。 [[DOI](https://doi.org/10.5281/zenodo.25538938)] [[文件目录](https://zenodo.org/records/25538938)] [[系列 DOI](https://doi.org/10.5281/zenodo.25538937)]
@@ -35,6 +35,7 @@
 - [*Front Public Health*] **Exploration and practice of AI-enabled smart caregiver-free ward with traditional Chinese medicine characteristics: a case study based on the Guangming branch of Shenzhen Traditional Chinese Medicine Hospital** 深圳市中医院光明院区把本地运行的 DeepSeek 与病房设备连接，用于入出院管理、中医宣教、安全监测和延续护理等场景。文章记录单院建设过程，难以单独判断模型带来的效果。 [[DOI](https://doi.org/10.3389/fpubh.2026.1799247)] [[Europe PMC](https://europepmc.org/article/MED/42311993)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42311993/)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13269425/)]
 - [*arXiv*] **TCMIIES** 浏览器端零安装的LLM学术文献结构化信息抽取系统，面向中医等专科领域研究者 [[论文](https://arxiv.org/abs/2605.07507)]
 - [*Zenodo*] **CFHR-TCM 的共现特征实验代码** 归档版本保留 CFHR-TCM 的实现，可沿代码追查历史记录怎样转成症状与药物的共现特征，再进入排序模型。 [[DOI](https://doi.org/10.5281/zenodo.18503070)] [[文件目录](https://zenodo.org/records/18503070)] [[系列 DOI](https://doi.org/10.5281/zenodo.18502675)] [[GitHub](https://github.com/clying1115/CFHR-TCM/tree/v1.0.0)] [[早期登记](https://doi.org/10.5281/zenodo.18503025)]
+- [*韩国韩医药振兴院*] **맥챗** 在韩医药信息门户可询问临床指南、政策和研究。助手结合预设问答与生成式人工智能，指南原文可在门户另查。 [韩国韩医药振兴院] [[服务入口](https://nikom.or.kr/portal)] [[上线说明](https://nikom.or.kr/nikom/board/view.do?board_idx=567382&manage_idx=50&menu_idx=34)] [[指南目录](https://nikom.or.kr/portal/main/module/medicineInfo/practiceGuide.do)]
 - [*Zenodo*] **中风医案实体识别实验材料** 存档题名列出代码、数据和模型权重，目录显示一个约 3.13 GB 的 ZIP。研究比较了扩充训练样本和调整损失权重的做法。 [[DOI](https://doi.org/10.5281/zenodo.18344763)] [[登记页](https://zenodo.org/records/18344763)] [[系列 DOI](https://doi.org/10.5281/zenodo.18344762)]
 - [*GitHub*] **舌面四类特征检测的训练配置** 论文指定的 YOLOv4-tiny 配置与命令示例。支持核对训练入口，未公开医院的舌像。 [[项目](https://github.com/changwsh12/Tongue-feature-detection)] [[核对版本](https://github.com/changwsh12/Tongue-feature-detection/tree/2fd4bbf782dc832f9de795647de9b7718fe59b33)]
 - [*GitHub*] **tcm-cli** 在终端里用自然语言查中医。可以问方剂组成、从症状看证候，也可以核配伍。需要 Python 3.10 以上和一个大模型接口密钥。本地数据可以用命令拉下来，包括药材、方剂，以及 TCMSP、TCMID 等。许可是 MIT。仓库建于 2026 年 2 月。 [[代码](https://github.com/tigerneil/tcm-cli)]
@@ -74,8 +75,8 @@
 <details>
 <summary>2024 · 3</summary>
 
+- [*TELKOMNIKA*] **SYNDIAG: an expert system for disease syndrome diagnosis of traditional Vietnamese medicine** 越南传统医学专家系统 SYNDIAG 以超过 1,000 条规则处理 50 类证候，还能展示判断依据。论文介绍了与医师记录比对后怎样修订规则。Zenodo 只列出这篇论文，未见可下载的程序或规则库。 [[论文](https://doi.org/10.12928/telkomnika.v22i5.25831)] [[期刊页](https://telkomnika.uad.ac.id/index.php/TELKOMNIKA/article/view/25831)] [[作者存档](https://zenodo.org/records/14090014)] [[出版方原文](https://telkomnika.uad.ac.id/index.php/TELKOMNIKA/article/download/25831/11969)]
 - [*GitHub*] **以《本草纲目》做问答微调的项目** 项目从《本草纲目》条目组织问答，目录列出表格转换、数据划分和两套 InternLM 系列微调配置。 [[GitHub](https://github.com/xiaomile/ChineseMedicalAssistant)] [[固定版本](https://github.com/xiaomile/ChineseMedicalAssistant/tree/5ae5805ccabe0378e60ffd71d90baa99b4435b37)] [[项目说明](https://github.com/xiaomile/ChineseMedicalAssistant/blob/5ae5805ccabe0378e60ffd71d90baa99b4435b37/README.md)]
-- [*TELKOMNIKA*] **SYNDIAG: an expert system for disease syndrome diagnosis of traditional Vietnamese medicine** 论文介绍越南传统医学证候的知识库、推理和解释模块，并报告医师初评。Zenodo 虽将条目标为数据集，目录仅列论文 PDF，尚未确认规则库或程序公开。 [[论文](https://doi.org/10.12928/telkomnika.v22i5.25831)] [[期刊页](https://telkomnika.uad.ac.id/index.php/TELKOMNIKA/article/view/25831)] [[作者存档](https://zenodo.org/records/14090014)]
 - [*IEEE International Conference on Computational Intelligence and Applications (IC*] **IC-BERT: An Instruction Classifier Model Alleviates the Hallucination of Large Language Models in Traditional Chinese Medicine** IC-BERT用BERT文本过滤器限制中医大模型可回答的问题范围，以减少超出能力范围时生成虚假事实。 [Hainan University] [[DOI](https://doi.org/10.1109/iccia62557.2024.10719061)]
 
 </details>

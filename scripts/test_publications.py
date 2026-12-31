@@ -191,6 +191,47 @@ class PatentLinkTests(unittest.TestCase):
                 {"patent": [item]}, lang, {"wo": {"family_note_en": "Registration of unitary effect"}})
             self.assertIn(phrase, page)
 
+    def test_hong_kong_journal_identifies_the_publication(self):
+        number = "HK1181114B"
+        source = "https://www.ipd.gov.hk/hkipjournal/06012017/Patent_06012017.pdf#page=188"
+        member = dict(publication=number, application_number="HK13108441.3A",
+                      date="2017-01-06", source=source)
+
+        def record(url=source, **changes):
+            return dict(self.record, family_members=[dict(member, source=url, **changes)],
+                        links={number: url})
+
+        self.assertFalse(self.check(record()))
+        self.assertTrue(self.check(dict(record(), links={"journal": source})))
+        for wrong in ("2017-06-01", "2017-02-31", "20170106", None):
+            self.assertTrue(self.check(record(date=wrong)))
+        for wrong in ("CN13108441.3A", "", None):
+            self.assertTrue(self.check(record(application_number=wrong)))
+        for url in (source.split("#")[0], source.replace("188", "0"),
+                    source.replace("www.ipd.gov.hk", "example.org"),
+                    source.replace("Patent_06012017", "Patent_01062017")):
+            self.assertTrue(self.check(record(url)), url)
+
+    def test_hong_kong_pdf_matches_published_number_and_cover(self):
+        number = "HK1181120B"
+        url = "https://patentimages.storage.googleapis.com/bf/3f/20/e92282aa417904/HK1181120B.pdf#page=1"
+
+        def record(source):
+            member = dict(publication=number, application_number="HK13108498.5A",
+                          date="2015-12-18", source=source)
+            return dict(self.record, links={number: source}, family_members=[member])
+
+        self.assertFalse(self.check(record(url)))
+        self.assertTrue(self.check(record(url), dict(id="same", venue=number)))
+        for wrong in (url.replace("HK1181120B", "HK1181120A1"), url.replace("#page=1", "#page=2"),
+                      url.split("#")[0], url.replace("patentimages.storage.googleapis.com", "example.org")):
+            self.assertTrue(self.check(record(wrong)), wrong)
+
+    def test_member_reference_must_be_a_publication_page(self):
+        for url in (self.url + "/unrelated", self.url.replace("CN12345A", "CN12346A")):
+            wrong = dict(publication="CN12345A", source=url)
+            self.assertTrue(self.check(dict(self.record, links={"CN": url}, family_members=[wrong])))
+
     def test_member_must_not_reappear_as_a_primary_publication(self):
         self.assertTrue(self.check(self.record, dict(id="cn", venue="CN12345A")))
 

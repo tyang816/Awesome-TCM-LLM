@@ -58,6 +58,6 @@
 <details>
 <summary>2024 · 1</summary>
 
-- [*대한한의학회지*] **Pilot Development of a 'Clinical Performance Examination (CPX) Practicing Chatbot' Utilizing Prompt Engineering** The authors turned a National Institute of Korean Medicine standardized-patient scenario into text and used role prompting and few-shot prompting with GPT-4 to build a Korean-medic… [Gachon University, Pusan National University] [[DOI](https://doi.org/10.13048/jkm.24013)]
+- [*대한한의학회지*] **프롬프트 엔지니어링(Prompt Engineering)을 활용한 ‘진료수행시험 연습용 챗봇(CPX Practicing Chatbot)’ 시범 개발** The pilot used GPT-4 as a standardized patient for Korean medicine students. Researchers assessed answers to 33 questions for correctness, naturalness and role adherence. [Gachon University, Pusan National University] [[DOI](https://doi.org/10.13048/jkm.24013)] [[Journal](https://jkom.org/journal/view.php?doi=10.13048/jkm.24013)] [[Link](https://jkom.org/upload/jkm-45-1-200.pdf)]
 
 </details>

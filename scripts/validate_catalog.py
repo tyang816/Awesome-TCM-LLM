@@ -244,6 +244,38 @@ def validate_book_identifiers(items: list[dict], errors: list[str]) -> None:
                 errors.append(f"{item.get('id')}: check {key} against the publisher or library")
 
 
+def valid_member_source(member: dict, links: dict) -> bool:
+    """Check that the source identifies this publication or its dated journal entry."""
+    number = member.get("publication")
+    source = member.get("source")
+    if not isinstance(number, str) or not isinstance(source, str):
+        return False
+    if not build_readme.PATENT_NUMBER.fullmatch(number) or source not in links.values():
+        return False
+    suffix = re.escape(number)
+    if re.fullmatch(rf"https://patents\.google\.com/patent/{suffix}/[a-z]{{2,3}}(?:-[A-Z]{{2}})?", source):
+        return True
+    # A journal issue lists many unrelated applications. Require a keyed link,
+    # the Hong Kong application number, the publication date and a page locator.
+    if (links.get(number) != source or not re.fullmatch(r"HK\d{7}B", number)
+            or not re.fullmatch(r"HK\d{8}\.\dA", str(member.get("application_number", "")))):
+        return False
+    published = str(member.get("date", ""))
+    try:
+        day = date.fromisoformat(published)
+    except ValueError:
+        return False
+    if published != day.isoformat():
+        return False
+    issue = day.strftime("%d%m%Y")
+    if re.fullmatch(rf"https://www\.ipd\.gov\.hk/hkipjournal/{issue}/Patent_{issue}\.pdf#page=[1-9]\d{{0,3}}", source):
+        return True
+    return bool(re.fullmatch(
+        rf"https://patentimages\.storage\.googleapis\.com/(?:[0-9a-f]{{2}}/){{3}}[0-9a-f]{{14}}/{suffix}\.pdf#page=1",
+        source,
+    ))
+
+
 def validate_patent_links(patents: list[dict], errors: list[str]) -> None:
     """A publication can appear under only one record, including cross-border variants."""
     owners = {}
@@ -256,13 +288,11 @@ def validate_patent_links(patents: list[dict], errors: list[str]) -> None:
         seen = {item.get("venue")}
         for other in item.get("family_members", []):
             number = other.get("publication", "")
-            source = other.get("source", "")
             if not build_readme.PATENT_NUMBER.fullmatch(number):
                 errors.append(f"{key}: invalid publication number {number}")
             if not item.get("patent_family_id") or number in seen:
                 errors.append(f"{key}: missing family ID or duplicate member {number}")
-            if (source not in item.get("links", {}).values()
-                    or not source.startswith(f"https://patents.google.com/patent/{number}/")):
+            if not valid_member_source(other, item.get("links", {})):
                 errors.append(f"{key}: verify the source for family member {number}")
             seen.add(number)
 

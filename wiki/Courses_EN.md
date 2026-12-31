@@ -4,7 +4,7 @@
 
 [中文](Courses.md) · [Compare AI courses](https://tcmlm.cn/en/topics/ai-courses/) · [Getting started](Getting-Started_EN.md)
 
-220 source records. The date is qualified for 196 records, including 173 with a listed course run. Entries include programmes, syllabi, lectures and exams. Separate identifiers may refer to the same course.
+222 source records. The date is qualified for 196 records, including 173 with a listed course run. Entries include programmes, syllabi, lectures and exams. Separate identifiers may refer to the same course.
 
 [Source notes and open questions](../data/research/2026-12-30-course-catalogue.md) · Names retain their original spelling.
 
@@ -12,7 +12,7 @@ Select a title to open its source. Publication and verification dates do not est
 
 For dates, providers, named staff and available hour breakdowns, look for <code>course_info</code> in the [public catalogue](../data/catalog.json).
 
-[AI and data science (20)](#catalog-topic-1) · [Introductions and health education (28)](#catalog-topic-2) · [Examination, patterns and research methods (13)](#catalog-topic-3) · [Classics and medical Chinese (29)](#catalog-topic-4) · [History, regions and languages (25)](#catalog-topic-5) · [Clinical subjects and nursing (27)](#catalog-topic-6) · [Materia medica, formulas and safety (24)](#catalog-topic-7) · [Processing, pharmaceutics and chemistry (15)](#catalog-topic-8) · [Acupuncture, tuina and movement (31)](#catalog-topic-9) · [Other teaching materials (8)](#catalog-topic-10)
+[AI and data science (20)](#catalog-topic-1) · [Introductions and health education (28)](#catalog-topic-2) · [Examination, patterns and research methods (13)](#catalog-topic-3) · [Classics and medical Chinese (29)](#catalog-topic-4) · [History, regions and languages (25)](#catalog-topic-5) · [Clinical subjects and nursing (27)](#catalog-topic-6) · [Materia medica, formulas and safety (24)](#catalog-topic-7) · [Processing, pharmaceutics and chemistry (15)](#catalog-topic-8) · [Acupuncture, tuina and movement (32)](#catalog-topic-9) · [Other teaching materials (9)](#catalog-topic-10)
 
 <a name="catalog-topic-1"></a>
 
@@ -255,7 +255,7 @@ For dates, providers, named staff and available hour breakdowns, look for <code>
 
 <a name="catalog-topic-9"></a>
 
-## Acupuncture, tuina and movement (31)
+## Acupuncture, tuina and movement (32)
 
 | Course and source | Edition and date | What to look for |
 | --- | --- | --- |
@@ -284,6 +284,7 @@ For dates, providers, named staff and available hour breakdowns, look for <code>
 | [Introduction to acupuncture at Beijing University of Chinese Medicine](https://www.icourse163.org/course/BUCM-387004) | Index year 2015 | Ma Wenzhu introduces the history and principles of acupuncture through videos and interactive material for students, health professionals and general readers. |
 | [Tuina Manipulation Techniques at Nanjing University of Chinese Medicine](https://higher.smartedu.cn/course/6b19def0b44e493c765230af) | Index year 2026 | Nanjing University of Chinese Medicine Tuina Manipulation Techniques (推拿手法学) course on China University MOOC. |
 | [Acupuncture at Xiamen University](https://www.icourse163.org/course/XMU-1002010028) | Index year 2026 | Xiamen University Acupuncture and Moxibustion National Quality Open Course on China University MOOC. |
+| [Five auriculotherapy training manuals for primary care professionals at the Federal University of Santa Catarina](https://repositorio.ufsc.br/xmlui/handle/123456789/263277) | Index year 2025 | The five manuals cover the course foundations, reflexology, Chinese medicine, biomedicine and primary care. Compare the perspectives in modules 3 and 4. |
 | [Acupuncture and Moxibustion at Chengdu University of Traditional Chinese Medicine](https://higher.smartedu.cn/course/66a031c4711dc30c34ab782a) | Index year 2026 | A national Smart Education Platform / XuetangX open course on Acupuncture and Moxibustion, taught by Liang Fanrong, Zeng Fang, Wu Ping, Zhu Yihui, Yang Jie, Zhou Haiyan and Chen Jiao of Chengdu University of Traditional Chinese Medicine. The official page describes it as a required clinical-foundations course on meridians, acupoints and needling and moxibustion methods, covering channel pathways, point location and indications, needling, moxibustion and cupping, and the acupuncture treatment of conditions in internal medicine, gynaecology, paediatrics, ENT and orthopaedics. It names the 13th Five-Year Plan textbook Acupuncture and Moxibustion, edited by Liang Fanrong and Wang Hua and published by China Press of Traditional Chinese Medicine in August 2006. The official platform page was opened in this pass. The current term runs from 23 July 2026 to 12 January 2027 and is listed as in session; the page update date is 26 November 2026. No earlier online term is recorded on the page, so the year is provisionally 2026. This is a formal university open course; it had previously been held back because the XuetangX page alone did not yield a verifiable current-term record. |
 | [Meridians and Acupoints at Chengdu University of Traditional Chinese Medicine](https://higher.smartedu.cn/course/6a5e9c1ab44e493c768f8e29) | Index year 2026 | Chengdu University of TCM Meridians and Acupoints course on XuetangX. |
 | [Needling and moxibustion techniques at Chengdu University of Traditional Chinese Medicine](https://higher.smartedu.cn/course/6a5e9ceab44e493c768f8fd4) | Index year 2026 | Chengdu University of TCM Needling and Moxibustion Techniques course on XuetangX. |
@@ -293,7 +294,7 @@ For dates, providers, named staff and available hour breakdowns, look for <code>
 
 <a name="catalog-topic-10"></a>
 
-## Other teaching materials (8)
+## Other teaching materials (9)
 
 | Course and source | Edition and date | What to look for |
 | --- | --- | --- |
@@ -303,6 +304,7 @@ For dates, providers, named staff and available hour breakdowns, look for <code>
 | [Five syllabi for Prescriptions of Traditional Chinese Medicine at Anhui University of Chinese Medicine](https://gjjk.ahtcm.edu.cn/fjx/jxsj/jxdg.htm) | Index year 2023 | The Chinese medicine and acupuncture and tuina programmes both devote 96 hours to formulas, with 12 and 8 hours of independent study respectively. Three further syllabi cover integrated medicine, Chinese pharmacy and the degree completion route in acupuncture and tuina. |
 | [Examination Syllabus and Information for Candidates for the Clinical Competency Assessment-TCM Physicians (CCA-TCMP) 2027](https://www.tcmpb.gov.sg/publications-and-newsroom/announcements/examination-syllabus-and-information-for-candidates-for-the-clinical-competency-assessment-tcm-physicians--cca-tcmp--2027/) | Index year 2026 | The station guide covers clinical reasoning, ethics, point location and practical skills. The implementation notice explains the changes for physicians and acupuncturists. |
 | [Modified Singapore TCM Physicians Registration Examination syllabi for 2025 and 2026](https://www.tcmpb.gov.sg/publications-and-newsroom/announcements/examination-syllabus-and-information-for-candidates-for-modified-stre-2026/) | Index year 2026 | Compare the 2025 and 2026 syllabi for ethics, written case analysis, clinical appraisal, point location and needling techniques. |
+| [ICD-10 training slides for Chinese medicine in Taiwan (posted in 2015)](https://www.nhi.gov.tw/ch/cp-15573-39f0f-3767-1.html) | Index year 2015 | The slides explain the transition to ICD-10 in Taiwan. Pages 4 and 8 describe the lookup tool and training for Chinese medicine. Page 10 shows how much of the earlier coding activity the common diagnoses covered. |
 | [Electronic Health Record Sharing System - Chinese Medicine Information Sharing (2022)](https://www.ehealth.gov.hk/tc/healthcare-provider-and-professional/resources/training-and-seminars/eHR-training/electronic-health-record-sharing-system-chinese-medicine-information-sharing.html) | Index year 2022 | Talk 2 illustrates which parts of a diagnosis, treatment or prescription can be shared. Talk 3 shows how clinical terms and medicine names are used in electronic records. |
 | [Seminar on Terminology Standardisation in Chinese Medicine (2015)](https://www.ehealth.gov.hk/en/healthcare-provider-and-professional/resources/training-and-seminars/eHR-training/archive/chinese-medicine.html) | Index year 2015 | Talks 3–5 cover acupoint codes, alternative names for medicines and concerns about electronic records. The rhubarb example distinguishes a name from a botanical source. |
 

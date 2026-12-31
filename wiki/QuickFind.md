@@ -206,7 +206,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（763）
+## 数据版本与访问（783）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -363,6 +363,7 @@
 | 2026 | 医师修订的汉方问诊基准 · 1.3.0 · 访问受限 | [记录](<https://doi.org/10.64898/2026.10.07.26365005>) |
 | 2026 | 韩医古籍原文、韩译与问答接口 · 2026-12-10 · 核对发布页 | [记录](<https://www.data.go.kr/data/15179584/openapi.do>) |
 | 2026 | 从药材查成分、靶点和疾病的三组接口 · 2026-12-10 · 核对发布页 | [记录](<https://www.data.go.kr/data/15179482/openapi.do>) |
+| 2026 | 韩国韩医学研究院韩药标准资源库目录 · 核对发布页 | [记录](<https://kiom.re.kr/herblib/>) |
 | 2026 | 韩医药材多语名称与图像接口 · 2026-12-10 · 核对发布页 | [记录](<https://www.data.go.kr/data/15179466/openapi.do>) |
 | 2026 | 韩医研究的英文论文检索接口 · 2026-12-10 · 核对发布页 | [记录](<https://www.data.go.kr/data/15179486/openapi.do>) |
 | 2026 | 韩医处方检索接口 · 2026-12-10 · 核对发布页 | [记录](<https://www.data.go.kr/data/15179472/openapi.do>) |
@@ -496,6 +497,7 @@
 | 2026 | 黄帝内经SFT指令集 · 75ba8126 · 文件可见 | [记录](<https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2>) · [版本](<https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2/tree/75ba812677835672720b8047b228e6443cacd49c>) |
 | 2026 | 杏核《黄帝内经》指令集 v3 · 7e98625a · 文件可见 | [记录](<https://huggingface.co/datasets/zsyjsld/neijing-sft-v3>) · [版本](<https://huggingface.co/datasets/zsyjsld/neijing-sft-v3/tree/7e98625a0479fec9785304e81501264893ca1143>) |
 | 2026 | NETAUDIT 中药网络药理学报告核查 · 1.0.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.24491680>) |
+| 2026 | 韩国韩药实验信息管理系统（KLIMS） · 核对发布页 | [记录](<https://www.nikom.or.kr/klims>) |
 | 2026 | 韩国韩医药振兴院药材样品库名录 · 2026-08-25 · 核对发布页 | [记录](<https://www.data.go.kr/data/15152841/fileData.do>) |
 | 2026 | 中华古籍智慧化服务平台 · 在线阅读 | [记录](<https://guji.nlc.cn/>) |
 | 2026 | 儿童中药注射剂使用限制公告整理表 · 1 · 文件可见 | [记录](<https://data.mendeley.com/datasets/kvsgwc7jgs/1>) · [出处](<https://doi.org/10.17632/kvsgwc7jgs.1>) |
@@ -843,6 +845,7 @@
 | 2023 | TongueImage 复杂背景舌体分割资料 · 1 · 核对发布页 | [记录](<https://data.mendeley.com/datasets/ch5j8c8vg3/1>) · [出处](<https://doi.org/10.17632/ch5j8c8vg3.1>) |
 | 2023 | TongueSet3 舌像分割标注 · 核对发布页 | [记录](<https://github.com/cshan-github/TongueSAM>) · [出处](<https://arxiv.org/abs/2308.06444v3>) |
 | 2023 | 越南药用植物识别与增量学习图像资料 · 2 · 核对发布页 | [记录](<https://doi.org/10.34740/kaggle/dsv/5081087>) · [出处](<https://doi.org/10.1016/j.procs.2024.09.469>) |
+| 2022 | 《东医宝鉴》有毒植物与相似植物图像集（AI-Hub 612） · 1.0 · 核对发布页 | [记录](<https://aihub.or.kr/aihubdata/data/view.do?aihubDataSe=data&currMenu=115&dataSetSn=612&topMenu=100>) |
 | 2022 | 孟加拉国十种药用植物图像第 1 版 · 1 · 文件可见 | [记录](<https://doi.org/10.17632/cwws6tcws2.1>) |
 | 2022 | CBLUE 中文生物医学语言理解评测 · 核对发布页 | [记录](<https://aclanthology.org/2022.acl-long.544/>) |
 | 2022 | ChiMST 中文医学分词与术语标注 · 向作者申请 | [记录](<https://github.com/synlp/ChiMST>) · [出处](<https://aclanthology.org/2022.lrec-1.607/>) |
@@ -861,6 +864,7 @@
 | 2022 | 韩医处方预测研究的 KDC 样本 · 向作者申请 | [记录](<https://www.mdpi.com/2218-273X/12/11/1604>) |
 | 2022 | 韩国韩医学研究院临床信息库 KDC · 核对发布页 | [记录](<https://kiom.re.kr/board.es?bid=0002&mid=a10205000000>) |
 | 2022 | LTM-TCM 中西医分子表型链接库 · 仅核到论文 | [记录](<https://doi.org/10.1016/j.phrs.2022.106185>) |
+| 2022 | 韩国韩药与药物相互作用研究数据库（KDIDB） · 核对发布页 | [记录](<https://nikom.or.kr/nckm/module/drugGuide/index.do?menu_idx=201>) |
 | 2022 | 国家中医药古籍数字图书馆 · 公开入口 | [记录](<http://www.cintcm.com/>) |
 | 2022 | 藏药材资源数据库 · 公开入口 | [记录](<https://nwipb.cas.cn/zy/zyc/index.html>) |
 | 2022 | SymMap 2.0 症状映射中医药数据库 · 文件可见 | [记录](<http://www.symmap.org/>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC6323958/>) |
@@ -872,6 +876,7 @@
 | 2022 | TCM-Suite · 公开入口 | [记录](<https://tcm-suite.geneis.cn/>) · [出处](<https://doi.org/10.1002/imt2.47>) |
 | 2022 | TCMSID 中药代表成分数据库 · 仅核到论文 | [记录](<https://ngdc.cncb.ac.cn/databasecommons/database/id/8401>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC9805110/>) |
 | 2022 | 明清浙江医家与学术传承数据库 · V3 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=8e2a5a3742f24d60abaf0262a0fd7a4c>) · [出处](<https://doi.org/10.57760/sciencedb.j00001.00461>) |
+| 2021 | 《东医宝鉴》药草图像集（AI-Hub 151） · 1.0 · 核对发布页 | [记录](<https://aihub.or.kr/aihubdata/data/view.do?aihubDataSe=&currMenu=115&dataSetSn=151&topMenu=100>) |
 | 2021 | 针灸哮喘研究选穴分析的配套图表 · 1 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.17134775.v1>) |
 | 2021 | 中医体质量表计分代码 · 1.0 · 文件可见 | [记录](<https://zenodo.org/records/4431679>) · [出处](<https://doi.org/10.5281/zenodo.4431679>) |
 | 2021 | 12 类药用花卉图像分类数据 · 2 · 核对发布页 | [记录](<https://doi.org/10.17632/r3z6vp396m.2>) · [出处](<https://doi.org/10.1016/j.dib.2021.107655>) |
@@ -879,12 +884,18 @@
 | 2021 | 中医病证分类与代码 · 可查目录 | [记录](<https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=41FD9D06E5BE4F84EA1D8D07101BED2C>) |
 | 2021 | 中医临床诊疗术语 第2部分：证候 · 可查目录 | [记录](<https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C71A9DAD24CB1252F12439D1F045DA6A>) |
 | 2021 | 白芷、当归与葛根的电子鼻产地数据 · 44de1833 · 核对发布页 | [记录](<https://github.com/xzhan96-stf/Herbal-medicine-origin-e-nose>) |
+| 2021 | 韩医症状与药材名称对照表 · 核对发布页 | [记录](<https://www.bigdata-forest.kr/product/TKM002501>) |
+| 2021 | 韩药基原辞典 · 核对发布页 | [记录](<https://kiom.re.kr/herblib/>) |
 | 2021 | OASIS 韩药材多语名称表 · 2021-08-13 · 核对发布页 | [记录](<https://www.data.go.kr/data/15086081/fileData.do>) |
 | 2021 | OASIS 药材断面照片索引 · 2021-08-13 · 核对发布页 | [记录](<https://www.data.go.kr/data/15086080/fileData.do>) |
 | 2021 | OASIS 药材文献索引 · 2021-08-13 · 核对发布页 | [记录](<https://www.data.go.kr/data/15086075/fileData.do>) |
 | 2021 | OASIS 矿物药名称与性状表 · 2021-08-13 · 核对发布页 | [记录](<https://www.data.go.kr/data/15086077/fileData.do>) |
 | 2021 | OASIS 韩医学课题书目与摘要 · 2021-08-13 · 核对发布页 | [记录](<https://www.data.go.kr/data/15086069/fileData.do>) |
+| 2021 | 传统医学统计来源目录 · 核对发布页 | [记录](<https://policy.kiom.re.kr/sub0302>) |
 | 2021 | MLEC-QA 中医与中西医结合试题 · 69091283 · 公开入口 | [记录](<https://github.com/Judenpech/MLEC-QA>) · [出处](<https://aclanthology.org/2021.emnlp-main.698/>) |
+| 2021 | 韩国国家韩医临床信息门户指南库 · 核对发布页 | [记录](<https://nikom.or.kr/nckm/module/practiceGuide/index.do?menu_idx=14>) |
+| 2021 | 医保中医病证新旧代码映射表（2021 年附件 3） · 医保办函〔2021〕19号附件3 · 在线阅读 | [记录](<https://www.nhsa.gov.cn/art/2021/12/28/art_53_7611.html>) |
+| 2021 | 医保中医疾病、证候和治法代码表（2021 年附件 2） · 医保办函〔2021〕19号附件2 · 在线阅读 | [记录](<https://www.nhsa.gov.cn/art/2021/12/28/art_53_7611.html>) |
 | 2021 | 郄门穴与周围位置的血流灌注记录 · 1 · 核对发布页 | [记录](<https://doi.org/10.6084/m9.figshare.16968352.v1>) |
 | 2021 | 中药化学成分晶体结构数据集 · V1 · 可查目录 | [记录](<https://doi.org/10.57760/sciencedb.01090>) |
 | 2021 | 上海中药使用量统计（第 2 版） · 2 · 公开记录 | [记录](<https://data.mendeley.com/datasets/m6454dskd5/2>) · [出处](<https://doi.org/10.17632/m6454dskd5.2>) |
@@ -896,6 +907,8 @@
 | 2020 | CMID 中文医疗问题意图标注 · 核对发布页 | [记录](<https://github.com/IMU-MachineLearningSXD/CMID>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC7346345/>) |
 | 2020 | 中药材图像集，95 类 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.13073087.v1>) |
 | 2020 | 失眠医案 · 一位医师的 654 例记录 · 核对发布页 | [记录](<https://doi.org/10.21227/ge6y-rz90>) |
+| 2020 | 韩医古籍中的食材功效与出处表 · 核对发布页 | [记录](<https://www.bigdata-forest.kr/product/TKM002001>) |
+| 2020 | 韩国药材炮制和加工术语表 · 核对发布页 | [记录](<https://www.bigdata-forest.kr/product/TKM002201>) |
 | 2020 | 韩医儿科德尔菲调查表与问卷草稿 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.c.4819377.v1>) · [出处](<https://doi.org/10.1186/s12906-019-2796-x>) |
 | 2020 | MedDialog 中英医疗对话 · 核对发布页 | [记录](<https://aclanthology.org/2020.emnlp-main.743/>) |
 | 2020 | 无先兆偏头痛脑影像研究的补充文档 · 1 · 核对发布页 | [记录](<https://doi.org/10.5061/dryad.2f82381>) |
@@ -913,6 +926,9 @@
 | 2019 | 上海老年住院患者舌照的 IEEE 数据集登记 · 核对发布页 | [记录](<https://ieee-dataport.org/open-access/labeled-dataset-tongue-images>) |
 | 2019 | 上海老年住院患者舌照的 IEEE 样例登记 · 核对发布页 | [记录](<https://ieee-dataport.org/open-access/sample-labeled-dataset-tongue-images>) |
 | 2019 | 日本 1681 年木制针灸模型的三维馆藏 · 10.5281/zenodo.10366166 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.10366166>) |
+| 2019 | 韩国药材多语名称与基原表 · 核对发布页 | [记录](<https://www.bigdata-forest.kr/product/TKM000101>) |
+| 2019 | 韩国药材照片链接索引 · 核对发布页 | [记录](<https://www.bigdata-forest.kr/product/TKM000201>) |
+| 2019 | 韩国药材主治术语与释义表 · 核对发布页 | [记录](<https://www.bigdata-forest.kr/product/TKM000401>) |
 | 2019 | 韩国传统医学研究关键词与词频附件 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.8795660.v1>) |
 | 2019 | PRISMA 针灸清单的三份配套资料 · 1 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.c.4615412.v1>) |
 | 2019 | 中医药知识服务平台 · 核对发布页 | [记录](<https://www.tcmkb.cn/>) |
@@ -949,9 +965,11 @@
 | 2015 | 香港浸会大学中草药化学图像数据库 · 核对发布页 | [记录](<https://library.hkbu.edu.hk/electronic/libdbs/pid/>) |
 | 2015 | 韩国多中心四象体质资料库 · 仅核到论文 | [记录](<https://doi.org/10.1186/s12906-015-0553-3>) |
 | 2015 | 两岸中医术语中英文对照表 · 文件可见 | [记录](<https://data.gov.tw/dataset/15269>) |
+| 2015 | 台湾中医常用 500 项诊断的 ICD-9 与 ICD-10 对照表 · 2014年版ICD-10-CM/PCS · 在线阅读 | [记录](<https://www.nhi.gov.tw/ch/cp-15573-39f0f-3767-1.html>) |
 | 2015 | PharmDB-K · 仅核到论文 | [记录](<https://doi.org/10.1371/journal.pone.0142624>) |
 | 2015 | TM-MC 东北亚传统药物成分库 · 2.0 · 核对发布页 | [记录](<https://tm-mc.kr>) · [出处](<https://doi.org/10.1186/s12906-015-0758-5>) |
 | 2014 | 韩国针灸试验 CONSORT 与 STRICTA 核查数据 · 1 · 文件可见 | [记录](<https://doi.org/10.5061/dryad.253q2>) |
+| 2014 | 韩医药产业实况调查 · 核对发布页 | [记录](<https://policy.kiom.re.kr/sub0201>) |
 | 2014 | 模拟针刺实验的感觉评分与生理信号 · 1 · 文件可见 | [记录](<https://figshare.com/articles/dataset/phantom_acupuncture_project_dataset/1094881>) · [出处](<https://doi.org/10.6084/m9.figshare.1094881.v1>) |
 | 2014 | TCMSP 中药系统药理学数据库 · 公开入口 | [记录](<https://www.tcmsp-e.com/tcmsp.php>) · [出处](<https://doi.org/10.1186/1758-2946-6-13>) |
 | 2013 | CVDHD 心血管病本草数据库 · 仅核到论文 | [记录](<https://doi.org/10.1186/1758-2946-5-51>) |
@@ -960,6 +978,8 @@
 | 2012 | KNApSAcK KAMPO 汉方处方与生药库 · 文件可见 | [记录](<https://dbarchive.biosciencedbc.jp/data/knapsack-kampo/>) · [出处](<https://doi.org/10.1093/pcp/pcr165>) |
 | 2012 | 药用植物综合信息数据库 (MPDB) · 公开入口 | [记录](<https://mpdb.nibn.go.jp/>) |
 | 2012 | TradMPD · 需登录 | [记录](<https://dentomed.toyama-wakan.net/en/>) |
+| 2011 | 日本汉方 228 方结构写法对照表 · 2011 年 4 月结构写法与 2005 年 3 月罗马字写法对照 · 在线阅读 | [记录](<https://www.jsom.or.jp/magazine/notation.html>) |
+| 2011 | 日本汉方制剂英文报告资料库 STORK · 门户 ver. 6.0，项目说明 ver. 6.1 · 公开入口 | [记录](<https://mpdb.nibn.go.jp/stork/>) |
 | 2011 | TCM Database@Taiwan 中药三维结构库 · 仅核到论文 | [记录](<https://doi.org/10.1371/journal.pone.0015939>) · [出处](<https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0015939>) |
 | 2010 | RDF-TCM 中医药关联数据 · 仅核到论文 | [记录](<https://ngdc.cncb.ac.cn/databasecommons/database/id/4801>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC2936390/>) |
 | 2009 | 香港浸会大学药用植物图像数据库 · 公开图像目录 | [记录](<https://library.hkbu.edu.hk/electronic/libdbs/mpd/>) |

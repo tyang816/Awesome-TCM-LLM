@@ -58,6 +58,6 @@
 <details>
 <summary>2024 · 1</summary>
 
-- [*대한한의학회지*] **Pilot Development of a 'Clinical Performance Examination (CPX) Practicing Chatbot' Utilizing Prompt Engineering** 作者把韩国韩医学研究院的标准化病人情景改写成文本，用角色提示和少样本提示调用GPT-4，做成韩医临床技能考试练习聊天机器人；内部评价中正确性和依从性较高，保密性和自然度仍需改进。 [Gachon University，Pusan National University] [[DOI](https://doi.org/10.13048/jkm.24013)]
+- [*대한한의학회지*] **프롬프트 엔지니어링(Prompt Engineering)을 활용한 ‘진료수행시험 연습용 챗봇(CPX Practicing Chatbot)’ 시범 개발** 这项韩医临床技能考试教学试验用 GPT-4 扮演标准化患者，研究者按 33 个问题检查回答是否正确、自然和符合角色设定。初版提供问诊练习，后续论文再加入评分和反馈。 [Gachon University，Pusan National University] [[DOI](https://doi.org/10.13048/jkm.24013)] [[期刊](https://jkom.org/journal/view.php?doi=10.13048/jkm.24013)] [[期刊原文](https://jkom.org/upload/jkm-45-1-200.pdf)]
 
 </details>

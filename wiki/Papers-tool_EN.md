@@ -2,14 +2,14 @@
 
 [All topics](Papers_EN.md) · [中文](Papers-tool.md) · [Research guide](https://tcmlm.cn/en/topics/source-map/)
 
-51 records. Jump to a year and expand it for primary links. Use the publication or release page for the original title and authors.
+52 records. Jump to a year and expand it for primary links. Use the publication or release page for the original title and authors.
 
-[2026 · 38](#year-2026) · [2025 · 7](#year-2025) · [2024 · 3](#year-2024) · [2023 · 3](#year-2023)
+[2026 · 39](#year-2026) · [2025 · 7](#year-2025) · [2024 · 3](#year-2024) · [2023 · 3](#year-2023)
 
 <a name="year-2026"></a>
 
 <details>
-<summary>2026 · 38</summary>
+<summary>2026 · 39</summary>
 
 - [*Zenodo*] **tcmnetpharma R toolkit** Version 0.2.2 publishes the bundled Shiny frontend source and documents the build checks. The R code is GPL-3.0-only. The separate TCMNP data carry a CC BY-NC-SA 4.0 notice. [[DOI](https://doi.org/10.5281/zenodo.25825391)] [[Link](https://github.com/271705024/tcmnetpharma/blob/main/NEWS.md)] [[Link](https://doi.org/10.5281/zenodo.23681366)] [[Link](https://github.com/271705024/tcmnetpharma/blob/eeb86b2f8c13c2e4cfac9532740c841a7e9c04e8/README.md)] [[Link](https://github.com/271705024/tcmnetpharma/tree/eeb86b2f8c13c2e4cfac9532740c841a7e9c04e8)] [[DATA-README.md](https://github.com/271705024/tcmnetpharma/blob/eeb86b2f8c13c2e4cfac9532740c841a7e9c04e8/inst/extdata/DATA-README.md)] [[NEWS.md](https://github.com/271705024/tcmnetpharma/blob/eeb86b2f8c13c2e4cfac9532740c841a7e9c04e8/NEWS.md)] [[Link](https://github.com/271705024/tcmnetpharma/blob/eeb86b2f8c13c2e4cfac9532740c841a7e9c04e8/LICENSE)] [[Link](https://zenodo.org/records/25825391)] [[DOI](https://doi.org/10.5281/zenodo.23688902)]
 - [*Zenodo*] **SafeKG · ranking analysis** SafeKG recomputes omission and ranking measures at different reading budgets from archived scores for a Vietnamese traditional medicine graph. [[DOI](https://doi.org/10.5281/zenodo.25538938)] [[Files](https://zenodo.org/records/25538938)] [[DOI](https://doi.org/10.5281/zenodo.25538937)]
@@ -35,6 +35,7 @@
 - [*Front Public Health*] **Exploration and practice of AI-enabled smart caregiver-free ward with traditional Chinese medicine characteristics: a case study based on the Guangming branch of Shenzhen Traditional Chinese Medicine Hospital** A Shenzhen hospital connected a local DeepSeek deployment with ward devices for patient education, admission and discharge, monitoring and follow-up. [[DOI](https://doi.org/10.3389/fpubh.2026.1799247)] [[Europe PMC](https://europepmc.org/article/MED/42311993)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42311993/)] [[Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13269425/)]
 - [*arXiv*] **TCMIIES** TCMIIES: a browser-based, zero-installation LLM system for structured information extraction from academic literature, aimed at TCM and other specialty researchers. [[Paper](https://arxiv.org/abs/2605.07507)]
 - [*Zenodo*] **CFHR-TCM · software** This CFHR-TCM snapshot lets readers trace how co-occurrence features enter herb ranking. [[DOI](https://doi.org/10.5281/zenodo.18503070)] [[Files](https://zenodo.org/records/18503070)] [[DOI](https://doi.org/10.5281/zenodo.18502675)] [[GitHub](https://github.com/clying1115/CFHR-TCM/tree/v1.0.0)] [[Link](https://doi.org/10.5281/zenodo.18503025)]
+- [*韩国韩医药振兴院*] **맥챗** Ask about Korean medicine guidelines, policies and research. This service pairs scripted answers with generative AI. Browse the portal’s guideline catalogue to check sources. [National Institute for Korean Medicine Development] [[Link](https://nikom.or.kr/portal)] [[Link](https://nikom.or.kr/nikom/board/view.do?board_idx=567382&manage_idx=50&menu_idx=34)] [[Link](https://nikom.or.kr/portal/main/module/medicineInfo/practiceGuide.do)]
 - [*Zenodo*] **Materials for entity recognition in stroke cases** The title lists code, data and weights for a study of augmentation and loss weighting. The public file list shows a single ZIP of about 3.13 GB. [[DOI](https://doi.org/10.5281/zenodo.18344763)] [[Link](https://zenodo.org/records/18344763)] [[DOI](https://doi.org/10.5281/zenodo.18344762)]
 - [*GitHub*] **Training configuration for four tongue features** The study links these YOLOv4-tiny training configurations and commands. Hospital images require separate approval. [[Project](https://github.com/changwsh12/Tongue-feature-detection)] [[Link](https://github.com/changwsh12/Tongue-feature-detection/tree/2fd4bbf782dc832f9de795647de9b7718fe59b33)]
 - [*GitHub*] **tcm-cli** A terminal tool for asking TCM questions in natural language, including formula composition, syndrome questions, and compatibility checks. It needs Python 3. [[Code](https://github.com/tigerneil/tcm-cli)]
@@ -74,8 +75,8 @@
 <details>
 <summary>2024 · 3</summary>
 
+- [*TELKOMNIKA*] **SYNDIAG: an expert system for disease syndrome diagnosis of traditional Vietnamese medicine** The SYNDIAG expert system applies over 1,000 rules to 50 traditional Vietnamese medicine syndromes and explains its reasoning. [[Paper](https://doi.org/10.12928/telkomnika.v22i5.25831)] [[Link](https://telkomnika.uad.ac.id/index.php/TELKOMNIKA/article/view/25831)] [[Link](https://zenodo.org/records/14090014)] [[Link](https://telkomnika.uad.ac.id/index.php/TELKOMNIKA/article/download/25831/11969)]
 - [*GitHub*] **A Bencao Gangmu question answering project** The project turns Bencao Gangmu entries into questions and answers. The listing includes table conversion, train/test splitting and two InternLM training configurations. [[GitHub](https://github.com/xiaomile/ChineseMedicalAssistant)] [[Link](https://github.com/xiaomile/ChineseMedicalAssistant/tree/5ae5805ccabe0378e60ffd71d90baa99b4435b37)] [[Documentation](https://github.com/xiaomile/ChineseMedicalAssistant/blob/5ae5805ccabe0378e60ffd71d90baa99b4435b37/README.md)]
-- [*TELKOMNIKA*] **SYNDIAG: an expert system for disease syndrome diagnosis of traditional Vietnamese medicine** The paper describes a rule base, inference engine and explanations for Vietnamese traditional medicine patterns, with an initial practitioner assessment. [[Paper](https://doi.org/10.12928/telkomnika.v22i5.25831)] [[Link](https://telkomnika.uad.ac.id/index.php/TELKOMNIKA/article/view/25831)] [[Link](https://zenodo.org/records/14090014)]
 - [*IEEE International Conference on Computational Intelligence and Applications (IC*] **IC-BERT: An Instruction Classifier Model Alleviates the Hallucination of Large Language Models in Traditional Chinese Medicine** IC-BERT uses a BERT text filter to limit which questions a traditional Chinese medicine large language model may answer, so as to reduce fabricated facts when questions fall outsid… [Hainan University] [[DOI](https://doi.org/10.1109/iccia62557.2024.10719061)]
 
 </details>

@@ -1573,7 +1573,11 @@ ds-acu361:
   title_en: Acu361
   summary_en: Acu361 v1.0.2 maps 361 acupoints to 670 positions on one Z-Anatomy model, with 14 meridians and seven layers. Data use CC BY-SA 4.0. Code uses MIT.
 ds-gbt-15657:
-  summary_en: A reference for pattern and disease codes. Retain the version attached to historical codes. Effective 2021-10-11, replacing GB/T 15657-1995.
+  name_en: GB/T 15657-2021
+  summary_en: The standard replaced the 1995 edition on 11 October 2021. For historical insurance records, consult the coding rules, code tables and crosswalk from the National Healthcare Security Administration. The insurance update took effect on 1 January 2022.
+  orgs_en:
+  - National Administration of Traditional Chinese Medicine
+  - Standardization Administration of China
 ds-gbt-16751-1:
   summary_en: The disease terminology volume helps separate disease names from pattern terms in records. Effective 2023-03-17, replacing GB/T 16751.1-1997.
 ds-gbt-16751-2:
@@ -1762,10 +1766,10 @@ pat-cn119069137:
   summary_en: Uses a large model to read tongue images by constitution, symptoms, and an overall interpretation.
   name_en: 利用AI大模型进行舌象分析的方法及装置
 pat-cn119049664:
-  summary_en: Converts wearable signals into TCM terms and passes them to a TCM large model (published; deemed withdrawn on 6 February 2026).
+  summary_en: Converts wearable signals into TCM terms and passes them to a TCM large model (published; deemed withdrawn on 6 February 2026). Additional inventors requested that their names be withheld.
   name_en: 基于AI大模型的中医元气充盈智能健康管理系统
 pat-cn119049665:
-  summary_en: A six-meridian TCM dialogue system over a body-area network and a large model (published; deemed withdrawn on 6 February 2026).
+  summary_en: A six-meridian TCM dialogue system over a body-area network and a large model (published; deemed withdrawn on 6 February 2026). Additional inventors requested that their names be withheld.
   name_en: 基于AI大模型智能人体域网的中医六经辨证智能对话健康管理系统
 surv-yin2025-ai-tcm:
   summary_en: Reviews AI for TCM across data mining, large language models, and multimodal fusion, aimed at multi-component herbal formulas.
@@ -2027,7 +2031,8 @@ ds-baize-botanical-images:
 evaluating-large-language:
   summary_en: The authors tested GPT-4o, GPT-5, DeepSeek-V3, and DeepSeek-R1 under six prompts for literature retrieval in CNKI, Wanfang, PubMed, and Embase on psoriasis, COVID-19, and type 2 diabetes; the deduplicated gold-standard set contained 182 records (50, 74, and 58).
 development-llm-based-cpx:
-  summary_en: The authors wrote three practice chats at different performance levels to compare GPT-4 and Claude-3.5-Sonnet on scoring and feedback.
+  name_en: 'Development of an LLM-based CPX Practicing Chatbot for Korean Medicine Education: Implementation of Automated Scoring and Feedback Generation Framework'
+  summary_en: The team added scoring and written feedback to a simulated patient chatbot. Three constructed conversations were scored repeatedly against reference marks, and the team compared the specificity and tone of feedback.
 knowledge-graphs-combined:
   summary_en: Xi Wang and colleagues describe how a knowledge graph and ChatGPT can organize information on acupuncture in a depression case study. The paper appears in the 2025 IC4e proceedings.
   name_en: Combining acupuncture knowledge graphs with ChatGPT in a depression case study
@@ -2101,7 +2106,8 @@ utilizing-large-language:
 surv-ai-driven-multi-scale-target:
   summary_en: This review of multi-scale traditional Chinese medicine target analysis lists the development of TCM-specific large language models among its future directions, in order to decode TCM pharmacological logic.
 km-cpx-pilot:
-  summary_en: The authors turned a National Institute of Korean Medicine standardized-patient scenario into text and used role prompting and few-shot prompting with GPT-4 to build a Korean-medicine CPX practice chatbot; internal scoring found relatively high correctness and compliance, with confidentiality and naturalness still needing improvement.
+  name_en: 프롬프트 엔지니어링(Prompt Engineering)을 활용한 ‘진료수행시험 연습용 챗봇(CPX Practicing Chatbot)’ 시범 개발
+  summary_en: The pilot used GPT-4 as a standardized patient for Korean medicine students. Researchers assessed answers to 33 questions for correctness, naturalness and role adherence. A later study added scoring and feedback.
 tcmkg-qa:
   summary_en: TCMKG used expert-guided prompting on the Xin'an medical-case corpus to build a traditional Chinese medicine knowledge graph of 37,192 entities and 130,030 relations, with information-extraction precision 0.89, recall 0.88, and F1 0.88.
 nsclc-cot-ft:
@@ -6814,8 +6820,8 @@ surv-progress-in-traditional-chinese-medicine-1995-2309fd78:
   summary_en: 'Trends in Pharmacological Sciences (1995.06.01) TCM review: Progress in traditional Chinese medicine.'
   name_en: Progress in traditional Chinese medicine
 surv-the-quest-for-modernisation-of-traditional-chine-2013-cf982d5d:
-  summary_en: 'BMC Complementary and Alternative Medicine (2013.06.13, OA) TCM review: The quest for modernisation of traditional Chinese medicine.'
   name_en: The quest for modernisation of traditional Chinese medicine
+  summary_en: Drawing on a European research collaboration, this narrative review traces changes in the methods, institutions and international networks involved in the modernization of Chinese medicine.
 surv-traditional-chinese-medicine-in-covid-19-2021-f067988c:
   summary_en: 'Acta Pharmaceutica Sinica B (2021.09.19) TCM review: Traditional Chinese medicine in COVID-19.'
   name_en: Traditional Chinese medicine in COVID-19
@@ -6893,7 +6899,9 @@ surv-positioning-traditional-chinese-medicine-in-iga-2026-289b79ff: 'Journal of 
 surv-bridging-the-gut-brain-axis-and-alzheimer-s-dise-2026-5b29dba0: 'Journal of inflammation research (2026.12.03, OA) TCM review: Bridging the Gut-Brain Axis and Alzheimer''s Disease: Role of Gut Microbiota and Traditional Chinese Medicine.'
 paper-genome-wide-methylation-study-on-subtypes-of-dep-2026-95a8cc2a: 'Journal of traditional Chinese medicine = Chung i tsa chih ying wen pan (2026.12.05, OA) TCM study: Genome-wide methylation study on subtypes of depressive disorder based on Traditional Chinese Medicine syndrome differentiation.'
 paper-artificial-intelligence-empowering-innovation-in-2026-0029525a: 'Chinese herbal medicines (2026.08.18, OA) TCM study: Artificial intelligence empowering innovation in traditional Chinese medicine.'
-surv-systematic-review-of-traditional-chinese-medicin-2026-6ce32ec8: 'Chinese herbal medicines (2026.08.22, OA) TCM review: Systematic review of traditional Chinese medicine in treatment of dizziness.'
+surv-systematic-review-of-traditional-chinese-medicin-2026-6ce32ec8:
+  name_en: Systematic review of traditional Chinese medicine in treatment of dizziness
+  summary_en: This systematic review examined ten randomized trials on Chinese herbal medicine for dizziness. Differences in populations, interventions and outcomes prevented quantitative pooling.
 surv-endometriosis-associated-pain-and-traditional-ch-2026-d803ec27: 'Current molecular medicine (2026.11.30) TCM review: Endometriosis-Associated Pain and Traditional Chinese Medicine- Derived Pharmacological Leads: A Narrative Review.'
 surv-traditional-chinese-medicine-for-regulating-repr-2026-018ab023: 'Drug design, development and therapy (2026.10.24, OA) TCM review: Traditional Chinese Medicine for Regulating Reproductive Aging: Pharmacological Activities and Mechanisms.'
 paper-traditional-chinese-medicine-for-insomnia-depres-2026-192a3884: 'JAMA network open (2026.12.01, OA) TCM study: Traditional Chinese Medicine for Insomnia, Depressive, and Anxiety Symptoms Within Primary Care: A Randomized Clinical Trial.'
@@ -7028,8 +7036,8 @@ survey-fu-2026-fphar-tcm-wound-healing:
   name_en: 'Fu Q et al. 2026: Traditional Chinese medicine for wound healing: bioactive metabolites, molecular mechanisms and translational topical formulations (Frontiers in Pharmacology)'
   summary_en: Open-access review in Frontiers in Pharmacology (Dec 2026, PMC13874776) covering bioactive TCM metabolites, molecular mechanisms across wound repair phases, and translational topical formulations.
 survey-fan-2026-cpr-tdna-tcm:
-  name_en: 'Fan J et al. 2026: Tetrahedral DNA Nanostructures as Dual-Functional Platforms for TCM-Mediated Anti-Inflammatory Therapy (Cell Proliferation)'
-  summary_en: Open-access review in Cell Proliferation (Nov 2026, PMC13816461) examining tetrahedral DNA nanostructures as dual-functional delivery platforms to improve bioavailability and anti-inflammatory efficacy of TCM bioactive compounds.
+  name_en: 'Beyond Conventional Delivery: Tetrahedral DNA Nanostructures as Dual‐Functional Platforms for Traditional Chinese Medicine‐Mediated Anti‐Inflammatory Therapy'
+  summary_en: The review distinguishes research on tetrahedral DNA structures themselves from their use as carriers in studies of Chinese medicine and inflammation. It discusses gaps in safety evidence and clinical translation.
 survey-wang-2026-chinmed-tcm-notch-ibd:
   name_en: 'Wang Y et al. 2026: Traditional Chinese medicine modulates Notch signaling in inflammatory bowel disease (Chinese Medicine)'
   summary_en: Open-access review in Chinese Medicine (Nov 2026, PMC13783980) detailing how TCM modulates Notch signaling in inflammatory bowel disease from restorative inhibition to context-dependent fine-tuning.
@@ -8300,10 +8308,10 @@ pat-jp6450085b2:
   orgs_en:
   - Femto Deployments Inc
 pat-us9445732b2:
-  name_en: Positioning and interference in TCM pulse sensing
+  name_en: METHODS AND DEVICE FOR SENSING A PERSON'S PULSE IN TRADITIONAL CHINESE MEDICINE
   summary_en: The Hong Kong institute describes wrist sensor positioning and interference from fluctuations in actuator force. The US application and grant are linked together.
   orgs_en:
-  - Hong Kong Applied Science and Technology Research Institute
+  - Hong Kong Applied Science and Technology Research Institute Company Limited
 pat-kr20170143047a:
   name_en: Tracking Korean medicine questionnaire responses over time
   summary_en: The method stores symptom survey results and charts changes across periods. This supports comparison with single-session questionnaires.
@@ -8759,6 +8767,7 @@ ds-kyoto-seijukan-gakki:
   title_en: Seijukan gakki and Ishō shoseikyoku gakki · Transcription
   summary_en: Medical students’ study and living rules from the Edo period. This volume allows comparison of a draft with red corrections and an 1863 printed text.
 paper-pmid-41859737:
+  name_en: 'Predicting cardiovascular events in hemodialysis patients based on the fusion of physicochemical indicators and tongue images: a prospective and multicenter study'
   summary_en: A prospective multicentre cohort of 506 people on haemodialysis compares image features extracted by hand and by deep learning alongside clinical variables for cardiovascular event prediction.
 paper-pmid-41467000:
   summary_en: The study investigates remote tactile reproduction of recorded pulse changes. The engineering evaluation concerns sensation, with clinical interpretation requiring separate evidence.
@@ -8813,6 +8822,7 @@ paper-pmid-24146488:
 paper-pmid-25967605:
   summary_en: Novices were assessed before and after a month of training. The study compares their agreement with experienced readers and an automated system.
 paper-pmid-24507094:
+  name_en: Computerized tongue image segmentation via the double geo-vector flow
   summary_en: A contour method treats upper and lower tongue boundaries separately and was evaluated on 100 images. It offers a comparison point for later segmentation networks.
 paper-pmid-28465714:
   summary_en: Combines colour and texture with different weights and compares retrieval with methods using a single type of feature.
@@ -10221,13 +10231,17 @@ paper-pmid-31800044:
   name_en: A general approach for improving deep learning-based medical relation extraction using a pre-trained model and fine-tuning
 patent-cn108549639a:
   summary_en: The method groups sentences and uses part of speech, nearby clues and term features to mark spans with a conditional random field.
-  name_en: Finding terms in medical case sentences
+  name_en: 基于多特征模板修正的中医医案命名识别方法及系统
+  orgs_en:
+  - Shandong Management University
 patent-cn109918644b:
   summary_en: Training combines labels from another field with unlabelled consultation text. Labelled TCM examples are used for fine-tuning.
   name_en: Transferring entity recognition to TCM consultations
 patent-cn110032649b:
   summary_en: A factor graph scores candidate pairs. Syntactic analysis helps determine the relation type.
-  name_en: Linking terms in TCM literature
+  name_en: 一种中医文献的实体间关系抽取方法及装置
+  orgs_en:
+  - University of Science and Technology Beijing
 patent-cn110134953b:
   summary_en: The proposal combines pretraining on cleaned classical texts with sequence labels. Edition and sentence boundaries matter when comparing results.
   name_en: Recognising entities in classical medical texts
@@ -10245,7 +10259,9 @@ patent-cn115409036b:
   name_en: Reading changes and restrictions in historical formulas
 patent-cn115510242a:
   summary_en: Character and word representations, dictionary entries and graph convolutions contribute to joint prediction of terms and relations.
-  name_en: Joint entity and relation extraction from case notes
+  name_en: 一种中医文本实体关系联合抽取方法
+  orgs_en:
+  - Henan University of Science and Technology
 patent-cn115713083b:
   summary_en: The first model marks the start and end of a term. A second model compares each span with class prototypes.
   name_en: Finding spans before assigning entity types
@@ -10862,8 +10878,8 @@ paper-pmid-23843888:
   summary_en: The study combined appearance, pulse, voice and questionnaire features in a regression model for 298 women aged 50 or older. Two practitioners independently assessed health status.
   name_en: A health index combining complexion, pulse, voice and questionnaires
 paper-pmid-24422750:
+  name_en: Constitution-specific features of perspiration and skin visco-elasticity in SCM
   summary_en: Researchers compared perspiration and skin mechanics across body sites in 111 healthy women aged 50–70. The restricted population matters for interpretation.
-  name_en: Skin moisture and viscoelasticity in Sasang research
 paper-pmid-24868237:
   summary_en: The 454 older participants were split into groups of 52 and 402 according to sleep status. The study illustrates unequal group sizes and repeat acquisition.
   name_en: Tongue colour distributions across sleep groups
@@ -11059,8 +11075,8 @@ paper-pmid-30380087:
   summary_en: The paper links TCM and modern medical symptom vocabularies with herbs, ingredients, targets and diseases. Compare the original release and the later 2.0 tables separately.
   name_en: SymMap connects herbs with symptom vocabularies
 paper-pmid-41947916:
+  name_en: Mining personalized core traditional Chinese medicine prescriptions for rheumatoid arthritis and elucidating their mechanisms via frequent closed Itemset compression and multilevel network pharmacology
   summary_en: The authors study prescription patterns and clinical indicators in inpatient records from two hospitals. Observational associations generate questions for subsequent studies of outcomes.
-  name_en: Mining prescription patterns in rheumatoid arthritis records
 paper-pmid-41333020:
   summary_en: The authors describe the web-based SZBC-AI4TCM platform. Check the inputs, output formats and software versions of individual analysis tools against the needs of a project.
   name_en: SZBC-AI4TCM for web-based research
@@ -11725,7 +11741,7 @@ pat-cn114496231b:
   - Ping An Technology Shenzhen Co Ltd
 pat-cn109770875a:
   summary_en: A server-side classifier combines interview responses with tongue images, face images and pulse recordings.
-  name_en: Neural classification of TCM constitution from four inputs
+  name_en: 一种基于神经网络分类器的人体体质辨识方法及系统
   orgs_en:
   - Shanghai Uranium-Rice Robot Technology Co Ltd
 pat-cn107818822a:
@@ -13357,7 +13373,7 @@ paper-pmid-35095336:
   name_en: Development of telemedicine tools with an emphasis on visual observation
   summary_en: A Kampo telemedicine system uses a chart with skin and tongue colors for mobile correction and adds contactless heart-rate measurement.
 paper-pmid-36065883:
-  name_en: Lung- and liver-dominant phenotypes of Korean eight constitution medicine have different profiles of genotype associated with each organ function
+  name_en: Lung‐ and liver‐dominant phenotypes of Korean eight constitution medicine have different profiles of genotype associated with each organ function
   summary_en: A Korean Eight Constitution Medicine study compares phenotypes in 32 and 31 healthy volunteers from two groups and explores genetic associations.
 paper-pmid-32837297:
   name_en: Development of a camera-based remote diagnostic system focused on color reproduction using color charts
@@ -13467,7 +13483,7 @@ patent-cn112216383a:
   orgs_en:
   - Shandong Msunhealth Technology Group Co Ltd
 patent-cn109102899a:
-  name_en: Normalizing symptom phrases before pattern matching
+  name_en: 基于机器学习与大数据的中医智能辅助系统及方法
   summary_en: The method separates clinical descriptions into phrases, matches standard symptom terms and estimates their weights from previous cases.
   orgs_en:
   - Sichuan Gooddoctor Cloud Clinic Technology Co ltd
@@ -13917,8 +13933,8 @@ paper-doi-066879cadd9d:
   name_en: Classification of Chinese Herbal Medicine by Laser-Induced Breakdown Spectroscopy with Principal Component Analysis and Artificial Neural Network
   summary_en: The study combines principal components of laser-induced breakdown spectra with a neural network to distinguish root samples from three origins.
 paper-doi-44d9a1ac33d4:
-  name_en: 'Integrating Generative AI into Clinical Practice Education: Enhancing Personalized Medicine Delivery Skills for Korean Medicine Students'
-  summary_en: Third-year Korean medicine students used ChatGPT 4o in four modules to draft educational materials and symptom diaries for simulated cases.
+  name_en: 개인 맞춤형 의료를 위한 생성형 인공지능 활용 임상 한의학 실습 교육 사례
+  summary_en: Students in a Korean medicine course used generative AI to draft educational materials and log sheets for simulated cases. The paper includes a 12-item survey and aggregate responses alongside examples of the assignments.
 paper-pmid-25856438:
   name_en: Unique macrocycles in the Taiwan traditional Chinese medicine database
   summary_en: A comparison against a reference distribution identified macrocyclic scaffolds enriched in TCM Database@Taiwan.
@@ -14115,11 +14131,11 @@ patent-cn110660482a:
   orgs_en:
   - Beijing Yiyao Conscience Information Technology Co Ltd
 patent-cn110703965a:
-  name_en: Role-specific interfaces for health records
+  name_en: 一种中医健康状态智能辨识软件及电子设备
   summary_en: The software uses different interfaces for creating and retrieving examination records according to user role.
   orgs_en:
-  - Shanghai Taiyi Health Technology Co Ltd
   - Shanghai University of Traditional Chinese Medicine
+  - Shanghai Taiyi Health Technology Co Ltd
 patent-cn111312356a:
   name_en: Adding herb function descriptions to clinical text
   summary_en: The method pairs symptom descriptions with historical formulas and adds function descriptions to BERT representations.
@@ -14136,7 +14152,7 @@ patent-cn111477295a:
   orgs_en:
   - University of Electronic Science and Technology of China
 patent-cn111524093a:
-  name_en: Fine-grained screening of tongue images
+  name_en: 一种异常舌象的智能筛查方法及其系统
   summary_en: The proposal uses convolution and attention to locate regions for further inspection.
   orgs_en:
   - Zhongrun Puda Shiyan Big Data Center Co ltd
@@ -14418,7 +14434,7 @@ paper-pmid-27087819:
   name_en: The Study of Misclassification Probability in Discriminant Model of Pattern Identification for Stroke
   summary_en: The study includes 3,306 patients at 15 Korean medicine hospitals and examines errors under different scores and filtering conditions.
 paper-pmid-22536937:
-  name_en: Reliability and validity of the Korean Standard Pattern Identification for Stroke (K-SPI-Stroke) questionnaire
+  name_en: Reliability and validity of the Korean standard pattern identification for stroke (K-SPI-Stroke) questionnaire
   summary_en: The study collected questionnaires from 2,905 patients at 11 hospitals in Korea and compared four pattern categories against practitioner assessments.
 paper-pmid-42432719:
   name_en: Quantitative comparison of similarities and differences in medicinal materials used by Tibetan medicine and the three traditional medicines (6th-10th Century AD)
@@ -14531,7 +14547,7 @@ patent-cn111986745a:
   - Suzhou Science and Technology Town Hospital
 patent-cn116884648a:
   name_en: 基于中医问诊的语音交互优化方法、装置、设备及介质
-  summary_en: A voice input triggers the camera. The system then processes facial and tongue images during the conversation.
+  summary_en: A voice input triggers the camera. The system then processes facial and tongue images during the conversation. The inventor requested that their name be withheld.
   orgs_en:
   - Shenzhen Huiyi Bida Medical Technology Co ltd
 patent-cn120319395a:
@@ -14888,10 +14904,10 @@ patent-cn105919796a:
   orgs_en:
   - Shandong Jianzhu University
 patent-cn106548008a:
-  name_en: Retrieving three-dimensional acupuncture demonstrations
+  name_en: 基于智能搜索的AR中医治疗演示方法
   summary_en: Keyword searches connect indexed terms to a three-dimensional anatomical model and augmented reality teaching material.
   orgs_en:
-  - University of Shanghai for Science and Technology
+  - Shanghai University
 patent-cn107330889a:
   name_en: Separating tongue body and coating colors
   summary_en: The filing applies convolutional features to tongue body and coating colors. Each target needs its own region and color labels.
@@ -15812,11 +15828,11 @@ km-education-specialized-llm:
   name_en: 'Enhancing Korean Medicine Education with Large Language Models: Focusing on the Development of Educational Artificial Intelligence'
   summary_en: The authors discuss ways to incorporate Korean medicine knowledge into language models at training time or during use, including content creation and personalised learning.
 km-cpx-ankle-raters:
-  name_en: Pilot application and Comparative Study between inter-raters in Clinical Performance Examination (CPX) of Ankle Sprain
-  summary_en: Fourth-year students completed an ankle sprain examination. Student patients also used a 50-point interaction questionnaire. The study compared ratings across assessors.
+  name_en: 발목 염좌 진료수행평가(CPX)의 시범 적용과 평가자간 비교 연구
+  summary_en: In a mock ankle sprain consultation involving 42 Korean medicine students, a faculty member and student observers rated performance independently. The student acting as patient assessed communication separately. Two scoring forms accompany the results.
 km-national-exam-structure:
-  name_en: Correlation Analysis of Achievement Patterns among Subjects in the Korean National Licensing Examination for Korean Medicine Doctors
-  summary_en: The authors analysed 5,412 examination records from 2019 to 2025. They standardised subject scores within each year to compare patterns of achievement.
+  name_en: 한의사 국가시험 과목 간 성취도 패턴의 상관관계 분석
+  summary_en: The study compared performance across 12 subjects for 5,412 Korean medicine licensing examinees from 2019 through 2025. Scores were standardized by year. Several clinical subjects, including internal medicine, acupuncture, gynecology and pediatrics, clustered together.
 ds-km-paediatric-delphi:
   name_en: Korean medicine pediatric Delphi questionnaires
   summary_en: File 1 collects expert views. File 2 is a draft questionnaire on child health. Neither form contains individual responses.
@@ -16248,7 +16264,7 @@ paper-pmid-42991496:
   name_en: Knowledge distillation-based rapid identification of Ligustici Rhizoma et Radix decoction piece varieties
   summary_en: A compact network learned from larger image classifiers. The authors report 99.73% accuracy for a student with 2.23 million parameters.
 paper-pmid-40959171:
-  name_en: An Efficient Lightweight Object Detection Algorithm for Defect Identification in <i>Paeoniae Radix Alba</i> With Rapid Area and Diameter Estimation Using OpenCV
+  name_en: An Efficient Lightweight Object Detection Algorithm for Defect Identification in Paeoniae Radix Alba With Rapid Area and Diameter Estimation Using OpenCV
   summary_en: The study adapts a detector to locate defects on white peony slices and estimates area and diameters. YOLOv8 provides the baseline.
 paper-pmid-38052559:
   name_en: Boosting microscopic object detection via feature activation map guided poisson blending
@@ -16266,7 +16282,7 @@ paper-pmid-39323837:
   name_en: Rapid identification of moxa wool storage period based on hyperspectral imaging technology and machine learning
   summary_en: The authors selected informative spectral bands and compared machine learning approaches to distinguish moxa wool storage periods.
 paper-pmid-36523615:
-  name_en: Hyperspectral imaging with machine learning for non-destructive classification of Astragalus membranaceus var. mongholicus , Astragalus membranaceus , and similar seeds
+  name_en: Hyperspectral imaging with machine learning for non-destructive classification of Astragalus membranaceus var. mongholicus, Astragalus membranaceus, and similar seeds
   summary_en: Separate models for seed morphology and spectra compare machine vision and hyperspectral imaging in seed discrimination.
 paper-pmid-39777925:
   name_en: Rapid Determination of Crocin-I in Gardenia Fruits (Gardenia jasminoides Ellis) by Combining Spectral and Image Data Through Hyperspectral Imaging
@@ -16887,7 +16903,7 @@ pat-cn115131293b:
   orgs_en:
   - Zhejiang University of Technology
 pat-cn110376153b:
-  name_en: Tracing commercial saffron with infrared spectra and a neural network
+  name_en: 一种ATR-FTIR结合RBF神经网络对市售西红花产地溯源的方法
   summary_en: The patent describes an infrared workflow that uses a radial basis function network to predict saffron origin.
   orgs_en:
   - Huzhou Central Hospital
@@ -17471,7 +17487,7 @@ paper-pmid-21696236:
   summary_en: This early article describes a cloud service for screening and molecular design. PubMed also links a subsequent comment.
 paper-pmid-23866767:
   name_en: 'AcuTrials®: an online database of randomized controlled trials and systematic reviews of acupuncture'
-  summary_en: AcuTrials indexes acupuncture research in 14 domains, adding specialist terms when MeSH lacks a suitable heading.
+  summary_en: In 2013 AcuTrials® indexed acupuncture trials across 14 domains and systematic reviews across three. Two reviewers checked the source papers for details such as study design, controls and needling protocols.
 paper-pmid-35571049:
   name_en: 'HerbKG: Constructing a Herbal-Molecular Medicine Knowledge Graph Using a Two-Stage Framework Based on Deep Transfer Learning'
   summary_en: The 2022 HerbKG paper describes learning links across herbs, chemicals, genes and diseases.
@@ -17687,12 +17703,12 @@ pat-cn116049426b:
   orgs_en:
   - Hangzhou Pulse Health Technology Co Ltd
 pat-us20070059386a1:
-  name_en: US publication on modular Chinese herbal formulas
+  name_en: MODULAR SYSTEM FOR NOVEL CHINESE HERBAL FORMULAS
   summary_en: The application describes a limited set of formula modules that can be combined in different ways.
   orgs_en:
   - Individual applicant
 pat-cn116469527b:
-  name_en: Adjusting a candidate prescription for accompanying symptoms
+  name_en: 一种中药处方的优化推荐方法、系统及设备
   summary_en: The method uses coefficients and weights to rank possible changes to an existing formula for accompanying symptoms.
   orgs_en:
   - Maijing Hangzhou Health Management Co Ltd
@@ -17816,14 +17832,14 @@ pat-cn119905209a:
   orgs_en:
   - 703rd Research Institute of CSIC
 pat-cn114187993a:
-  name_en: Reconciling overlapping ingredients in a prescription
+  name_en: 一种中医智能处方系统及方法
   summary_en: A database represents the components of compound and single preparations. A server then processes multiple entries on an order.
   orgs_en:
   - Hong Mingqi
   - Taipei Medical University
 paper-kiom-ripplenet:
-  name_en: Construction of Korean Medicine Knowledge Graph and Development of Prescription Recommendation System based on RippleNet
-  summary_en: The team built a graph of 16,977 nodes and 142,924 edges from TM-MC and ranked formulas along multiple paths.
+  name_en: 리플넷 알고리즘 기반 한의 지식 그래프 구축과 처방 추천 시스템 개발
+  summary_en: The team tested how well RippleNet recovered known disease–formula links in a Korean medicine knowledge graph. The paper explains negative sampling and compares graph traversal distances. The demo scores one pair at a time.
 paper-kiom-ontology-support:
   name_en: Construction of Prescription Support System Based on Korean Medicine Ontology
   summary_en: The team converted an OWL ontology drawn from textbooks into relational tables for symptom-based lookup and exchange with other software.
@@ -18120,8 +18136,8 @@ pat-cn112581817b:
   orgs_en:
   - Jiangsu Jeda Software Engineering Co Ltd
 pat-cn208156892u:
-  name_en: Recording movement and force in Chinese medicine skills training
-  summary_en: A simulator with motion tracking and force sensors records movements during acupuncture and tuina practice for later assessment.
+  name_en: 智能精准中医技能培训考核系统
+  summary_en: A simulator with motion tracking and force sensors records movements during acupuncture and tuina practice for later assessment. The public record gives no inventor names.
   orgs_en:
   - Beijing Tian Wei Chinese Medicine Development Promotion Center
 person-cmu-kao-shung-te:
@@ -18265,8 +18281,8 @@ paper-pmid-42523996:
   name_en: 'Descriptive analysis of prescription interception patterns: characterizing medication safety risks in an outpatient setting'
   summary_en: The authors reviewed prescriptions blocked by an electronic hospital system and grouped reasons by duration, dosage and drug category, including Chinese medicines.
 pat-cn107369352a:
-  name_en: Assessing movements during Chinese medicine skills training
-  summary_en: The proposed system combines virtual scenarios, guided practice and movement assessment.
+  name_en: 智能精准中医技能培训考核系统
+  summary_en: The proposed system combines virtual scenarios, guided practice and movement assessment. The public record gives no inventor names.
   orgs_en:
   - Beijing Tian Wei Chinese Medicine Development Promotion Center
 pat-cn115691751a:
@@ -21090,7 +21106,7 @@ ds-usda-duke:
   summary_en: The database links scientific names, common names and compounds to phytochemical records and references. The US government catalogue lists a CSV archive of the source tables and a preliminary data dictionary.
 tool-syndiag-vietnam:
   name_en: 'SYNDIAG: an expert system for disease syndrome diagnosis of traditional Vietnamese medicine'
-  summary_en: The paper describes a rule base, inference engine and explanations for Vietnamese traditional medicine patterns, with an initial practitioner assessment. The Zenodo record is labelled as a dataset but lists only a paper PDF. A public rule base or implementation remains unverified.
+  summary_en: The SYNDIAG expert system applies over 1,000 rules to 50 traditional Vietnamese medicine syndromes and explains its reasoning. The authors revised rules after comparisons with physician records. The Zenodo entry lists a paper but no software or rule base.
 ds-tcmindex-f5-02:
   name_en: TCM Index · Qi-regulating and interior-warming formulas
   summary_en: The formula tables describe ingredient roles, herb pairs and disease mappings in a subset combining qi regulation and interior warming. The publisher counts 1,371 formulas. Topics may overlap.
@@ -21141,7 +21157,7 @@ pat-cn113488186a:
   orgs_en:
   - Shen Guozhong
 pat-us20210069059a1:
-  name_en: Electroacupuncture Treatment System and Data Optimization Method Thereof
+  name_en: ELECTROACUPUNCTURE TREATMENT SYSTEM AND DATA OPTIMIZATION METHOD THEREOF
   summary_en: The system combines assessment records with earlier treatment plans, proposes stimulation parameters for clinician review and uses feedback to update the plan.
   orgs_en:
   - Hao Zhou
@@ -21166,7 +21182,7 @@ pat-cn120977484b:
   orgs_en:
   - Xiamen Jingpei Software Engineering Co ltd
 pat-us7496453b2:
-  name_en: Classification of herbal medicines using wavelet transform
+  name_en: CLASSIFICATION OF HERBAL MEDICINES USING WAVELET TRANSFORM
   summary_en: Wavelet processing reduces noise, baseline drift and data volume in three-dimensional chromatograms. The retained features support classification of herbal samples.
   orgs_en:
   - The Hong Kong Polytechnic University
@@ -21651,6 +21667,7 @@ pat-ep1223860b1:
   summary_en: A measuring electrode and a reference electrode capture potential differences or current at acupuncture points. A force sensor can also record contact pressure.
   orgs_en:
   - Quadromed GmbH
+  family_note_en: The European application EP 00972681.1 named Quadromed GmbH as applicant on 24 July 2002. The grant publication of 15 September 2004 named ET Sanutec Licences GmbH as proprietor.
 pat-ep2478836a1:
   name_en: Verfahren und Vorrichtung zur Visualisierung einer Mehrzahl von Puls-Signalen
   summary_en: The system displays quantitative features from several pulse signals together. One example compares peak amplitudes across twelve signals in traditional Chinese pulse diagnosis.
@@ -21683,6 +21700,7 @@ pat-ep2717046b1:
   summary_en: For each chromatographic peak, the program compares a pattern of neighbouring peaks with a reference fingerprint to match components of a Kampo preparation.
   orgs_en:
   - Tsumura & Co.
+  family_note_en: Hong Kong standard patent HK1181114B designates CN103026222B. It traces to PCT/JP2012/003610 and Japanese priority application JP 2011-123846.
 pat-ep1872718a1:
   name_en: ACUPUNCTURE POINT POSITION EVALUATING APPARATUS
   summary_en: Electrodes apply current to several skin sites. The device compares current and voltage measurements at these sites to estimate the location of an acupuncture point.
@@ -21727,10 +21745,10 @@ paper-tibetan-gnyan-rims-python-2021:
   summary_en: The authors built a Python database with six fields covering prescription names, ingredients, dosages, uses, sources and original text. They examined co-prescription patterns with Apriori and a vector model of medicinal properties.
 paper-tibetan-partial-order-2021:
   name_en: 基于偏序结构和药性理论的“方-药-量-性”共性关联分析
-  summary_en: The study used partial orders, a vector model and clustering to analyze relationships between prescriptions, ingredients, dosages and medicinal properties in 184 Tibetan formulas.
+  summary_en: The study uses partial orders, vector representations and clustering to compare ingredients, amounts and properties in 184 Tibetan formulas. Common ingredients can obscure features specific to one formula group.
 surv-cairang-2022-tibetan-formulas:
   name_en: 数据挖掘技术在藏药方剂配伍理论研究中的应用进展
-  summary_en: This review compares frequency analysis, association rules, clustering and partial orders in studies of Tibetan formula composition. It distinguishes evidence from historical texts and clinical records.
+  summary_en: The review compares frequency counts, association rules, clustering and partial-order methods in studies of Tibetan formulas. It examines how naming and representation of medicinal properties affect comparisons across formulas.
 person-qhmu-wencheng-dangzhi:
   name_en: Dangzhi Wencheng
   orgs_en:
@@ -21761,16 +21779,16 @@ paper-pmid-29171243:
   summary_en: The authors collected 215 Tibetan formulas containing Pterocephali Herba from three sources. They used Apriori to study individual ingredients, common combinations and association rules.
 paper-tibetan-vector-2019:
   name_en: 藏族药药性量化的新方法——“味性化味”矢量结构模型构建
-  summary_en: The paper represents Tibetan medicinal properties as vectors, modelling reinforcement and cancellation. It illustrates the method with a 25-ingredient formula and 92 commonly used Tibetan formulas.
+  summary_en: This 2019 paper encodes Tibetan medicinal properties as vectors and uses clustering and visualization to compare single and multiple formulas. Its examples include 92 commonly used formulas.
 paper-tibetan-tribulus-2022:
   name_en: 基于数据挖掘的含藏药材蒺藜方剂配伍规律研究
-  summary_en: The authors identified 267 medicinal materials in 91 Tibetan formulas containing Tribulus. They used frequency counts and association rules to compare co-prescribed ingredients and recorded indications.
+  summary_en: The team standardized ingredient and condition names in 91 Tibetan formulas containing Tribulus from a single formulary. It compared ingredient counts, association rules and recorded indications.
 paper-tibetan-polygonatum-2023:
   name_en: 基于数据挖掘分析含藏药黄精方剂的配伍规律
-  summary_en: The authors compiled 124 formulas containing Polygonatum from two Tibetan medical collections and used the TCM Inheritance Support System and R to study ingredient frequencies and association rules.
+  summary_en: The authors collected 124 Tibetan formulas containing huangjing from two compilations. After reconciling synonyms, they used association rules and clustering to identify ingredients frequently recorded together.
 paper-tibetan-asparagus-2025:
   name_en: 药食同源藏药材天门冬用药规律及应用特点分析
-  summary_en: The researchers compiled 89 Tibetan formulas containing asparagus root from two collections. The database covers 274 medicinal materials, and cluster analysis identified groups of co-prescribed ingredients.
+  summary_en: The study examines co-occurrence among 274 ingredients in 89 Tibetan formulas containing tianmendong from two compilations. A subset underwent clustering. Some individual counts differ between the text and table.
 paper-vam-127-2026:
   summary_en: This policy perspective connects digital infrastructure for traditional medicine in Viet Nam with service delivery, training and medicinal plant resources.
 paper-vam-128-2026:
@@ -21833,10 +21851,11 @@ paper-viet-medi-species-2025:
   name_en: 'Vietnamese Medicinal Species Identification: A Curated Dataset with Enhanced Metadata for AI-Based Classification'
   summary_en: The authors organise images and taxonomic metadata for identifying Vietnamese medicinal species. The linked collection has distinct version 5 and 6 records. Specify the version used when reproducing experiments.
 pat-jp5895847b2:
-  name_en: Ｆｐ作成方法、作成プログラム、作成装置、及びｆｐ
+  name_en: ＦＰ作成方法、作成プログラム、作成装置、及びＦＰ
   summary_en: The method builds fingerprints from chromatographic peaks and retention times, chooses a reference and matches corresponding peaks in multicomponent Kampo preparations.
   orgs_en:
   - Tsumura & Co.
+  family_note_en: The Japanese patent was registered on 11 March 2016 and published on 30 March 2016. EP2717047B1 is the European grant for the same international application, PCT/JP2012/003607.
 pat-jp2016168303a:
   name_en: 器官画像撮影装置
   summary_en: The camera evaluates features extracted from successive frames to decide whether to keep capturing images. The specification describes tongue photography as an example.
@@ -21924,7 +21943,7 @@ pat-us20120283573a1:
   orgs_en:
   - Shanghai Daosheng Medical Technology Co., Ltd.
 pat-us20170238843a1:
-  name_en: Degree-of-health outputting device, degree-of-health outputting system, and program
+  name_en: DEGREE-OF-HEALTH OUTPUTTING DEVICE, DEGREE-OF-HEALTH OUTPUTTING SYSTEM, AND PROGRAM
   summary_en: The device generates comparison images from an earlier photograph of the same person and presents them alongside a current image. Examples include changes in tongue colour and coating.
   orgs_en:
   - Konica Minolta, Inc.
@@ -22101,7 +22120,7 @@ person-xmum-ong-shun-seng:
   summary_en: Lecturer at Xiamen University Malaysia studying acupoint selection in clinical records and mining classical Chinese medical texts. Ong coauthored a 2024 study of electroacupuncture for functional constipation and a 2026 scoping review of data mining in acupuncture.
 paper-yusof-2021-tongue-pi:
   name_en: Prototyping Digital Tongue Diagnosis System on Raspberry Pi
-  summary_en: The authors developed a Raspberry Pi prototype combining tongue image segmentation, tongue coating recognition and colour classification in one device.
+  summary_en: This Malaysian engineering paper implements tongue segmentation, coating detection and color classification on a Raspberry Pi. Image examples illustrate the stages and the authors discuss execution speed on portable hardware.
 person-upnm-kamarudin-nur-diyana:
   name_en: Nur Diyana Kamarudin
   orgs_en:
@@ -22143,13 +22162,13 @@ paper-pmid-37751044:
   summary_en: Network pharmacology generated hypotheses about Chaihu Shugan San. The researchers then examined brain connectivity and hippocampal energy metabolism in a rat model of perimenopausal depression.
 surv-xu-2021-tcm-diagnostics-ai:
   name_en: 人工智能与中医诊断技术
-  summary_en: The review examines AI methods for collecting and combining observations from the four TCM examinations. It also describes the team’s work on standardising diagnostic terminology.
+  summary_en: The review compares processing the four examination methods separately with analyzing their raw data together. It also examines how AI can help standardize diagnostic terminology in Chinese medicine.
 surv-njucm-2024-1285:
   name_en: 人工智能赋能中医学高质量发展面临的问题与挑战
-  summary_en: The authors discuss challenges in applying AI to diagnosis, rehabilitation, research and teaching in Chinese medicine, including terminology, annotated data and the modelling of expert reasoning.
+  summary_en: The paper reviews AI in Chinese medicine across early warning and diagnosis, treatment and rehabilitation, and research and education. It identifies gaps in data annotation, feedback and representation of expert knowledge.
 surv-njucm-2024-1291:
   name_en: 智能时代背景下的智慧中医研究思考
-  summary_en: The paper surveys research priorities in smart Chinese medicine, asking how practitioners’ needs can guide study design and the translation of AI methods into practice.
+  summary_en: The paper surveys the aims and applications of intelligent Chinese medicine research. It discusses collaboration across disciplines and prospective technical directions.
 paper-njucm-2024-1303:
   name_en: 国医大师周仲瑛辨治重大慢性疾病经验学习决策支持系统的构建与应用
   summary_en: This decision support system organises Zhou Zhongying’s reasoning about chronic disease from clinical case records. Learners can compare cases to study the reasoning behind diagnostic decisions.
@@ -22158,7 +22177,7 @@ surv-njucm-2024-1308:
   summary_en: The review traces the origins of digital Chinese medicine, changes in the term’s meaning and the emergence of AI applications in the field.
 surv-njucm-2024-1315:
   name_en: 中医望诊形态特征提取研究思路与方法
-  summary_en: The authors review computer vision approaches for quantifying facial, tongue and whole-body features used in visual inspection in Chinese medicine.
+  summary_en: The review groups visual features in Chinese medicine inspection into face, tongue and whole-body morphology. It examines how computer vision can make shape observations comparable.
 paper-njucm-2024-1323:
   name_en: 基于机器学习的阴阳二十五人手诊体质辨识模型探索
   summary_en: The study used hand images from 542 cardiology patients. MediaPipe landmarks, length and colour measurements, and clinician labels supported comparison of four constitution classifiers.
@@ -23396,7 +23415,7 @@ pat-cn120451801b:
   orgs_en:
   - Zhejiang Zhenyuan Technology Development Co ltd
 pat-cn107677647b:
-  name_en: 基于主成分分析和bp神经网络的中药材产地鉴别方法
+  name_en: 基于主成分分析和BP神经网络的中药材产地鉴别方法
   summary_en: The method reduces spectral data to principal components and uses a backpropagation neural network to classify geographic origin.
   orgs_en:
   - Chongqing University of Posts and Telecommunications
@@ -23722,7 +23741,7 @@ pat-us12548276b2:
   orgs_en:
   - Physiohand Inc
 pat-us20240268689a1:
-  name_en: Physiological signal measurement apparatus
+  name_en: PHYSIOLOGICAL SIGNAL MEASUREMENT APPARATUS
   summary_en: The apparatus combines separate air bladders, pressure sensors and elastic elements to record pulse signals. The specification discusses the three wrist positions used in Chinese medicine.
   orgs_en:
   - AUO Corporation
@@ -23804,7 +23823,7 @@ pat-ru2556494c2:
   - Alexey Ivanovich Kornyukhin
 pat-ru2211660c2:
   name_en: Устройство для диагностики состояния организма пациента по характеристикам биологически активных точек
-  summary_en: The device processes electrical readings from auricular points and maps the corresponding regions of the skin from point positions and measured values.
+  summary_en: This Russian patent describes a device that maps electrical readings at auricular points to areas of skin. The grant was published on 10 September 2003. A separate one-page notice dated 27 January 2006 records the restoration of the patent and contains no claims or description.
   orgs_en:
   - Aleksandr Yakovlevich Cherchago
 pat-ru86870u1:
@@ -24029,12 +24048,13 @@ pat-jp5954180b2:
   summary_en: The program converts matched peaks into features and evaluates the residual pattern separately when comparing chromatographic fingerprints of Kampo preparations.
   orgs_en:
   - Tsumura & Co.
+  family_note_en: Hong Kong standard patent HK1181120B designates CN103097886B. It traces to PCT/JP2012/003616 and Japanese priority application JP 2011-123848.
 pat-jp5915539b2:
   name_en: パターンの評価方法、多成分物質の評価方法、評価プログラム、及び評価装置
   summary_en: The program builds local patterns around a test peak and each candidate reference peak, then compares the surrounding peaks to identify a match.
   orgs_en:
   - Tsumura & Co.
-  family_note_en: Google Patents lists JP5915539B2 and US20140149051A1 under 47258818 and the US continuation-in-part, US15/285,935, under 57994343. The US parent and child records cross-reference each other and trace to PCT/JP2012/003602 and Japanese priority JP2011123844 of 1 June 2011. Both family identifiers are retained.
+  family_note_en: Google Patents lists JP5915539B2 and US20140149051A1 under 47258818 and the US continuation-in-part, US15/285,935, under 57994343. The US parent and child records cross-reference each other and trace to PCT/JP2012/003602 and Japanese priority JP2011123844 of 1 June 2011. Both family identifiers are retained. Hong Kong standard patent HK1181117B designates CN102959396B. It traces to PCT/JP2012/003602 and Japanese priority application JP 2011-123844.
 pat-wo2015049936a1:
   name_en: 器官画像撮影装置
   summary_en: The device analyses the brightness distribution of a tongue photograph and counts bright pixels to estimate surface gloss as a measure of moisture in tongue inspection.
@@ -24444,7 +24464,7 @@ expert-nkrdp-2022yfb4703100:
   - Hunan University
 surv-tjutcm-2025-acupuncture-visualisation:
   name_en: 针刺手法的显示与量化分析
-  summary_en: The review compares instruments for measuring and reproducing needling movements, with attention to data capture, comparable motion parameters and obstacles to clinical use.
+  summary_en: The review contrasts sensors and video tracking for recording acupuncture movements. It examines how studies derive frequency, amplitude and angle from waveforms and trajectories.
 paper-pmid-34491657:
   name_en: 针灸治疗抑郁症文献的知识结构及配穴规律可视化分析
   summary_en: The authors used CiteSpace to examine keyword networks in 3,524 publications, then analysed acupoint combinations in a subset of 601 records.
@@ -24523,7 +24543,7 @@ person-hnucm-liu-huina:
   summary_en: A faculty member in clinical diagnostics at Hunan University of Chinese Medicine. Liu was a corresponding author on a 2025 study of an integrative question-answering system for depression and co-advised a student project with Changfa Wei.
 paper-hnucm-2022-honeysuckle-chemometrics:
   name_en: 基于UV-Vis指纹图谱结合化学计量学探讨不同采收期金银花的质量差异
-  summary_en: The study compared UV-visible fingerprints from 25 honeysuckle samples at five harvest stages. The authors used principal component analysis and two variants of partial least squares discriminant analysis to examine differences between stages.
+  summary_en: The study compares ultraviolet and visible spectral fingerprints of 25 honeysuckle samples across five harvest stages. It uses multivariate statistics to examine how spectra vary with harvesting time.
 person-hnucm-xie-mingxia:
   name_en: Mingxia Xie
   orgs_en:
@@ -24557,10 +24577,10 @@ paper-li2025-tcm-pharmaceutical-robot:
   summary_en: The researchers combined sensing, digital twins and process control in a pharmaceutical robot. They describe how live production data update the model used to forecast manufacturing conditions.
 paper-tang2026-tcm-extraction-llm:
   name_en: 基于大语言模型的中药提取工序深度学习建模
-  summary_en: A modified Transformer forecasts the temperature in a Chinese medicine extraction tank. It uses valve signals at multiple time scales and a hybrid loss function informed by a large language model.
+  summary_en: This industrial modeling study forecasts extraction-tank temperature several steps ahead. A frozen GPT-2 compares features of predicted and measured curves, adding a shape-based term to the temperature error used for training.
 paper-deng2025-hfpef-latent-structure:
   name_en: 基于隐结构模型和关联分析探究射血分数保留心力衰竭中医证候特征
-  summary_en: The team studied 364 retrospective cases from six hospitals in Tianjin. It used Lantern 5.0 and association rules to analyze examination findings, then drew on SymMap to link patterns, symptoms and herbs.
+  summary_en: The researchers reviewed 364 cases from six hospitals in Tianjin. They used a latent structure model to group symptoms and compared patterns and their components with association rules and network diagrams.
 person-cen-shixin:
   name_en: Shixin Cen
   orgs_en:
@@ -25434,3 +25454,477 @@ paper-pmid-28458713:
   summary_en: The study compares two decision trees for reproducing Chinese medicine pattern labels in IgA nephropathy records. Adding a renal pathology score improved overall accuracy, with marked differences between the two patterns.
 paper-pmid-41767387:
   summary_en: A nomogram combines radial pulse features and clinical records to distinguish the presence of diabetic foot in hospitalized patients with type 2 diabetes. The paper reports internal testing and measurement limitations.
+pat-us20120184860a1:
+  name_en: PULSE DIAGNOSIS INSTRUMENT
+  summary_en: The TCM pulse device uses a positioning window over the radial artery, a removable sensor and a rotating wrist support to help align measurements on either wrist.
+  orgs_en:
+  - Shanghai Daosheng Medical Tech Co Ltd
+  family_note_en: US application 13/143,915 is the US national stage of PCT/CN2010/000660, published as WO2011032344A1. It claims priority from Chinese application 200910057921.0.
+pat-cn103330550b:
+  name_en: MEMS液压传触的脉诊三部九候信息自动获取和识别装置及方法
+  summary_en: The device collects pulse waves at several sites alongside electrocardiograms and blood oxygen readings for comparison in traditional pulse examination.
+  orgs_en:
+  - Beijing University of Chinese Medicine
+pat-cn103426351b:
+  name_en: 可远程复现的心动脉应脉诊训练装置及方法
+  summary_en: This training device reproduces pulses on an artificial hand from transmitted cardiac and pulse-wave signals for palpation practice.
+  orgs_en:
+  - Niu Xin
+  - Yang Xuezhi
+  - Niu Tingli
+  family_note_en: The same application was published as CN103426351A on 2013-12-04. The grant was published on 2018-05-18.
+pat-cn103815904a:
+  name_en: 经穴内在体动态电特性检测装置及检测方法
+  summary_en: The instrument connects measuring electrodes to acupuncture needle handles and sends time-varying electrical resistance readings to a computer.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+pat-cn103830844b:
+  name_en: 低频电磁振动调制的红外肝藏气机血流调理仪
+  summary_en: The patent describes an instrument that combines blood-flow sensing with infrared control. Its description discusses peak detection in cardiac and pulse signals.
+  orgs_en:
+  - Niu Xin
+  family_note_en: The same application was published as CN103830844A on 2014-06-04. The grant was published on 2019-01-18.
+pat-cn104615894b:
+  name_en: 一种基于k近邻标签特定权重特征的中医诊断系统
+  summary_en: The system assigns feature weights to individual diagnostic labels and selects nearby cases for multilabel diagnosis in Chinese medicine.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+  family_note_en: The same application was published as CN104615894A on 2015-05-13. The grant was published on 2018-09-28.
+pat-cn104799814a:
+  name_en: 气虚、血虚状态量化测量方法与装置
+  summary_en: The proposed method combines fingertip oxygen readings, pressure signals and electrocardiograms to quantify features associated with qi and blood deficiency.
+  orgs_en:
+  - Niu Xin
+pat-cn105030195a:
+  name_en: 指感施压与微阵列传感的三部九候多信息获取识别装置
+  summary_en: The device uses a pressure probe and sensor array to capture pulse waves at the cun, guan and chi positions alongside electrocardiograms and fingertip oxygen readings.
+  orgs_en:
+  - Niu Xin
+pat-cn108732126a:
+  name_en: 一种采用近红外光谱法测定丹参药材中多成分含量的方法
+  summary_en: The method feeds near-infrared spectra of Danshen into a quantitative model to estimate the concentrations of several constituents.
+  orgs_en:
+  - Tasly Pharmaceutical Group Co., Ltd.
+pat-cn109668850a:
+  name_en: 基于紫外指纹图谱的中药药性识别方法及系统
+  summary_en: The system compares ultraviolet fingerprints of herbs with reference samples classified by cold or hot properties to predict a category for a new sample.
+  orgs_en:
+  - Shandong University of Traditional Chinese Medicine
+pat-cn118412097b:
+  name_en: 一种问诊进度量化方法及系统
+  summary_en: After each new symptom is recorded, the system updates predicted probabilities for candidate prescriptions and uses them to estimate interview progress.
+  orgs_en:
+  - Maijing (Hangzhou) Health Management Co., Ltd.
+  family_note_en: The same application was published as CN118412097A on 2024-07-30. The grant was published on 2024-09-24.
+paper-pmid-35103067:
+  name_en: Predicting Coupled Herbs for the Treatment of Hypertension Complicated with Coronary Heart Disease in Real-World Data Based on a Complex Network and Machine Learning
+  summary_en: The researchers extracted 3,697 prescriptions from electronic records and compared five models for identifying herbs commonly prescribed together. Labels came from co-occurrence rules.
+paper-pmid-35186321:
+  name_en: Wearable multichannel pulse condition monitoring system based on flexible pressure sensor arrays
+  summary_en: Flexible pressure arrays record pulse signals at the cun, guan and chi positions. The paper shows how the waveforms from adjacent sensing elements form a changing map of pulse intensity.
+paper-pmid-34067840:
+  name_en: Three-Dimensional Arterial Pulse Signal Acquisition in Time Domain Using Flexible Pressure-Sensor Dense Arrays
+  summary_en: The team used dense fingertip pressure arrays to record the radial pulse during palpation and reconstruct three-dimensional views. It reports separate measurements of pulse width, dynamic width and wave velocity.
+paper-pmid-30669333:
+  name_en: A Wearable Combined Wrist Pulse Measurement System Using Airbags for Pressurization
+  summary_en: An inflatable wristband lets the operator adjust pressure at three pulse positions separately and record them individually or together. The paper shows calibration and recordings from healthy students.
+paper-pmid-33759786:
+  name_en: 'Comparing Smartphone Apps for Traditional Chinese Medicine and Modern Medicine in China: Systematic Search and Content Analysis'
+  summary_en: The study compares features in 261 Chinese medicine apps and 397 modern medicine apps in Chinese stores. A subset of 81 underwent quality and privacy-policy assessment.
+paper-pmid-21754947:
+  name_en: Temporal and Spatial Properties of Arterial Pulsation Measurement Using Pressure Sensor Array
+  summary_en: A tactile array captures how the wrist pulse varies in space and time. The team compared short-term repeat recordings with recordings at different pressures to identify measurable pulse features.
+paper-pmid-27927171:
+  name_en: 'Finding an appropriate equation to measure similarity between binary vectors: case studies on Indonesian and Japanese herbal medicines'
+  summary_en: The authors compared 79 binary similarity and dissimilarity measures on Indonesian Jamu and Japanese Kampo formulas. The highest-ranked measures differed between the two datasets.
+paper-pmid-27069494:
+  name_en: Translation of Korean Medicine Use to ICD-Codes Using National Health Insurance Service-National Sample Cohort
+  summary_en: Using Korean insurance claims, the authors estimated how traditional medicine codes distribute across disease categories and demonstrated how to include these visits in burden estimates.
+paper-pmid-29234442:
+  name_en: The Association of Quantitative Facial Color Features with Cold Pattern in Traditional East Asian Medicine
+  summary_en: The authors corrected color in facial photographs from 64 people and related measurements of the whole face and individual regions to self-reported cold-pattern scores.
+paper-pmid-23024693:
+  name_en: 'Visual Agreement Analyses of Traditional Chinese Medicine: A Multiple-Dimensional Scaling Approach'
+  summary_en: Eleven practitioners classified the same 15 tongue photographs using the Eight Principles. Multidimensional scaling tested whether four measures of agreement identified similar groups of raters.
+paper-pmid-41103485:
+  name_en: 'Evolution of traditional Chinese medicine registration review and approval policies: research based on the LDA topic model'
+  summary_en: From 603 candidate texts, the team selected 383 and used topic modeling to track changes in Chinese registration, review and approval policies for traditional medicines from 1985 to 2024.
+paper-kci-003213086:
+  name_en: 설질과 설태 색상의 국가참조표준 개발 과정 및 제언
+  summary_en: The authors selected 967 of 2,158 tongue image records to derive regional color references for the tongue body and coating in healthy Koreans, grouped by age and sex. The paper documents two national reference standards registered in 2024.
+paper-kci-003291540:
+  name_en: 설진 다중 병증 분류를 위한 딥러닝 모델의 성능 비교
+  summary_en: The study compared VGG16, VGG19 and ResNet50 across seven tasks covering tongue and coating color, moisture, cold or heat, tooth marks, fissures and sublingual veins.
+paper-kci-003148741:
+  name_en: 설진 영상의 혀 영역 자동 분할을 위한 U-Net 기반 딥러닝 알고리즘
+  summary_en: Binary masks marked the tongue area for a modified U-Net. The study reports Dice and Jaccard scores for the overlap between predicted and annotated regions in the test set.
+paper-kci-002103945:
+  name_en: 영역 특징 학습을 이용한 혀의 자동 영역 분리 및 한의학적 설진 시스템
+  summary_en: The team trained a tongue detector on 261 hospital photographs, then used color and connected regions to isolate the tongue and flag fissures. The abstract describes the workflow without independent test results.
+paper-kci-001654562:
+  name_en: 디지털 설진 시스템의 색상 보정
+  summary_en: Sixty color chips were split into calibration and verification groups for a tongue imaging system. Calibrated images had a lower mean color difference from spectrophotometer readings than images taken with automatic white balance.
+paper-kci-001293761:
+  name_en: 설진 유효 영역 추출의 시스템적 접근 방법
+  summary_en: The authors used shading, color boundaries and tongue geometry to separate the tongue from lips and surrounding skin in facial photographs. Korean medicine practitioners rated how much useful information was retained.
+paper-kci-002980922:
+  name_en: 재택 건강관리를 위한 혀 측정장치 구현
+  summary_en: Two short-focus cameras and smartphone controls reduced the size of a tongue imaging device. Test photographs included a color checker, while the live display hid the chart from the person being photographed.
+paper-kci-001650452:
+  name_en: '설진의 표준화를 위한 제언 : 설태 후박의 진단기준을 중심으로'
+  summary_en: Fifteen practitioners rated the same 30 tongue images before and after training on criteria for coating thickness. The study compared agreement among raters and between their ratings and a digital imaging system.
+paper-kci-002548570:
+  name_en: 딥러닝을 이용한 WTCI 설태량 평가를 위한 유효성 검증
+  summary_en: A convolutional network classified tongue images into scant, thin or thick coating groups to explore automated assessment of the Winkel Tongue Coating Index.
+paper-kci-001694266:
+  name_en: 설태의 자외선 형광 반응을 이용한 설태 영역 추출
+  summary_en: The study used fluorescence images to identify the coated area of the tongue. Contours overlaid on the original images were compared with regions outlined by Korean medicine practitioners.
+paper-kci-001042092:
+  name_en: 혀 영상 분석을 이용한 건강 모니터링의 선행 연구
+  summary_en: This early study proposed establishing an individual tongue image baseline and comparing selected regions in daily images against it.
+paper-pmid-37455242:
+  name_en: 'Implementation strategy for introducing a clinical skills examination to the Korean Oriental Medicine Licensing Examination: a mixed-method modified Delphi study'
+  summary_en: Twenty-one Korean medicine education experts took part in three Delphi rounds on how to test clinical skills in the licensing exam. The paper separates proposed station timing and scoring arrangements from the unresolved implementation year.
+paper-pmid-33204405:
+  name_en: Research on Standard Compliance Test Algorithm Based on Electronic Medical Records of Traditional Chinese Medicine Outpatients
+  summary_en: The authors combined separate scores for completeness and coding compliance in traditional Chinese medicine outpatient records. They tested the software on 28,348 records and reported the distribution of star ratings.
+paper-pmid-24288577:
+  name_en: Application of Genetic Algorithm for Discovery of Core Effective Formulae in TCM Clinical Data
+  summary_en: The authors paired prescriptions with changes in symptom scores across visits. They used a genetic algorithm to find recurring combinations across patients and checked sensitivity by omitting one patient at a time.
+paper-pmid-24745007:
+  name_en: Identifying Potential Clinical Syndromes of Hepatocellular Carcinoma Using PSO-Based Hierarchical Feature Selection Algorithm
+  summary_en: The authors grouped 147 traditional Chinese medicine symptom variables and selected features by particle swarm optimization. The paper reports feature counts, prediction errors and computing time for different ways of reducing symptom data.
+paper-pmid-21876710:
+  name_en: Discovery of Diagnosis Pattern of Coronary Heart Disease with Qi Deficiency Syndrome by the T-Test-Based Adaboost Algorithm
+  summary_en: The paper combines a t-test with AdaBoost to classify a qi deficiency label in unstable angina. It reports development, cross-validation and regional validation results separately. Table 1 merits a check against the tabulated counts.
+paper-pmid-23002393:
+  name_en: Clinical Data Mining of Phenotypic Network in Angina Pectoris of Coronary Heart Disease
+  summary_en: Four mutual information methods produced networks of signs and symptoms for 2,050 participants. The authors compared the networks with practitioner-assigned traditional Chinese medicine patterns. Performance varied by pattern.
+paper-pmid-25983850:
+  name_en: Herb Network Analysis for a Famous TCM Doctor's Prescriptions on Treatment of Rheumatoid Arthritis
+  summary_en: The study examined 871 rheumatoid arthritis prescriptions written by one traditional Chinese medicine practitioner from 2005 to 2013. The team standardized herb names and compared the neighborhoods of common herbs with links shared across networks.
+paper-pmid-35959238:
+  name_en: An Apriori Algorithm-Based Association Analysis of Analgesic Drugs in Chinese Medicine Prescriptions Recorded From Patients With Rheumatoid Arthritis Pain
+  summary_en: The authors applied Apriori to symptoms and prescriptions in 311 rheumatoid arthritis cases. Figure 7 uses bubble size for support and color for lift, separating frequency from association strength.
+paper-pmid-29973199:
+  name_en: 'Exploring the combination and modular characteristics of herbs for alopecia treatment in traditional Chinese medicine: an association rule mining and network analysis study'
+  summary_en: The study collected formulas for alopecia from Chinese, Korean and English literature. Internal and external preparations were counted separately. Only the 312 internal formulas entered the herb-combination and network analyses.
+paper-pmid-33204289:
+  name_en: Identifying the Chinese Herbal Medicine Network and Core Formula for Allergic Rhinitis on a Real-World Database
+  summary_en: The authors analyzed 2010 health insurance data from Taiwan for Chinese medicine prescriptions associated with allergic rhinitis. The study distinguishes individual users from prescriptions and maps common combinations.
+paper-pmid-24606767:
+  name_en: 'Chinese herbal prescriptions for osteoarthritis in Taiwan: analysis of national health insurance dataset'
+  summary_en: The study used 2002 health insurance records from Taiwan for traditional Chinese medicine visits with osteoarthritis as the sole diagnosis. It counted patients and prescriptions separately and analyzed frequent combinations.
+paper-pmid-34630604:
+  name_en: An Association Rule Analysis of the Acupressure Effect on Sleep Quality
+  summary_en: The authors extracted 26 points from 32 sleep-related studies included in an earlier review. They examined co-occurrence using association rules and compared the results with a second mining algorithm.
+expert-jsom-kampo-romanization-2005:
+  name_en: Standard Kampo Formula Nomenclature (version 1.0)
+  orgs_en:
+  - The Japan Society for Oriental Medicine
+  summary_en: The tables from PDF page 8 align kanji, katakana and romanised formula names. The main list has 210 formulas and the annex adds 18.
+expert-jsam-acupuncture-safety-2025:
+  name_en: Japanese acupuncture and moxibustion safety guidelines, 2025 revised second edition (correction 1.2)
+  orgs_en:
+  - The Japan Society of Acupuncture and Moxibustion
+  summary_en: Page 7 explains how wording signals obligations and recommendations. The contents are on pages 8–9, and the glossary starts on page 65.
+expert-malaysia-acupuncture-2017:
+  name_en: Traditional and Complementary Medicine Practice Guideline on Acupuncture (third edition, 2017)
+  orgs_en:
+  - Traditional and Complementary Medicine Division, Ministry of Health Malaysia
+  summary_en: The contents are on PDF page 3 and the section on safety and adverse effects starts on page 15. The appendices illustrate how services were documented in Malaysian hospitals.
+ds-jsom-kampo-notation:
+  name_en: Structural notation for 228 Kampo formula names
+  summary_en: Rows 12–239 pair each Japanese name and reading with a romanised spelling and a hyphenated form that shows its component parts.
+  orgs_en:
+  - The Japan Society for Oriental Medicine
+ds-nibn-stork:
+  name_en: STORK (Standards of Reporting Kampo Products)
+  summary_en: Researchers can check English descriptions of 148 Japanese prescription Kampo formulas, including names, manufacturers and available pharmacopoeial information for reporting a study.
+  orgs_en:
+  - National Institute of Health Sciences of Japan
+  - National Institutes of Biomedical Innovation, Health and Nutrition
+expert-ms-brasil-glossario-2018:
+  name_en: Thematic glossary of integrative and complementary health practices in Portuguese, Spanish and English
+  orgs_en:
+  - Brazilian Ministry of Health
+  summary_en: Portuguese entries explain Chinese medicine, acupuncture and auricular therapy. The entry for traditional Chinese medicine is on PDF page 77. Spanish and English indexes start on pages 132 and 146.
+expert-ms-brasil-pnpic-2015:
+  name_en: Brazil’s national policy on integrative and complementary practices in the Unified Health System (second edition, 2015)
+  orgs_en:
+  - Brazilian Ministry of Health
+  summary_en: Section 2.1.1 describes Chinese medicine and acupuncture services in Brazil at the time. Section 2.4.1 explains implementation. A glossary begins on PDF page 80.
+course-ufsc-auriculoterapia-2025:
+  name_en: Five auriculotherapy training manuals for primary care professionals at the Federal University of Santa Catarina
+  orgs_en:
+  - Federal University of Santa Catarina
+  summary_en: The five manuals cover the course foundations, reflexology, Chinese medicine, biomedicine and primary care. Compare the perspectives in modules 3 and 4.
+expert-itu-fg-ai4h-del10-23-tm-2023:
+  name_en: FG-AI4H DEL10.23 — Topic description document for the topic group on AI for traditional medicine (TG-TM)
+  orgs_en:
+  - International Telecommunication Union
+  summary_en: Pages 38–39 list questions for checking data collection, annotation and bias in traditional medicine AI tests. Pages 21–22 identify Chinese medicine data sources.
+ds-nikom-klims:
+  name_en: Korean herbal medicine experimental information system (KLIMS)
+  orgs_en:
+  - National Institute for Korean Medicine Development
+  summary_en: Search by herb or formula for experiments and papers, or explore herb–disease networks. The experimental records require sign-in.
+tool-nikom-maekchat:
+  name_en: 맥챗, a Korean medicine information assistant
+  orgs_en:
+  - National Institute for Korean Medicine Development
+  summary_en: Ask about Korean medicine guidelines, policies and research. This service pairs scripted answers with generative AI. Browse the portal’s guideline catalogue to check sources.
+expert-nikom-data-standard-v21:
+  name_en: Korean medicine clinical research data standardization guidelines, version 2.1
+  orgs_en:
+  - National Institute for Korean Medicine Development
+  summary_en: Use the 16 data domains to check field names and formats in a case report form. The portal distinguishes required variables from recommended ones.
+expert-nikom-ai-rd-2025:
+  name_en: Artificial intelligence in Korean medicine research and development, 2025 revised report
+  orgs_en:
+  - National Institute for Korean Medicine Development
+  summary_en: Compare patent trends in Korea, the United States, Japan and Europe. Printed pages 44, 67 and 79 begin the sections on patent selection, publications and R&D investment.
+expert-nikom-cpg-template-v5:
+  name_en: Korean Medicine Clinical Practice Guideline Template, version 5.0
+  orgs_en:
+  - National Institute for Korean Medicine Development
+  summary_en: Check how to write acupoint codes and terminology in Korean medicine guidelines. The final pages include sample consensus questionnaires and an external review form.
+expert-mohw-kr-plan-2026-2030:
+  name_en: Fifth Comprehensive Plan for the Development of Korean Medicine, 2026–2030
+  orgs_en:
+  - Republic of Korea Ministry of Health and Welfare
+  summary_en: The second goal covers clinical terminology codes, interview audio and image analysis, and research data sharing. It describes plans to connect Korean medicine records with health information systems.
+expert-nikom-public-rd-patent-analysis-2024:
+  name_en: Patent applications from government-funded Korean medicine projects
+  orgs_en:
+  - National Institute for Korean Medicine Development
+  summary_en: The report selects 3,520 patent applications from 11,805 records. PDF page 7 explains selection, page 12 shows filing trends and page 17 starts the breakdown by condition, body site and use.
+ds-aihub-donguibogam-herb-151:
+  name_en: Donguibogam medicinal plant images (AI-Hub 151)
+  orgs_en:
+  - National Information Society Agency (NIA), Korea
+  summary_en: This collection pairs 50 herbs from Donguibogam with 78 look-alike species for image classification. AI-Hub lists 661,369 processed images and accompanying text. Applications are limited to Korean nationals.
+ds-aihub-donguibogam-lookalikes-612:
+  name_en: Donguibogam images of toxic plants and look-alike species (AI-Hub 612)
+  orgs_en:
+  - National Information Society Agency (NIA), Korea
+  summary_en: Study misclassification across 60 toxic plants and 61 look-alike species using images with boxes and polygon annotations. Applications are limited to Korean nationals.
+expert-kiom-srd-tongue-body-2024:
+  name_en: Korean national reference standard for tongue body colour in healthy people
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: Find tongue body colour reference values for healthy people in Korea by age and sex. Enter the original Korean title in the 참조표준명 field of the national catalogue.
+expert-kiom-srd-tongue-coating-2024:
+  name_en: Korean national reference standard for tongue coating colour in healthy people
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: Find tongue coating colour reference values for healthy people in Korea by age and sex. Enter the original Korean title in the 참조표준명 field of the national catalogue.
+ds-nikom-kdidb:
+  name_en: Korean medicine drug interaction research database (KDIDB)
+  orgs_en:
+  - National Institute for Korean Medicine Development
+  summary_en: Find research on interactions involving Korean herbal products by compound, formula, herb or paper. The search page lists 601 herb and 215 study records. Table exports require approval.
+ds-kiom-herb-origin-dictionary:
+  name_en: Dictionary of medicinal material origins in East Asian compendia
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: Compare the sources of medicinal materials across official compendia in South Korea, China, Japan, Taiwan and North Korea. A 2021 notice identifies revisions behind the Korean entries.
+ds-kiom-herbal-resource-bank:
+  name_en: KIOM standard herbal resource bank catalogue
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: Browse the KIOM catalogue for medicinal resources and application guidance. The institute reported about 7,000 physical holdings in December 2026.
+tool-kiom-semantic-search:
+  name_en: KIOM semantic search for Korean medicine
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: Start with a medicinal material and follow links to formulas, conditions and symptoms. KIOM’s mobile service announcement illustrates the search with licorice.
+expert-kiom-tcm-programme-v1:
+  name_en: Treatment sections of Chinese medicine care plans, Korean adaptation, volume 1
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: KIOM adapted the treatment sections of plans published by China’s National Administration of Traditional Chinese Medicine for readers in Korea. This volume covers liver, neurological and endocrine disorders.
+expert-kiom-tcm-programme-v2:
+  name_en: Treatment sections of Chinese medicine care plans, Korean adaptation, volume 2
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: KIOM adapted the treatment sections of plans published by China’s National Administration of Traditional Chinese Medicine for readers in Korea. This volume covers ear, nose and throat disorders, paediatrics, oncology and lung diseases.
+expert-kiom-tcm-industry-2024:
+  name_en: Traditional Chinese medicine and key industries in China, a Korean report
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: This Korean report surveys policy, health services, education, research and the medicinal materials industry in China. Use its contents to find the years and sources behind the figures.
+expert-kiom-tcm-common-v1:
+  name_en: Chinese medicine for common conditions I, paediatrics and dermatology
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: The first volume surveys ten paediatric and skin conditions. Browse the Korean chapters for formula research, acupuncture, clinical accounts and patented prescriptions. Most PDF pages show two printed pages.
+expert-kiom-tcm-common-v2:
+  name_en: Chinese medicine for common conditions II, gastroenterology
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: Volume II reviews ten digestive conditions. Chapters on fatty liver disease, chronic cholecystitis, chronic hepatitis B and cirrhosis open on PDF pages 285, 323, 355 and 393.
+expert-kiom-rd-2024:
+  name_en: National research and development projects in Korean medicine, reporting year 2024
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: The report covers 424 Korean medicine research projects in 2024. Page 36 shows the share of spending classified as artificial intelligence. Pages 91 and 95 list herb combination prediction and clinical data projects.
+book-kiom-cambodian-plants-2021:
+  name_en: Handbook of Cambodian Medicinal Plants
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: Look up Cambodian medicinal plants by family or scientific name. Entries include synonyms and parts used. The alphabetical index of botanical names begins on PDF page 155.
+book-kiom-herb-keys-2020:
+  name_en: Identification keys for Korean traditional medicinal materials
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: Compare source organisms and traded medicinal materials across 499 entries. PDF page 5 explains pharmacopoeial abbreviations. The Roman alphabet and Korean indexes start on pages 295 and 322.
+book-kiom-korean-herbal-origins-2020:
+  name_en: Defining Dictionary for Korean Traditional Medicinal Materials
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: This Korean dictionary describes the origins of medicinal materials in North and South Korea. Use the original title to locate the printed edition and compare it with the institute’s online dictionary.
+book-kiom-laurales-2018:
+  name_en: List of Laurales in Korea and China
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: This Korean reference lists plants in the order Laurales in Korea and China. The official record identifies the three editors, the project and the ISBN of the 2018 edition.
+ds-kiom-traditional-medicine-statistics:
+  name_en: Directory of traditional medicine statistics
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: Filter by location and topic to trace traditional medicine statistics on research, education, standards and medicinal materials. Each entry identifies its source and coverage. Charts are available for selected indicators.
+ds-kiom-km-industry-survey:
+  name_en: Survey of the Korean medicine industry
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: This biennial survey tracks businesses, employment and sales in Korean medicine. Use the Korean Statistical Information Service for time series. Report titles use the reference year from 2021 onward. Check earlier reports for the period covered.
+ds-nckm-practice-guidelines:
+  name_en: Clinical practice guidelines on Korea’s national portal for Korean medicine
+  orgs_en:
+  - National Institute for Korean Medicine Development
+  summary_en: Find guidelines by disease group, development stage and region. Entries identify the disease code, lead society and month of publication. Check individual records for revisions and English descriptions.
+expert-nikom-cpg-development-v2:
+  name_en: Manual for Developing Evidence-based Clinical Practice Guidelines of Korean Medicine
+  orgs_en:
+  - National Institute for Korean Medicine Development
+  summary_en: Version 2 explains how to define clinical questions, organize a guideline group and search for evidence. Printed page 26 discusses scope and target populations. Page 70 gives a Korean search example.
+tool-kiom-ripplenet:
+  name_en: RippleNet disease and formula scoring demo for Korean medicine
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: Enter an English disease name from DisGeNET and a Korean formula name from the Korean medicine ontology. The demo scores the association between that pair. This score cannot establish clinical effectiveness.
+ds-kiom-forest-tkm000101:
+  name_en: KIOM multilingual medicinal material names and sources
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: The table covers 551 medicinal materials from two Korean compendia. Match Korean, Hanja, English and Latin names to synonyms, parts used and source organisms by identifier.The exchange announced a service suspension.
+ds-kiom-forest-tkm000201:
+  name_en: KIOM medicinal material photograph links
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: Match medicinal material identifiers and multilingual names to photograph URLs. The file lists names and links. Image rights must be checked separately.The exchange announced a service suspension.
+ds-kiom-forest-tkm000401:
+  name_en: KIOM indications and explanatory terms for medicinal materials
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: Compare indications from Korean medicine textbooks and the Chinese Pharmacopoeia across Korean explanations, Hanja, source wording and summaries.The exchange announced a service suspension.
+ds-kiom-forest-tkm002001:
+  name_en: KIOM food ingredients and uses in historical Korean medical texts
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: Trace references to food ingredients in historical texts including Donguibogam, Hyangyak jipseongbang and Uibang yuchwi. The table pairs recorded uses with sources and Latin drug names.The exchange announced a service suspension.
+ds-kiom-forest-tkm002201:
+  name_en: KIOM processing terms for medicinal materials
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: Look up processing methods, changes in appearance and recorded purposes by material identifier. The fields support comparison with the Korean name table.The exchange announced a service suspension.
+ds-kiom-forest-tkm002501:
+  name_en: KIOM symptom and medicinal material vocabulary
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: The table links symptom terms extracted from descriptions of uses and indications to categories, material identifiers and multilingual names. It supports terminology matching.The exchange announced a service suspension.
+ds-nhsa-tcm-15657-coding-2021:
+  name_en: Coding rules for Chinese medicine in the 2021 health insurance update
+  orgs_en:
+  - General Office of the National Healthcare Security Administration
+  - General Office of the National Administration of Traditional Chinese Medicine
+  summary_en: Check prefixes, hierarchy levels and punctuation. Page 3 gives the maximum lengths including separators. Diseases and treatment methods use up to 18 characters, patterns up to 21.
+ds-nhsa-tcm-15657-table-2021:
+  name_en: Chinese medicine disease, pattern and treatment codes in the 2021 insurance tables
+  orgs_en:
+  - General Office of the National Healthcare Security Administration
+  - General Office of the National Administration of Traditional Chinese Medicine
+  summary_en: Diseases, patterns and treatment methods begin on pages 1, 29 and 70. The tables contain 4,597 numbered rows. Some long pattern codes on pages 38 and 54 are clipped. Check the rules and the standard before using them.
+ds-nhsa-tcm-15657-mapping-2021:
+  name_en: Crosswalk from the 1995-based insurance codes to the 2021 Chinese medicine classification
+  orgs_en:
+  - General Office of the National Healthcare Security Administration
+  - General Office of the National Administration of Traditional Chinese Medicine
+  summary_en: Look up old insurance codes, their new terms and the accompanying notes. Diseases start on page 1 and patterns on page 17. Category changes appear on pages 5 and 70. Page 29 shows a long code wrapping onto a second line.
+expert-hk-ehr-s57-111:
+  name_en: eHR Content Standards Guidebook (version 1.11)
+  orgs_en:
+  - Government of the Hong Kong Special Administrative Region
+  summary_en: Use pages 30–31 to find field specifications for Chinese medicine diagnoses, procedures, prescribing and dispensing. Pages 8–9 show when each appendix was added.
+expert-hk-ehr-cm-a-xix:
+  name_en: Hong Kong eHealth field specifications for Chinese Medicine Problem (appendix A-XIX)
+  orgs_en:
+  - Government of the Hong Kong Special Administrative Region
+  summary_en: Page 2 defines the diagnosis fields and validation rules. Pages 3–5 identify terminology systems for diseases, patterns and treatment approaches.
+expert-hk-ehr-cm-a-xx:
+  name_en: Hong Kong eHealth field specifications for Chinese Medicine Procedure (appendix A-XX)
+  orgs_en:
+  - Government of the Hong Kong Special Administrative Region
+  summary_en: Find separate fields for a Chinese medicine procedure and its body site. Pages 3 and 4 list the terminology systems for each.
+expert-hk-ehr-cm-a-xxi:
+  name_en: Hong Kong eHealth field specifications for Chinese Medicines Prescribing Record (appendix A-XXI)
+  orgs_en:
+  - Government of the Hong Kong Special Administrative Region
+  summary_en: Pages 2–3 describe prescription fields. Pages 4–8 cover medicine types, terminology systems, dose units, unit notes and routes of administration.
+expert-hk-ehr-cm-a-xxiii:
+  name_en: Hong Kong eHealth field specifications for Chinese Medicines Dispensing Record (appendix A-XXIII)
+  orgs_en:
+  - Government of the Hong Kong Special Administrative Region
+  summary_en: Check fields for dispensing time, institution and medicine identifiers. Pages 4–5 give the terminology system first and medicine type second, the reverse of the prescribing appendix.
+expert-hk-ehr-cm-a-xxv:
+  name_en: Hong Kong eHealth field specifications for Adverse Drug Reaction (Chinese Medicine System) (appendix A-XXV)
+  orgs_en:
+  - Government of the Hong Kong Special Administrative Region
+  summary_en: Page 2 defines adverse reaction fields. Page 3 identifies the terminology system for suspected medicines. Page 4 lists severity codes.
+expert-hk-ehr-cm-a-xxvi:
+  name_en: Hong Kong eHealth field specifications for Allergy (Chinese Medicine System) (appendix A-XXVI)
+  orgs_en:
+  - Government of the Hong Kong Special Administrative Region
+  summary_en: Pages 3–6 cover allergen types, terminology for products or substances, certainty levels and reaction types.
+expert-tcm-classification-revised-nhc:
+  name_en: Classification and codes of diseases and patterns of traditional Chinese medicine (revised edition)
+  orgs_en:
+  - National Health Commission
+  - National Administration of Traditional Chinese Medicine
+  summary_en: Page 7 explains the code hierarchy. Disease names begin on page 9 and pattern names on page 61. This revision lacks the treatment appendix included in the 2021 national standard.
+ds-nhi-tcm-icd9-10-500:
+  name_en: ICD-9 to ICD-10 crosswalk for 500 common diagnoses in Chinese medicine in Taiwan
+  orgs_en:
+  - National Health Insurance Administration, Ministry of Health and Welfare
+  summary_en: Look up ICD-10 codes by ICD-9 code, rank and Chinese diagnosis name. Several older codes have more than one possible match, a useful detail when studying historical medical records.
+course-nhi-tcm-icd10-training-2015:
+  name_en: ICD-10 training slides for Chinese medicine in Taiwan (posted in 2015)
+  orgs_en:
+  - National Health Insurance Administration, Ministry of Health and Welfare
+  summary_en: The slides explain the transition to ICD-10 in Taiwan. Pages 4 and 8 describe the lookup tool and training for Chinese medicine. Page 10 shows how much of the earlier coding activity the common diagnoses covered.
+tool-nhi-tcm-icd10-manual-2015:
+  name_en: User manual for the Chinese medicine ICD-10 lookup tool in Taiwan
+  orgs_en:
+  - National Health Insurance Administration, Ministry of Health and Welfare
+  summary_en: This illustrated manual documents an earlier code lookup tool. Pages 5 and 9 show the chapter and tree views. Page 14 illustrates a code search.
+expert-gbt-15657-1995-historical:
+  name_en: GB/T 15657-1995 Classification and codes of diseases and ZHENG of traditional Chinese medicine (withdrawn)
+  orgs_en:
+  - State Bureau of Technical Supervision
+  summary_en: Use this record to identify codes in older Chinese medicine records. The 1995 standard was withdrawn on 11 October 2021. The linked health insurance table maps codes between editions.
+expert-gz-db4401-304-8-2024:
+  name_en: 'DB4401/T 304.8—2024 Data collection specification for health data, Part 8: Medical services and operations management (withdrawn)'
+  orgs_en:
+  - Guangzhou Administration for Market Regulation
+  summary_en: Page 14 lists separate codes for Chinese medicine records, constitution assessment, online tongue examination and electronic pulse examination. Guangzhou withdrew the standard on 30 June 2026.

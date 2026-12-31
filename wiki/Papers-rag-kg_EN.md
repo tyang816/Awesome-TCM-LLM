@@ -2,9 +2,9 @@
 
 [All topics](Papers_EN.md) · [中文](Papers-rag-kg.md) · [Research guide](https://tcmlm.cn/en/topics/graph-versions/)
 
-144 records. Jump to a year and expand it for primary links. Use the publication or release page for the original title and authors.
+145 records. Jump to a year and expand it for primary links. Use the publication or release page for the original title and authors.
 
-[2026 · 54](#year-2026) · [2025 · 44](#year-2025) · [2024 · 32](#year-2024) · [2023 · 14](#year-2023)
+[2026 · 54](#year-2026) · [2025 · 45](#year-2025) · [2024 · 32](#year-2024) · [2023 · 14](#year-2023)
 
 <a name="year-2026"></a>
 
@@ -72,7 +72,7 @@
 <a name="year-2025"></a>
 
 <details>
-<summary>2025 · 44</summary>
+<summary>2025 · 45</summary>
 
 - [*Front Pharmacol*] **TCMRGAT: Relational graph attention networks for predicting stroke treatment efficacy of traditional Chinese medicine prescriptions** The authors compiled 2,301 stroke-related prescriptions and connected herbs, metabolites and effects. On balanced data they report accuracy of 0.843 and AUC of 0.853. [[DOI](https://doi.org/10.3389/fphar.2025.1570094)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41409597/)] [[Europe PMC](https://europepmc.org/article/MED/41409597)] [[Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12705623/)]
 - [*Int J Ophthalmol*] **Knowledge graph for traditional Chinese medicine diagnosis and treatment of diabetic retinopathy: design, construction, and applications** This disease-specific graph organizes information from publications and medical records on traditional care for diabetic retinopathy. [[DOI](https://doi.org/10.18240/ijo.2025.11.01)] [[Europe PMC](https://europepmc.org/article/MED/41158176)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41158176/)] [[Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12554528/)]
@@ -102,6 +102,7 @@
 - [*Digital Chinese Medicine*] **TCMLCM** KG2TRAG-based intelligent QA model for TCM lung cancer. [Nanjing University of Chinese Medicine] [[DOI](https://doi.org/10.1016/j.dcmed.2025.03.011)]
 - **TCM-Sage** Evidence-synthesis RAG assistant for TCM practitioners (hybrid vector + knowledge graph). [[Code](https://github.com/AndyZHENG0715/TCM-Sage)]
 - [*proceedings-article*] **Smart Virtual Patients for TCM: Combining Knowledge Graphs and Language Models** The traditional Chinese medicine virtual patient combines a large language model and a knowledge graph with beam search and Sentence-BERT pruning, reaching 53. [Universiti Sains Malaysia, Sultan Qaboos University] [[DOI](https://doi.org/10.1109/icitda68167.2025.11332301)]
+- [*韩国韩医学研究院*] **한의 지식 그래프와 리플넷 알고리즘 기반 처방 추천 시스템** Enter an English disease name from DisGeNET and a Korean formula name from the Korean medicine ontology. The demo scores the association between that pair. [Korea Institute of Oriental Medicine] [[Link](https://informatics.kiom.re.kr/ripple/ripple.do)] [[Link](https://doi.org/10.13048/jkm.25017)]
 - [*IEEE International Conference on Electrical, Automation and Computer Engineering*] **Research on the Organization and Application of Traditional Chinese Medicine Processing Knowledge in Lingnan Herbal Medicine Ancient Texts by Integrating Large Models and Knowledge Graph Technology** The authors used large language models and a knowledge graph to organize medicinal materials, processing methods, adjuvants, and effects in Lingnan herbal classics, stored the grap… [Guangzhou University of Chinese Medicine] [[DOI](https://doi.org/10.1109/iceace67491.2025.11439512)]
 - [*proceedings-article*] **Research on the Construction of a Traditional Chinese Medicine Coronary Heart Disease Question-Answering System Integrating Large Language Models and Knowledge Graphs** Prompted large language models extracted entities and relations from eight coronary-heart-disease guidelines of traditional or integrative Chinese medicine published in the past de… [China Academy of Chinese Medical Sciences, Tongji University] [[DOI](https://doi.org/10.1145/3777577.3777709)]
 - [*Pharmacological Research*] **Intelligent Chinese patent medicine (CPM) recommendation framework: Integrating large language models, retrieval-augmented generation, and the largest CPM dataset** RAG-CPMF retrieves candidate medicines and uses multiple models to check suggestions. The project documents 15 fields. [[DOI](https://doi.org/10.1016/j.phrs.2025.107883)] [[Data](https://gitee.com/tcmdoc/cpm)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40714300/)] [[Europe PMC](https://europepmc.org/article/MED/40714300)]
