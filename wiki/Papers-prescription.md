@@ -2,9 +2,9 @@
 
 [全部方向](Papers.md) · [English](Papers-prescription_EN.md) · [主站案例](https://tcmlm.cn/topics/prescription-ranking/)
 
-284 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
+287 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
 
-[2027 · 10](#year-2027) · [2026 · 111](#year-2026) · [2025 · 71](#year-2025) · [2024 · 49](#year-2024) · [2023 · 43](#year-2023)
+[2027 · 10](#year-2027) · [2026 · 112](#year-2026) · [2025 · 72](#year-2025) · [2024 · 49](#year-2024) · [2023 · 44](#year-2023)
 
 <a name="year-2027"></a>
 
@@ -28,7 +28,7 @@
 <a name="year-2026"></a>
 
 <details>
-<summary>2026 · 111</summary>
+<summary>2026 · 112</summary>
 
 - [*Journal of Pain Research*] **Li H 等 2026：基于君臣佐使启发的网络药理学框架解析胃肠癌术后多模式镇痛与逆向筛选中药成分（Journal of Pain Research）** Li H、Wang G、Ge M、Jiang Z 等（南京中医药大学附属医院药学部）在 Journal of Pain Research 2026年第19卷发表《A Jun-Chen-Zuo-Shi-Inspired Network Pharmacology Framework for Interpreting Multimodal Analgesia an… [南京中医药大学附属医院] [[DOI](https://doi.org/10.2147/jpr.s659305)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13863318/)]
 - [*Zenodo*] **TCM-QM data processing tools** 用于整理计算输出、核对表格和重现论文中的分析。Zenodo 条目版本为 1.0.0，说明提到的研究脚本为 1.1.2。条目标注 MIT，文件当前受限。 [[版本记录](https://doi.org/10.5281/zenodo.25030799)] [[配套数据](https://doi.org/10.5281/zenodo.25010167)] [[版本页面](https://zenodo.org/records/25030799)]
@@ -39,6 +39,7 @@
 - [*Zenodo*] **比较美日两套报告库的草药心律失常信号** 存档提供 R 代码和汇总结果，用于比较美国和日本报告库中与草药相关的心律失常报告。 [[DOI](https://doi.org/10.5281/zenodo.24720370)] [[存档](https://zenodo.org/records/24720370)]
 - [*BMC Medicine*] **The SOLID-TCM statement: reporting guideline for real-world observational studies of traditional Chinese medicine formulas** Qi Yana、Li Ling、Tan Jing 等与通讯作者 Yu Jiajie、Sun Xin 在 BMC Medicine 发表报告规范（Guideline），提出 SOLID-TCM Statement，用于规范中药方剂真实世界观察性研究的报告。 [West China Hospital, Sichuan University] [[论文](https://link.springer.com/article/10.1186/s12916-026-05443-1)] [[DOI](https://doi.org/10.1186/s12916-026-05443-1)]
 - [*Frontiers in Pharmacology*] **Cui Y 等 2026：辅助中药注射剂与缺血性卒中后90天再入院及死亡率关联——结合机器学习的真实世界研究（Frontiers in Pharmacology）** Cui Y、Zhi P、Xue G、Yuan K 等（山西中医药大学等）在 Frontiers in Pharmacology 2026年第17卷发表《Association of adjunctive traditional Chinese medicine injections with 90-day readmission and mortality… [山西中医药大学] [[DOI](https://doi.org/10.3389/fphar.2026.1825999)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13852703/)]
+- [*系统仿真学报*] **基于大语言模型的中药提取工序深度学习建模** 团队用改进的 Transformer 预测中药提取罐温度，将阀门信号分成多个时间尺度，并让大语言模型参与构造训练损失函数。 [[DOI](https://doi.org/10.16182/j.issn1004731x.joss.25-1219)] [[原刊](https://www.china-simulation.com/CN/10.16182/j.issn1004731x.joss.25-1219)]
 - [*Zenodo*] **TCM-Navigator 论文配套软件 0.3.0** 登记页把本版明确连到原论文和旧软件存档，列出代码、固定划分与分阶段记录。文件限制访问。 [[DOI](https://doi.org/10.5281/zenodo.24246976)] [[版本页面](https://zenodo.org/records/24246976)] [[系列 DOI](https://doi.org/10.5281/zenodo.24246975)] [[论文](https://doi.org/10.1093/bib/bbaf498)] [[早期存档](https://zenodo.org/records/17394161)] [[登记信息](https://api.datacite.org/dois/10.5281/zenodo.24246976)]
 - [*arXiv*] **Development of an HPLC Analytical Method Based on Large Language Models: A Case Study of the Eczema External Wash Formula** 浙江大学龚行楚等以湿疹外洗方为例，提出用人机协同、由大语言模型推荐色谱方案并经实验验证与迭代优化的中药复方HPLC方法开发流程。论文称在五种提示策略中，专家角色设定加结构化推理表现最好；最终方法采用SunShell C18柱和0.1%甲酸水–乙腈梯度，在55分钟内分离7个指标成分，并用LC-MS表征20个成分。 [Zhejiang University，Tianjin University of Traditional Chinese Medicine，Hangzhou Third People's Hospital，Jinhua Institute of Zhejiang University] [[论文](https://arxiv.org/abs/2611.20994)] [[PDF](https://arxiv.org/pdf/2611.20994)]
 - [*Food Chem*] **Integrating spectral and image features of hyperspectral imaging for rapid detection of crocins and picrocrocin in saffron** 研究把图像与光谱特征结合，估计西红花苷和苦藏花素含量。 [[DOI](https://doi.org/10.1016/j.foodchem.2026.151987)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42994264/)] [[Europe PMC](https://europepmc.org/article/MED/42994264)]
@@ -148,7 +149,7 @@
 <a name="year-2025"></a>
 
 <details>
-<summary>2025 · 71</summary>
+<summary>2025 · 72</summary>
 
 - [*Br J Pharmacol*] **A deep neural network model for optimizing traditional Chinese medicine prescriptions with data augmentation** 作者建立疾病与中药处方数据集，使用扩散模型扩充样本，并设计去噪环节减少生成误差。 [[DOI](https://doi.org/10.1111/bph.70319)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41456610/)] [[Europe PMC](https://europepmc.org/article/MED/41456610)]
 - [*J Pharm Health Care Sci*] **Temporal trends in the prescription of traditional Japanese herbal (Kampo) medicines to pregnant women: analysis of an administrative hospital database in Japan** 研究分析 2014 至 2023 年日本急性期医院的行政资料，描述处方比例随时间的变化。处方记录无法说明实际服药情况。 [[DOI](https://doi.org/10.1186/s40780-025-00515-5)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41445003/)] [[Europe PMC](https://europepmc.org/article/MED/41445003)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12729618/)]
@@ -167,6 +168,7 @@
 - [*Sensors (Basel)*] **Rapid Identification of Dendrobium Species Using Near-Infrared Hyperspectral Imaging Technology** 作者比较光谱处理方法和分类器。归一化后使用支持向量机，建模集和预测集的识别率分别为 97% 和 88%。 [[DOI](https://doi.org/10.3390/s25185625)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41012862/)] [[Europe PMC](https://europepmc.org/article/MED/41012862)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12473206/)]
 - [*Phytomedicine*] **rweChemScreener: high-dimension mediation analysis detects potential effective chemical ingredients of traditional Chinese medicine from real-world clinical data** 研究把药材映射到知识图谱中的成分，用梯度提升树构造中介变量，再估计各成分对模型输出的贡献。 [[DOI](https://doi.org/10.1016/j.phymed.2025.157225)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40945250/)] [[Europe PMC](https://europepmc.org/article/MED/40945250)]
 - [*Sensors (Basel)*] **FewMedical-XJAU: A Challenging Benchmark for Fine-Grained Medicinal Plant Classification** FewMedical-XJAU 保留不同背景、光照与角度的图像，作者提出 BDCC 方法，研究外观相近的药用植物如何区分。 [[DOI](https://doi.org/10.3390/s25175499)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40942928/)] [[Europe PMC](https://europepmc.org/article/MED/40942928)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12431608/)]
+- [*Engineering*] **How to Build New Productive Forces for Traditional Chinese Medicine Industry: Industrial Perception Intelligence and AI-Based Pharmaceutical Robot** 研究者将感知、数字孪生和控制结合起来，介绍怎样根据实时生产数据更新中药制药过程模型，并用模型预测后续工况。 [[DOI](https://doi.org/10.1016/j.eng.2025.07.027)] [[原刊](https://www.sciencedirect.com/science/article/pii/S2095809925004370)] [[工程期刊英文版](https://www.engineering.org.cn/engi/EN/10.1016/j.eng.2025.07.027)] [[原刊中文对照](https://www.engineering.org.cn/engi/CN/10.1016/j.eng.2025.07.027)]
 - [*Brief Bioinform*] **TCM-navigator, a deep learning-based workflow for generation and evaluation of traditional Chinese medicine-like compounds for drug development** 研究将分子生成、结构质控和物理计算分成不同步骤，用于筛选具有中药成分特征的候选分子。 [[DOI](https://doi.org/10.1093/bib/bbaf498)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41004131/)] [[Europe PMC](https://europepmc.org/article/MED/41004131)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12466116/)]
 - [*Sci Total Environ*] **Machine learning and network toxicology reveal arsenic as a key driver of non-carcinogenic health risks from heavy metal residues in Chinese medicinal plants** 研究把中药材重金属残留数据与人类活动相关指标结合，用 28,550 条含量记录训练 XGBoost 预测风险指数，再用 SHAP 分析变量贡献。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40737776/)] [[Europe PMC](https://europepmc.org/article/MED/40737776)] [[DOI](https://doi.org/10.1016/j.scitotenv.2025.180143)]
 - [*Phytomedicine*] **Development of direct infusion quadrupole mass spectrometry database and intelligent identification system for 100 root herbs** 团队把 100 种药材的质谱整理成数据库和特征离子库，比较近邻分类、谱图相似度和二进制编码三种识别方法。 [[DOI](https://doi.org/10.1016/j.phymed.2025.157114)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40774009/)] [[Europe PMC](https://europepmc.org/article/MED/40774009)]
@@ -286,7 +288,7 @@
 <a name="year-2023"></a>
 
 <details>
-<summary>2023 · 43</summary>
+<summary>2023 · 44</summary>
 
 - [*中国药房*] **生成式人工智能GPT-4驱动的中药处方生成研究** 研究比较专家共识、GPT-4 与联网模型生成的中药处方，由三名专家盲评。评分来自小样本处方评阅，未检验患者结局。 [三明市中西医结合医院药学部] [[DOI](https://doi.org/10.6039/j.issn.1001-0408.2023.23.02)] [[论文](https://journal.china-pharmacy.com/zh/article/doi/10.6039/j.issn.1001-0408.2023.23.02/)] [[期刊PDF](https://wap.china-pharmacy.com/attached/wenjian/14/202323/20231210_202918_2_519.pdf)]
 - [*Sci Rep*] **Research on image recognition of three Fritillaria cirrhosa species based on deep learning** 论文用三类贝母图片训练识别网络，每类随机抽取 160 张做验证。 [[DOI](https://doi.org/10.1038/s41598-023-46191-z)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37945637/)] [[Europe PMC](https://europepmc.org/article/MED/37945637)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10636039/)] [[预印本匹配线索](https://europepmc.org/article/PPR/PPR652369)]
@@ -298,6 +300,7 @@
 - [*J Pharm Biomed Anal*] **A MS-feature-based medicinal plant database-driven strategy for ingredient identification of Chinese medicine prescriptions** 作者先用 61 味常见中药建立特征离子库，再让程序检索复方质谱。论文可以帮助读者区分建库样本和待识别样本。 [[DOI](https://doi.org/10.1016/j.jpba.2023.115482)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37290179/)] [[Europe PMC](https://europepmc.org/article/MED/37290179)]
 - [*BMC Med Inform Decis Mak*] **SIAP: an intelligent algorithm for multiple prescription pattern recognition based on weighted similarity distances** SIAP 用 376 个标准方建立参照库，再分析 1,438 张临床处方中可能出现的子方组合。 [[DOI](https://doi.org/10.1186/s12911-023-02141-3)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37143043/)] [[Europe PMC](https://europepmc.org/article/MED/37143043)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10157906/)] [[预印本](https://doi.org/10.21203/rs.3.rs-1813598/v1)]
 - [*Pharmaceuticals (Basel)*] **Identifying Crude Drugs in Kampo Medicines Associated with Drug-Induced Liver Injury Using the Japanese Adverse Drug Event Report Database: A Comprehensive Survey** 研究把复方拆到药材层面，分析自发报告中与肝损伤共同出现的药材。 [[DOI](https://doi.org/10.3390/ph16050678)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37242461/)] [[Europe PMC](https://europepmc.org/article/MED/37242461)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10222220/)]
+- [*Journal of Food Engineering*] **Numerical simulation and optimization of Lonicerae Japonicae Flos extract spray drying process based on temperature field verification and deep reinforcement learning** 研究者在金银花提取物喷雾干燥过程中测量温度，用实测数据检验流体力学模型，再用深度强化学习寻找工艺参数。 [[DOI](https://doi.org/10.1016/j.jfoodeng.2023.111425)] [[原刊](https://www.sciencedirect.com/science/article/pii/S0260877423000237)] [[校方介绍](https://zygc.tjutcm.edu.cn/info/1276/2593.htm)]
 - [*Appl Spectrosc*] **Attenuated Total Reflection Fourier Transform Infrared Mapping for the Identification of the Prescribed and Abnormal Ingredients of Herbal Powder Preparations** 研究把红外光谱和取样位置对应起来，查看磨碎混合后还能否在图上找到不同原料的特征信号。 [[DOI](https://doi.org/10.1177/00037028231170597)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37101402/)] [[Europe PMC](https://europepmc.org/article/MED/37101402)]
 - [*Wirel Pers Commun*] **An Efficient Mobile Application for Identification of Immunity Boosting Medicinal Plants using Shape Descriptor Algorithm** 研究把封闭轮廓转换为形状描述，再交给移动端模型分类。论文在 64 × 64 像素图像上报告 96% 的准确率。 [[DOI](https://doi.org/10.1007/s11277-023-10476-3)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37360141/)] [[Europe PMC](https://europepmc.org/article/MED/37360141)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10119011/)]
 - [*BMC Genomics*] **GelFAP v2.0: an improved platform for Gene functional analysis in Gastrodia elata** 新版引入染色体级参考基因组和新增的转录组资料，更新天麻基因关系及功能注释。 [[DOI](https://doi.org/10.1186/s12864-023-09260-1)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37016293/)] [[Europe PMC](https://europepmc.org/article/MED/37016293)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10074892/)]

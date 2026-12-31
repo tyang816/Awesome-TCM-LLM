@@ -172,7 +172,7 @@ tianhui:
   orgs_en:
   - Chengdu University of Traditional Chinese Medicine
 qibo:
-  summary_en: TCM LLM and Qibo Benchmark from Tianjin University et al.; CPT + SFT for SDT and QA.
+  summary_en: The team used continued pretraining and supervised fine-tuning to develop Qibo and created Qibo-Benchmark to test question answering and other language tasks in Chinese medicine. The 2025 journal article lists Yongzhe Jia first. Heyi Zhang appears first on the June 2024 preprint.
   name_en: Qibo
   orgs_en:
   - Tianjin University
@@ -967,7 +967,7 @@ njucm-tcm-eval:
   summary_en: Cao Lu and colleagues assembled 29,506 questions across 13 subjects from examinations and textbooks and compared three general models with five Chinese medical models.
   orgs_en:
   - Chengdu University of Traditional Chinese Medicine
-  name_en: A standardized examination benchmark for Chinese medicine language models
+  name_en: 大语言模型在中医领域的标准化评估
 njucm-rag-qa:
   summary_en: Zhang Yuming and colleagues combined external retrieval with ChatGLM2-6B and P-Tuning v2 for Chinese medicine question answering.
   orgs_en:
@@ -1018,6 +1018,13 @@ surv-yao2026:
   summary_en: PRISMA scoping review (12 studies, 2022-11 to 2026-01) on integrating LLMs with evidence-based Chinese medicine.
 surv-xu2026:
   summary_en: The review traces knowledge graph question answering, language models and retrieval. MedChatZH illustrates staged training across classical texts and modern dialogue.
+  name_en: A comprehensive review of intelligent question-answering systems in traditional Chinese medicine based on LLMs
+  orgs_en:
+  - College of Pharmaceutical Engineering of Traditional Chinese Medicine, Tianjin University of Traditional Chinese Medicine
+  - State Key Laboratory of Component-Based Chinese Medicine
+  - State Key Laboratory of Chinese Medicine Modernization
+  - Tianjin Key Laboratory of Intelligent and Green Pharmaceuticals for Traditional Chinese Medicine
+  - Haihe Laboratory of Modern Chinese Medicine
 surv-chens2026:
   summary_en: Narrative review on the next step of LLMs in TCM — multimodality, agents, and clinical translation.
 surv-guop2026:
@@ -1031,6 +1038,11 @@ surv-ren2025:
 surv-chen2025:
   name_en: 'Large language models in traditional Chinese medicine: a systematic review'
   summary_en: Chen and colleagues reviewed ten studies of generative tasks in TCM, searching through June 2024. Reference 6 cites MedChatZH.
+  orgs_en:
+  - Evidence-based Medicine Center, Tianjin University of Traditional Chinese Medicine
+  - Haihe Laboratory of Modern Chinese Medicine
+  - National Key Laboratory of Chinese Medicine Modernization, Tianjin University of Traditional Chinese Medicine
+  - Istituto Superiore di Sanità, Rome, Italy
 surv-guo2025:
   summary_en: Survey plus empirical analysis of whether GPTs can accelerate intelligent TCM diagnosis and treatment.
 surv-shataer2025:
@@ -1325,9 +1337,9 @@ pat-cn120221058:
   - Zhejiang Chinese Medical University
   summary_en: Aligns tongue, pulse, and inquiry features with knowledge-graph embeddings before a rehabilitation expert LLM.
 pat-cn120067279:
-  name_en: AI-LLM method and system for intelligent TCM inquiry
+  name_en: 基于AI大语言模型的中医智能问诊方法及系统
   orgs_en:
-  - Yi Mai Artificial Intelligence Medical Technology (Tianjin)
+  - Yimai Artificial Intelligence Medical Technology (Tianjin) Co., Ltd.
   summary_en: Multimodal inquiry fusing face, body, and tongue images, speech prosody, and a disease library. Granted on 27 June 2025.
 pat-cn120108694:
   name_en: Knowledge-graph and case-enhanced RAG for intelligent TCM inquiry
@@ -2157,8 +2169,11 @@ pat-cn121331451:
   summary_en: Takes tongue image as the main signal, adds heart rate and self-reported text, and prompts DeepSeek to write a health-status assessment.
   name_en: Combining tongue images, heart rate and text in health assessments
 pat-cn120998428:
-  summary_en: A formula-optimization LLM proposes a macro revision, a smaller pharmacologic model traces constituent herbs, and the two are merged into a final formula. Published on 20 November 2025.
-  name_en: Coordinating large and small models to refine herbal formulas
+  summary_en: A language model proposes changes to a herbal formula. A smaller model traces active constituents to their source herbs and adjusts the composition before the system combines the two proposals.
+  name_en: 大小模型协同中药方剂优化方法、系统、终端及存储介质
+  orgs_en:
+  - Haihe Laboratory of Modern Chinese Medicine
+  - Tianjin University of Traditional Chinese Medicine
 pat-cn122135936:
   summary_en: Encodes a case with a Chinese instruction LLM, fuses it with a dynamic TCM knowledge graph, and returns formula recommendations as answers.
   name_en: Graph-based question answering for formula recommendations
@@ -2685,7 +2700,7 @@ person-wang-benyou:
   - School of Data Science, The Chinese University of Hong Kong, Shenzhen
 person-wang-xin:
   name_en: Xin Wang
-  summary_en: Professor and doctoral supervisor in the College of Intelligence and Computing, Tianjin University. Works on knowledge graphs and large models, and co-developed the TCM model Qibo with Tianjin University of Traditional Chinese Medicine. The curriculum spans undergraduate databases and knowledge engineering through graduate ontology. Research includes graph databases and knowledge graph learning.
+  summary_en: Professor and doctoral supervisor at Tianjin University studying graph databases and knowledge graphs. Wang coauthored Qibo and work on knowledge augmentation for formulas, and is an inventor on a patent application for modeling how herbs are combined.
   orgs_en:
   - College of Intelligence and Computing, Tianjin University
 person-lu-wenpeng:
@@ -2695,7 +2710,7 @@ person-lu-wenpeng:
   - Qilu University of Technology (Shandong Academy of Sciences)
 person-zhang-junhua:
   name_en: Junhua Zhang
-  summary_en: Professor and doctoral supervisor at Tianjin University of Traditional Chinese Medicine, and executive deputy director of the Haihe Laboratory of Modern Chinese Medicine. Works on evidence-based TCM and released the evidence-review agent AireviewAgent. The institute lists roles at Haihe Laboratory and an evidence evaluation laboratory. The study protocol patent illustrates how research questions are broken into evidence elements.
+  summary_en: Professor and doctoral supervisor at Tianjin University of Traditional Chinese Medicine. Zhang studies evidence-based Chinese medicine and coauthored Qibo and research on knowledge augmentation. The second 2026 round for Chinese internal medicine listed three proposed doctoral places.
   orgs_en:
   - Institute of Traditional Chinese Medicine, Tianjin University of Traditional Chinese Medicine
   - Haihe Laboratory of Modern Chinese Medicine
@@ -2779,7 +2794,7 @@ person-zhou-zuojian:
   - School of Artificial Intelligence and Information Technology, Nanjing University of Chinese Medicine
 person-meng-zhaopeng:
   name_en: Zhaopeng Meng
-  summary_en: Professor and doctoral supervisor at Tianjin University, and former vice president of Tianjin University of Traditional Chinese Medicine. Works on AI for TCM, including TCM language models, question answering, and four-diagnosis devices.
+  summary_en: Professor and doctoral supervisor at Tianjin University and former vice president of Tianjin University of Traditional Chinese Medicine. Meng coauthored Qibo and a study on knowledge augmentation for Chinese medicine language models, and spoke about this field at a 2026 forum.
   orgs_en:
   - Tianjin University
   - Tianjin University of Traditional Chinese Medicine
@@ -2968,7 +2983,7 @@ person-liang-yong:
   - Guangzhou University of Chinese Medicine
 person-peng-shaoliang:
   name_en: Shaoliang Peng
-  summary_en: Doctoral supervisor in the School of Traditional Chinese Medicine, Hunan University of Chinese Medicine. Works on bioinformatics and artificial intelligence.
+  summary_en: Hunan University of Chinese Medicine named Peng on its provisional doctoral supervisor lists for 2026 and 2027. The university’s 2025 postdoctoral recruitment document separately lists bioinformatics and AI as research areas.
   orgs_en:
   - School of Traditional Chinese Medicine, Hunan University of Chinese Medicine
 person-leng-jinhong:
@@ -3385,7 +3400,7 @@ person-shen-shaowu:
   - Hubei University of Chinese Medicine
 person-yan-junfeng:
   name_en: Junfeng Yan
-  summary_en: Professor and master’s and doctoral supervisor at Hunan University of Chinese Medicine. Studies AI and computational methods for Chinese medicine, including ways to measure findings from eye inspection.
+  summary_en: Professor and doctoral supervisor at Hunan University of Chinese Medicine working on computational Chinese medicine. Yan coauthored studies of digital eye inspection, ophthalmic syndrome classification, knowledge graphs and prescription recommendation. The school lists Yan provisionally for 2027 doctoral supervision.
   orgs_en:
   - Hunan University of Chinese Medicine
 person-wei-changfa:
@@ -3445,7 +3460,7 @@ person-qiao-yanjiang:
   - Beijing University of Chinese Medicine
 person-zhou-peng:
   name_en: Peng Zhou
-  summary_en: Associate professor and doctoral supervisor at Tianjin University. Works on diagnostic equipment and medical data. A separate profile at Tianjin University of Traditional Chinese Medicine records Zhou’s industry role and lists Chinese medicine diagnostics.
+  summary_en: An associate professor at Tianjin University working on equipment for Chinese medicine. Tianjin University of Traditional Chinese Medicine lists Zhou as a doctoral supervisor, names Chinese medicine diagnostics as a field of study and describes his role at Yimai. Zhou is the first inventor on a 2025 grant for automated history taking.
   orgs_en:
   - Tianjin University
   - Tianjin University of Traditional Chinese Medicine
@@ -3591,27 +3606,27 @@ person-chen-xinlin-longhua:
   - Longhua Hospital, Shanghai University of Traditional Chinese Medicine
 person-jia-yongzhe:
   name_en: Yongzhe Jia
-  summary_en: Tianjin Daily discusses Yongzhe Jia’s work on knowledge graphs at Tianda Zhitu. Jia is also a named author on a study of knowledge enhancement for Chinese medicine models.
+  summary_en: A 2024 report from Tianjin University identifies Jia as general manager of Tianda Zhitu and describes the Haihe Qibo pilot. Jia is first author of the published Qibo article and a coauthor of a study on formula knowledge augmentation.
   orgs_en:
-  - Tianda Zhitu
+  - Tianda Zhitu (Tianjin) Technology Co., Ltd.
 person-xu-dawei:
   name_en: Dawei Xu
-  summary_en: Technical director of Tianda Zhitu. Works on Haihe Qibo and knowledge-enhanced formula models.
+  summary_en: A 2025 report from Tianjin University identifies Xu as director of research and development at Tianda Zhitu and describes updates to Haihe Qibo. Xu coauthored Qibo and a study on formula knowledge augmentation and is an inventor on a formula compatibility patent application.
   orgs_en:
-  - Tianda Zhitu
+  - Tianda Zhitu (Tianjin) Technology Co., Ltd.
 person-zhuang-pengwei:
   name_en: Pengwei Zhuang
-  summary_en: Tianjin University of Traditional Chinese Medicine identifies Pengwei Zhuang as a professor in its school of Chinese materia medica. He coauthored a study on preserving formula structure in model knowledge enhancement.
+  summary_en: Professor at Tianjin University of Traditional Chinese Medicine. The first 2026 doctoral interview notice listed one proposed place under Zhuang. His publications cover deep learning for herbal combinations and the Qibo language model.
   orgs_en:
   - Tianjin University of Traditional Chinese Medicine
 person-meng-xiangfei:
   name_en: Xiangfei Meng
-  summary_en: Chief scientist at the National Supercomputing Center in Tianjin. Advances the Tianhe TCM model and hospital collaborations.
+  summary_en: Chief scientist at the National Supercomputer Center in Tianjin. Meng presented the Tianhe Lingshu acupuncture assistant at a 2024 meeting and coauthored a review of smart Chinese medicine and a comparison of generative AI with clinicians.
   orgs_en:
   - National Supercomputing Center in Tianjin
 person-fu-hao:
   name_en: Hao Fu
-  summary_en: Tianjin Daily quotes Hao Fu of the National Supercomputer Center in Tianjin on the expansion of Tianhe Lingshu 2.0 from acupuncture to a wider range of clinical tasks.
+  summary_en: Tianjin Daily identified Fu as head of the data intelligence department at the National Supercomputer Center in Tianjin in 2025. Fu discussed the expansion of Tianhe Lingshu 2.0 beyond acupuncture and coauthored a study comparing generative AI with clinicians.
   orgs_en:
   - National Supercomputer Center in Tianjin
 person-xu-yulong:
@@ -3847,7 +3862,7 @@ person-wang-yimin:
   - Tianjin University of Traditional Chinese Medicine
 person-liang-hao:
   name_en: Hao Liang
-  summary_en: Associate professor and doctoral supervisor at Hunan University of Chinese Medicine. Supervises intelligent inspection, stained-coating recognition, and lower-cost tongue-diagnosis devices.
+  summary_en: Associate professor and doctoral supervisor at Hunan University of Chinese Medicine. Liang contributed to bilingual terminology data, tongue coating segmentation and MTCMB, and is the corresponding author of TongueBench. The school included Liang on its provisional 2027 doctoral supervisor list.
   orgs_en:
   - Hunan University of Chinese Medicine
 person-zhou-yuejun:
@@ -3919,7 +3934,7 @@ person-zhou-peng-yimai:
   name_en: Peng Zhou
   summary_en: The university profile lists Peng Zhou as an associate professor at Tianjin University and chair and chief scientist at Yimai in Tianjin. This industry record refers to the same person as the academic profile.
   orgs_en:
-  - Yimai Artificial Intelligence Medical Technology (Tianjin)
+  - Yimai Artificial Intelligence Medical Technology (Tianjin) Co., Ltd.
 person-cheng-jing:
   name_en: Jing Cheng
   summary_en: Chair and president of CapitalBio. Builds the Molecular Herbalism Chinese-medicine model and digitized tongue diagnosis.
@@ -4089,12 +4104,12 @@ person-wu-chunjie:
   - School of Pharmacy, Chengdu University of Traditional Chinese Medicine
 person-li-zheng-tjutcm:
   name_en: Zheng Li
-  summary_en: Dean and professor at Tianjin University of Traditional Chinese Medicine. Works on digital twins for Chinese-medicine manufacturing, machine vision in drying, and green intelligent pharmaceutics.
+  summary_en: Professor at Tianjin University of Traditional Chinese Medicine studying digital twins and intelligent optimization in pharmaceutical manufacturing. Li coauthored a review of question answering with Chinese medicine language models. The first 2026 doctoral interview notice listed one proposed place.
   orgs_en:
   - College of Pharmaceutical Engineering of Traditional Chinese Medicine, Tianjin University of Traditional Chinese Medicine
 person-li-wenlong:
   name_en: Wenlong Li
-  summary_en: Doctoral supervisor at Tianjin University of Traditional Chinese Medicine. Uses near-infrared process analysis across decoction, alcohol precipitation, chromatography, and formulation units.
+  summary_en: Faculty member at Tianjin University of Traditional Chinese Medicine studying near-infrared spectroscopy, process analysis and quality control. The first 2026 doctoral interview notice listed one proposed place.
   orgs_en:
   - College of Pharmaceutical Engineering of Traditional Chinese Medicine, Tianjin University of Traditional Chinese Medicine
 person-yu-yang:
@@ -4214,12 +4229,12 @@ person-liu-tangyi:
   - College of Acupuncture and Tuina, Shanghai University of Traditional Chinese Medicine
 person-pan-xingfang:
   name_en: Xingfang Pan
-  summary_en: Professor at Tianjin University of Traditional Chinese Medicine. Leads a national key R&D project on acupuncture robot technology and systems.
+  summary_en: Professor at Tianjin University of Traditional Chinese Medicine, identified as a master’s supervisor in a 2025 university profile. Pan led a work package on acupuncture robotics and coauthored research on motion recording and quantification as well as the AcupunctureBench preprint.
   orgs_en:
   - Tianjin University of Traditional Chinese Medicine
 person-ren-haiyan:
   name_en: Haiyan Ren
-  summary_en: Faculty member and master’s project supervisor at Tianjin University of Traditional Chinese Medicine. Works on computational acupuncture, recording needling techniques and representing diagnostic knowledge.
+  summary_en: Faculty member and master’s project supervisor at Tianjin University of Traditional Chinese Medicine. Ren presented work on motion recording and deqi analysis in an acupuncture robotics project in 2023, and coauthored a bibliometric study of AI in acupuncture and a multimodal benchmark.
   orgs_en:
   - School of Traditional Chinese Medicine, Tianjin University of Traditional Chinese Medicine
 person-xia-youbing:
@@ -4250,22 +4265,22 @@ person-rong-peijing:
   - Institute of Acupuncture and Moxibustion, China Academy of Chinese Medical Sciences
 person-he-zhaoshui:
   name_en: Zhaoshui He
-  summary_en: Professor and doctoral supervisor at Guangdong University of Technology. Leads the national key R&D project on acupuncture robots, covering point localization, insertion, and lifting-thrusting-twirling.
+  summary_en: Professor and doctoral supervisor at Guangdong University of Technology. He led a national acupuncture robotics project on acupoint localisation and recording and reproducing motion. He also coauthored a review on intelligent acupuncture robots and the AcupunctureBench preprint.
   orgs_en:
   - School of Automation, Guangdong University of Technology
 person-guo-jing:
   name_en: Jing Guo
-  summary_en: Associate professor and master's supervisor at Guangdong University of Technology. Leads a subproject of the acupuncture-robot program on capturing, analyzing, and replaying needling techniques. The listed acupuncture robotics project ran from November 2022 to October 2025. Related topics include medical robot control and multimodal sensing.
+  summary_en: Associate professor and master’s supervisor at Guangdong University of Technology. Guo’s project page lists a subproject leadership role in acupuncture robotics from November 2022 to October 2025. Guo was first author of a review of intelligent acupuncture robots.
   orgs_en:
   - School of Automation, Guangdong University of Technology
 person-qin-wenjun:
-  name_en: Wenjun Qin
-  summary_en: Professor and doctoral supervisor at Northeastern University. Leads an acupuncture-robot project and a needling-technique database with a human acupoint knowledge graph. The university reports that students he advised won two silver medals and a bronze at the national Internet Plus competition.
+  name_en: Wenjun Tan
+  summary_en: Professor and doctoral supervisor at Northeastern University in Shenyang. Tan led a work package on acupuncture robotics, coauthored work on recording and quantifying acupuncture techniques, is the corresponding author of the AcupunctureBench preprint and is a named inventor on a patent application for an acupuncture language model.
   orgs_en:
   - College of Computer Science and Engineering, Northeastern University
 person-liang-qiaokang:
   name_en: Qiaokang Liang
-  summary_en: Professor and doctoral supervisor at Hunan University. Leads an acupuncture-robot project on force, vision, and tactile sensing and control.
+  summary_en: Professor and doctoral supervisor at Hunan University working on robot perception and control. A 2023 report from Tianjin University of Traditional Chinese Medicine identifies Liang as a work package leader in the national acupuncture robotics project.
   orgs_en:
   - College of Artificial Intelligence and Robotics, Hunan University
 person-zhang-shujian:
@@ -4445,7 +4460,7 @@ person-wang-yonghua:
   - Northwest University
 person-gao-xiumei:
   name_en: Xiumei Gao
-  summary_en: President and professor of Tianjin University of Traditional Chinese Medicine. Studies multi-component, multi-target formula compatibility.
+  summary_en: Professor at Tianjin University of Traditional Chinese Medicine studying combinations of herbal constituents and multi-target pharmacology. The first 2026 doctoral interview notice listed one proposed place.
   orgs_en:
   - Tianjin University of Traditional Chinese Medicine
 person-bai-gang:
@@ -4510,12 +4525,12 @@ person-zeng-yipeng:
   - Seventh People's Hospital, Shanghai University of Traditional Chinese Medicine
 person-liu-wanghua:
   name_en: Wanghua Liu
-  summary_en: Doctoral supervisor at Hunan University of Chinese Medicine. The listed direction is digitizing four-examination information and intelligent syndrome differentiation.
+  summary_en: Professor and doctoral supervisor at Hunan University of Chinese Medicine. Liu directs the provincial laboratory for TCM diagnostics, contributed to a tongue coating image dataset and appears on the school’s provisional 2027 doctoral supervisor list.
   orgs_en:
   - School of Traditional Chinese Medicine, Hunan University of Chinese Medicine
 person-xie-mengzhou:
   name_en: Mengzhou Xie
-  summary_en: Doctoral supervisor at Hunan University of Chinese Medicine. The listed direction is objective four examinations in Chinese diagnostics.
+  summary_en: Professor at Hunan University of Chinese Medicine, named on the school’s provisional 2026 doctoral supervisor list. The university’s postdoctoral calls for 2024 and 2025 list objective measurement of the four examinations among Xie’s research areas.
   orgs_en:
   - School of Traditional Chinese Medicine, Hunan University of Chinese Medicine
 person-lin-xuejuan:
@@ -4835,7 +4850,7 @@ person-qi-xianghua:
   - Affiliated Hospital of Shandong University of Traditional Chinese Medicine
 person-zhou-xiaoqing:
   name_en: Xiaoqing Zhou
-  summary_en: Changsha. Second-class professor and doctoral supervisor at Hunan University of Chinese Medicine. Works on digital Chinese diagnosis and quantitative tongue-coating diagnosis.
+  summary_en: Professor and doctoral supervisor at Hunan University of Chinese Medicine working on digital diagnosis and quantitative analysis of tongue coatings. Zhou contributed to a bilingual terminology dataset and a history of digital Chinese medicine.
   orgs_en:
   - School of Traditional Chinese Medicine, Hunan University of Chinese Medicine
 person-chen-qinghua:
@@ -5090,7 +5105,8 @@ liu2024-medbench:
 surv-jing2018-hili:
   summary_en: Jing and corresponding author Teschke publish a 2018 narrative review in the Journal of Clinical and Translational Hepatology comparing herb-induced liver injury, including Chinese herbal medicines, with chemical drug-induced liver injury in epidemiology, clinical features, and RUCAM grading. This is not a systematic review; the main comparison tables restate existing cohorts. There are wording and number conflicts between the abstract and Table 4, and between the text and Table 6 / Figure 2. The license is CC BY-NC 4.0.
 tan2025-depression-kg-qa:
-  summary_en: Tan Ping, with corresponding authors Liu Huina and Wei Changfa, publish a methods paper in Shanghai Journal of Traditional Chinese Medicine (2025, 59(7)) that turns the integrative guideline on depression into a Neo4j knowledge graph of 303 entities and 436 relations, then uses template matching and ChatGLM4 to generate traceable answers. On 20 questions, five experts give overall scores of 64.25 for template matching, 80.25 for ChatGLM4 alone, and 83.63 for the combined system. A 32-case outpatient demonstration is qualitative; no open code or graph is provided. The official journal PDF can be downloaded; no printed Creative Commons license was seen.
+  summary_en: The team built a graph of 303 entities and 436 relationships from an integrative guideline on depression. Five experts scored responses to 20 questions. Overall scores were 64.25 for template matching, 80.25 for ChatGLM4 and 83.63 for the combined system. The authors discuss the limits of relying on a single guideline.
+  name_en: 融合大语言模型与知识图谱的抑郁症中西医结合智能问答系统构建研究
 xue2023-tcm-strategy:
   summary_en: This policy review draws six recommendations from work on TCM theory, clinical evaluation, resources, intelligent manufacturing and international cooperation.
   name_en: 新时代中医药发展现状与思考
@@ -7770,7 +7786,7 @@ pat-kr20090055172a:
   name_en: Image thresholds for thick and thin tongue coating
   summary_en: The method derives colour thresholds from original and corrected images to separate tongue tissue and coating before classification.
 pat-us20240374154a1:
-  name_en: Radial pulse measurement during pressurisation
+  name_en: Arterial pulse wave measurement system and pulse wave measurement method
   summary_en: The device tracks radial pulse amplitude as sensor pressure changes, addressing acquisition at different palpation depths.
 pat-us20040230125a1:
   name_en: Diagnostic apparatus for analyzing arterial pulse waves
@@ -8105,7 +8121,7 @@ pat-au2011241348a1:
   orgs_en:
   - Korea Institute of Oriental Medicine
 pat-pl242569b1:
-  name_en: Wireless electrostimulating applicator and method of the determination of acupuncture points
+  name_en: Bezprzewodowy aplikator elektrostymulujący oraz sposób określania punktów akupunkturowych
   summary_en: The Polish document describes a wireless applicator with an electrode array and switching controls for locating points. European and PCT references are linked.
   orgs_en:
   - Wroclaw Medical University
@@ -9278,8 +9294,8 @@ patent-cn122177413a:
   orgs_en:
   - Wuhan Yixuan Technology Co ltd
 patent-wo2023029500a1:
-  name_en: Separate analysis of tongue coating and body for health recommendations
-  title_en: Separate analysis of tongue coating and body for health recommendations
+  name_en: 基于深度学习的健康方案推荐方法、装置、设备及介质
+  title_en: 基于深度学习的健康方案推荐方法、装置、设备及介质
   summary_en: The proposed system checks a photograph before processing the coating and tongue body separately. One family links the PCT publication to the Chinese application and grant.
   orgs_en:
   - Kang Jian Information Technology Shenzhen Co Ltd
@@ -14452,7 +14468,7 @@ patent-cn121010568a:
   orgs_en:
   - Shenzhen Xinyu Xinyan Intelligent Technology Co ltd
 patent-cn121506403b:
-  name_en: Retrieving existing prescriptions from notes and images
+  name_en: 基于多模态中医处方数据的中医处方检索方法及系统
   summary_en: The system indexes text and visual features from clinical records and returns matching prescriptions for a new query.
   orgs_en:
   - Sichuan Huhui Software Co ltd
@@ -14517,7 +14533,7 @@ patent-cn116884648a:
   orgs_en:
   - Shenzhen Huiyi Bida Medical Technology Co ltd
 patent-cn120319395a:
-  name_en: Separating record completion from graph reasoning
+  name_en: 基于中医药证对称原理的症状诊断与治疗药方推理方法及其系统
   summary_en: The system retrieves records, adds model-generated information and matches the expanded record to a knowledge graph before further reasoning.
   orgs_en:
   - Yiwei Shangshi Technology Shenzhen Co ltd
@@ -16870,7 +16886,7 @@ pat-cn110376153b:
   orgs_en:
   - Huzhou Central Hospital
 pat-cn113989525a:
-  name_en: Patch-based hyperspectral classification of medicinal materials
+  name_en: 自适应随机块卷积核网络的高光谱中药材鉴别方法
   summary_en: The method selects informative bands and derives convolution kernels from local image patches to classify medicinal materials.
   orgs_en:
   - Hunan University
@@ -20619,6 +20635,7 @@ pat-ep3782546a1:
   summary_en: The application describes measuring electrophysiological responses at several excitation frequencies and comparing them with references to locate points or meridians.
   orgs_en:
   - Rayonex Schwingungstechnik GmbH
+  family_note_en: EP3782546C0 marks registration of unitary effect. The European grant was published as EP3782546B1 on 2024-02-28. Unitary effect was registered on 2024-03-26.
 pat-cn113345286b:
   name_en: 一种融合了ai技术和视频技术的师承教学系统及方法
   summary_en: The platform pairs clinical teaching videos with simulations that compare a trainee’s diagnostic pattern and prescription with the model’s outputs.
@@ -21250,6 +21267,7 @@ pat-twi601527b:
   summary_en: A probe converts capacitance changes at contact points into oscillations. A counter records frequency measurements for each site.
   orgs_en:
   - Chin-Hung Lu
+  family_note_en: EP3085304C0 marks registration of unitary effect. The European grant was published as EP3085304B1 on 2025-12-03. Unitary effect was registered on 2026-01-05.
 pat-jp5861170b2:
   name_en: 撮影システム
   summary_en: The system controls illumination and image capture to reduce glare on the tongue surface before colour analysis.
@@ -21750,7 +21768,7 @@ paper-vam-177-2026:
 paper-vam-178-2026:
   summary_en: This review compares studies from 2022–2026 on tongue imaging, pulse sensing and prescription support, and discusses the need for prospective clinical evaluation.
 paper-vn-4651-2026:
-  summary_en: The study uses Boruta-Shap to identify features associated with traditional patterns in a cross-sectional sample of 326 people with type 2 diabetes from three hospitals.
+  summary_en: The study uses Boruta-Shap to identify features associated with traditional patterns in a cross-sectional sample of 326 people with type 2 diabetes from three hospitals. The journal and DOI registry identify this article as 4651. The PDF footer cites 4627, a different article in the same issue.
 paper-vn-tb01-2026:
   summary_en: The review explains how researchers search the Zhonghua Yidian corpus. It traces the selection of 17 studies from 1,221 hits across CNKI, Wanfang and VIP.
 paper-vn-7608-2026:
@@ -21900,6 +21918,7 @@ pat-us20250076263a1:
   summary_en: The system reads instrument data and selects an analysis procedure from a library of chromatographic methods. The examples include separating components of Chinese medicines.
   orgs_en:
   - ACCHROM Technologies Co., Ltd.
+  family_note_en: EP4080514C0 marks registration of unitary effect. The European grant was published as EP4080514B1 on 2026-04-08.
 pat-cn1335892a:
   name_en: 植物组学;应用于草药组合物的以基因组为依据的方法
   summary_en: The application organises ingredient, marker and response information in linked datasets to compare batches of a herbal formulation against a reference.
@@ -22926,3 +22945,1718 @@ paper-hbu-yhct-chatbot-2026:
   summary_en: At Hoa Binh University, 386 traditional medicine students rated a course-specific chatbot and general AI across eight criteria. Alignment with course materials showed the widest gap. Exam performance was not assessed.
 paper-vmj-7184-2023:
   summary_en: The authors built a liver-pattern dataset from traditional medicine texts and explored follow-up questions. They screened over 62,500 candidate associations, retaining 46 pattern–herb links for comparison with a drug reference.
+pat-cn109448804a:
+  name_en: 一种中医传承跟师笔记系统
+  summary_en: A mobile application links notes from supervised consultations to case histories, formulations, medicinal materials and documented cases from senior practitioners.
+  orgs_en:
+  - China Academy of Chinese Medical Sciences
+pat-cn120932806a:
+  name_en: 基于人工智能的中医糖尿病干眼治疗差异的评估系统及方法
+  summary_en: The system models patterns from tongue images, pulse signals, eye observations and metabolic indicators, then compares responses recorded at follow-up.
+  orgs_en:
+  - Third Medical Center of PLA General Hospital
+pat-cn113555081a:
+  name_en: 一种基于人工智能的中医智能开方系统的构建方法
+  summary_en: The method extracts concepts from classical formulas and links them in a knowledge graph for a prescription support system.
+  orgs_en:
+  - Hangzhou Ganzhicao Technology Co ltd
+pat-cn117524423a:
+  name_en: 基于四诊信息客观化采集的名老中医传承系统
+  summary_en: The system derives rules for pattern identification and prescribing from senior practitioners’ cases and uses them to review trainees’ decisions.
+  orgs_en:
+  - Hangzhou Congbao Technology Co ltd
+pat-cn118645232a:
+  name_en: 一种中医临床诊疗经验智能化传承系统及方法
+  summary_en: The system ranks weighted case features and maps symptoms to pattern categories to help trainees compare clinical cases.
+  orgs_en:
+  - Henan Jingfangyun Technology Co ltd
+pat-cn111882203a:
+  name_en: 一种中医药云服务实验系统
+  summary_en: The platform brings together teaching records, experienced practitioners’ cases and web resources for classification exercises and case analysis.
+  orgs_en:
+  - Shandong Management University
+pat-cn1658196a:
+  name_en: 一种建立中医数据库的方法
+  summary_en: The database represents each case feature as a binary variable indicating whether the record mentions it, allowing statistical comparisons across cases.
+  orgs_en:
+  - Shandong University of Traditional Chinese Medicine
+pat-cn113077873b:
+  name_en: 一种中医临床决策支持系统及方法
+  summary_en: The system extracts entities and relations from medical evidence and updates a knowledge graph for use with consultation records and reported symptoms.
+  orgs_en:
+  - Jingyi Medical Information Technology Hangzhou Co ltd
+pat-cn117497175a:
+  name_en: 一种中医诊疗系统
+  summary_en: The system structures symptoms, diagnoses, treatment and outcomes and uses new cases to examine previously recorded associations.
+  orgs_en:
+  - Jiutianwai Shandong Technology Development Co ltd
+pat-cn115168598a:
+  name_en: 一种伤寒论数字辩证方法和装置
+  summary_en: The method organises disorders, patterns, symptoms, treatment principles and formulas from the text. A Rete algorithm matches symptoms and confidence scores against the rules.
+  orgs_en:
+  - Hunan University of Traditional Chinese Medicine
+pat-cn112233804a:
+  name_en: 一种经方智能推荐方法及应用该方法的设备
+  summary_en: The method derives symptom–formula associations from historical records and scores candidate formulas using both present and absent symptoms.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+pat-cn109360647a:
+  name_en: 一种基于人工智能的中医诊疗系统
+  summary_en: A data collection module sends consultation records for analysis. A database stores the results and a prescribing module presents suggestions to the user.
+  orgs_en:
+  - Kang Ran
+pat-cn112185503b:
+  name_en: 一种中医智能辅诊系统及方法
+  summary_en: A patient application collects consultation responses and medication feedback for processing and review by a clinician.
+  orgs_en:
+  - Shenzhen Jincao Health Technology Co ltd
+pat-cn114550880a:
+  name_en: 中医验方的分析方法、系统、设备及存储介质
+  summary_en: The system represents pattern findings and the meridian associations of formulas as separate twelve-component vectors for comparison.
+  orgs_en:
+  - Zhuhai Fudan Innovation Research Institute
+pat-cn102902871a:
+  name_en: 针灸临床循证决策支持系统及其应用方法
+  summary_en: The system links processed acupuncture evidence with electronic medical records through separate modules for diagnostic and treatment decisions.
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+pat-cn120600335a:
+  name_en: 动态疗效反馈的中医序贯诊疗逻辑挖掘方法、系统、介质
+  summary_en: The method pairs successive visits, represents symptoms and prescriptions as vectors and uses outcome feedback to estimate transition probabilities.
+  orgs_en:
+  - Guangdong Provincial Hospital of Traditional Chinese Medicine
+pat-cn101013534b:
+  name_en: 中医教学用模拟人系统
+  summary_en: A training simulator combines interview, case and pattern data and generates feedback in response to a student's selected intervention.
+  orgs_en:
+  - Tianjin University
+pat-cn110570739a:
+  name_en: 一种基于混合现实技术的中医针灸模拟培训系统
+  summary_en: A mixed-reality headset overlays meridians and point locations on a three-dimensional anatomical model for simulated practice.
+  orgs_en:
+  - Changzhou Jin Se Medical Mdt Infotech Ltd
+pat-cn116721575a:
+  name_en: 一种新型中医穴位针刺多维立体教学系统
+  summary_en: An anatomical mannequin, computer and display connect to a teaching controller for exploring point locations in three dimensions.
+  orgs_en:
+  - Ningbo Jingrui Medical Technology Co ltd
+pat-cn102098311a:
+  name_en: 中医临床辨治能力训练平台
+  summary_en: Server-based training materials are shared through separate interfaces for students, instructors and administrators.
+  orgs_en:
+  - Nanjing University of Chinese Medicine
+pat-cn120913760a:
+  name_en: 虚拟现实针灸系统
+  summary_en: The system links a headset and controller to an acupuncture point database and uses a 3D model to give learners feedback on location and depth.
+  orgs_en:
+  - China Medical University Taiwan
+pat-cn114582487a:
+  name_en: 基于中医知识图谱的中医辅助诊疗的方法及系统
+  summary_en: The proposed decision-support model combines a Chinese medicine knowledge graph, a deep neural network and a zero-shot learning module.
+  orgs_en:
+  - Beijing Borui Tongyun Technology Co ltd
+pat-cn109712706a:
+  name_en: 一种基于深度学习的望诊方法及装置
+  summary_en: The method repeatedly annotates clinical images and pairs them with recorded assessments to train a visual inspection model.
+  orgs_en:
+  - Xinyi Health Technology Co Ltd
+pat-cn121122562a:
+  name_en: 基于跨模态注意力融合与知识图谱的中医证型匹配方法
+  summary_en: The system combines images, pulse time series and text from the four examinations and uses a knowledge graph to match candidate patterns.
+  orgs_en:
+  - Xidian University
+pat-cn113204984a:
+  name_en: 一种少量标注数据下的中医手写处方识别方法
+  summary_en: A handwriting model learns from a small set of labelled herb names and generates synthetic prescription lines for training a text recogniser.
+  orgs_en:
+  - Henan University of Traditional Chinese Medicine
+pat-cn119274755a:
+  name_en: 一种基于常规检验数据的中医体质智能辨识方法
+  summary_en: Demographic and routine laboratory data provide inputs for training a Chinese medicine constitution classifier.
+  orgs_en:
+  - Inner Mongolia Weishu Data Technology Co ltd
+pat-cn108899072b:
+  name_en: 中药药方推荐方法、装置、计算机设备和存储介质
+  summary_en: The system retrieves base formulas by disorder and pattern and combines them with compatibility records selected for the patient.
+  orgs_en:
+  - Ping An Health Cloud Co Ltd
+  - Ping An Healthcare Technology Co Ltd
+pat-cn120708827a:
+  name_en: 一种基于数字孪生的多维度中药方剂推荐方法
+  summary_en: The system standardises measurements from herbal samples and prepares multidimensional data for a digital model that supports formula recommendations.
+  orgs_en:
+  - Shunfu Technology Group Co ltd
+pat-cn112420191a:
+  name_en: 一种中医辅助决策系统及方法
+  summary_en: The system extracts symptom and herb entities from case records, adjusts feature weights using rules and computes symptom scores.
+  orgs_en:
+  - Beijing Maiqi Technology Co ltd
+pat-cn121683982a:
+  name_en: 一种基于中医知识的图谱构建方法及系统
+  summary_en: The method uses a terminology dictionary and semantic extraction to link herbal indications, formula combinations and clinical knowledge.
+  orgs_en:
+  - Hunan University of Traditional Chinese Medicine
+pat-cn120878033b:
+  name_en: 一种中西医结合的智能决策诊疗方法、系统及设备
+  summary_en: The system encodes symptoms as vectors and matches them to candidate clinical information in an integrative medicine graph.
+  orgs_en:
+  - Guangdong Juhai Technology Co ltd
+pat-cn120067776b:
+  name_en: 一种基于聚类分析的中药鉴别分析系统
+  summary_en: The platform aligns microscopy, spectral and electronic nose measurements from different instruments and clusters the data to compare herbal samples.
+  orgs_en:
+  - Changchun University of Chinese Medicine
+pat-cn114582458a:
+  name_en: 一种中药配伍辅助决策方法及系统
+  summary_en: The method brings together compatibility records from ETCM, TCMSP, TCM-Mesh, Zhonghua Bencao and the Chinese Pharmacopoeia for herb combination queries.
+  orgs_en:
+  - Yunnan University YNU
+pat-cn119479785a:
+  name_en: 一种基于Transformer架构的中药多靶标相互作用预测方法
+  summary_en: The patent describes a Transformer that represents herbal constituents and targets separately and uses cross-attention to predict their associations.
+  orgs_en:
+  - China Pharmaceutical University
+pat-cn119479781b:
+  name_en: 基于多注意力图神经网络学习的中药靶点关系预测方法
+  summary_en: The method links herbs, targets, disorders and formulas in a heterogeneous network. A graph neural network uses multiple attention mechanisms to predict associations.
+  orgs_en:
+  - University of Electronic Science and Technology of China
+pat-cn120144706b:
+  name_en: 一种新型大模型中医药课程资源智能问答方法和系统
+  summary_en: The system combines vector retrieval, a knowledge graph and ranked search results to assemble reference answers for course questions.
+  orgs_en:
+  - Institute Of Information On Traditional Chinese Medicine Cacms
+pat-cn117594173a:
+  name_en: 一种中医病历模型的训练方法及装置
+  summary_en: The method preprocesses Chinese medicine records, separates training and validation sets and uses validation metrics to assess a language model.
+  orgs_en:
+  - Guangdong Yangpu Intelligent Medical Information Technology Co ltd
+pat-cn117453881a:
+  name_en: 一种基于生成式模型的中医药教材问答题生成方法及装置
+  summary_en: The method uses textbook exercises and a Chinese medicine thesaurus to train a model that generates questions from selected passages and answer terms.
+  orgs_en:
+  - Zhejiang University
+pat-cn117524410a:
+  name_en: 一种基于非自回归模型的中医处方生成方法及装置
+  summary_en: The method extracts symptom–prescription pairs from formula records and uses a decoder with global query vectors to predict prescription ingredients.
+  orgs_en:
+  - Zhejiang University
+pat-cn120804326a:
+  name_en: 基于提示调优的中医切诊信息词性标注方法、系统及介质
+  summary_en: The method turns words in palpation records into masked prompts and maps language model predictions to domain-specific part-of-speech labels.
+  orgs_en:
+  - Chengdu University of Information Technology
+pat-cn120277179a:
+  name_en: 一种中医智能问答方法、系统、设备及介质
+  summary_en: The system splits a query, uses two knowledge extraction processes and generates a response from augmented data and retrieved information.
+  orgs_en:
+  - Tongji University
+pat-cn119943435b:
+  name_en: 一种中医情境信息精准结构化表示及语义比对方法
+  summary_en: The method identifies several dimensions of clinical context and encodes relationships within and across them for semantic comparison.
+  orgs_en:
+  - South China University of Technology SCUT
+pat-cn117236342b:
+  name_en: 结合知识图谱的中医典籍语义分析方法及系统
+  summary_en: The method identifies character variants in historical texts using a knowledge graph, then uses classical and modern Chinese samples to convert the text into modern Chinese.
+  orgs_en:
+  - Nanjing Dajing Tcm Information Technology Co ltd
+pat-cn106919671b:
+  name_en: 一种中医文本病案挖掘与辅助决策智能系统
+  summary_en: The system extracts patterns, therapeutic principles, methods, formulas and herbs from unstructured outpatient notes for retrieval and decision support.
+  orgs_en:
+  - Guangdong Hospital of Traditional Chinese Medicine
+pat-cn116384493a:
+  name_en: 一种基于中医医案事件图谱社区划分的辨证方法
+  summary_en: The system builds an event graph from historical cases and compares a new case subgraph with communities in that graph.
+  orgs_en:
+  - Shenzhen Weimei Medical Technology Co ltd
+pat-cn114530254a:
+  name_en: 一种基于偏序结构的针灸古籍知识整合及应用方法
+  summary_en: The method converts passages and concepts from classical acupuncture texts into a formal context and uses partial orders to build a searchable graph.
+  orgs_en:
+  - Guangzhou University of Traditional Chinese Medicine
+pat-cn102727996a:
+  name_en: 智能高血压针灸诊疗方法及系统
+  summary_en: The system links an acupuncture plan for hypertension to point prompts, device settings and output controls.
+  orgs_en:
+  - CHENGDU SONGXING TECHNOLOGY Co Ltd
+  - Chengdu University of Traditional Chinese Medicine
+pat-cn120809098a:
+  name_en: 中医护理数据智能管理方法及系统
+  summary_en: The system standardises nursing notes and signs, then uses a dynamic knowledge graph to relate changes in patterns to nursing feedback.
+  orgs_en:
+  - TCM-INTEGRATED HOSPITAL OF SOUTHERN MEDICAL UNIVERSITY
+pat-cn121709145a:
+  name_en: 一种结合针灸理论的个人化中医康养智能推荐系统
+  summary_en: The system classifies constitution from multimodal data and retrieves options from a database linking acupuncture points, constitution types and disorders.
+  orgs_en:
+  - Yantai Baicui Trading Co ltd
+pat-cn114947751a:
+  name_en: 基于深度学习的移动端智能舌诊方法
+  summary_en: A phone uploads tongue images to cloud services that detect, segment and classify the tongue before returning a report.
+  orgs_en:
+  - Zhengzhou University
+  - China Academy of Chinese Medical Sciences
+pat-cn121170411b:
+  name_en: 一种基于深度学习模型的舌象分类方法和中医望诊机器人
+  summary_en: The inspection robot takes a photograph on a spoken command and uses a modified U-Net to segment the tongue before classification.
+  orgs_en:
+  - Guangzhou University of Traditional Chinese Medicine
+pat-cn115587986a:
+  name_en: 舌诊方法、电子设备及存储介质
+  summary_en: The method weights features from individual tongue regions and uses the resulting feature map to assess constitution.
+  orgs_en:
+  - Aerospace Science and Industry Shenzhen Group Co Ltd
+pat-cn119517378a:
+  name_en: 一种融合舌体多特征的中医舌诊辅助诊断方法及系统
+  summary_en: The system uses BlendMask to segment the tongue and combines several visual features for assessment.
+  orgs_en:
+  - Shandong Fengshi Information Technology Co ltd
+pat-cn121839170a:
+  name_en: 一种基于人工智能的中医脉象识别模型训练方法
+  summary_en: The training data combine pulse waves at three wrist positions with finger pressure and facial optical signals. The model extracts features after aligning the channels.
+  orgs_en:
+  - Hainan University of Science and Technology
+pat-cn111914655b:
+  name_en: 一种基于显著信号子段提取的脉象分类方法
+  summary_en: The method identifies salient pulse wave segments, calculates distance features and uses a nearest-neighbour classifier to assign pulse types.
+  orgs_en:
+  - University of Electronic Science and Technology of China
+pat-cn116189884a:
+  name_en: 一种基于面部视觉的多模态融合中医体质判别方法及系统
+  summary_en: The model extracts features from still images and video and combines them through multi-head attention to classify constitution.
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+pat-cn114694464a:
+  name_en: 一种中医脉诊学习装置及方法
+  summary_en: The device records examination movements, pulse signals and dialogue. An actuator replays the examination for comparison and feedback.
+  orgs_en:
+  - Advanced Micro Fabrication Equipment Inc Shanghai
+pat-cn120884255b:
+  name_en: 基于多源数据融合与ai技术的中医智能诊断系统
+  summary_en: The system classifies tongue image patterns with a convolutional network and combines the results with an analysis of facial features.
+  orgs_en:
+  - Changsha Kangmin Medical Device Technology Co ltd
+pat-cn1561904a:
+  name_en: 一种用于中医数字四诊的数据采集方法
+  summary_en: The method synchronises tongue and facial images with gas sensor readings, speech and pulse recordings for computer processing.
+  orgs_en:
+  - Zhejiang University
+pat-cn112652404a:
+  name_en: 基于大数据人工智能的中医自助辩证监测方法和机器人
+  summary_en: Separate models for the four examinations learn from past practitioner records and process observations collected through a self-service robot.
+  orgs_en:
+  - South China Normal University
+pat-cn114373541a:
+  name_en: 基于分布式的智能中医诊断方法、系统及存储介质
+  summary_en: The system uses predefined rules to select distributed Chinese medicine diagnostic modules based on reported symptoms.
+  orgs_en:
+  - Ping An Technology Shenzhen Co Ltd
+pat-cn114898870a:
+  name_en: 基于计算机视觉的中医面色诊信息采集与识别的系统和方法
+  summary_en: The system connects image capture and complexion recognition modules to patient records and a Chinese medicine reference database.
+  orgs_en:
+  - Baihua Technology Nanjing Co ltd
+pat-cn113130066a:
+  name_en: 一种基于人工智能的舌诊图像识别方法
+  summary_en: The method combines epidemiological data with tongue colour, geometry and texture features such as tooth marks and fissures.
+  orgs_en:
+  - Hangzhou Dianzi University
+pat-cn108451500b:
+  name_en: 一种用于中医望诊的面色检测和脸型识别设备
+  summary_en: The device extracts colour, lustre and shape features from facial photographs for quantitative records of visual inspection.
+  orgs_en:
+  - Taizhou Institute of Zhejiang University
+pat-cn103034775b:
+  name_en: 中医面诊分析与诊断系统
+  summary_en: The system segments facial photographs, analyses complexion, lustre and lip features and combines them in a facial inspection record.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+pat-cn101138487b:
+  name_en: 传统中医面部气色望诊系统
+  summary_en: The system combines facial image data and compares complexion against a stored reference collection.
+  orgs_en:
+  - SHANGHAI MINSHENG CHINESE TRADITIONAL MEDCINE Ltd
+pat-cn113990489a:
+  name_en: 一种中医药临床证候诊疗智能数据处理和分析挖掘系统
+  summary_en: The system brings together external case histories and existing records, screens for incomplete or anomalous data and analyses associations involving clinical patterns.
+  orgs_en:
+  - Nanjing Yiluyun Digital Technology Research Institute Co ltd
+pat-cn101782935a:
+  name_en: 一种中医电子病历系统和病历数据解析处理方法
+  summary_en: The application describes a browser-based system that stores Chinese medicine records in XML and parses their fields for clinical record management.
+  orgs_en:
+  - Second Military Medical University SMMU
+pat-cn113707331b:
+  name_en: 一种中医辨证数据生成方法与系统
+  summary_en: An encoder learns a latent distribution of symptom features. The method samples from that distribution to generate data for pattern differentiation.
+  orgs_en:
+  - University of Electronic Science and Technology of China
+pat-cn118779293b:
+  name_en: 一种适用于人工智能中医辨证建模的数据池构建方法及系统
+  summary_en: The method normalises clinical terms with natural language processing and updates the pool of records available to pattern identification models as processing proceeds.
+  orgs_en:
+  - Daan Health Technology Beijing Co ltd
+pat-cn119470828b:
+  name_en: 一种中药药材真伪鉴别平台
+  summary_en: The platform combines photographs, spectra and sample information to assess the authenticity of medicinal materials.
+  orgs_en:
+  - Changchun University of Chinese Medicine
+pat-cn114512192b:
+  name_en: 中药片剂智能制造质量传递模型在银杏叶制剂质量控制中的应用
+  summary_en: The method uses chemometrics to track how physical and chemical quality attributes change through ingredient preparation, granulation and tableting.
+  orgs_en:
+  - Beijing University of Chinese Medicine
+pat-cn114783539b:
+  name_en: 一种基于光谱聚类的中药成分分析方法及系统
+  summary_en: The method clusters new near-infrared spectra and adds samples nearest each cluster centre to a calibration set before updating the analysis model.
+  orgs_en:
+  - Shandong University
+pat-cn120432074a:
+  name_en: 一种智能化中药处方处理与制备系统
+  summary_en: The system reads an herbal prescription, compares ingredient sources and dosage forms and forwards the selected option for preparation and delivery.
+  orgs_en:
+  - Hunan Xuancheng Technology Co ltd
+pat-cn118045773b:
+  name_en: 一种基于机器视觉的中药饮片质量检测分析系统及方法
+  summary_en: The system captures images of prepared herbal slices on a production line and analyses their appearance for automated inspection.
+  orgs_en:
+  - Jiangsu Heritage Chinese Medicine Co ltd
+pat-cn111805541a:
+  name_en: 一种基于深度学习的中药饮片净选装置及净选方法
+  summary_en: The system trains a deep learning model on local image patches to identify defective herbal slices as they move along a conveyor.
+  orgs_en:
+  - Nanjing University of Aeronautics and Astronautics
+pat-cn113869413a:
+  name_en: 一种中药饮片小包装目标检测识别方法及系统
+  summary_en: The method labels images of accessible packets and trains an object detector to provide their positions to dispensing equipment.
+  orgs_en:
+  - Nanjing Rongxin Intelligent Technology Co ltd
+pat-cn110717530a:
+  name_en: 一种基于图像识别技术的中药饮片调剂自动复核方法
+  summary_en: An inverted index stores local features of reference images. The method matches them against photographs of dispensed herbal slices.
+  orgs_en:
+  - Haibowan District Hospital Of Traditional Chinese Medicine Of Wuhai City
+  - China Academy of Chinese Medical Sciences
+pat-cn116862911b:
+  name_en: 一种中药饮片质量视觉检测分析系统
+  summary_en: The system compares intensity histograms of whole slices and local regions to estimate the extent of possible mould.
+  orgs_en:
+  - Shandong Bencaotang Traditional Chinese Medicine Decoction Pieces Co ltd
+pat-cn115700780a:
+  name_en: 中药形状特征数据库构建方法、数据库以及鉴定系统
+  summary_en: The method records shape features from reference specimen images to build a searchable database for material identification.
+  orgs_en:
+  - Institute of Chinese Materia Medica of China Academy of Chinese Medical Sciences
+pat-cn120599426b:
+  name_en: 一种中药材智能识别分拣方法及系统
+  summary_en: The method combines multispectral and microscopic imagery with point-cloud segmentation and pharmacopoeial illustrations to identify and sort medicinal materials.
+  orgs_en:
+  - Beijing Yuke Technology Co ltd
+pat-cn119413749a:
+  name_en: 基于多模态分子光谱特征重组的道地药材产地判别方法
+  summary_en: The method combines near-infrared, mid-infrared and terahertz features to compare herbal slices or powders from different growing regions.
+  orgs_en:
+  - Xihua University
+pat-cn113205161b:
+  name_en: 一种基于土壤参数的中药产地判别系统及方法
+  summary_en: The system combines herb identity with measurements of residual soil and passes selected features to a neural network for origin classification.
+  orgs_en:
+  - Beijing Microchip Blockchain And Edge Computing Research Institute
+pat-cn117935056a:
+  name_en: 基于高光谱图像处理的中药材鉴别模型构建方法及系统
+  summary_en: The method builds a full-spectrum dataset from hyperspectral images of medicinal materials and trains a convolutional network to distinguish them.
+  orgs_en:
+  - Kunming University of Science and Technology
+pat-cn120451801b:
+  name_en: 一种道地中药材的产地鉴别方法及系统
+  summary_en: A graph convolutional network learns spatial and band relationships in multispectral data to classify the geographic origin of medicinal materials.
+  orgs_en:
+  - Zhejiang Zhenyuan Technology Development Co ltd
+pat-cn107677647b:
+  name_en: 基于主成分分析和bp神经网络的中药材产地鉴别方法
+  summary_en: The method reduces spectral data to principal components and uses a backpropagation neural network to classify geographic origin.
+  orgs_en:
+  - Chongqing University of Posts and Telecommunications
+pat-cn115128035a:
+  name_en: 基于红外光谱的药材种类鉴别系统及方法
+  summary_en: The system extracts peak locations and intensities from infrared spectra to distinguish types of medicinal materials.
+  orgs_en:
+  - Hunan Vocational College of Chemical Technology
+pat-cn109978018a:
+  name_en: 一种中药材人工智能鉴别系统及其鉴别方法
+  summary_en: A mobile application sends sample information for a selected identification task to a model hosted on a server and displays the result.
+  orgs_en:
+  - Yibao Medical Science And Technology (shanghai) Co Ltd
+pat-cn114169903a:
+  name_en: 一种可融合无损检测技术的中药材数字化质控追溯方法
+  summary_en: The system links cultivation, transport and storage records to non-destructive measurements so users can trace origin and quality.
+  orgs_en:
+  - Chengdu Yiyang Modern Food Safety Technology Research Center LP
+  - Chengdu Liyang Modern Technology Co ltd
+pat-cn121259356a:
+  name_en: 一种中药材品质评估图像识别方法
+  summary_en: The method preprocesses, registers and combines images from multiple sources to assess medicinal material quality.
+  orgs_en:
+  - Guangxi Dingqing Technology Co ltd
+pat-cn120873727b:
+  name_en: 一种中药饮片成品质量检测分析方法及系统
+  summary_en: The system builds a reference from pharmacopoeial standards, formula structure and material origins, then compares it with multimodal profiles of finished samples.
+  orgs_en:
+  - Shaanxi Huayuan Zhenghe Pharmaceutical Co ltd
+pat-cn120765272b:
+  name_en: 一种基于神经网络的中药饮品原材料溯源分析方法及系统
+  summary_en: The method combines visual and physicochemical measurements from purchased batches in a neural network to trace the origin of beverage ingredients.
+  orgs_en:
+  - Shaanxi Shengji Kangze Traditional Chinese Medicine Research Technology Co ltd
+pat-cn120544792b:
+  name_en: 一种基于数字孪生的人机协作式高精度针灸系统
+  summary_en: The method maps a meridian model onto a three-dimensional surface point cloud and adjusts point coordinates using live electrophysiological readings.
+  orgs_en:
+  - First Affiliated Hospital of Zhejiang Chinese Medicine University
+pat-cn114373540a:
+  name_en: 中医体质预测的数据处理系统、方法、存储介质及终端
+  summary_en: The system standardises clinical records, trains a pattern prediction model and uses its output to analyse constitution.
+  orgs_en:
+  - Shanghai National Group Health Technology Co ltd
+pat-cn121460070b:
+  name_en: 基于数字孪生的针灸机器人经络穴位定位系统
+  summary_en: The system reconstructs a three-dimensional body model from surface images for plan simulation and alignment of model coordinates with physical locations.
+  orgs_en:
+  - Chinese PLA General Hospital
+pat-cn120580915b:
+  name_en: 一种用于脉冲电治疗训练的中医穴位针刺模拟方法
+  summary_en: A simulator uses training requirements and body shape data to configure practice scenarios for simulated needle placement.
+  orgs_en:
+  - Xiamen Xianyue Hospital Xiamen Mental Health Center Xiamen Medical College Affiliated Xianyue Hospital
+pat-cn120297318b:
+  name_en: 一种基于LangChain框架的中医智能体构建方法、系统及介质
+  summary_en: The system divides and embeds reference material on medicinal pastes and classical formulas, then switches workflows as the conversation changes.
+  orgs_en:
+  - Qiyuan Miaohe Medical Technology Sichuan Co ltd
+pat-cn121725997b:
+  name_en: 基于机器学习的中药材属性特征编码及检索系统
+  summary_en: The method quantifies medicinal properties and encodes herb–meridian links with a graph neural network for retrieval by similarity and compatibility rules.
+  orgs_en:
+  - No 3 Peoples Hospital of Chengdu
+pat-tw202348196a:
+  name_en: 脈診的脈搏波量測裝置及其使用方法
+  summary_en: The instrument combines a pressure-controlled air bladder, displacement sensing and position scanning to record pulse waves.
+  orgs_en:
+  - Shih Ming Cheng
+pat-tw202416892a:
+  name_en: 個別化精確加壓脈診儀裝置
+  summary_en: A motor moves a sensor at the cun, guan and chi positions to record pulse signals at different pressures on each wrist.
+  orgs_en:
+  - Lai Hsin-chung
+pat-twi730632b:
+  name_en: 脈診裝置和脈診方法
+  summary_en: The device organises piezoelectric sensors in rows and columns and reads pulse signals from multiple locations.
+  orgs_en:
+  - AU Optronics Corporation
+pat-jp2008100032a:
+  name_en: 脈拍測定装置
+  summary_en: The finger-worn sensor records a pulse during palpation so that the practitioner can compare tactile observations with the displayed waveform.
+  orgs_en:
+  - Chang Gung University
+pat-twi769860b:
+  name_en: 指壓治療輔助系統及其方法
+  summary_en: The system combines physiological readings with a body image to create a projected meridian map that adjusts to the person’s position.
+  orgs_en:
+  - Nan Kai University of Technology
+pat-twi744064b:
+  name_en: 基於深度學習的舌診方法及電腦程式產品以及裝置
+  summary_en: A tablet photographs the tongue and displays classifications from a convolutional neural network for several tongue features.
+  orgs_en:
+  - National Dong Hwa University
+pat-tw202537613a:
+  name_en: 針灸針的ａｉ辨識回收裝置
+  summary_en: The collection device photographs needles on a platform and uses an image recognition model to count them.
+  orgs_en:
+  - Chia-Yi Christian Hospital
+pat-twi851385b:
+  name_en: 針灸穴位評量考核系統之方法及其裝置
+  summary_en: The system presents a point identification task and checks the response recorded by pressure sensors against the expected answer.
+  orgs_en:
+  - Changhua Christian Hospital
+pat-twm676744u:
+  name_en: 經絡療護智能引導系統
+  summary_en: The app displays meridians, creates an individual point map from a scan and communicates with connected devices.
+  orgs_en:
+  - Tainan University of Technology
+pat-twm520350u:
+  name_en: 氣血循行監測裝置
+  summary_en: Adhesive sensors at multiple points record skin temperatures along the twelve meridians over time.
+  orgs_en:
+  - zong-zheng Huang
+pat-twi769628b:
+  name_en: 針灸穴位檢測裝置與檢測方法
+  summary_en: Electrodes and a measurement module record signals for comparison of current amplitude ratios and feedback on needle location.
+  orgs_en:
+  - National Sun Yat-sen University
+  - Kaohsiung Chang Gung Memorial Hospital
+pat-twi410244b:
+  name_en: 經絡儀及檢測方法
+  summary_en: The device uses two electrodes and a varying voltage to compare electrical readings from corresponding points on opposite sides of the body.
+  orgs_en:
+  - Mou Chuan Liu
+pat-tw201306800a:
+  name_en: 即時全身經絡檢測系統及其檢測方法
+  summary_en: Wearable sensors record electrical signals from multiple points and send processed data to a server for display.
+  orgs_en:
+  - zheng-guo Lai
+pat-kr102198816b1:
+  name_en: 객관적인 팔체질 진단시스템 및 객관적 팔체질 모니터링 방법
+  summary_en: The system combines iris measurements, heart rate variability and body composition records to classify the eight constitution types in Korean medicine.
+  orgs_en:
+  - Nubebe Co., Ltd.
+pat-kr20000063828a:
+  name_en: 전자식 체질진단시스템 및 신호처리 방법
+  summary_en: The system processes pulse readings from multiple piezoelectric sensors for constitution assessment in Korean medicine.
+  orgs_en:
+  - Lee Myeong-su
+  - Gana Information Co., Ltd.
+pat-kr100464806b1:
+  name_en: 맥진장치
+  summary_en: The device locates the cun, guan and chi sites on the wrist and filters unwanted signals from the recorded pulse waves.
+  orgs_en:
+  - C-Med Co., Ltd.
+pat-kr200358195y1:
+  name_en: 맥파 측정 장치
+  summary_en: A controller independently adjusts the three-dimensional position of each pressure sensor for pulse recording in Korean medicine.
+  orgs_en:
+  - Daeyomedi Co., Ltd.
+  - Kang Hui-jeong
+pat-kr100849383b1:
+  name_en: 홀소자를 이용한 맥진 센서
+  summary_en: The array senses magnetic field changes at a skin contact to locate the pulse and compare waveforms across positions in Korean medicine examinations.
+  orgs_en:
+  - Sangji University Industry–Academic Cooperation Foundation
+pat-kr101006955b1:
+  name_en: 맥진가압장치 및 맥진가압기용 팔고정장치
+  summary_en: The device combines an arm support with a pulse sensor assembly to control the measurement position and applied pressure.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr101640302b1:
+  name_en: 맥 측정을 위한 팔 고정 장치 및 방법
+  summary_en: The device secures the arm and compares a measured length with a reference to check positioning before pulse recording.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr102002279b1:
+  name_en: 3차원 안면 진단 장치
+  summary_en: The device extracts frontal and profile images from a 3D facial model and locates landmarks for constitution and pattern assessment in Korean medicine.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr101363130b1:
+  name_en: 안면측정 장치 및 방법
+  summary_en: The apparatus combines mirrors with an imaging device to capture facial views for constitution assessment in Korean medicine.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr101504838b1:
+  name_en: 체질 병증 결정 장치 및 방법
+  summary_en: The system calculates deficiency–excess and cold–heat indices from clinical data and compares them with tables for each Sasang constitution.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr102383662b1:
+  name_en: 체질 분류 방법 및 장치
+  summary_en: The patent describes a model that combines recorded constitution categories with genetic association data and compares predictions across types.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr100969853b1:
+  name_en: 배열형 맥진 센서를 구비하는 맥파 측정 시스템
+  summary_en: An array of sensors locates the wrist contact area and controls measurement depth for pulse pressure recording.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr20010025343a:
+  name_en: 양도락 측정결과의 분석방법
+  summary_en: The method compares Ryodoraku measurements across meridians and analyses how their readings change in relation to each other.
+  orgs_en:
+  - Kim Sang-beom
+  - Balance Tech Co., Ltd.
+pat-kr100422574b1:
+  name_en: 양도락 측정치를 이용한 통증부위 진단방법
+  summary_en: The device compares live measurements with a previous reference and signals when readings at a site meet the preset criterion.
+  orgs_en:
+  - Eo Gang
+pat-kr20140034432a:
+  name_en: 경락 에너지 신호를 이용한 사상체질 분류 방법
+  summary_en: The method extracts features from meridian measurements and uses a neuro-fuzzy network to map them to Sasang constitution categories.
+  orgs_en:
+  - Gachon University Industry–Academic Cooperation Foundation
+pat-kr101709871b1:
+  name_en: 경락 임피던스 측정 장치 및 방법
+  summary_en: A controller sequences multiple electrodes to record and compare impedance at different measurement sites.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr20130059071a:
+  name_en: 피부 접촉 저항 측정 장치
+  summary_en: A probe and contact measure skin resistance and transmit readings wirelessly. The specification discusses Ryodoraku measurements in Korean medicine.
+  orgs_en:
+  - Uracle Co., Ltd.
+pat-kr100201765b1:
+  name_en: 혈위식별 및 진단/치료장치
+  summary_en: The device uses electrical responses at the skin surface to identify points and links the location data to a measurement module.
+  orgs_en:
+  - Jeong Dong-myeong
+pat-kr102473978b1:
+  name_en: 센서가 격자 구조로 배치된 인체모형을 이용한 침구실습 평가 시스템 및 방법
+  summary_en: A sensor grid inside an anatomical model records position and depth for assessing acupuncture practice.
+  orgs_en:
+  - Dongguk University WISE Campus Industry–Academic Cooperation Foundation
+pat-kr20060071909a:
+  name_en: 휴대용 단말기의 카메라를 이용한 혈도 표시 방법
+  summary_en: The method stores photographs of the face, hand or foot on a phone and displays acupuncture point markers on the images.
+  orgs_en:
+  - VK Corporation
+pat-kr20240027900a:
+  name_en: 인공지능 기반의 학습 모델을 이용한 경혈점의 위치 산출 장치, 방법 및 프로그램
+  summary_en: The method extracts coordinates of facial landmarks and uses a trained model to estimate acupuncture point positions.
+  orgs_en:
+  - Innopost Co., Ltd.
+pat-kr19990011417a:
+  name_en: 경혈인식 지원시스템 및 그를 이용한 수지침 시술방법
+  summary_en: The system registers scans and tracking data against a standard 3D hand model and a point database to display hand acupuncture locations.
+  orgs_en:
+  - Yang Seung-taik
+  - Electronics and Telecommunications Research Institute
+pat-kr20200094512a:
+  name_en: 음양오행체질 분석장치 및 이를 이용한 체질별 건강정보 제공방법
+  summary_en: The device uses body mass index and tongue colour measurements to organise health information by yin–yang and five-element constitution categories.
+  orgs_en:
+  - Kim Yeon-ho
+pat-kr101264119b1:
+  name_en: 한방용 환자 진단 장치
+  summary_en: An adjustable wrist pulse module connects to an examination bed for gathering information for the four examinations before a consultation.
+  orgs_en:
+  - Korea Electrotechnology Research Institute
+pat-kr101063343b1:
+  name_en: 혀 영상을 이용한 컬러 정보 분할 방법
+  summary_en: The method analyses colour in tongue photographs to segment coated areas and distinguish coating categories.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr102373725b1:
+  name_en: 3차원 복부 영상 분석 방법 및 장치
+  summary_en: The method uses reference markers to select a region in a 3D abdominal scan and extracts features for comparing clinical patterns and symptoms.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr101887401b1:
+  name_en: 안면 망진 장치
+  summary_en: An adjustable support positions the face relative to a camera for inspection photographs under controlled lighting.
+  orgs_en:
+  - Sangji University Industry–Academic Cooperation Foundation
+pat-kr102856813b1:
+  name_en: 다중 유전점수를 활용한 체질 예측 방법 및 장치
+  summary_en: The system combines polygenic scores with questionnaire responses on body shape, personality and cold or heat patterns to predict constitution in Korean medicine.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-jph09225004a:
+  name_en: 良導絡検出装置
+  summary_en: The device uses signals from two skin electrodes to locate points in a Ryodoraku examination.
+  orgs_en:
+  - Matsushita Electric Works, Ltd.
+pat-jp4247969b2:
+  name_en: 経穴位置の評価装置
+  summary_en: The device records signals from an electrode array and analyses complex impedance changes to estimate acupuncture point locations.
+  orgs_en:
+  - Tohoku Techno Arch Co., Ltd.
+pat-jp2711275b2:
+  name_en: 経穴探査装置
+  summary_en: The device compares skin impedance across locations to mark candidate acupuncture point regions.
+  orgs_en:
+  - Amtex Co., Ltd.
+pat-jp2005058730a:
+  name_en: 生体情報の表示装置及び表示プログラム並びに測定装置及び測定プログラム並びに診断装置及び診断プログラム
+  summary_en: The method organises electrical response measurements from electrodes and displays changes in meridian readings.
+  orgs_en:
+  - AMICA Co., Ltd.
+pat-wo2003090620a1:
+  name_en: 生体の電気的特性値測定装置及び経絡臓器機能診断装置
+  summary_en: The system records current changes between electrodes over time and extracts electrical features for meridian analysis.
+  orgs_en:
+  - AMI-CA Co Ltd
+pat-jp5800119b1:
+  name_en: 健康度判定装置および健康度判定システム
+  summary_en: The system compares features against both population and personal histories. Examples include tongue and coating colour, tooth marks and fissures.
+  orgs_en:
+  - Konica Minolta, Inc.
+pat-us12036179b2:
+  name_en: Handheld system of automatic acupoint stimulation
+  summary_en: The handheld unit compares a camera image of a body region with stored point data and sends the location to a stimulation module.
+  orgs_en:
+  - Feng Chia University
+pat-us12274667b1:
+  name_en: Method and apparatus for identifying back acupuncture points, and moxibustion robot
+  summary_en: The method estimates meridians and point coordinates on the back from skeletal landmarks and thoracic and lumbar vertebral positions in a body image.
+  orgs_en:
+  - Jianghan University
+pat-us12266206b1:
+  name_en: Hand acupoint positioning method, device, acupuncture robot and storage medium
+  summary_en: The model combines a hand image with reflex zones and the topology of acupuncture points to estimate coordinates for an acupuncture robot.
+  orgs_en:
+  - Jianghan University
+pat-us12548276b2:
+  name_en: Mapping fascial therapeutic locations onto a patient body image
+  summary_en: The system transfers annotated locations to an individual body surface image. The specification lists acupuncture points among the locations it can map.
+  orgs_en:
+  - Physiohand Inc
+pat-us20240268689a1:
+  name_en: Physiological signal measurement apparatus
+  summary_en: The apparatus combines separate air bladders, pressure sensors and elastic elements to record pulse signals. The specification discusses the three wrist positions used in Chinese medicine.
+  orgs_en:
+  - AUO Corporation
+pat-us20210228102a1:
+  name_en: Pulse device and method to instruct treatment with pulse device
+  summary_en: The system measures pulse signals with an adjustable pressure sensor array and relates waveform features to entries in classical Chinese medicine texts.
+  orgs_en:
+  - Wellness Allied Inc
+pat-us20160198967a1:
+  name_en: Method and system for detecting signals of pulse diagnosis, and detecting device of pulse diagnosis
+  summary_en: The device records radial pulse signals at different pressure levels and compares the resulting waveforms for similarity.
+  orgs_en:
+  - TaiDoc Technology Corp
+pat-us20250275682a1:
+  name_en: Infrared radial artery visualization device
+  summary_en: An infrared source, sensor and wrist support show the position of the radial artery in relation to the cun, guan and chi sites.
+  orgs_en:
+  - Logistics and Supply Chain MultiTech R&D Centre
+pat-us20170105628a1:
+  name_en: Pulse diagnosis
+  summary_en: The system records pulse signals at the cun, guan and chi positions and displays waveform characteristics for each site.
+  orgs_en:
+  - Intel IP Corporation
+pat-us20220192508a1:
+  name_en: Wristband pulse diagnosis instrument
+  summary_en: Two adjustment mechanisms position pressure sensors in a wristband for pulse recording in Chinese medicine.
+  orgs_en:
+  - National Dong Hwa University
+pat-us20210109068a1:
+  name_en: Fingerprint detection method for antidepressant drug
+  summary_en: The method uses liquid chromatography to compare the quality of a multicomponent preparation containing white peony root, gardenia and other herbs.
+  orgs_en:
+  - Qingdao Chenland Pharmaceutical Technology Development Co Ltd
+  - Chenland Nutritionals Inc
+pat-wo2021253160a1:
+  name_en: 一种药物制剂的指纹图谱检测方法
+  summary_en: The method combines chromatographic signals from multiple constituents into a fingerprint for evaluating a herbal preparation.
+  orgs_en:
+  - Shaanxi Buchang Pharmaceutical Co., Ltd.
+pat-kr102307760b1:
+  name_en: 맥파 데이터를 이용한 맥파 특성 추론 방법 및 장치
+  summary_en: The model groups waveforms by pulse indices and uses the degree of membership in each group to infer pulse features in Korean medicine.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-ru2286084c1:
+  name_en: Способ обработки сигналов пульсовой волны для диагностики состояния организма человека
+  summary_en: The method decomposes digitised pulse waves into odd and even harmonics and compares their parameters with references interpreted in terms of fourteen TCM meridians.
+  orgs_en:
+  - Vladimir Viktorovich Goltsov
+  - Vladimir Vladimirovich Goltsov
+  - Sergey Petrovich Fedotov
+pat-ru2264161c2:
+  name_en: Способ компьютерной экспресс-диагностики состояния организма человека по канону тибетской медицины
+  summary_en: The method encodes case histories and compares coefficients from six radial pulse sites against the three factors used in Tibetan medicine.
+  orgs_en:
+  - Lev Nimaevich Azargaev
+  - Vitaly Vasilyevich Boronoev
+  - Nima Tsyrenovich Zhambaldagbaev
+  - Galina Ilyinichna Zandanova
+pat-ru2746036c1:
+  name_en: Способ количественной оценки активности акупунктурных каналов, система и модуль для его осуществления
+  summary_en: The system records thermal thresholds at acupuncture points alongside photoplethysmograms and models their relationships using waveform and spectral features.
+  orgs_en:
+  - Valeriy Gennadyevich Muzhikov
+pat-ru2209036c2:
+  name_en: Способ акупунктурной диагностики и лечения и устройство для его осуществления
+  summary_en: The device records skin resistance at paired points on twelve meridians and uses a computer to compare deviations from a calculated reference range.
+  orgs_en:
+  - AZGAR Private Manufacturing Unitary Enterprise
+pat-ru2202278c2:
+  name_en: Способ электропунктурного определения функционального состояния человека с экспертной оценкой (рофэс-диагностика)
+  summary_en: The software converts resistance readings from paired meridians into charts and applies rules to the positions of the measured profiles relative to their averages.
+  orgs_en:
+  - Alexey Ivanovich Kornyukhin
+pat-ru2556494c2:
+  name_en: Способ оперативной скрининг-диагностики и коррекции функционального состояния человека с помощью аппаратно-программного комплекса "рофэс"
+  summary_en: The software tracks skin resistance at acupuncture points and compares Fourier components of the measured current with reference ranges.
+  orgs_en:
+  - Alexey Ivanovich Kornyukhin
+pat-ru2211660c2:
+  name_en: Устройство для диагностики состояния организма пациента по характеристикам биологически активных точек
+  summary_en: The device processes electrical readings from auricular points and maps the corresponding regions of the skin from point positions and measured values.
+  orgs_en:
+  - Aleksandr Yakovlevich Cherchago
+pat-ru86870u1:
+  name_en: Устройство для рефлекторной коррекции функциональных нарушений организма
+  summary_en: This utility model transmits thermal thresholds measured at acupuncture points to a server for individual modelling against physiological or biochemical indicators.
+  orgs_en:
+  - Valeriy Gennadyevich Muzhikov
+pat-us7270636b2:
+  name_en: Apparatus and method for pulse detection
+  summary_en: The device separates the pulse signal from cuff pressure readings and averages waveforms at different pressures for comparison across palpation depths in Chinese pulse examination.
+  orgs_en:
+  - DailyCare Biomedical Inc
+pat-kr20010016303a:
+  name_en: 인체경혈에서 발생되는 전기신호의 계측장치 및 그 제작방법
+  summary_en: The device scans electrical signals from multiple acupuncture points in sequence, digitises them and displays the readings and images on a computer.
+  orgs_en:
+  - Ko Kwan-young
+  - Ulsan Industrial Education Foundation (Ulsan College)
+pat-kr100965351b1:
+  name_en: 인체내 임피던스 측정을 위한 전극 장치를 이용한 인체내 임피던스 측정과 시술 장치
+  summary_en: The system processes impedance measurements from an electrode array to estimate acupuncture point locations and display them in three dimensions.
+  orgs_en:
+  - Moon Seo Park
+pat-wo2024222667a1:
+  name_en: 一种用于经络检测的穴位选取方法及其系统
+  summary_en: The system selects groups of acupuncture points according to case characteristics, records electrical signals and compares the resulting measurements with information from the four examinations.
+  orgs_en:
+  - Chinese Medical Classics Ai Technology Co Ltd
+pat-cn102133152a:
+  name_en: 数字化穴位探测分析仪
+  summary_en: A microcontroller analyses readings from multiple electrodes to estimate point location or meridian direction and sends the data to a computer.
+  orgs_en:
+  - BEIJING GUOHAO SENSOR TECHNOLOGY RESEARCH INSTITUTE (GENERAL PARTNERSHIP)
+pat-cn101632582b:
+  name_en: 穴位探测装置
+  summary_en: A controller locates points using spatial changes in skin signals, records the coordinates and guides the sensor back to the stored location.
+  orgs_en:
+  - Siemens Ltd China
+pat-cn101999898b:
+  name_en: 经络穴位特性信息提取系统
+  summary_en: Software controls the acquisition and digitisation of signals from four-electrode probes and displays measurements at acupuncture points.
+  orgs_en:
+  - Peking University
+pat-cn120305131a:
+  name_en: 基于中西医结合的智能针推穴位精准定位与刺激调控系统
+  summary_en: The system combines surface measurements and sensitivity data, marks selected points on a virtual image and computes parameters for acupuncture and tuina.
+  orgs_en:
+  - Qingdao Women and Children's Hospital
+pat-cn114847888a:
+  name_en: 一种基于大数据的经络检测病理分析方法及系统
+  summary_en: The method assesses how electrical, thermal and acoustic measurements at individual acupuncture points influence meridian readings and accounts for variation between signals.
+  orgs_en:
+  - Huiyigu Traditional Chinese Medicine Technology Tianjin Co ltd
+pat-wo2011043978a2:
+  name_en: Computer-aided diagnostic systems and methods for determining skin compositions based on traditional chinese medicinal (tcm) principles
+  summary_en: Classification functions score self-reported sensations, complexion, sleep and diet to assign a skin type under a TCM framework.
+  orgs_en:
+  - ELC Management LLC
+pat-wo2017209696a1:
+  name_en: Wearable sensor for human pulse diagnosis
+  summary_en: Wearable optical sensors capture the cun, guan and chi pulse signals, which are digitised for Fourier analysis at each site.
+  orgs_en:
+  - National University of Singapore
+pat-cn110967428b:
+  name_en: 一种基于高效液相指纹图谱信息建立评价中药化橘红质量的模式识别方法
+  summary_en: The method normalises common HPLC peaks of raw and processed Huajuhong samples, selects training data by clustering or factor analysis and builds a stepwise discriminant function for quality classification.
+  orgs_en:
+  - Shenzhen Institute For Drug Control (shenzhen Testing Center Of Medical Devices)
+pat-wo2025035717a1:
+  name_en: 菊苓复方指纹图谱的构建方法及其指纹图谱与应用
+  summary_en: The software compares peaks shared by multiple batches of the Juling formula, forms a median reference fingerprint and scores how closely a test batch matches it.
+  orgs_en:
+  - Zhiqi Health Industry Shandong Group Co Ltd
+  - Beijing University of Chinese Medicine
+pat-wo2022041796a1:
+  name_en: 一种利用声表面波气相色谱仪现场鉴别高挥发性中药材的方法
+  summary_en: The method compares chromatograms of volatile compounds with reference fingerprints using similarity scores or principal component analysis to support medicinal material identification.
+  orgs_en:
+  - Sichuan Academy of Chinese Medicine Sciences
+  - Institute of Acoustics, Chinese Academy of Sciences
+pat-cn102727377b:
+  name_en: 子午流注法自动选穴和开穴的电子装置
+  summary_en: The device uses calendar and time inputs to compute and display acupuncture points according to the ziwu liuzhu method.
+  orgs_en:
+  - CHENGDU RUIJIA TECHNOLOGY Co Ltd
+pat-wo2023280005a1:
+  name_en: 基于穴位反馈的激光治疗装置及系统
+  summary_en: The device computes laser settings from user information and records point temperature or reported discomfort alongside physiological measurements.
+  orgs_en:
+  - Guangzhou Haopiwei Health Management Co Ltd
+pat-wo2024187952a1:
+  name_en: 一种远程协作机器人针灸系统
+  summary_en: A remote terminal transmits an operator’s movements from a teaching device to a multi-axis arm and displays live images for supervision.
+  orgs_en:
+  - Hainan Chenpei Technology Co Ltd
+pat-cn112274419b:
+  name_en: 腹部穴位定位系统、方法和装置以及控制设备与存储介质
+  summary_en: The system uses an operator-adjusted projection to identify the abdominal region and reference points, then calculates and projects the acupuncture point locations.
+  orgs_en:
+  - Beijing University of Chinese Medicine
+pat-wo2022160951a1:
+  name_en: 一种可穿戴式数字脉诊仪
+  summary_en: Three sensor channels record pressure and pulse waveforms at the cun, guan and chi sites, with feedback controlling the pressure applied at each depth.
+  orgs_en:
+  - Shenzhen International Graduate School of Tsinghua University
+pat-cn115605128b:
+  name_en: 一种基于人体序参量模型的脉搏波智能辨析方法及系统
+  summary_en: The system selects pressure levels and waveform parameters, learns individual balance parameters and constructs a phase space for pulse depth, rate, shape and force.
+  orgs_en:
+  - Daoben Miaoyun Technology Beijing Co ltd
+pat-cn115200765b:
+  name_en: 一种针灸手法和力测量评估系统
+  summary_en: The system digitises force, torque and movement signals from acupuncture procedures to compare manipulation patterns and assess technique.
+  orgs_en:
+  - Southeast University
+pat-cn112842288b:
+  name_en: 脉搏数据分类模型建立装置、分类识别装置和测量系统
+  summary_en: The system derives features from pulse waveform landmarks and trains a classifier to recognise new waveforms, including pulse patterns used in Chinese medicine.
+  orgs_en:
+  - Shenzhen International Graduate School of Tsinghua University
+pat-wo2019100584a1:
+  name_en: 基于中医四诊仪的中医治未病管理系统及方法
+  summary_en: The platform extracts waveform features and presents them alongside fundus images and interview records for clinician-led constitution assessment.
+  orgs_en:
+  - Shenzhen Qianhai AnyCheck Information Technology Co Ltd
+pat-cn106510636a:
+  name_en: 中医舌像自动检测系统及方法
+  summary_en: The program segments the tongue and combines coating colour and texture, fissure dimensions and tongue size into a feature vector.
+  orgs_en:
+  - Shenzhen E Techco Information Technology Co Ltd
+pat-cn116509326b:
+  name_en: 一种舌象多光谱图像生成方法、装置、设备及存储介质
+  summary_en: The system estimates the spectral response of the camera and ambient light from a colour chart, extracts the tongue with a neural network and reconstructs a multispectral image.
+  orgs_en:
+  - Guangdong Jianchi Biotechnology Co ltd
+pat-wo2019047224a1:
+  name_en: 基于云计算平台的中医热成像辅助诊断系统及方法
+  summary_en: The platform matches thermal imaging data against existing TCM cases and switches to algorithmic analysis when it finds no similar case.
+  orgs_en:
+  - Beijing Source Power Technology Co Ltd
+  - Shenzhen Dedao Health Management Co Ltd
+pat-cn116312975b:
+  name_en: 一种多导经络动态智能检测系统及方法
+  summary_en: The system collects electrical signals at multiple sites, quantifies meridian data and displays results evaluated under the eight-principle framework.
+  orgs_en:
+  - Nanjing Zhenjing Intelligent Technology Co ltd
+pat-cn109313938a:
+  name_en: 基于云计算平台的中医经络辅助诊断系统及方法
+  summary_en: The platform compares point measurements with a TCM case database and selects related cases or applies an analysis algorithm according to the match.
+  orgs_en:
+  - Beijing Yun Tian Yuan Science And Technology LLC
+  - Shenzhen City Dedao Health Management Ltd
+pat-kr101273574b1:
+  name_en: 인삼 뿌리의 원산지 및 연근의 판별 방법
+  summary_en: The method applies principal component analysis to ginsenoside profiles from chromatography and mass spectrometry to compare ginseng samples by origin and age.
+  orgs_en:
+  - Kyung Hee University Industry–Academic Cooperation Foundation
+pat-kr20000074001a:
+  name_en: 휴대용 근적외선 분광 분석 장치 및 그 측정 방법
+  summary_en: The instrument compares near-infrared spectra with reference data, including for identifying ingredients and origin in mixed medicinal powders.
+  orgs_en:
+  - Kim Hyo-jin
+pat-kr102597136b1:
+  name_en: 약재의 원산지 판별 방법 및 약재의 원산지 혼합 비율 판별 방법
+  summary_en: Regression models trained on near-infrared spectra estimate geographic origins and mixture proportions for the herbs identified in the Korean claims as danggwi, jagyak and cheongung.
+  orgs_en:
+  - Kolmar BNH Co., Ltd.
+pat-kr102245141b1:
+  name_en: 고성능 액체 크로마토그래피-질량분석기를 이용한 금전초의 원산지 판별 방법
+  summary_en: The method compares profiles of chromatographic and mass spectrometric markers to distinguish geographic sources of geumjeoncho, identified in the Korean document as a Glechoma herb.
+  orgs_en:
+  - Cheongju University Industry–Academic Cooperation Foundation
+pat-kr20160111606a:
+  name_en: 한약 조제 공정 관리 시스템에 의한 한약 조제 공정 관리 방법
+  summary_en: The system computes dispensing parameters from prescription and ingredient properties, records batch characteristics and applies statistical process control to compare batches.
+  orgs_en:
+  - Okchundang Co., Ltd.
+pat-kr20220069209a:
+  name_en: 식약동원 천연원료에 관한 정보제공 시스템
+  summary_en: The system extracts ingredient information, including records on Korean medicinal herbs, classifies it by use and organises the results for user queries and recommendations.
+  orgs_en:
+  - Kim Nam-hee
+pat-kr20010000436a:
+  name_en: 한방 자가진단을 위해 제작된 설문지 및 컴퓨터통신망(인터넷 등)상에서 이를 활용하는 방법
+  summary_en: The system assigns scores to Korean medicine patterns from weighted questionnaire responses and can share the results with a practitioner at the user’s request.
+  orgs_en:
+  - Hwang Geon-sun
+pat-kr20230149151a:
+  name_en: 한방을 이용한 아동의 성장 평가 시스템 및 성장 평가 시스템의 동작 방법
+  summary_en: A machine learning model combines growth plate, body composition and laboratory data with questionnaire responses to estimate growth over follow-up in a Korean medicine setting.
+  orgs_en:
+  - Semyung University Industry–Academic Cooperation Foundation
+  - Fine Healthcare Co., Ltd.
+pat-kr20230015545a:
+  name_en: 한방사상체질과 현대의학이 융합된 건강정보 기반의 AI 개인 맞춤형 건강기능 식품 판매 방법
+  summary_en: The platform combines Sasang constitution, examination records and ingredient data as inputs for personalised food recommendations.
+  orgs_en:
+  - UBIVELOX Mobile Co., Ltd.
+  - Kyung Hee University Industry–Academic Cooperation Foundation
+pat-kr102517565b1:
+  name_en: 복부 냉감 영역 검출을 위한 딥러닝 모델 구성 방법 및 딥러닝 모델 구성 장치
+  summary_en: The method aligns regions marked by Korean medicine practitioners during abdominal palpation with thermal images to train a deep learning detector.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr20120070043a:
+  name_en: 한의학 기초 온톨로지 기반 시맨틱 검색 시스템 및 그 방법
+  summary_en: The search system maps terms to concepts in a Korean medicine ontology, finds related records and filters results by selected criteria.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr20140058245a:
+  name_en: 한의학 기반의 시맨틱 검색 서비스를 제공하는 시스템 및 방법
+  summary_en: The system resolves queries to ontology classes and properties and uses their relationships to construct Korean medicine search results.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr20110060088a:
+  name_en: 기초 온톨로지를 기반으로 하는 추론 방법
+  summary_en: The method applies inference rules to a Korean medicine ontology to derive relationships between medicinal herbs, prescriptions and disease patterns.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-jp5954180b2:
+  name_en: パターンの評価方法、多成分物質の評価方法、評価プログラム、及び評価装置
+  summary_en: The program converts matched peaks into features and evaluates the residual pattern separately when comparing chromatographic fingerprints of Kampo preparations.
+  orgs_en:
+  - Tsumura & Co.
+pat-jp5915539b2:
+  name_en: パターンの評価方法、多成分物質の評価方法、評価プログラム、及び評価装置
+  summary_en: The program builds local patterns around a test peak and each candidate reference peak, then compares the surrounding peaks to identify a match.
+  orgs_en:
+  - Tsumura & Co.
+  family_note_en: Google Patents lists JP5915539B2 and US20140149051A1 under 47258818 and the US continuation-in-part, US15/285,935, under 57994343. The US parent and child records cross-reference each other and trace to PCT/JP2012/003602 and Japanese priority JP2011123844 of 1 June 2011. Both family identifiers are retained.
+pat-wo2015049936a1:
+  name_en: 器官画像撮影装置
+  summary_en: The device analyses the brightness distribution of a tongue photograph and counts bright pixels to estimate surface gloss as a measure of moisture in tongue inspection.
+  orgs_en:
+  - Konica Minolta, Inc.
+pat-jp4649965b2:
+  name_en: 健康度判定装置、及びプログラム
+  summary_en: The program divides tongue images into regions, computes Mahalanobis distances from reference features and highlights the regions contributing most to the difference.
+  orgs_en:
+  - Konica Minolta, Inc.
+pat-jp6649594b2:
+  name_en: 押し込み量測定装置、押し込み量測定方法および押し込み量測定プログラム
+  summary_en: The system combines acceleration and pressure measurements to identify the reversal of finger motion and estimate abdominal palpation depth during a Kampo examination.
+  orgs_en:
+  - Fujitsu Limited
+pat-jp6776034b2:
+  name_en: 食品情報提供システム、食品情報提供方法、及び食品情報提供プログラム
+  summary_en: The system references constitution assessments recorded by Kampo practitioners and uses the resulting profile to retrieve food information.
+  orgs_en:
+  - Rohto Pharmaceutical Co., Ltd.
+pat-twi627951b:
+  name_en: 中藥粉自動調劑配方系統與中藥粉調配方法
+  summary_en: A controller receives prescriptions from a pharmacy system, selects the corresponding herbal powder containers and regulates dispensing from scale feedback.
+  orgs_en:
+  - National United University
+pat-twi793969b:
+  name_en: 自動分包裝置
+  summary_en: A deep learning module controls the travel of a dispensing rod to regulate packet weight, including for herbal powders prone to sticking to the equipment.
+  orgs_en:
+  - Koda Pharmaceutical Co., Ltd.
+pat-cn110110789a:
+  name_en: 一种基于多谱图信息融合技术的中草药品质鉴别方法
+  summary_en: The method fuses spectra at the data and feature levels and assesses herbal quality classification by cross-validation.
+  orgs_en:
+  - Hangzhou Mediter Testing Technology Service Co ltd
+pat-cn104458632b:
+  name_en: 一种相同品质中药的检测判别方法
+  summary_en: The method forms feature sequences from the proportion of peaks shared between fingerprints and applies pattern recognition to compare sample quality.
+  orgs_en:
+  - Shandong University
+pat-cn113567639a:
+  name_en: 中药材质量综合评价方法
+  summary_en: The model weights traditional material characteristics, production practices and analytical measurements to calculate a quality index for comparing batches.
+  orgs_en:
+  - National Institutes for Food and Drug Control
+pat-cn109870515a:
+  name_en: 一种基于中药色谱-质谱高维图像数据库的中药识别方法
+  summary_en: The method builds an image library from chromatographic and mass spectral data of known samples and matches test images against that library.
+  orgs_en:
+  - Dalian Institute of Chemical Physics, Chinese Academy of Sciences
+pat-cn112802574a:
+  name_en: 提高中药饮片处方安全性的管理系统
+  summary_en: The system compares prescriptions with rules for Chinese medicinal slices and flags entries for review at prescription and dispensing stages.
+  orgs_en:
+  - Shanghai Jing'an Traditional Chinese Medicine Hospital
+pat-cn111986739b:
+  name_en: 一种基于层次分析法-熵权法辨识中药质量标志物的方法
+  summary_en: The method assigns weights to broad quality attributes using the analytic hierarchy process, applies entropy weights to individual indicators and scores candidate markers.
+  orgs_en:
+  - Shaanxi University of Chinese Medicine
+pat-kr102401078b1:
+  name_en: 한방병원 추천 장치 및 한방병원 추천 방법
+  summary_en: The system matches symptoms to Korean medicine hospitals, updates hospital information with visit feedback and filters suspicious reviews.
+  orgs_en:
+  - Pickples Co., Ltd.
+  - Choi Yu-jin
+  - An Jun-mo
+pat-cn122361344b:
+  name_en: 基于跨平台光谱与特征融合的中药提取液分析方法及系统
+  summary_en: The model generates spectra in a reference instrument’s style from portable near-infrared measurements and fuses features from both spectra for quantitative analysis of herbal extracts.
+  orgs_en:
+  - Shandong University
+pat-cn121121229b:
+  name_en: 基于多光谱的中药材饮片识别方法和装置
+  summary_en: A teacher model ranks candidate band combinations extracted from hyperspectral images of similar medicinal slices to guide multispectral recognition training.
+  orgs_en:
+  - Nantong Shitong Data Technology Co ltd
+pat-cn106023224a:
+  name_en: 一种中药材显微图像的pcnn自动分割方法
+  summary_en: Pulse-coupled neural networks use criteria such as cross-entropy and mutual information to segment medicinal micrographs into binary, multilevel or colour regions.
+  orgs_en:
+  - Tianshui Normal University
+pat-us20170303805a1:
+  name_en: Method and Apparatus for Simulating the Wrist Pulse Patterns for Pulse Diagnosis
+  summary_en: The simulator encodes pulse characteristics and adjusts actuator outputs to reproduce tactile wrist pulse patterns for use in Chinese medicine training.
+  orgs_en:
+  - Mona Boudreaux
+pat-cn103876713b:
+  name_en: 远程脉诊仪
+  summary_en: The system transmits radial pulse and temperature signals to a remote station, where a calibrated artificial hand reproduces a palpable pulse.
+  orgs_en:
+  - Beihang University
+pat-cn116269204a:
+  name_en: 一种藏医多通道仿生脉诊仪
+  summary_en: The instrument records three pulse positions on each wrist and groups the signals for clinician review according to the correspondences used in Tibetan pulse examination.
+  orgs_en:
+  - Innotronics Medical Technology Chengdu Co ltd
+  - Sichuan Academy of Traditional Chinese Medicine
+pat-cn111772600a:
+  name_en: 一种远程中医脉诊系统及方法
+  summary_en: The system transfers a practitioner’s finger movements and a patient’s pulse signals in opposite directions to control robotic fingers and a pulse simulator.
+  orgs_en:
+  - Sichuan Maiwei Technology Co ltd
+pat-cn120744626b:
+  name_en: 一种中药方剂煎煮时间识别方法、电子设备及程序产品
+  summary_en: The system encodes herb names, properties and formula descriptions in a weighted graph and uses a graph neural network to estimate decoction duration.
+  orgs_en:
+  - Jiangxi University of Traditional Chinese Medicine
+pat-kr20080109425a:
+  name_en: 영상인식을 통한 얼굴 특징 추출과 사상체질 판별 방법 및시스템
+  summary_en: The program smooths facial images, extracts landmarks and classifies Sasang constitution using proportions between facial features.
+  orgs_en:
+  - Kyungwon University Industry–Academic Cooperation Foundation
+  - Hwangbo Taeg-keun
+pat-cn115187852b:
+  name_en: 一种藏医尿诊悬浮物识别方法及装置
+  summary_en: The system locates the cup and liquid level, filters candidate regions by color and texture and uses a convolutional model to detect suspended matter.
+  orgs_en:
+  - University of Electronic Science and Technology of China
+pat-cn114062701a:
+  name_en: 一种自动智能化藏医尿诊装置
+  summary_en: A temperature-controlled device records images and video at three stages and sends the observations to a terminal for comparison against a reference database.
+  orgs_en:
+  - Yunnan University of Traditional Chinese Medicine
+pat-cn110738217a:
+  name_en: 一种基于多尺度卷积稀疏编码的藏医尿液特征分类方法
+  summary_en: Multiscale convolutional sparse coding learns image filters for classifying floating and suspended matter at the warm stage of Tibetan urine examination.
+  orgs_en:
+  - University of Electronic Science and Technology of China
+  - Chengdu University of Traditional Chinese Medicine
+pat-cn109668841b:
+  name_en: 一种用于藏医尿液特征数字化采集的装置及方法
+  summary_en: Several cameras record color, foam, sediment and post-stirring motion at different temperature stages for digital review.
+  orgs_en:
+  - University of Electronic Science and Technology of China
+  - Chengdu University of Traditional Chinese Medicine
+pat-cn111128375b:
+  name_en: 一种基于多标签学习的藏医诊断辅助装置
+  summary_en: Three classifiers exchange label information as feature representations are updated to support multilabel analysis of Tibetan medicine cases.
+  orgs_en:
+  - University of Electronic Science and Technology of China
+pat-cn117894472a:
+  name_en: 一种藏医树喻知识抽取与图谱构建方法
+  summary_en: Named entities and their relations are extracted from Tibetan medical tree-diagram texts and organized as a graph in Neo4j.
+  orgs_en:
+  - Tibet University
+pat-cn118942682a:
+  name_en: 一种基于医疗诊断模型的辅助诊断方法、装置、电子设备和存储介质
+  summary_en: The system combines TCM constitution, age grouping and symptom matching features with electronic records, a disease prediction network and a fine-tuned medical language model.
+  orgs_en:
+  - Institute of Medical Information, CAMS&PUMC
+pat-cn118098569b:
+  name_en: 一种基于多模态数据融合的儿童哮喘中医辅助诊断系统
+  summary_en: The classifier uses separate clinical, questionnaire and inspection-image features, then combines them through attention and expert modules to predict TCM patterns.
+  orgs_en:
+  - Zhejiang University
+pat-cn117408338b:
+  name_en: 基于中国药典的中药饮片知识图谱的构建方法和系统
+  summary_en: The method organizes decoction-piece entries in the Chinese Pharmacopoeia as an ontology, individual instances and linked properties for graph exploration.
+  orgs_en:
+  - Digital Health China Technologies Co Ltd
+pat-cn102737354a:
+  name_en: 藏药信息平台系统
+  summary_en: The platform combines text capture, keyword maintenance, editorial review and reading tools for historical Tibetan materia medica.
+  orgs_en:
+  - Beijing Tibetan Hospital, China Tibetology Research Center
+pat-cn104111942b:
+  name_en: 维吾尔医药古籍资源网络检索平台
+  summary_en: The platform indexes textual and scanned collections of Uyghur medical works and supports side-by-side reading of text and page images.
+  orgs_en:
+  - Xinjiang Uyghur Medicine Hospital
+pat-cn113670847b:
+  name_en: 一种川西獐牙菜提取过程的近红外质量监测方法
+  summary_en: A quality model combines statistical moments from multiple components with near-infrared spectra to monitor the extraction of a Swertia herb used in Tibetan medicine.
+  orgs_en:
+  - Shandong University
+pat-cn114112983b:
+  name_en: 一种基于Python数据融合的藏药全缘叶绿绒蒿产地判别方法
+  summary_en: The method combines near-infrared and attenuated total reflection spectra in Python and compares classifiers for determining the geographic origin of Meconopsis samples.
+  orgs_en:
+  - Northwest Institute of Plateau Biology of CAS
+pat-cn114662858b:
+  name_en: 基于数据融合的中藏药材成分质量评价方法
+  summary_en: The system combines three types of infrared measurements, extracts features by support vector regression and merges predictions for evaluating herbal constituents.
+  orgs_en:
+  - Northwest Institute of Plateau Biology of CAS
+pat-cn118398103a:
+  name_en: 一种基于光谱分析的衢枳壳药材效用检测方法及系统
+  summary_en: Spectra collected across batches of Quzhike are preprocessed and used to train a random forest for classifying herbal samples.
+  orgs_en:
+  - Changshan Agricultural And Rural Bureau
+pat-cn109406419b:
+  name_en: 基于高光谱成像技术预测枸杞子中对羟基苯甲酸含量的方法
+  summary_en: The method calibrates and reduces hyperspectral data from goji berries to estimate p-hydroxybenzoic acid content against reference measurements.
+  orgs_en:
+  - Beijing Cacms Nrc Herbs Testing And Authentication Co ltd
+pat-cn115830474a:
+  name_en: 一种识别野生藏药独一味及其分布并计算其产量的方法与系统
+  summary_en: An object detector trained on annotated images locates the wild medicinal plant Duyiwei to map its distribution and estimate yield.
+  orgs_en:
+  - Southwest Minzu University
+pat-cn109406421b:
+  name_en: 基于高光谱成像技术预测枸杞子中阿魏酸含量的方法
+  summary_en: The method corrects hyperspectral measurements and models principal components to estimate ferulic acid concentrations in goji samples.
+  orgs_en:
+  - Beijing Cacms Nrc Herbs Testing And Authentication Co ltd
+pat-cn119360733a:
+  name_en: 一种蒙医智能脉象模拟装置
+  summary_en: The controller reproduces pulse strength, rate and shape in a wrist model and uses vibration feedback to adjust the simulated signal.
+  orgs_en:
+  - Inner Mongolia Minzu University
+pat-cn113707330b:
+  name_en: 一种蒙医辨证模型的构建方法和蒙医辨证系统、方法
+  summary_en: The method estimates symptom-to-pattern and pattern-to-pattern relationships and scores candidate labels using neighboring cases.
+  orgs_en:
+  - University of Electronic Science and Technology of China
+pat-cn115527235b:
+  name_en: 一种基于图像处理识别蒙医手部穴位的方法与装置
+  summary_en: The system distinguishes palm and dorsal views, then maps acupoints onto new images using relative positions learned from annotated hand landmarks.
+  orgs_en:
+  - Inner Mongolia University of Technology
+pat-cn113744864a:
+  name_en: 原发性血小板减少性紫癜蒙医证型分类测评系统
+  summary_en: The system organizes symptoms from historical texts and case records, then applies correlation, factor analysis and internal consistency measures to select pattern assessment items for immune thrombocytopenia.
+  orgs_en:
+  - Affiliated Hospital of Inner Mongolia Minzu University
+pat-cn122242732a:
+  name_en: 一种结合知识图谱的蒙医药大语言模型构建方法
+  summary_en: The approach combines continued pretraining on Mongolian text with domain and clinical instruction tuning, then retrieves and reranks information from a Mongolian medicine knowledge graph.
+  orgs_en:
+  - Inner Mongolia University
+pat-cn111128382b:
+  name_en: 一种人工智能多模成像分析装置
+  summary_en: The system compares still images and video with historical image features and clinical records. The description discusses eye inspection as a TCM use case.
+  orgs_en:
+  - Tsinghua University
+pat-cn114098636b:
+  name_en: 一种人体健康状态管理方法、系统和电子设备
+  summary_en: The device guides the user into position, analyzes thermal images with a machine-learning model and marks acupoint locations on a mirror.
+  orgs_en:
+  - Beijing Eagle Eye Intelligent Health Technology Co ltd
+pat-jp2011254990a:
+  name_en: 漢方医学的体質分類方法
+  summary_en: The method compares subcutaneous moisture, electrolyte concentration and stratum corneum hydration at the forehead against thresholds for Kampo constitution patterns.
+  orgs_en:
+  - Kracie Pharma Ltd
+pat-jp6246345b2:
+  name_en: 鍼灸治療支援端末装置及び医療支援システム
+  summary_en: The software overlays acupoint names and codes on a two- or three-dimensional body model and records patient symptoms, treated sites and procedures.
+  orgs_en:
+  - Satoshi Oda
+pat-jp2013117941a:
+  name_en: 体質判定装置、体質判定方法、健康支援装置、健康支援方法、プログラム、端末装置および健康支援システム
+  summary_en: The system uses interview data and observations such as facial and tongue features to classify temperament and constitution and select related health information.
+  orgs_en:
+  - Sony Corporation
+pat-cn111709390a:
+  name_en: 基于显微图像的草酸钙晶体智能鉴别方法和系统
+  summary_en: A convolutional neural network trained on micrographs of different crystal forms identifies calcium oxalate crystal types in medicinal plant samples.
+  orgs_en:
+  - Shandong Institute for Food and Drug Control
+pat-cn103345617b:
+  name_en: 中药识别的方法及其系统
+  summary_en: The system denoises and segments microscopy images, then searches an image library for matching herbal features and candidate species.
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+pat-kr20090072422a:
+  name_en: 한방 방제 효능 및 유방 분석 시스템
+  summary_en: Reference terminology links herb names and descriptions of function so the system can compare related Korean medicine formulas across different sources.
+  orgs_en:
+  - Daegu Haany University Industry–Academic Cooperation Foundation
+pat-kr102053050b1:
+  name_en: 체질 판별 방법
+  summary_en: The method classifies Sasang constitution types by comparing skin pH, facial complexion measurements or both.
+  orgs_en:
+  - Amorepacific Corporation
+pat-kr102239482b1:
+  name_en: 맥 측정 방법
+  summary_en: The application discusses Sasang classification. The grant describes selecting a radial pulse measurement site and comparing pulse accelerations in two directions.
+  orgs_en:
+  - 김윤정
+pat-kr101679125b1:
+  name_en: 체형 분석 장치 및 방법
+  summary_en: The method extracts body-shape vectors from full-body images, compares them with reference models and uses similarity scores for Sasang classification.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr101785837b1:
+  name_en: 형태 특성 결정 장치 및 방법
+  summary_en: The method calculates Euclidean distances between facial shape parameters and four sets of reference means to classify facial form in Sasang medicine.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr20140058807a:
+  name_en: 한의학적 진료를 지원하는 어플리케이션 실행을 위한 휴대용 단말 장치 및 그의 어플리케이션 실행 방법
+  summary_en: A mobile application uses a Korean medicine ontology to connect symptoms, patterns, prescriptions and herbs, enabling lookup from symptoms or selected formulas.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-cn102156801a:
+  name_en: 基于本体推理的中医药五行诊疗系统
+  summary_en: An ontology and semantic rules encode relations among the Five Phases and related TCM mechanisms for visualizing inference.
+  orgs_en:
+  - Zhejiang University
+pat-cn114049930b:
+  name_en: 一种基于异质网络表示学习的中药药方重定位方法
+  summary_en: The method embeds formulas and diseases in a heterogeneous graph and ranks possible associations by interaction scores.
+  orgs_en:
+  - Southeast University
+pat-cn103034874a:
+  name_en: 基于中医望诊的面部光泽分析方法
+  summary_en: Two-dimensional principal component analysis extracts cheek features for assessing facial gloss using cosine distance and nearest neighbors.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+pat-cn114898898a:
+  name_en: 一种基于健康状况监测与预防的智能镜及智能镜系统
+  summary_en: The mirror captures facial features, color and tongue coating for comparison with a cloud image collection. Its traditional medicine module can also mark acupoints.
+  orgs_en:
+  - Wang Shan
+pat-cn104573723b:
+  name_en: 一种基于中医望诊的“神”的特征提取与分类方法及系统
+  summary_en: The method segments the eyes and cheeks in facial video and classifies features associated with shen in TCM inspection.
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+pat-cn107680692a:
+  name_en: 中药及中药制剂的网络药理分析方法以及系统
+  summary_en: The system links herbal constituents to proteins, genes, diseases and reported adverse effects and visualizes these relationships in Cytoscape.
+  orgs_en:
+  - Huazhong University of Science and Technology
+  - Ezhou Industrial Technology Research Institute of Huazhong University of Science and Technology
+pat-cn120831333b:
+  name_en: 一种中药材有害成分快速检测系统及其方法
+  summary_en: The system combines continuous spectroscopy, signal denoising and measurement bias correction to compare constituent distributions during herbal processing.
+  orgs_en:
+  - Nantong Sanyue Chinese Herbal Medicine Co ltd
+pat-cn119441908a:
+  name_en: 基于图像识别和自然语言的中药饮片识别方法及交互系统
+  summary_en: The system routes image and natural-language queries to a cloud database of decoction pieces and returns matching information.
+  orgs_en:
+  - Chengdu Jincheng College
+pat-cn111529928b:
+  name_en: 一种远程可编程经穴电子治疗仪及医疗保健系统
+  summary_en: The device receives programming instructions from a network database or remote professionals. Feedback from users informs changes to the operating settings.
+  orgs_en:
+  - Yao Youming
+pat-cn121370608a:
+  name_en: 一种电针治疗仪的控制装置及电针治疗仪
+  summary_en: The controller uses 3D images and physiological measurements for motion planning and adapts device settings using acupoint-specific operation data.
+  orgs_en:
+  - Xiangyu Medical Co ltd
+pat-cn119993392b:
+  name_en: 基于大数据的电针针刺方案推荐方法、系统及可读介质
+  summary_en: The method models associations between case features and recorded outcomes, then matches a new case to reference models to generate candidate electroacupuncture plans.
+  orgs_en:
+  - First Teaching Hospital of Tianjin University of Traditional Chinese Medicine
+  - Tianjin Yikang Technology Co Ltd
+pat-cn1804850a:
+  name_en: 中医证素辨证诊疗系统
+  summary_en: The system infers pattern elements from consultation information and links them to databases of patterns, treatment principles, formulas and herbs.
+  orgs_en:
+  - Zhu Wenfeng
+pat-wo2025084492a1:
+  name_en: 한약재 환 정량 공급모듈을 구비하는 한약 제조 장치 및 한약 제조 시스템
+  summary_en: A server calculates pellet counts from Korean herbal prescriptions, sends control settings to the dispenser and maintains preparation records.
+  orgs_en:
+  - Camelotech Inc.
+pat-wo2019075941a1:
+  name_en: 基于中医体质辨识的健康管理系统及智能终端
+  summary_en: The terminal extracts keywords from questionnaire responses and observations, maps them to TCM constitution types and retrieves corresponding wellness information.
+  orgs_en:
+  - E Techno Information Technologies Co Ltd
+pat-cn110516690a:
+  name_en: 一种基于深度学习的藏医尿液颜色自动识别方法
+  summary_en: A convolutional model trained on annotated photographs classifies sample color at the hot stage of Tibetan urine examination.
+  orgs_en:
+  - University of Electronic Science and Technology of China
+  - Chengdu University of Traditional Chinese Medicine
+pat-cn113724227a:
+  name_en: 藏医尿诊证型识别模型的训练方法、装置、设备及方法
+  summary_en: The method trains a Tibetan medicine pattern model on images captured under varying temperatures, viewpoints and backgrounds using a set of basic pattern labels.
+  orgs_en:
+  - University of Electronic Science and Technology of China
+pat-cn115527193a:
+  name_en: 一种中药材种类识别方法
+  summary_en: An attention-enhanced Inception-ResNet model distinguishes herbal material categories using a balanced collection of images taken under different viewing and lighting conditions.
+  orgs_en:
+  - Chengdu University of Technology
+pat-cn120148904b:
+  name_en: 一种通路嵌入的中药药效物质协同效应预测方法及系统
+  summary_en: The model combines molecular representations, target associations and pathway embeddings to estimate potential synergy among constituents of Chinese herbal medicines.
+  orgs_en:
+  - Haihe Laboratory of Modern Chinese Medicine
+person-cdutcm-xu-lin:
+  name_en: Lin Xu
+  orgs_en:
+  - School of Intelligent Medicine, Chengdu University of Traditional Chinese Medicine
+  summary_en: Associate professor and master’s supervisor at Chengdu University of Traditional Chinese Medicine. Xu led a 2025–2026 project on a multimodal consultation system with a dynamic TCM knowledge base and coauthored studies on model evaluation and moxibustion robots in teaching.
+person-cdutcm-zhang-yujie:
+  name_en: Yujie Zhang
+  orgs_en:
+  - School of Intelligent Medicine, Chengdu University of Traditional Chinese Medicine
+  summary_en: Faculty member at Chengdu University of Traditional Chinese Medicine. Zhang coauthored studies evaluating TCM language models and the use of moxibustion robots in teaching, and co-advised a biomedical engineering design competition team with Linshuai Zhang.
+expert-nkrdp-2022yfb4703100:
+  name_en: Acupuncture robotics for recording and reproducing expert needling techniques (2022YFB4703100)
+  summary_en: Guangdong University of Technology led the project with Tianjin University of Traditional Chinese Medicine, Northeastern University and Hunan University. The team studied recording and reproducing needling movements, locating acupoints and controlling a robot. The Tianjin partner reported that the project passed its on-site completion inspection on 21 April 2026.
+  orgs_en:
+  - Guangdong University of Technology
+  - Tianjin University of Traditional Chinese Medicine
+  - Northeastern University
+  - Hunan University
+surv-tjutcm-2025-acupuncture-visualisation:
+  name_en: 针刺手法的显示与量化分析
+  summary_en: The review compares instruments for measuring and reproducing needling movements, with attention to data capture, comparable motion parameters and obstacles to clinical use.
+paper-pmid-34491657:
+  name_en: 针灸治疗抑郁症文献的知识结构及配穴规律可视化分析
+  summary_en: The authors used CiteSpace to examine keyword networks in 3,524 publications, then analysed acupoint combinations in a subset of 601 records.
+paper-buct-2026-acupuncture-trajectory:
+  name_en: 一种基于视觉感知的针刺手法建模与针灸机器人轨迹控制方法
+  summary_en: The authors tracked hand and needle landmarks in monocular video, evaluated motion recognition and tested trajectory reproduction in simulation and on a robotic arm.
+person-tjutcm-guo-yi:
+  name_en: Yi Guo
+  orgs_en:
+  - Tianjin University of Traditional Chinese Medicine
+  summary_en: Professor and doctoral supervisor at Tianjin University of Traditional Chinese Medicine. A 2026 university report identifies Guo as director of its experimental acupuncture centre. He coauthored a bibliometric study of AI in acupuncture and was the corresponding author of a review on quantifying needling movements.
+person-tjutcm-liu-yangyang:
+  name_en: Yangyang Liu
+  orgs_en:
+  - Tianjin University of Traditional Chinese Medicine
+  summary_en: Faculty member in acupuncture at Tianjin University of Traditional Chinese Medicine. A university profile identifies Yi Guo as Liu’s supervisor. Liu coauthored work on optical motion tracking, quantitative analysis of needling techniques and the multimodal AcupunctureBench preprint.
+person-gdut-tan-beihai:
+  name_en: Beihai Tan
+  orgs_en:
+  - School of Integrated Circuits, Guangdong University of Technology
+  summary_en: Master’s supervisor in the School of Integrated Circuits at Guangdong University of Technology. Tan studies AI algorithms and chip design. His faculty profile lists him as a core member of the national acupuncture robotics project.
+person-hnucm-liu-jun:
+  name_en: Jun Liu
+  orgs_en:
+  - School of Information Science and Engineering, Hunan University of Chinese Medicine
+  summary_en: Professor at Hunan University of Chinese Medicine studying satellite imagery and AI for surveying medicinal plant resources and monitoring cultivation. Liu appears in the university’s 2025 doctoral supervisor selection results for Chinese medicine informatics.
+person-hnucm-liang-yang:
+  name_en: Yang Liang
+  orgs_en:
+  - School of Information Science and Engineering, Hunan University of Chinese Medicine
+  summary_en: Associate professor and master’s supervisor at Hunan University of Chinese Medicine. Liang studies computational analysis of Chinese medicine data, co-invented methods for herb recommendation and formula efficacy prediction, and helped design a teaching case on intelligent hand rehabilitation.
+person-hnucm-liu-dongbo:
+  name_en: Dongbo Liu
+  orgs_en:
+  - School of Information Science and Engineering, Hunan University of Chinese Medicine
+  summary_en: Associate professor at Hunan University of Chinese Medicine and master’s supervisor in Chinese medicine informatics and electronic information. Liu studies decision support and is a co-inventor on patents covering a classical text knowledge graph, herbal question answering and TransH-based reasoning.
+person-hnucm-xin-guojiang:
+  name_en: Guojiang Xin
+  orgs_en:
+  - School of Information Science and Engineering, Hunan University of Chinese Medicine
+  summary_en: Master’s supervisor at Hunan University of Chinese Medicine studying medical imaging and health data. The school’s 2024 defence notice lists two tongue segmentation projects under Xin’s supervision. Xin also coauthored TCM2Vec and contributed to a dataset on transient staining of tongue coatings.
+person-hnucm-peng-yingying:
+  name_en: Yingying Peng
+  orgs_en:
+  - School of Information Science and Engineering, Hunan University of Chinese Medicine
+  summary_en: Master’s supervisor at Hunan University of Chinese Medicine. Peng co-advised a hand rehabilitation project with Yang Liang, helped develop a teaching case on intelligent rehabilitation in Chinese medicine and taught introductory medical information technology.
+person-hnucm-chen-weiyang:
+  name_en: Weiyang Chen
+  orgs_en:
+  - School of Information Science and Engineering, Hunan University of Chinese Medicine
+  summary_en: Faculty member at Hunan University of Chinese Medicine. Chen worked with Yang Liang and Yingying Peng on a teaching case that uses AI and connected devices for hand rehabilitation in a Chinese medicine setting.
+surv-pmid-42856859:
+  name_en: 'Traditional Chinese and Western medicine-integrated risk prediction models for coronary heart disease: a systematic review and meta-analysis'
+  summary_en: This review examined 16 studies of coronary heart disease prediction using Chinese and Western medicine features. It compared evaluation methods and identified heterogeneity and limited external validation as obstacles to interpreting pooled results.
+person-hnucm-peng-qinghua:
+  name_en: Qinghua Peng
+  orgs_en:
+  - Hunan University of Chinese Medicine
+  summary_en: Professor and doctoral supervisor at Hunan University of Chinese Medicine. Peng coauthored studies on syndrome classification and knowledge graphs for diabetic retinopathy. A 2020 directory lists digital eye inspection as a research topic. The school’s provisional 2027 doctoral list also names Peng.
+expert-hnucm-smart-tcm-engineering-centre:
+  name_en: Hunan Engineering Research Center for Smart Chinese Medicine
+  orgs_en:
+  - Hunan University of Chinese Medicine
+  - Central South University
+  - Guyitang (Hunan) Health Technology Co., Ltd.
+  summary_en: Hosted by Hunan University of Chinese Medicine with Central South University and Guyitang. Its research includes collecting data from the four examinations, mining classical texts, representing multimodal knowledge and supporting diagnostic decisions. The 2024 launch report names Junfeng Yan as director.
+person-hnucm-tan-ping:
+  name_en: Ping Tan
+  orgs_en:
+  - School of Information Science and Engineering, Hunan University of Chinese Medicine
+  summary_en: The journal identified Tan as a master’s student at Hunan University of Chinese Medicine in 2025, researching medical natural language processing. Tan was first author of a study on combining a knowledge graph with a language model to answer questions on depression.
+person-hnucm-liu-huina:
+  name_en: Huina Liu
+  orgs_en:
+  - School of Medicine, Hunan University of Chinese Medicine
+  summary_en: A faculty member in clinical diagnostics at Hunan University of Chinese Medicine. Liu was a corresponding author on a 2025 study of an integrative question-answering system for depression and co-advised a student project with Changfa Wei.
+paper-hnucm-2022-honeysuckle-chemometrics:
+  name_en: 基于UV-Vis指纹图谱结合化学计量学探讨不同采收期金银花的质量差异
+  summary_en: The study compared UV-visible fingerprints from 25 honeysuckle samples at five harvest stages. The authors used principal component analysis and two variants of partial least squares discriminant analysis to examine differences between stages.
+person-hnucm-xie-mingxia:
+  name_en: Mingxia Xie
+  orgs_en:
+  - Hunan University of Chinese Medicine
+  summary_en: Professor at Hunan University of Chinese Medicine, named provisionally for master’s supervision in 2027. Xie was first author of a study comparing honeysuckle samples across harvest stages using spectral fingerprints and multivariate analysis.
+person-hnucm-wang-xiaoye:
+  name_en: Xiaoye Wang
+  orgs_en:
+  - Hunan Brain Hospital (Hunan Second People’s Hospital)
+  summary_en: A corresponding author of a 2022 study of honeysuckle spectral fingerprints and coauthor of a 2024 review on digital Chinese medicine. Both papers list Hunan Brain Hospital and the clinical medical school at Hunan University of Chinese Medicine.
+person-hnucm-zhang-xi:
+  name_en: Xi Zhang
+  orgs_en:
+  - Hunan Brain Hospital (Hunan Second People’s Hospital)
+  summary_en: A 2024 launch report identified Zhang as vice president of Hunan Brain Hospital, where the team presented its mental health research. Zhang had also coauthored a chemometric study of honeysuckle spectral fingerprints.
+person-hnucm-lu-shan:
+  name_en: Shan Lu
+  orgs_en:
+  - Hunan University of Chinese Medicine
+  summary_en: First author of a 2024 review on the development of digital Chinese medicine and its AI applications. The paper lists affiliations with Hunan University of Chinese Medicine, Hunan Brain Hospital and Digital Chinese Medicine. A 2026 society report identifies Lu as director of the journal’s editorial office.
+person-zhu-yan-tjutcm:
+  name_en: Yan Zhu
+  orgs_en:
+  - Institute of Traditional Chinese Medicine, Tianjin University of Traditional Chinese Medicine
+  summary_en: Professor and doctoral supervisor at Tianjin University of Traditional Chinese Medicine leading a vascular systems pharmacology team. Zhu is the corresponding author of a machine learning and pathway analysis of Wenxin Keli. The first 2026 doctoral interview notice listed one proposed place.
+paper-cui2023-honeysuckle-drying-drl:
+  name_en: Numerical simulation and optimization of Lonicerae Japonicae Flos extract spray drying process based on temperature field verification and deep reinforcement learning
+  summary_en: The authors used temperature readings to check a fluid dynamics model of spray drying for honeysuckle extract, then applied deep reinforcement learning to optimize process settings.
+paper-li2025-tcm-pharmaceutical-robot:
+  name_en: 'How to Build New Productive Forces for Traditional Chinese Medicine Industry: Industrial Perception Intelligence and AI-Based Pharmaceutical Robot'
+  summary_en: The researchers combined sensing, digital twins and process control in a pharmaceutical robot. They describe how live production data update the model used to forecast manufacturing conditions.
+paper-tang2026-tcm-extraction-llm:
+  name_en: 基于大语言模型的中药提取工序深度学习建模
+  summary_en: A modified Transformer forecasts the temperature in a Chinese medicine extraction tank. It uses valve signals at multiple time scales and a hybrid loss function informed by a large language model.
+paper-deng2025-hfpef-latent-structure:
+  name_en: 基于隐结构模型和关联分析探究射血分数保留心力衰竭中医证候特征
+  summary_en: The team studied 364 retrospective cases from six hospitals in Tianjin. It used Lantern 5.0 and association rules to analyze examination findings, then drew on SymMap to link patterns, symptoms and herbs.
+person-cen-shixin:
+  name_en: Shixin Cen
+  orgs_en:
+  - College of Pharmaceutical Engineering of Traditional Chinese Medicine, Tianjin University of Traditional Chinese Medicine
+  summary_en: A member of the intelligent manufacturing teaching group at Tianjin University of Traditional Chinese Medicine. Cen coauthored research predicting interactions between herbal constituents and is a corresponding author of a review of question answering with language models.
+person-xue-qilong:
+  name_en: Qilong Xue
+  orgs_en:
+  - College of Pharmaceutical Engineering of Traditional Chinese Medicine, Tianjin University of Traditional Chinese Medicine
+  summary_en: Listed in the intelligent manufacturing teaching group at Tianjin University of Traditional Chinese Medicine. Xue coauthored work on a manufacturing knowledge base, spray drying optimization and a pharmaceutical robot.
+person-lin-jingyi:
+  name_en: Jingyi Lin
+  orgs_en:
+  - First Teaching Hospital of Tianjin University of Traditional Chinese Medicine
+  summary_en: Lin’s publications list the First Teaching Hospital of Tianjin University of Traditional Chinese Medicine. They include a review of smart Chinese medicine, latent structure analysis of clinical patterns and work on screening herbal constituents with real-world data.
+person-fan-guanwei:
+  name_en: Guanwei Fan
+  orgs_en:
+  - First Teaching Hospital of Tianjin University of Traditional Chinese Medicine
+  summary_en: Vice president of the First Teaching Hospital of Tianjin University of Traditional Chinese Medicine. Fan’s team studies clinical data for heart failure with preserved ejection fraction. Fan is a corresponding author of a 2025 paper on latent structure modeling of Chinese medicine patterns. The first 2026 doctoral interview notice listed one proposed place.
+person-yu-heshui:
+  name_en: Heshui Yu
+  orgs_en:
+  - College of Pharmaceutical Engineering of Traditional Chinese Medicine, Tianjin University of Traditional Chinese Medicine
+  summary_en: Faculty member at Tianjin University of Traditional Chinese Medicine. Yu coauthored a review of language model question answering in Chinese medicine and a study predicting interactions between herbal constituents.
+person-wu-tong-tjutcm:
+  name_en: Tong Wu
+  orgs_en:
+  - College of Pharmaceutical Engineering of Traditional Chinese Medicine, Tianjin University of Traditional Chinese Medicine
+  summary_en: A 2022 university report describes Wu’s undergraduate research and direct entry into doctoral study. Wu subsequently coauthored work on herbal constituent interactions and question answering with language models, and is named on a formula optimization patent application.
+person-wang-yan-jiangnan:
+  name_en: Yan Wang
+  orgs_en:
+  - School of Automation and Intelligent Science, Jiangnan University
+  summary_en: Professor and doctoral supervisor at Jiangnan University studying networked control and industrial process optimization. Wang is the second author of a paper on temperature forecasting in Chinese medicine extraction.
+person-ji-zhicheng:
+  name_en: Zhicheng Ji
+  orgs_en:
+  - School of Automation and Intelligent Science, Jiangnan University
+  summary_en: Professor and doctoral supervisor at Jiangnan University studying integration and optimization in connected manufacturing. Ji coauthored research using language models to forecast extraction tank temperatures in Chinese medicine production.
+person-liu-xiang-jiangnan:
+  name_en: Xiang Liu
+  orgs_en:
+  - School of Automation and Intelligent Science, Jiangnan University
+  summary_en: Lecturer in automation at Jiangnan University working on manufacturing optimization, Boolean network inference and deep reinforcement learning. Liu coauthored a study of temperature forecasting in Chinese medicine extraction.
+expert-who-monographs-vol1-1999:
+  name_en: WHO monographs on selected medicinal plants, Volume 1
+  summary_en: Look up botanical names, synonyms and plant parts, then compare identification features and uses.
+  orgs_en:
+  - World Health Organization
+expert-who-herbal-gmp-2007:
+  name_en: WHO guidelines on good manufacturing practices (GMP) for herbal medicines
+  summary_en: See which quality records to keep from receipt of raw materials to release of finished herbal products.
+  orgs_en:
+  - World Health Organization
+expert-who-herbal-contaminants-2007:
+  name_en: WHO guidelines for assessing quality of herbal medicines with reference to contaminants and residues
+  summary_en: Find quality assessment criteria for different types of contaminants and residues in herbal products.
+  orgs_en:
+  - World Health Organization
+expert-who-global-strategy-2025-2034:
+  name_en: Global traditional medicine strategy 2025–2034
+  summary_en: Explore four objectives for evidence, regulation, health services and collaboration across sectors.
+  orgs_en:
+  - World Health Organization
+expert-who-research-agenda-2025-2034:
+  name_en: WHO global research priorities and agenda for traditional, complementary and integrative medicine 2025–2034
+  summary_en: Find priority research questions and see how different regions helped set the global agenda.
+  orgs_en:
+  - World Health Organization
+expert-who-global-report-2024:
+  name_en: WHO global report on traditional, complementary and integrative medicine 2024
+  summary_en: Compare survey findings on traditional medicine services, practitioners and products with the 2019 report.
+  orgs_en:
+  - World Health Organization
+expert-who-integration-framework-2025:
+  name_en: 'Integration of traditional, complementary and integrative medicine into health systems: conceptual framework'
+  summary_en: Compare how health systems incorporate traditional medicine, including the roles of staffing, financing and information systems.
+  orgs_en:
+  - World Health Organization
+expert-who-western-pacific-framework-2022:
+  name_en: Regional Framework for Harnessing Traditional and Complementary Medicine for Achieving Health and Well-being in the Western Pacific
+  summary_en: Explore how countries in the Western Pacific use traditional and complementary medicine in community health services.
+  orgs_en:
+  - World Health Organization
+expert-who-medicinal-plants-gacp-2003:
+  name_en: WHO guidelines on good agricultural and collection practices (GACP) for medicinal plants
+  summary_en: Follow medicinal plants from their growing site to post-harvest handling and check which details should be documented.
+  orgs_en:
+  - World Health Organization
+expert-who-herbal-materials-quality-2011:
+  name_en: Quality control methods for herbal materials
+  summary_en: Look up terms and methods for sampling, identifying and checking the quality of herbal materials.
+  orgs_en:
+  - World Health Organization
+expert-who-global-report-2019:
+  name_en: WHO global report on traditional and complementary medicine 2019
+  summary_en: Compare national and regional approaches to policy, practitioner regulation and education in traditional and complementary medicine.
+  orgs_en:
+  - World Health Organization
+expert-who-global-strategy-2014-2023:
+  name_en: WHO Traditional Medicine Strategy 2014–2023
+  summary_en: Review the three objectives for 2014–2023 and compare them with the strategy that began in 2025.
+  orgs_en:
+  - World Health Organization
+expert-who-monographs-vol2-2002:
+  name_en: WHO monographs on selected medicinal plants, Volume 2
+  summary_en: Find the entries for Andrographis and Chinese angelica. This scan ends at printed page 351 and omits the three listed annexes.
+  orgs_en:
+  - World Health Organization
+expert-who-monographs-vol3-2007:
+  name_en: WHO monographs on selected medicinal plants, Volume 3
+  summary_en: Read the safflower and saffron entries side by side to compare botanical sources, plant parts and identifying features.
+  orgs_en:
+  - World Health Organization
+expert-who-monographs-vol4-2009:
+  name_en: WHO monographs on selected medicinal plants, Volume 4
+  summary_en: Compare the entries for pomegranate bark and rind, or use the cumulative indexes to look up materials across volumes.
+  orgs_en:
+  - World Health Organization

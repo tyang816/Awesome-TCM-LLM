@@ -172,6 +172,25 @@ class PatentLinkTests(unittest.TestCase):
         self.assertFalse(self.check(self.record))
         self.assertEqual(build_readme.patent_publications(self.record), {"WO12345A1", "CN12345A"})
 
+    def test_series_prefix_check_letter_and_registration_markers(self):
+        valid = {"BRPI0607593A2", "SG11201901540UA"}
+        invalid = {"SG1120190154UA", "SG11201901540UA1", "BRPI0607593AA", "EP1234567C0"}
+        links = {n: f"https://patents.google.com/patent/{n}/en" for n in valid | invalid}
+        self.assertEqual(build_readme.patent_publications(dict(links=links)), valid)
+        for n in valid | invalid:
+            member = dict(publication=n, source=links[n])
+            item = dict(self.record, links={n: links[n]}, family_members=[member])
+            self.assertEqual(bool(self.check(item)), n in invalid, n)
+            if n in valid:
+                self.assertTrue(self.check(item, dict(id="duplicate", venue=n)), n)
+
+    def test_family_note_without_multiple_family_ids(self):
+        item = dict(self.record, name="脉象", family_note="单一效力登记", year=2025)
+        for lang, phrase in (("zh", "单一效力登记"), ("en", "Registration of unitary effect")):
+            page = build_readme.build_wiki_patents(
+                {"patent": [item]}, lang, {"wo": {"family_note_en": "Registration of unitary effect"}})
+            self.assertIn(phrase, page)
+
     def test_member_must_not_reappear_as_a_primary_publication(self):
         self.assertTrue(self.check(self.record, dict(id="cn", venue="CN12345A")))
 

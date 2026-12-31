@@ -2,20 +2,20 @@
 
 [中文](README.md) · English ｜ [TCMLM](https://tcmlm.cn/en/) · [Browse guides](https://tcmlm.cn/en/topics/#guides) · [Start here](wiki/Getting-Started_EN.md) · [Search](https://tcmlm.cn/catalog/?lang=en) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**6,567 entries** · Updated 2026-12-31 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**6,906 entries** · Updated 2026-12-31 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 2881](wiki/Papers_EN.md) · [Surveys 377](wiki/Surveys_EN.md) · [With code 83](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/?lang=en) |
+| **Research** | [Papers and tools 2888](wiki/Papers_EN.md) · [Surveys 379](wiki/Surveys_EN.md) · [With code 83](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/?lang=en) |
 | **Check studies** | [Registrations and papers](wiki/ClinicalStudies_EN.md) | [Compare samples and dates](https://tcmlm.cn/en/topics/study-registrations/) |
 | **Datasets** | [All datasets 762](wiki/Datasets_EN.md) · [Versions and access 762](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/?lang=en) |
 | **Models** | [Models and products 196](wiki/Models_EN.md) · [TCM checkpoints 97](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/?lang=en) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks_EN.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks_EN.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/?lang=en) |
-| **People** | [By region and institution 780](wiki/People_EN.md) · [Experts and standards](wiki/Expert_EN.md) | [Browse](https://tcmlm.cn/people/?lang=en) |
+| **People** | [By region and institution 808](wiki/People_EN.md) · [Experts and standards](wiki/Expert_EN.md) | [Browse](https://tcmlm.cn/people/?lang=en) |
 | **Learn** | [Courses 211](wiki/Courses_EN.md) · [Getting started](wiki/Getting-Started_EN.md) | [Browse](https://tcmlm.cn/materials/?lang=en) |
-| **Updates** | [Patents 744](wiki/Patents_EN.md) · [News 161](wiki/News_EN.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
+| **Updates** | [Patents 1029](wiki/Patents_EN.md) · [News 161](wiki/News_EN.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
-**Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 311](wiki/Topics.md#catalog-topic-2) · [Pulse signals 94](wiki/Topics.md#catalog-topic-3) · [Acupuncture 310](wiki/Topics.md#catalog-topic-4) · [Safety 103](wiki/Topics.md#catalog-topic-5)
+**Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 311](wiki/Topics.md#catalog-topic-2) · [Pulse signals 94](wiki/Topics.md#catalog-topic-3) · [Acupuncture 313](wiki/Topics.md#catalog-topic-4) · [Safety 103](wiki/Topics.md#catalog-topic-5)
 
 Check citations and primary links here. [TCMLM](https://tcmlm.cn/en/) adds bilingual guides, links papers to models and compares dataset versions. The two collections update separately. Some details require sign-in.
 
@@ -221,13 +221,13 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>2025 · 22</summary>
 
 - [*Chinese Medicine*] **TCM-DS** TCM-DS combines low-rank tuning and retrieval for formula recommendations. The methods name DeepSeek-LLM-7B while the abstract names DeepSeek R1. [Macau University of Science and Technology] [[DOI](https://doi.org/10.1186/s13020-025-01249-0)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41243110/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12621383/)] [[Link](https://doi.org/10.6084/m9.figshare.30633005.v1)] [[Link](https://doi.org/10.6084/m9.figshare.c.8150720.v1)]
+- [*Expert Systems with Applications*] **Qibo** The team used continued pretraining and supervised fine-tuning to develop Qibo and created Qibo-Benchmark to test question answering and other language tasks in Chinese medicine. [Tianjin University, Tianjin University of Traditional Chinese Medicine] [[Published](https://doi.org/10.1016/j.eswa.2025.127672)] [[Paper](https://arxiv.org/abs/2403.16056)] [[DOI](https://doi.org/10.1016/j.eswa.2025.127672)] [[Journal page](https://www.sciencedirect.com/science/article/pii/S0957417425012941)]
 - [*Computers in Biology and Medicine*] **TCM-KLLaMA** KG-fused LLM for intelligent TCM formula generation. PubMed 40056842 lists Zhejiang Gongshang University and Hangzhou First People's Hospital (Westlake University School of Medicin… [Zhejiang Gongshang University, Hangzhou First People's Hospital, Westlake University School of Medicine] [[DOI](https://doi.org/10.1016/j.compbiomed.2025.109887)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40056842)] [[Europe PMC](https://europepmc.org/article/MED/40056842)]
 - **Xinhuo Zhongguoyao** Beijing University of Chinese Medicine describes Xinhuo Zhongguoyao as an education and research service. University notices distinguish classroom uses from the service filing. [Beijing University of Chinese Medicine, iFLYTEK, China Press of Traditional Chinese Medicine] [[Website](https://www.bucm.edu.cn/xwgl/6762cbff37ae4939829bbd3efae96225.htm)] [[Website](https://www.bucm.edu.cn/bzyyw/1c0b0fe535764fcc886c87b560caa0ee.htm)] [[News](https://www.beijing.gov.cn/fuwu/lqfw/gggs/202604/t20260423_4605343.html)]
 - [*arXiv*] **ZMT-M1** The team fine-tuned DeepSeek-R1 on questions paired with reasoning and evaluated it on TCM-Eval. Version 2 reports 96.26 in Table 4, 96.32 in the introduction and 96. [Beihang University, Beijing Zhimingtang Technology Co., Ltd., Beijing Zhiyan AI Technology Co., Ltd., Guangzhou University of Chinese Medicine] [[Paper](https://arxiv.org/abs/2511.07148)] [[Platform](https://tcmeval.bamaidical.com)] [[arXiv v2](https://arxiv.org/html/2511.07148v2)] [[TCM-PQ-Exam](https://tcmeval.bamaidical.com/leaderboard)]
 - [*Chinese Medicine*] **XuanHuGPT** ChatGLM2-6B adapted to TCM using parameter-efficient fine-tuning with LoRA and P-Tuning v2. [Hebei North University] [[DOI](https://doi.org/10.1186/s13020-025-01200-3)]
 - **张仲景中医药大模型** The Zhang Zhongjing TCM model, released by Henan University of Chinese Medicine and the University of Science and Technology Beijing, covers syndrome differentiation, syndrome-elem… [[Website](https://hactcm.edu.cn/info/1022/211754.htm)] [[Website](https://news.ustb.edu.cn/info/1981/67772.htm)]
 - **Guangyi Qizhi** Guang’anmen Hospital describes Guangyi Qizhi as a tool for intake, triage and drafting records. A separate 2.0 release describes agents participating in the consultation workflow. [Guang’anmen Hospital, China Academy of Chinese Medical Sciences] [[News](https://www.gamyy.cn/gzb/news/big/113898.html)] [[Website](https://www.gamyy.cn/gzb/news/big/110133.html)] [[Website](https://www.gamyy.cn/gzb/news/big/114632.html)]
-- [*Expert Systems with Applications*] **Qibo** TCM LLM and Qibo Benchmark from Tianjin University et al.; CPT + SFT for SDT and QA. [Tianjin University, Tianjin University of Traditional Chinese Medicine] [[Published](https://doi.org/10.1016/j.eswa.2025.127672)] [[Paper](https://arxiv.org/abs/2403.16056)] [[DOI](https://doi.org/10.1016/j.eswa.2025.127672)]
 - **女娲 (Nüwa / TCM-Nvwa)** A TCM training stack on Ziya-LLaMA-13B: continued pretraining, supervised fine-tuning, a reward model, and RLAIF. [[Code](https://github.com/synbol/TCM-Nvwa)]
 - [*arXiv*] **TianHui** Domain LLM for 12 TCM scenarios (DeepSeek-R1-Distill-Qwen-14B + PT/SFT) with open code and eval scripts. arXiv PDF authors at Chengdu University of TCM. [Chengdu University of Traditional Chinese Medicine] [[Paper](https://arxiv.org/abs/2509.19834)] [[Code](https://github.com/JYfantast/TianHui)]
 - **Gushengtang TCM Brain** Gushengtang describes a clinic system that collects patient histories, drafts notes and retrieves material based on clinicians’ experience. [Gushengtang] [[Website](https://www.gstzy.cn/news/detail/10/14125.html)] [[Website](https://www.gstzy.cn/news/detail/10/14076.html)]
@@ -454,17 +454,17 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 2881 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 2888 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (30)
 - **Multimodal** (184)
 - **RAG / knowledge graphs** (143)
-- **Prescription** (284)
+- **Prescription** (287)
 - **Extraction / PLM** (35)
 - **Evaluation** (192)
 - **Platforms / tools** (51)
-- **Other methods** (642)
-- **Before LLMs** (1320)
+- **Other methods** (644)
+- **Before LLMs** (1322)
 
 
 </details>
@@ -486,7 +486,7 @@ Full list of 762 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wik
 <summary>Surveys</summary>
 
 
-Full list of 377 surveys is on [Wiki · Surveys](wiki/Surveys_EN.md). The five latest entries follow.
+Full list of 379 surveys is on [Wiki · Surveys](wiki/Surveys_EN.md). The five latest entries follow.
 
 - [*Spectrochim Acta A Mol Biomol Spectrosc*] **Machine learning algorithms empower traditional Chinese medicine: Breakthrough approaches from chemical component analysis to pharmacological mechanism research** This review compares machine learning for compound identification, processing analysis and mechanism studies, drawing on work published from 2022 through 2026. [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42830003/)] [[Europe PMC](https://europepmc.org/article/MED/42830003)] [[DOI](https://doi.org/10.1016/j.saa.2026.128859)]
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Natural product research (2026.12.19) TCM review: Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease. [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
@@ -502,23 +502,23 @@ Full list of 377 surveys is on [Wiki · Surveys](wiki/Surveys_EN.md). The five l
 <summary>Supervisors</summary>
 
 
-[Browse 780 faculty and researcher profiles](wiki/People_EN.md) by region and institution. 362 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
+[Browse 808 faculty and researcher profiles](wiki/People_EN.md) by region and institution. 388 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
 
 **By organization type**
 
 | Category | Count |
 | --- | ---: |
-| Universities | 655 |
+| Universities | 679 |
 | Research institutes | 22 |
 | Industry | 46 |
-| Hospitals | 57 |
+| Hospitals | 61 |
 
 **By region**
 
 | Category | Count |
 | --- | ---: |
 | Beijing | 95 |
-| Tianjin | 33 |
+| Tianjin | 42 |
 | Hebei | 5 |
 | Shanxi | 4 |
 | Inner Mongolia | 8 |
@@ -526,7 +526,7 @@ Full list of 377 surveys is on [Wiki · Surveys](wiki/Surveys_EN.md). The five l
 | Jilin | 4 |
 | Heilongjiang | 4 |
 | Shanghai | 61 |
-| Jiangsu | 42 |
+| Jiangsu | 45 |
 | Zhejiang | 18 |
 | Anhui | 13 |
 | Fujian | 18 |
@@ -534,12 +534,12 @@ Full list of 377 surveys is on [Wiki · Surveys](wiki/Surveys_EN.md). The five l
 | Shandong | 33 |
 | Henan | 13 |
 | Hubei | 16 |
-| Hunan | 18 |
-| Guangdong | 30 |
+| Hunan | 31 |
+| Guangdong | 31 |
 | Guangxi | 13 |
 | Hainan | 16 |
 | Chongqing | 11 |
-| Sichuan | 35 |
+| Sichuan | 37 |
 | Guizhou | 14 |
 | Yunnan | 9 |
 | Tibet | 3 |
@@ -585,20 +585,20 @@ Start with a task. Compare how universities teach language models, how a clinica
 <summary>Expert references</summary>
 
 
-[Browse 464 references](wiki/Expert_EN.md) by topic, including terminology, devices, herbal materials, testing, pharmacopoeias, historical texts and projects. Relevant news items link to their existing records.
+[Browse 481 references](wiki/Expert_EN.md) by topic, including terminology, devices, herbal materials, testing, pharmacopoeias, historical texts and projects. Relevant news items link to their existing records.
 
 | Category | Count |
 | --- | ---: |
 | Clinical norms | 17 |
 | Standards | 238 |
-| Pharmacopoeia & quality | 5 |
+| Pharmacopoeia & quality | 12 |
 | Insurance & drug lists | 6 |
 | Classic formulas & preparations | 6 |
 | Ancient texts & cases | 15 |
 | Inheritance & talent | 16 |
-| Research & programs | 147 |
-| Ethnic medicine & international | 9 |
-| Materia medica & industry | 5 |
+| Research & programs | 150 |
+| Ethnic medicine & international | 15 |
+| Materia medica & industry | 6 |
 
 
 </details>
@@ -608,7 +608,7 @@ Start with a task. Compare how universities teach language models, how a clinica
 <summary>Patents</summary>
 
 
-[Browse 744 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
+[Browse 1029 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
 
 - [*CN123299704A*] **基于超图与多视图融合的中药推荐方法及系统** The proposal combines symptom co-occurrence, herb co-occurrence and links between the two. It was filed on 10 October 2026 and published on 15 December in family 102385543. Family 102385543 [[Publication](https://patents.google.com/patent/CN123299704A/zh)] [[Link](https://eureka.patsnap.com/patent/CN123299704A)]
 - [*CN123277786A*] **一种基于证候锚点与药理靶点的中药组方筛选方法及系统** The proposal organizes pattern features and herb attributes to compare candidate combinations and trace their selection. Family 102363531 [[Publication](https://patents.google.com/patent/CN123277786A/zh)] [[Patent family](https://patents.google.com/patent/CN123277786A/en)]

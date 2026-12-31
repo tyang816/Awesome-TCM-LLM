@@ -483,7 +483,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（310）
+## 针灸 · Acupuncture（313）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -508,6 +508,7 @@
 | 2026 | 数据 | 英国针灸师培训需求调查 | [论文](<https://doi.org/10.1016/j.eujim.2026.102670>) · [DOI](<https://doi.org/10.5258/soton/d3948>) · [原站](<https://eprints.soton.ac.uk/511722/>) |
 | 2026 | 工具 | Meridian Bridge 离线穴位检索工具 | [DOI](<https://doi.org/10.5281/zenodo.24554027>) |
 | 2026 | 研究 | A method for detecting key points of back acupoints based on deep learning | [DOI](<https://doi.org/10.1007/s00530-026-02270-5>) |
+| 2026 | 研究 | 一种基于视觉感知的针刺手法建模与针灸机器人轨迹控制方法 | [DOI](<https://doi.org/10.13703/j.0255-2930.20260528-0002>) |
 | 2026 | 研究 | Lee H 等 2026：基于网络科学与可解释机器学习解析原发性痛经腧穴配伍与镇痛疗效（Complementary Therapies in Medicine） | [DOI](<https://doi.org/10.1016/j.ctim.2026.103520>) |
 | 2026 | 研究 | MRATTS: An MR-Based Acupoint Therapy Training System with Real-Time Acupoint Detection and Evaluation Standards | [论文](<https://arxiv.org/abs/2603.23445>) |
 | 2026 | 研究 | Training needs for acupuncturists in supporting patients’ healthy behaviours and lifestyles: A UK Delphi study | [DOI](<https://doi.org/10.1016/j.eujim.2026.102670>) |
@@ -636,6 +637,7 @@
 | 2025 | 研究 | Prediction of acupuncture efficacy in acute ischemic stroke constructing a clinical-radiomics multimodal model | [DOI](<https://doi.org/10.3389/fneur.2025.1682842>) |
 | 2025 | 综述 | Exploring the potential of acupuncture practice education using artificial intelligence | [DOI](<https://doi.org/10.1016/j.imr.2025.101123>) |
 | 2025 | 综述 | 基于深度学习的腧穴自动定位研究现状 | [DOI](<https://doi.org/10.13703/j.0255-2930.20241002-k0001>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/40369913/>) |
+| 2025 | 综述 | 针刺手法的显示与量化分析 | [DOI](<https://doi.org/10.11656/j.issn.1673-9043.2025.11.10>) |
 | 2025 | 研究 | Interpretation of World Federation of Acupuncture-Moxibustion Societies standard, Technical benchmark of acupuncture and moxibustion—General Rules for Drafting | [DOI](<https://doi.org/10.1097/gscm.0000000000000055>) |
 | 2025 | 研究 | World Federation of Acupuncture-Moxibustion Societies clinical practice guideline on acupuncture and moxibustion: smoking cessation recommendation summaries | [DOI](<https://doi.org/10.1097/gscm.0000000000000048>) |
 | 2024 | 数据 | ACU-IKD 针灸适应证知识库 | [论文](<https://doi.org/10.1093/database/baae083>) |
@@ -734,6 +736,7 @@
 | 2021 | 研究 | 一种基于计算机视觉的针刺手法分类系统开发与应用 | [DOI](<https://doi.org/10.13702/j.1000-0607.20210154>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/34190449/>) |
 | 2021 | 研究 | 一种基于阵列式PVDF触觉传感器和机器学习的针刺手法识别系统 | [DOI](<https://doi.org/10.13702/j.1000-0607.20210155>) |
 | 2021 | 研究 | 针灸与人工智能学科交叉的现状与策略探讨 | [DOI](<https://doi.org/10.13702/j.1000-0607.20210017>) |
+| 2021 | 研究 | 针灸治疗抑郁症文献的知识结构及配穴规律可视化分析 | [DOI](<https://doi.org/10.13703/j.0255-2930.20210122-k0003>) |
 | 2021 | 研究 | A Combined Deep Learning and Anatomical Inch Measurement Approach to Robotic Acupuncture Points Positioning | [DOI](<https://doi.org/10.1109/embc46164.2021.9629761>) |
 | 2020 | 研究 | Traditional Chinese Medicine: A Qualitative Study for Reconsidering Nursing Care in the United States | [DOI](<https://doi.org/10.1177/0898010120903167>) |
 | 2020 | 研究 | Efficacy of electroacupuncture on acute abdomen emergency care: study protocol for a randomized controlled trial | [DOI](<https://doi.org/10.1186/s13063-020-4071-3>) |

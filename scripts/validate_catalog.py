@@ -257,6 +257,8 @@ def validate_patent_links(patents: list[dict], errors: list[str]) -> None:
         for other in item.get("family_members", []):
             number = other.get("publication", "")
             source = other.get("source", "")
+            if not build_readme.PATENT_NUMBER.fullmatch(number):
+                errors.append(f"{key}: invalid publication number {number}")
             if not item.get("patent_family_id") or number in seen:
                 errors.append(f"{key}: missing family ID or duplicate member {number}")
             if (source not in item.get("links", {}).values()
@@ -768,7 +770,7 @@ def main() -> int:
             if count > 1:
                 errors.append(f"duplicate patent {field} {value}, link related publications in one record")
     for patent in patents:
-        if not re.fullmatch(r"[A-Z]{2}[A-Z]?\d+[A-Z]\d?", patent.get("venue", "")):
+        if not build_readme.PATENT_NUMBER.fullmatch(patent.get("venue", "")):
             errors.append(f"{patent['id']}: missing or invalid patent publication number")
         if patent.get("patent_family_id"):
             if not patent.get("application_number") or not str(patent.get("date", "")).startswith(str(patent.get("year")) + "."):

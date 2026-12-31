@@ -4,7 +4,7 @@
 
 [中文](Expert.md) · English
 
-455 references plus 9 cross-listed news items.
+472 references plus 9 cross-listed news items.
 
 [Study designs, enrolment and linked papers](ClinicalStudies_EN.md)
 
@@ -311,13 +311,20 @@ ISO references are based on the [iso_deliverables_metadata](https://www.iso.org/
 
 ## Pharmacopoeia & quality
 
-5 records.
+12 records.
 
 - **辽宁省药品监督管理局发布实施《辽宁省海洋中药饮片炮制规范》（首批25个品种）** (2026) — Liaoning Medical Products Administration released and implemented the Liaoning marine TCM decoction-piece processing standards for a first batch of 25 items on 10 Dec 2026 (reporte… [[Link](https://www.ln.gov.cn/web/ywdt/tjdt/2026121113133989624/index.shtml)] [[Link](https://www.cnpharm.com/c/2026-12-11/1112430.shtml)]
 - **Hospital management of Chinese herbal pieces, 2026 edition** (2026) — The joint notice is dated 8 April 2026. The original web listing is dated 16 April. Chapter 6 covers review, verification and spot checks in dispensing. [[Link](https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/gjjwj/2026042809553322479/index.shtml)] [[Link](https://wjw.fj.gov.cn/jggk/csxx/zyyglcszyyglj/yzgl/202604/t20260422_7129912.htm)] [[NATCM](http://www.natcm.gov.cn/yizhengsi/zhengcewenjian/2026-04-16/37948.html)]
 - **国家药监局关于实施2025年版《中华人民共和国药典》有关事宜的公告（2025年第32号）** (2025) — NMPA Announcement No. 32 of 2025 (25 Mar 2025) sets 1 Oct 2025 as the implementation date of the 2025 Chinese Pharmacopoeia and related compliance rules. [[Link](https://www.gov.cn/zhengce/zhengceku/202503/content_7015673.htm)]
 - **国家药监局 国家卫生健康委关于颁布2025年版《中华人民共和国药典》的公告（2025年第29号）** (2025) — NMPA and NHC Announcement No. 29 of 2025 (20 Mar 2025) promulgates the 2025 Pharmacopoeia of the People's Republic of China. [[Link](https://www.gov.cn/zhengce/zhengceku/202503/content_7015682.htm)]
 - **中药标准管理专门规定（国家药监局2024年第93号公告）** (2024) — NMPA Announcement No. 93 of 2024 releases the Special Provisions on TCM Standard Management, effective 1 Jan 2025; full text in the State Council Gazette. [[Link](https://www.gov.cn/gongbao/2024/issue_11566/202409/content_6973169.html)]
+- **Quality control methods for herbal materials** (2011) — Look up terms and methods for sampling, identifying and checking the quality of herbal materials. [[Link](https://www.who.int/publications/i/item/9789241500739)]
+- **WHO monographs on selected medicinal plants, Volume 4** (2009) — Compare the entries for pomegranate bark and rind, or use the cumulative indexes to look up materials across volumes. [[Library](https://iris.who.int/handle/10665/42052)]
+- **WHO monographs on selected medicinal plants, Volume 3** (2007) — Read the safflower and saffron entries side by side to compare botanical sources, plant parts and identifying features. [[Library](https://iris.who.int/handle/10665/42052)]
+- **WHO guidelines on good manufacturing practices (GMP) for herbal medicines** (2007) — See which quality records to keep from receipt of raw materials to release of finished herbal products. [[Link](https://www.who.int/publications/i/item/9789241547161)]
+- **WHO guidelines for assessing quality of herbal medicines with reference to contaminants and residues** (2007) — Find quality assessment criteria for different types of contaminants and residues in herbal products. [[Link](https://www.who.int/publications/i/item/9789241594448)]
+- **WHO monographs on selected medicinal plants, Volume 2** (2002) — Find the entries for Andrographis and Chinese angelica. This scan ends at printed page 351 and omits the three listed annexes. [[Library](https://iris.who.int/handle/10665/42052)]
+- **WHO monographs on selected medicinal plants, Volume 1** (1999) — Look up botanical names, synonyms and plant parts, then compare identification features and uses. [[Link](https://www.who.int/publications/i/item/9241545178)] [[Library](https://iris.who.int/handle/10665/42052)]
 
 <a name="catalog-topic-4"></a>
 
@@ -394,7 +401,7 @@ ISO references are based on the [iso_deliverables_metadata](https://www.iso.org/
 
 ## Research & programs
 
-147 records.
+150 records.
 
 - **国际传统医学临床试验注册平台（ITMCTR）** (2026) — International Traditional Medicine Clinical Trial Registry (ITMCTR), a WHO ICTRP Primary Registry for traditional medicine trials. [[Website](https://itmctr.ccebtcm.org.cn/)]
 - [NCT07985380](https://clinicaltrials.gov/study/NCT07985380) · **A TCM-Western Model to Predict Ulcerative Colitis Extent** (2026) · Actual 704
@@ -428,6 +435,7 @@ ISO references are based on the [iso_deliverables_metadata](https://www.iso.org/
 - [NCT07321795](https://clinicaltrials.gov/study/NCT07321795) · **Osteoporotic Vertebral Compression Fracture Cohort Study** (2026) · Target 200
 - [NCT07314151](https://clinicaltrials.gov/study/NCT07314151) · **Study on the Use of Traditional Chinese Medicine Diagnostic Tools to Assist in Identifying the Clinical Characteristics of Inflammatory Bowel Disease and Research on Metabolic Plastids of Tongue Coating** (2026) · Target 200
 - **PMDA documentation for JADER reports** (2026) — The documentation describes links between reports, products and events. Choose the deduplication key before analyzing Kampo products. [[Link](https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0005.html)] [[Link](https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0006.html)] [[Link](https://www.pmda.go.jp/safety/info-services/drugs/adr-info/suspected-adr/0004.html)]
+- **WHO global research priorities and agenda for traditional, complementary and integrative medicine 2025–2034** (2026) — Find priority research questions and see how different regions helped set the global agenda. [[Link](https://www.who.int/publications/i/item/9789240124738)]
 - **openFDA drug event API** (2026) — The reference describes report fields and query methods. Preserve product labels, report identifiers and versions in herbal searches. [[Link](https://open.fda.gov/apis/drug/event/)] [[Link](https://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/fda-adverse-event-monitoring-system-aems-latest-quarterly-data-files)]
 - **Query options in VigiAccess** (2026) — The monitoring centre compares substance searches on the public site with product and event queries through its service. [[Link](https://who-umc.org/vigibase-data-access/vigiaccess-api/)]
 - [NCT07308366](https://clinicaltrials.gov/study/NCT07308366) · **Research on an Intelligent Health Recommendation System for Chronic Disease Comorbidity Integrating TCM** (2025) · Target 195
@@ -464,6 +472,7 @@ ISO references are based on the [iso_deliverables_metadata](https://www.iso.org/
 - [NCT06364670](https://clinicaltrials.gov/study/NCT06364670) · **Application of Machine Learning Based on fNIRS in Predicting Acupuncture's Efficacy in Treating Tinnitus** (2024) · Target 500
 - [NCT06352164](https://clinicaltrials.gov/study/NCT06352164) · **Efficacy Classification Prediction of the Effects of Acupuncture on Abdominal Pain in Patients With Crohn's Disease** (2024) · Actual 55
 - [NCT06342206](https://clinicaltrials.gov/study/NCT06342206) · **The Assessment of Acute /Chronic Phase in Patients With Ischemic Cerebral Stroke Using TCM Diagnostic Tools** (2024) · Target 24
+- **Hunan Engineering Research Center for Smart Chinese Medicine** (2023) — Hosted by Hunan University of Chinese Medicine with Central South University and Guyitang. Its research includes collecting data from the four examinations, mining classical texts,… [[Link](https://xxgc.hnucm.edu.cn/info/1018/5680.htm)] [[Link](https://xxgc.hnucm.edu.cn/info/1010/5677.htm)] [[Link](https://xxgc.hnucm.edu.cn/info/1026/5682.htm)] [[Link](https://shzyyzz.shzyyzz.com/zh/article/doi/10.16305/j.1007-1334.2025.z20240925004/)]
 - [NCT06173882](https://clinicaltrials.gov/study/NCT06173882) · **The Therapeutic Effect and Standardization of Moxibustion in the Treatment of Allergic Rhinitis（NCT06173882）** (2023) · Target 90
 - [NCT06129201](https://clinicaltrials.gov/study/NCT06129201) · **Development of a Machine Learning Model for Nasopharyngeal Carcinoma Screening Based on Tongue Imaging** (2023) · Target 5,000
 - [NCT06078930](https://clinicaltrials.gov/study/NCT06078930) · **Development of Novel Gastric Cancer Screening and Diagnosis Technologies Using Tongue Imaging and Study of Tongue Image Changes Mechanisms** (2023) · Target 100,000
@@ -481,6 +490,7 @@ ISO references are based on the [iso_deliverables_metadata](https://www.iso.org/
 - [NCT05666531](https://clinicaltrials.gov/study/NCT05666531) · **Research on Innovative Diagnosis and Treatment System of Syndrome Differentiation of Zang-fu Viscera and Effectiveness Evaluation Based on Inter-Arm Blood Pressure Measured Simultaneously** (2022) · Target 750
 - [NCT05641480](https://clinicaltrials.gov/study/NCT05641480) · **Technical R&D and Demonstration of Intelligent Medical Care in Alzheimer's Disease's Management** (2022) · Target 150
 - [NCT05630248](https://clinicaltrials.gov/study/NCT05630248) · **Visualization Engineering Platform for TCM Pulse Diagnosis - Pulse Diagnosis Based on Federated Learning to Diagnose Slippery and Choppy and Other Pulses Waveform Image Features to Assist in the Study of TCM Pathological Logic Analysis** (2022) · Target 240
+- **Acupuncture robotics for recording and reproducing expert needling techniques (2022YFB4703100)** (2022) — Guangdong University of Technology led the project with Tianjin University of Traditional Chinese Medicine, Northeastern University and Hunan University. [[Link](https://www.gdut.edu.cn/info/1709/18526.htm)] [[Link](https://xuanchuanbu.tjutcm.edu.cn/info/1082/3754.htm)] [[Link](https://teacher.gdut.edu.cn/guojing1/zh_CN/kyxm/138289/content/2762.htm)] [[Link](https://sme.gdut.edu.cn/info/1072/2151.htm)] [[Link](https://www.tjutcm.edu.cn/info/1041/2895.htm)]
 - **Hiroshima University study plan for teaching Kampo tongue assessment** (2022) — The protocol describes a teaching system based on tongue images and expert assessments. The date refers to study approval. [[Link](https://med.ethics-system.hiroshima-u.ac.jp/rinri/publish_document.aspx?ID=2375)]
 - [NCT05563090](https://clinicaltrials.gov/study/NCT05563090) · **Investigating the Syndrome Differentiation of Diabetic and Pre-diabetic Using Digitalized TCM Diagnostic Tools** (2022) · Actual 171
 - [NCT05522413](https://clinicaltrials.gov/study/NCT05522413) · **Pulse Momentum Research in Pulse Diagnosis** (2022) · Target 100
@@ -548,7 +558,7 @@ ISO references are based on the [iso_deliverables_metadata](https://www.iso.org/
 
 ## Ethnic medicine & international
 
-9 records.
+15 records.
 
 - **国家中医药管理局与古巴公共卫生部签署传统医药领域合作谅解备忘录** (2026) — NATCM and the Cuban Ministry of Public Health signed an MoU on traditional medicine cooperation in Havana (15 Dec 2026; NATCM posted 18 Dec 2026). [[NATCM](http://www.natcm.gov.cn/guohesi/gongzuodongtai/2026-12-18/39416.html)]
 - **NATCM Reply to NPC Proposal No. 2031 on Promoting Standardized Development of TCM and Ethnic Minority Medicine** (2026) — Published by NATCM on Dec 15, 2026 (Guozhongyiyao Jianzi [2026] No. 16), outlining special R&D funding for ethnic minority medicines, innovation centers, and hospital preparation f… [[NATCM](http://www.natcm.gov.cn/bangongshi/gongzuodongtai/2026-12-15/39355.html)]
@@ -557,19 +567,26 @@ ISO references are based on the [iso_deliverables_metadata](https://www.iso.org/
 - **第二届《四部医典》暨曼唐研究国际学术研讨会在拉萨举办（藏医药国际交流）** (2026) — 2nd International Symposium on the Four Medical Tantras (Sibu Yidian) and Tibetan Medical Thangka held in Lhasa, 20 Aug 2026 (Xinhua). [[Link](https://www.news.cn/20260820/2b201830689f4499a7e59acdd3342932/c.html)]
 - **KIOM white paper on reference measures for healthy adults** (2026) — KIOM describes surveys, instrument measurements and standard procedures based on about 13,000 adults. Redistribution and commercial use are restricted. [[Link](https://kiom.re.kr/gallery.es?act=view&b_list_cnt=8&bid=0003&list_no=1707&mid=a10204000000&nPage=1&vlist_no_npage=0)]
 - **Mapping AI applications in traditional medicine** (2025) — The WHO and ITU brief surveys regional examples of AI in traditional medicine and discusses evidence use and policy decisions across different traditions. [[Link](https://www.who.int/publications/i/item/9789240107663)]
+- **Global traditional medicine strategy 2025–2034** (2025) — Explore four objectives for evidence, regulation, health services and collaboration across sectors. [[Link](https://www.who.int/publications/i/item/9789240113176)]
+- **Integration of traditional, complementary and integrative medicine into health systems: conceptual framework** (2025) — Compare how health systems incorporate traditional medicine, including the roles of staffing, financing and information systems. [[Link](https://www.who.int/publications/i/item/9789240110397)]
+- **WHO global report on traditional, complementary and integrative medicine 2024** (2025) — Compare survey findings on traditional medicine services, practitioners and products with the 2019 report. [[Link](https://www.who.int/publications/i/item/9789240111387)]
+- **Regional Framework for Harnessing Traditional and Complementary Medicine for Achieving Health and Well-being in the Western Pacific** (2022) — Explore how countries in the Western Pacific use traditional and complementary medicine in community health services. [[Link](https://www.who.int/publications/i/item/9789290619888)]
+- **WHO global report on traditional and complementary medicine 2019** (2019) — Compare national and regional approaches to policy, practitioner regulation and education in traditional and complementary medicine. [[Link](https://www.who.int/publications/i/item/978924151536)] [[Library](https://iris.who.int/handle/10665/312342)]
 - **关于加强新时代少数民族医药工作的若干意见（国中医药医政发〔2018〕15号）** (2018) — Thirteen agencies issued Several Opinions on Strengthening Ethnic Minority Medicine Work in the New Era (国中医药医政发〔2018〕15号, 12 Jul 2018). [[Link](https://www.gov.cn/zhengce/zhengceku/2018-12/31/content_5429167.htm)]
 - **Checklist of Medicinal Plants in Vietnam (2016)** (2016) — The institute reports 5,117 species and infraspecific taxa across 1,823 genera and 360 families in this 1,191-page checklist. [[Link](https://www.vienduoclieu.org.vn/tin-tuc/Vien_Duoc_lieu_xuat_ban_cuon_sach_Danh_luc_cay_thuoc_Viet_Nam_358)] [[Link](https://nlv.gov.vn/dmdocuments/TMQG_2017_Q2.pdf#page=646)] [[Library](https://lib.hpmu.edu.vn/Catalog/BibInfo.aspx?bib_id=5008)]
+- **WHO Traditional Medicine Strategy 2014–2023** (2013) — Review the three objectives for 2014–2023 and compare them with the strategy that began in 2025. [[Link](https://www.who.int/publications/i/item/9789241506096)] [[Library](https://iris.who.int/handle/10665/92455)]
 
 <a name="catalog-topic-10"></a>
 
 ## Materia medica & industry
 
-5 records.
+6 records.
 
 - **云南省人民政府印发《云南省“十五五”中药材产业发展规划》** (2026) — Yunnan Provincial Government 15th Five-Year Plan for the Chinese Medicinal Materials Industry (29 Sep 2026). [[Link](https://www.yn.gov.cn/zzms/zxwj/202609/t20260930_4341213.html)]
 - **NHSA Public Consultation on Coding Rules for TCM Decoction Piece Traceability Codes (Draft)** (2025) — Public consultation issued by NHSA on Dec 23, 2025 to establish unified item-level traceability coding rules across production, distribution, and clinical use of TCM decoction piec… [[Link](https://www.nhsa.gov.cn/art/2025/12/23/art_113_19117.html)]
 - **国务院办公厅关于提升中药质量促进中医药产业高质量发展的意见** (2025) — General Office of the State Council opinion on improving Chinese materia medica quality and high-quality TCM industry development (Mar 2025). [[NATCM](http://www.natcm.gov.cn/kejisi/zhengcewenjian/2025-03-20/36037.html)]
 - **中药炮制技术传承基地建设管理办法及建设标准** (2024) — NATCM measures and construction standards for TCM processing (paozhi) technique inheritance bases (国中医药科技函〔2024〕152号, 14 Sep 2024). [[NATCM](http://www.natcm.gov.cn/kejisi/zhengcewenjian/2024-09-14/34884.html)]
 - **全国道地药材生产基地建设规划（2018—2025年）** (2018) — MARA, NMPA and NATCM National Plan for Building Daodi Medicinal Material Production Bases (2018–2025) (农农发〔2018〕4号, 18 Dec 2018). [[Link](https://www.gov.cn/zhengce/zhengceku/2018-12/31/content_5443381.htm)]
+- **WHO guidelines on good agricultural and collection practices (GACP) for medicinal plants** (2003) — Follow medicinal plants from their growing site to post-harvest handling and check which details should be documented. [[Link](https://www.who.int/publications/i/item/9241546271)]
 
 [Home](../README_EN.md) · [Topics](Topics.md) · [Quick lookup](QuickFind.md) · [Coverage](Coverage.md)

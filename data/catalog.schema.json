@@ -196,7 +196,7 @@
               },
               "publication": {
                 "type": "string",
-                "pattern": "^(?:JPWO|[A-Z]{2,3})[0-9]+[A-Z][0-9]?$"
+                "pattern": "^(?:(?!EP[0-9]+C0$)(?:JPWO|[A-Z]{2,3})[0-9]+[A-Z][0-9]?|BRPI[0-9]{7}A2|SG[0-9]{11}[A-Z]A)$"
               },
               "url": {
                 "type": "string",
@@ -235,7 +235,7 @@
             "additionalProperties": false,
             "required": ["publication", "application_number", "date", "source"],
             "properties": {
-              "publication": {"type": "string", "pattern": "^(?:JPWO|[A-Z]{2,3})[0-9]+[A-Z][0-9]?$"},
+              "publication": {"type": "string", "pattern": "^(?:(?!EP[0-9]+C0$)(?:JPWO|[A-Z]{2,3})[0-9]+[A-Z][0-9]?|BRPI[0-9]{7}A2|SG[0-9]{11}[A-Z]A)$"},
               "application_number": {"type": "string", "minLength": 1},
               "listed_applicant": {"type": "string", "minLength": 1, "description": "Name shown for this specific publication, without inferring current ownership."},
               "date": {"type": "string", "format": "date"},

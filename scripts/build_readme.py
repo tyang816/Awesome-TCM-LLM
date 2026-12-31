@@ -3328,14 +3328,23 @@ def build_wiki_surveys(buckets: dict[str, list[dict]], lang: str = "zh", i18n: d
     return render_catalog_page(lines, lang)
 
 
+# Keep the Singapore check letter and Brazil's PI series prefix.
+# EP C0 identifies a registration event. Only the published documents count.
+PATENT_NUMBER = re.compile(
+    r"(?:(?!EP[0-9]+C0$)(?:JPWO|[A-Z]{2,3})[0-9]+[A-Z][0-9]?"
+    r"|BRPI[0-9]{7}A2|SG[0-9]{11}[A-Z]A)"
+)
+
+
 def patent_publications(item: dict) -> set[str]:
-    """Include legacy links even when no structured list was supplied."""
-    numbers = {item["venue"]} if item.get("venue") else set()
+    """Count each publication once across the primary record, family and legacy links."""
+    numbers = {item.get("venue", "")}
+    numbers.update(m.get("publication", "") for m in item.get("family_members", []))
     for url in (item.get("links") or {}).values():
-        match = re.match(r"https://patents\.google\.com/patent/((?:JPWO|[A-Z]{2,3})\d+[A-Z]\d?)(?:[/?#]|$)", url)
+        match = re.match(r"https://patents\.google\.com/patent/([^/?#]+)(?:[/?#]|$)", url)
         if match:
             numbers.add(match[1])
-    return numbers
+    return {n for n in numbers if n and PATENT_NUMBER.fullmatch(n)}
 
 
 def build_wiki_patents(buckets: dict[str, list[dict]], lang: str = "zh", i18n: dict | None = None) -> str:
@@ -3362,8 +3371,8 @@ def build_wiki_patents(buckets: dict[str, list[dict]], lang: str = "zh", i18n: d
             f"Main records　{counts}", "",
             f"{len(publications)} publication numbers including related documents　{coverage}", "",
             "Search by publication, application or family number. Each family counts once. "
-            "WO indicates an international publication. English headings describe the work. "
-            "Check the original documents for titles, claims and legal status.", "",
+            "WO indicates an international publication. Each title keeps the language of its source. "
+            "Check the original publication for claims and the relevant register for legal status.", "",
         ]
     else:
         lines = [
@@ -3371,7 +3380,7 @@ def build_wiki_patents(buckets: dict[str, list[dict]], lang: str = "zh", i18n: d
             f"共 {len(patents)} 条题录，按主文献的公开或公告年份排列。已核对 {checked} 条的同族编号，另有 {len(patents) - checked} 条待核对。", "",
             f"按主文献编号统计　{counts}", "",
             f"含同族链接可查到 {len(publications)} 个不同的文献号　{coverage}", "",
-            "可搜索公开号、申请号或同族号。同族文献只计一项。WO 代表国际公布。标题概括技术内容，正式名称、权利要求与法律状态请查原文。", "",
+            "可搜索公开号、申请号或同族号。同族文献只计一项。WO 代表国际公布。题名保留来源语言。权利要求见公报原文，法律状态请查各地登记簿。", "",
         ]
     def patent_line(item, language):
         # Show the actual publication numbers even for older links named “公开”.
@@ -3386,13 +3395,13 @@ def build_wiki_patents(buckets: dict[str, list[dict]], lang: str = "zh", i18n: d
         ])))
         if applications:
             line += (" · Application " if en else " · 申请号 ") + " / ".join(applications)
-        if variants := item.get("family_identifiers"):
-            note = item.get("family_note_en" if en else "family_note", "")
-            citations = " · ".join(
-                f"[{v['source']} {v['id']} · {v['publication']}]({v['url']})"
-                for v in variants
-            )
-            line += f"\n  - {note} {citations}"
+        note = item.get("family_note_en" if en else "family_note", "")
+        citations = " · ".join(
+            f"[{v['source']} {v['id']} · {v['publication']}]({v['url']})"
+            for v in item.get("family_identifiers", [])
+        )
+        if note or citations:
+            line += "\n  - " + " ".join(filter(None, [note, citations]))
         return line
     lines += emit_list(patents, lang, patent_line)
     return render_catalog_page(lines, lang)
