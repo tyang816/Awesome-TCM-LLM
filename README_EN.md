@@ -2,20 +2,20 @@
 
 [中文](README.md) · English ｜ [TCMLM](https://tcmlm.cn/en/) · [Browse guides](https://tcmlm.cn/en/topics/#guides) · [Start here](wiki/Getting-Started_EN.md) · [Search](https://tcmlm.cn/catalog/?lang=en) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**6,320 entries** · Updated 2026-12-31 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**6,567 entries** · Updated 2026-12-31 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 2861](wiki/Papers_EN.md) · [Surveys 368](wiki/Surveys.md) · [With code 83](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/?lang=en) |
+| **Research** | [Papers and tools 2881](wiki/Papers_EN.md) · [Surveys 377](wiki/Surveys_EN.md) · [With code 83](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/?lang=en) |
 | **Check studies** | [Registrations and papers](wiki/ClinicalStudies_EN.md) | [Compare samples and dates](https://tcmlm.cn/en/topics/study-registrations/) |
-| **Datasets** | [All datasets 758](wiki/Datasets_EN.md) · [Versions and access 758](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/?lang=en) |
-| **Models** | [Models and products 194](wiki/Models.md) · [TCM checkpoints 98](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/?lang=en) |
-| **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/?lang=en) |
-| **People** | [By region and institution 762](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/?lang=en) |
+| **Datasets** | [All datasets 762](wiki/Datasets_EN.md) · [Versions and access 762](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/?lang=en) |
+| **Models** | [Models and products 196](wiki/Models_EN.md) · [TCM checkpoints 97](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/?lang=en) |
+| **Evaluation** | [Benchmarks](wiki/Benchmarks_EN.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks_EN.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/?lang=en) |
+| **People** | [By region and institution 780](wiki/People_EN.md) · [Experts and standards](wiki/Expert_EN.md) | [Browse](https://tcmlm.cn/people/?lang=en) |
 | **Learn** | [Courses 211](wiki/Courses_EN.md) · [Getting started](wiki/Getting-Started_EN.md) | [Browse](https://tcmlm.cn/materials/?lang=en) |
-| **Updates** | [Patents 699](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
+| **Updates** | [Patents 744](wiki/Patents_EN.md) · [News 161](wiki/News_EN.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
-**Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 309](wiki/Topics.md#catalog-topic-2) · [Pulse signals 94](wiki/Topics.md#catalog-topic-3) · [Acupuncture 309](wiki/Topics.md#catalog-topic-4) · [Safety 103](wiki/Topics.md#catalog-topic-5)
+**Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 311](wiki/Topics.md#catalog-topic-2) · [Pulse signals 94](wiki/Topics.md#catalog-topic-3) · [Acupuncture 310](wiki/Topics.md#catalog-topic-4) · [Safety 103](wiki/Topics.md#catalog-topic-5)
 
 Check citations and primary links here. [TCMLM](https://tcmlm.cn/en/) adds bilingual guides, links papers to models and compares dataset versions. The two collections update separately. Some details require sign-in.
 
@@ -168,20 +168,20 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 | Model | Year | Org | Focus | Links |
 | --- | :---: | --- | --- | --- |
 | **ZhongJingGPT** | 2026 | Fuyao University of Science and Technology | The team turned expert consultation… | [Paper](https://doi.org/10.26599/TST.2025.9010046) · [Weights](https://huggingface.co/CMLM/ZhongjingGPT1_13B) · [Code](https://github.com/pariskang/CMLM-ZhongJing) |
-| **ZhiFangDanTai** | 2026 | Capital Normal University | RAG · KG | [Paper](https://arxiv.org/abs/2509.05867) · [Weights](https://huggingface.co/tczzx6/ZhiFangDanTai1.0) · [Data](https://huggingface.co/datasets/tczzx6/ZhiFangDanTai1.0) |
+| **ZhiFangDanTai** | 2026 | Capital Normal University | RAG · KG | [Paper](https://arxiv.org/abs/2509.05867) · [Weights](https://huggingface.co/tczzx6/ZhiFangDanTai1.0) |
 | **Lingdan-V2** | 2026 | Beijing Jiaotong University | Rx · Reason | [Paper](https://arxiv.org/abs/2610.14705) · [Weights](https://huggingface.co/TCMLLM/Lingdan-8B-R1) · [Code](https://github.com/TCMAI-BJTU/Lingdan-V2) · [4B-SFT](https://huggingface.co/TCMLLM/Lingdan-4B-SFT) · [8B-SFT](https://huggingface.co/TCMLLM/Lingdan-8B-SFT) · [14B-SFT](https://huggingface.co/TCMLLM/Lingdan-14B-SFT) · [4B-R1](https://huggingface.co/TCMLLM/Lingdan-4B-R1) · [4B-Base](https://huggingface.co/TCMLLM/Lingdan-4B-Base) · [8B-Base](https://huggingface.co/TCMLLM/Lingdan-8B-Base) · [14B-Base](https://huggingface.co/TCMLLM/Lingdan-14B-Base) |
 | **Xinghe** | 2026 | Xinghe-TCM | Reason · Classics | [Weights](https://huggingface.co/zsyjsld/Xinghe1.2-9B) · [Data](https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2) |
-| **中医体质 Qwen3-8B 量化权重** | 2026 | — | Quantized Qwen3-8B weights for tradi… | [Weights](https://huggingface.co/chenhaodev/tcm-constitution-qwen3-8b-gguf) |
+| **中医体质 Qwen3-8B 量化权重** | 2026 | — | This Qwen3-8B release covers constit… | [Weights](https://huggingface.co/chenhaodev/tcm-constitution-qwen3-8b-gguf) |
 | **TCM-Qwen3.5-9B-SFT-R2** | 2026 | Xxiao2023 (Hugging Face) | Reason | [Weights](https://huggingface.co/Xxiao2023/TCM-Qwen3.5-9B-SFT-R2) |
-| **TCM-Qwen2.5-7B-SFT** | 2026 | — | TCM fine-tuning of Qwen2.5-7B. The o… | [Weights](https://huggingface.co/Xxiao2023/TCM-Qwen2.5-7B-SFT-V1) |
-| **Qwen3.5-9B 中医继续预训练** | 2026 | — | Full weights after continued pretrai… | [Weights](https://huggingface.co/arthur789/qwen3.5-9b-tcm-cpt) |
+| **TCM-Qwen2.5-7B-SFT** | 2026 | — | The Qwen2.5-7B TCM question answerin… | [Weights](https://huggingface.co/Xxiao2023/TCM-Qwen2.5-7B-SFT-V1) |
+| **Qwen3.5-9B 中医继续预训练** | 2026 | — | The project continues pretraining Qw… | [Weights](https://huggingface.co/arthur789/qwen3.5-9b-tcm-cpt) |
 | **MiMo-9B-TCM-Andrology-LoRA** | 2026 | johnson (Hugging Face) | Rx | [Weights](https://huggingface.co/johnson/MiMo-9B-TCM-Andrology-LoRA) · [Data](https://huggingface.co/datasets/johnson/TCM-Andrology-EMR) |
-| **Fu-TCM-9B** | 2026 | fudanxai (Hugging Face account) | The fudanxai account hosts 9.41B BF1… | [Weights](https://huggingface.co/fudanxai/Fu-TCM-9B) · [Data](https://huggingface.co/datasets/fudanxai/Fu_TCM) |
+| **Fu-TCM-9B** | 2026 | fudanxai (Hugging Face account) | Eight shards for the 9B release tota… | [Weights](https://huggingface.co/fudanxai/Fu-TCM-9B) · [Data](https://huggingface.co/datasets/fudanxai/Fu_TCM) |
 | **Fu-TCM-27B** | 2026 | — | MM | [Paper](https://arxiv.org/abs/2610.38333) · [Weights](https://huggingface.co/fudanxai/Fu-TCM-27B) · [Data](https://huggingface.co/datasets/fudanxai/Fu_TCM) |
-| **Baize-TCM-LLM** | 2025 | Institute of Chinese Materia Medica | Baize combines Qwen3-based TCM dialo… | [Weights](https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model) · [Data](https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3) |
-| **BianCang** | 2025 | Qilu University of Technology | BianCang offers six releases. Select… | [Paper](https://arxiv.org/abs/2411.11027) · [Weights](https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-7B-Instruct) · [Code](https://github.com/QLU-NLP/BianCang) |
 | **ViTCM-LLM** | 2025 | Tsinghua Shenzhen International Graduate School | MM · RAG | [Paper](https://doi.org/10.1109/bibm66473.2025.11357113) · [Weights](https://huggingface.co/Mark-CHAE/ViTCM-LLM) · [Code](https://github.com/jw-chae/ViTCM_LLM) |
 | **TCM-VisResolve (TCM-VR)** | 2025 | Yunnan Minzu University | MM | [Paper](https://doi.org/10.1109/BIBM66473.2025.11356679) · [Weights](https://huggingface.co/dylanyang963/TCM-VR) |
+| **Baize-TCM-LLM** | 2025 | Institute of Chinese Materia Medica | Baize combines Qwen3-based TCM dialo… | [Weights](https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model) · [Data](https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3) |
+| **BianCang** | 2025 | Qilu University of Technology | BianCang offers six releases. Select… | [Paper](https://arxiv.org/abs/2411.11027) · [Weights](https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-7B-Instruct) · [Code](https://github.com/QLU-NLP/BianCang) |
 | **ShizhenGPT** | 2025 | The Chinese University of Hong Kong | MM | [Published](https://aclanthology.org/2026.findings-emnlp.2037/) · [Preprint](https://arxiv.org/abs/2508.14706) · [Weights](https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-Omni) · [Code](https://github.com/FreedomIntelligence/ShizhenGPT) · [Pretraining data](https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT) · [SFT data](https://huggingface.co/datasets/FreedomIntelligence/TCM-Instruction-Tuning-ShizhenGPT) |
 | **MedChatZH** | 2024 | East China University of Science and Technology | The team continued pretraining Baich… | [Paper](https://doi.org/10.1016/j.compbiomed.2024.108290) · [Code](https://github.com/tyang816/MedChatZH) · [Weights](https://huggingface.co/tyang816/MedChatZH) · [Data](https://huggingface.co/datasets/tyang816/MedChatZH) |
 | **Lingdan** | 2024 | Beijing Jiaotong University | Lingdan studies TCM knowledge encodi… | [Paper](https://doi.org/10.1093/jamia/ocae087) · [Weights](https://huggingface.co/TCMLLM/Lingdan-13B-Base) · [Code](https://github.com/TCMAI-BJTU/LingdanLLM) |
@@ -272,20 +272,22 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 </details>
 
 <details>
-<summary>General Chinese medical models, often used as bases (31)</summary>
+<summary>General Chinese medical models, often used as bases (33)</summary>
 
 <details>
-<summary>2026 · 1</summary>
+<summary>2026 · 3</summary>
 
-- [*arXiv*] **Baichuan-M3** Baichuan's third open medical reasoning model (235B on Qwen3) with SPAR staged RL and fact-aware RL for active inquiry and hallucination control. [Baichuan Intelligence] [[Paper](https://arxiv.org/abs/2602.06570)] [[Code](https://github.com/baichuan-inc/Baichuan-M3-235B)] [[Model](https://huggingface.co/baichuan-inc/Baichuan-M3-235B)]
+- [*Hugging Face*] **HuatuoGPT-Vision-2** HuatuoGPT-Vision-2 trains on paired medical images and captions before reinforcement learning for visual questions. The team lists 8B and 27B models plus a grader. [FreedomIntelligence] [[Link](https://github.com/FreedomIntelligence/HuatuoGPT-Vision-2)] [[Link](https://openreview.net/forum?id=0BXKsjKlFJ)] [[Link](https://huggingface.co/datasets/FreedomIntelligence/PubMedVision-Plus)] [[Link](https://huggingface.co/datasets/FreedomIntelligence/PubMedVision-RL)] [[8B](https://huggingface.co/FreedomIntelligence/HuatuoGPT-Vision-2-8B)] [[344c6ed0](https://huggingface.co/FreedomIntelligence/HuatuoGPT-Vision-2-8B/tree/344c6ed0acd7793224b239fd5c64f1afd9cd496c)] [[27B](https://huggingface.co/FreedomIntelligence/HuatuoGPT-Vision-2-27B)] [[62cd157a](https://huggingface.co/FreedomIntelligence/HuatuoGPT-Vision-2-27B/tree/62cd157ac55bb53db4d96f47f3b41ee57b2e561f)] [[Scoring model](https://huggingface.co/FreedomIntelligence/HuatuoGPT-Vision-2-Grader)] [[6c689230](https://huggingface.co/FreedomIntelligence/HuatuoGPT-Vision-2-Grader/tree/6c689230e0cccaa8ec5c57f96a34cc625be41db8)]
+- [*arXiv*] **Baichuan-M3** Baichuan M3 adapts Qwen3-235B-A22B to elicit missing information and reduce unsupported claims in medical dialogue. The standard release lists 95 main shards plus one draft model. [Baichuan Intelligence] [[Paper](https://arxiv.org/abs/2602.06570)] [[Code](https://github.com/baichuan-inc/Baichuan-M3-235B)] [[Model](https://huggingface.co/baichuan-inc/Baichuan-M3-235B)] [[03a1fd5e](https://huggingface.co/baichuan-inc/Baichuan-M3-235B/tree/03a1fd5e4d5045b175cd850c576b1f92b335261e)] [[235B](https://huggingface.co/baichuan-inc/Baichuan-M3-235B-GPTQ-INT4)] [[a48aeb5d](https://huggingface.co/baichuan-inc/Baichuan-M3-235B-GPTQ-INT4/tree/a48aeb5d1f7c46d630ada879c1182428a643f639)] [[Link](https://doi.org/10.48550/arxiv.2602.06570)]
+- [*arXiv*] **HuatuoGPT-3** HuatuoGPT-3 uses OnePO for medical reasoning. Its 9B and 27B releases use Qwen3.5-9B and Qwen3.8-27B, with a separate 8B grader. [FreedomIntelligence] [[Link](https://github.com/FreedomIntelligence/HuatuoGPT-3)] [[Link](https://arxiv.org/abs/2610.05966)] [[OnePO](https://openreview.net/forum?id=M8eyUQldfx)] [[Link](https://huggingface.co/datasets/FreedomIntelligence/OnePO-Medical-20K)] [[OnePO 9B](https://huggingface.co/FreedomIntelligence/HuatuoGPT-3-9B)] [[6870b60e](https://huggingface.co/FreedomIntelligence/HuatuoGPT-3-9B/tree/6870b60e54d41cfef88ab36478d9d15d4b9bd7bc)] [[OnePO 27B](https://huggingface.co/FreedomIntelligence/HuatuoGPT-3-27B)] [[e759ddae](https://huggingface.co/FreedomIntelligence/HuatuoGPT-3-27B/tree/e759ddae4d3ccaabd7b9e303791f8c867d443215)] [[8B](https://huggingface.co/FreedomIntelligence/HuatuoGPT-3-Grader-8B)] [[8b17b10d](https://huggingface.co/FreedomIntelligence/HuatuoGPT-3-Grader-8B/tree/8b17b10df7d80a9401a8d4207686dbbacd956bc9)] [[8B](https://huggingface.co/FreedomIntelligence/HuatuoGPT-3-8B)] [[507f63a1](https://huggingface.co/FreedomIntelligence/HuatuoGPT-3-8B/tree/507f63a1d7f09e1baeb1dba11cee2e5944062377)] [[32B](https://huggingface.co/FreedomIntelligence/HuatuoGPT-3-32B)] [[2f080fed](https://huggingface.co/FreedomIntelligence/HuatuoGPT-3-32B/tree/2f080fedb7d9cffa33b555f7d42563fa44960fec)] [[Pangu 7B](https://huggingface.co/FreedomIntelligence/HuatuoGPT-3-7B-Pangu)] [[e640e950](https://huggingface.co/FreedomIntelligence/HuatuoGPT-3-7B-Pangu/tree/e640e950369b0a75c62a8d04a4754e1e4d2a52f4)] [[Link](https://doi.org/10.48550/arxiv.2610.05966)]
 
 </details>
 
 <details>
 <summary>2025 · 4</summary>
 
-- [*arXiv*] **Baichuan-M2** Baichuan's second open medical reasoning model (32B on Qwen2.5-32B) with a large verifier system and multi-stage RL; strong open-source HealthBench results. [Baichuan Intelligence] [[Paper](https://arxiv.org/abs/2509.02208)] [[Code](https://github.com/baichuan-inc/Baichuan-M2-32B)] [[Model](https://huggingface.co/baichuan-inc/Baichuan-M2-32B)]
-- [*arXiv*] **Baichuan-M1** Baichuan's from-scratch open medical LLM (14B), trained on ~20T medical+general tokens across 20+ specialties; a common base for later TCM fine-tunes. [Baichuan Intelligence] [[Paper](https://arxiv.org/abs/2502.12671)] [[Code](https://github.com/baichuan-inc/Baichuan-M1-14B)] [[Model](https://huggingface.co/baichuan-inc/Baichuan-M1-14B-Instruct)] [[Base](https://huggingface.co/baichuan-inc/Baichuan-M1-14B-Base)]
+- [*arXiv*] **Baichuan-M2** Baichuan M2 combines automated verification and reinforcement learning on Qwen2.5-32B for medical reasoning. [Baichuan Intelligence] [[Paper](https://arxiv.org/abs/2509.02208)] [[Code](https://github.com/baichuan-inc/Baichuan-M2-32B)] [[Model](https://huggingface.co/baichuan-inc/Baichuan-M2-32B)] [[360f684d](https://huggingface.co/baichuan-inc/Baichuan-M2-32B/tree/360f684d3cd527a4ef986c54071015eb0e6def58)] [[32B](https://huggingface.co/baichuan-inc/Baichuan-M2-32B-GPTQ-Int4)] [[babed715](https://huggingface.co/baichuan-inc/Baichuan-M2-32B-GPTQ-Int4/tree/babed7159ff26cb3682ce9ef7c3d82a008015ed8)] [[Link](https://doi.org/10.48550/arxiv.2509.02208)]
+- [*arXiv*] **Baichuan-M1** Baichuan M1 provides six weight shards each for its 14B base and instruction releases. The team reports training from scratch on about 20 trillion medical and general tokens. [Baichuan Intelligence] [[Paper](https://arxiv.org/abs/2502.12671)] [[Code](https://github.com/baichuan-inc/Baichuan-M1-14B)] [[Model](https://huggingface.co/baichuan-inc/Baichuan-M1-14B-Instruct)] [[Base](https://huggingface.co/baichuan-inc/Baichuan-M1-14B-Base)] [[c1798dfc](https://huggingface.co/baichuan-inc/Baichuan-M1-14B-Instruct/tree/c1798dfc9dab0270eb10180a0611cb607d5276d2)] [[f64d3030](https://huggingface.co/baichuan-inc/Baichuan-M1-14B-Base/tree/f64d3030590d6c28c46c6cd44d046d57522cca0c)] [[Link](https://doi.org/10.48550/arxiv.2502.12671)]
 - **Taiyi-2** Taiyi2-chat uses GLM4-9B. Its four weight shards match by name, size and SHA-256 across both platforms. The JAMIA article cited on the project page describes the first Taiyi model. [Dalian University of Technology] [[Model](https://huggingface.co/DUTIR-BioNLP/Taiyi2-chat)] [[Code](https://github.com/DUTIR-BioNLP/Taiyi-LLM)] [[0acea94f](https://huggingface.co/DUTIR-BioNLP/Taiyi2-chat/tree/0acea94f3cacf55f9a66d41aa8373b4a2aea41d1)] [[ModelScope](https://modelscope.cn/models/DUTIRbionlp/Taiyi2-chat)]
 - [*arXiv*] **WiNGPT3** Winning Health's third medical reasoning model (32B on Qwen2.5) with multi-stage SFT+RL and WiNEX hospital integration. [Winning Health] [[Paper](https://arxiv.org/abs/2505.17387)] [[Code](https://github.com/winninghealth/WiNGPT3)]
 
@@ -296,10 +298,10 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 
 - [*arXiv*] **明医 (MING)** MING: a Chinese medical consultation LLM using a sparse mixture of low-rank adapter experts (MING-MoE) for medical multi-task learning (arXiv 2024). [[Paper](https://arxiv.org/abs/2404.09027)] [[Related MedCare](https://aclanthology.org/2024.findings-emnlp.619/)] [[Code](https://github.com/MediaBrain-SJTU/MING)]
 - [*JAMIA*] **Taiyi** Taiyi is a bilingual biomedical model based on Qwen-7B. Hugging Face lists eight Safetensors and eight PyTorch shards. [Dalian University of Technology] [[DOI](https://doi.org/10.1093/jamia/ocae037)] [[Code](https://github.com/DUTIR-BioNLP/Taiyi-LLM)] [[Model](https://huggingface.co/DUTIR-BioNLP/Taiyi-LLM)] [[0973d98a](https://huggingface.co/DUTIR-BioNLP/Taiyi-LLM/tree/0973d98a6a923fe531093b3f8989435d51a9b28a)] [[ModelScope](https://modelscope.cn/models/DUTIRbionlp/Taiyi-LLM)]
-- [*arXiv*] **HuatuoGPT-o1** HuatuoGPT medical complex-reasoning model trained with verifiable problems and a medical verifier. The repository lists 7B, 8B, and 70B checkpoints. [The Chinese University of Hong Kong, Shenzhen, Shenzhen Institute of Big Data] [[Paper](https://arxiv.org/abs/2412.18925)] [[Code](https://github.com/FreedomIntelligence/HuatuoGPT-o1)] [[Model](https://huggingface.co/FreedomIntelligence/HuatuoGPT-o1-7B)]
-- [*arXiv*] **HuatuoGPT-Vision** HuatuoGPT multimodal medical model that injects visual knowledge at scale; a common Chinese medical vision baseline. [The Chinese University of Hong Kong, Shenzhen, Shenzhen Institute of Big Data] [[Paper](https://arxiv.org/abs/2406.19280)] [[Code](https://github.com/FreedomIntelligence/HuatuoGPT-Vision)] [[Model](https://huggingface.co/FreedomIntelligence/HuatuoGPT-Vision-7B-Qwen2.5VL)]
+- [*arXiv*] **HuatuoGPT-o1** HuatuoGPT-o1 uses medical questions with checkable answers to train reasoning models. Releases cover 7B, 8B, 70B and 72B, plus two 3B verifiers. [The Chinese University of Hong Kong, Shenzhen, Shenzhen Institute of Big Data] [[Paper](https://arxiv.org/abs/2412.18925)] [[Code](https://github.com/FreedomIntelligence/HuatuoGPT-o1)] [[Model](https://huggingface.co/FreedomIntelligence/HuatuoGPT-o1-7B)] [[Link](https://huggingface.co/datasets/FreedomIntelligence/medical-o1-reasoning-SFT)] [[Link](https://huggingface.co/datasets/FreedomIntelligence/medical-o1-verifiable-problem)] [[6487c807](https://huggingface.co/FreedomIntelligence/HuatuoGPT-o1-7B/tree/6487c8071a3f87702a6816ba7a09f38921b685ed)] [[8B](https://huggingface.co/FreedomIntelligence/HuatuoGPT-o1-8B)] [[afc8b260](https://huggingface.co/FreedomIntelligence/HuatuoGPT-o1-8B/tree/afc8b260e5b3dee9233863cf2de3080f3094442a)] [[70B](https://huggingface.co/FreedomIntelligence/HuatuoGPT-o1-70B)] [[a10f06ad](https://huggingface.co/FreedomIntelligence/HuatuoGPT-o1-70B/tree/a10f06ad04115c5205da2cf63b2e06b5e9d13ac9)] [[72B](https://huggingface.co/FreedomIntelligence/HuatuoGPT-o1-72B)] [[6048ce0e](https://huggingface.co/FreedomIntelligence/HuatuoGPT-o1-72B/tree/6048ce0eb9fd9221d64deef3f9dd6d0597b00b2f)] [[Llama 3B](https://huggingface.co/FreedomIntelligence/medical_o1_verifier_3B)] [[c285f67f](https://huggingface.co/FreedomIntelligence/medical_o1_verifier_3B/tree/c285f67f186cebb61d70950af1576dc2d52e4cba)] [[Qwen 3B](https://huggingface.co/FreedomIntelligence/medical_o1_verifier_3B_Qwen2.5)] [[b0f125ac](https://huggingface.co/FreedomIntelligence/medical_o1_verifier_3B_Qwen2.5/tree/b0f125acead08f5cdce284dbb7e94fe26f30d964)] [[Link](https://doi.org/10.48550/arxiv.2412.18925)]
+- [*arXiv*] **HuatuoGPT-Vision** HuatuoGPT-Vision combines medical images and text for multimodal questions. The team lists original and Transformers releases for 7B and 34B, a 7B build based on Qwen2. [The Chinese University of Hong Kong, Shenzhen, Shenzhen Institute of Big Data] [[Paper](https://arxiv.org/abs/2406.19280)] [[Code](https://github.com/FreedomIntelligence/HuatuoGPT-Vision)] [[Model](https://huggingface.co/FreedomIntelligence/HuatuoGPT-Vision-7B-Qwen2.5VL)] [[Link](https://huggingface.co/datasets/FreedomIntelligence/PubMedVision)] [[Link](https://huggingface.co/datasets/FreedomIntelligence/Medical_Multimodal_Evaluation_Data)] [[7B](https://huggingface.co/FreedomIntelligence/HuatuoGPT-Vision-7B)] [[34dfcdbb](https://huggingface.co/FreedomIntelligence/HuatuoGPT-Vision-7B/tree/34dfcdbb7728ff38da865839f342b88c4cf6ef39)] [[34B](https://huggingface.co/FreedomIntelligence/HuatuoGPT-Vision-34B)] [[0f77069c](https://huggingface.co/FreedomIntelligence/HuatuoGPT-Vision-34B/tree/0f77069c398c8ffd0cbe41618c157f999b23052e)] [[7B-hf](https://huggingface.co/FreedomIntelligence/HuatuoGPT-Vision-7B-hf)] [[a092ca65](https://huggingface.co/FreedomIntelligence/HuatuoGPT-Vision-7B-hf/tree/a092ca6536fe74015770f603e24b4e1538f0f2ac)] [[34B-hf](https://huggingface.co/FreedomIntelligence/HuatuoGPT-Vision-34B-hf)] [[18c30267](https://huggingface.co/FreedomIntelligence/HuatuoGPT-Vision-34B-hf/tree/18c3026786404c72b01877de4f4bb0b1f63104b5)] [[451ac324](https://huggingface.co/FreedomIntelligence/HuatuoGPT-Vision-7B-Qwen2.5VL/tree/451ac32400e36cfd07b41b62cbe63e6894895b38)] [[8B-Alignment](https://huggingface.co/FreedomIntelligence/HuatuoGPT-Vision-8B-Alignment)] [[eb401a54](https://huggingface.co/FreedomIntelligence/HuatuoGPT-Vision-8B-Alignment/tree/eb401a54aad4dc49c0bf4b59d660d06a85e8af40)] [[Link](https://doi.org/10.48550/arxiv.2406.19280)]
 - [*ACL*] **ChiMed-GPT** The ACL 2024 paper on this Chinese medical model distinguishes documents, questions with answers, dialogues and human preferences in Table 2. [University of Science and Technology of China, University of Washington, International Digital Economy Academy] [[Published](https://aclanthology.org/2024.acl-long.386/)] [[DOI](https://doi.org/10.18653/v1/2024.acl-long.386)] [[Paper](https://arxiv.org/abs/2311.06025)] [[Code](https://github.com/synlp/ChiMed-GPT)] [[Model](https://huggingface.co/SYNLP/ChiMed-GPT-1.0)] [[Link](https://huggingface.co/capricornstone/ChiMed-GPT-1.0-Q4_K_M-GGUF/tree/aa474ea13c21895cb9756f4ff5fb1873e5d28e84)] [[Link](https://huggingface.co/SYNLP/ChiMed-GPT-1.0/tree/08526472592ce49ebd1d380ac423ec7045190f32)] [[Link](https://arxiv.org/abs/2311.06025v3)] [[Link](https://github.com/synlp/ChiMed-GPT/tree/4b7b31274c1021a907c4ba265269569862bdedd0)]
-- [*arXiv*] **Apollo** FreedomIntelligence multilingual medical LLM (including Chinese) with ApolloCorpus and XMedBench. [The Chinese University of Hong Kong, Shenzhen, Shenzhen Institute of Big Data] [[Paper](https://arxiv.org/abs/2403.03640)] [[Code](https://github.com/FreedomIntelligence/Apollo)] [[Model](https://huggingface.co/FreedomIntelligence/Apollo-7B)]
+- [*arXiv*] **Apollo** Apollo supports medical question answering in Chinese and other languages. The authors list seven sizes from 0.5B to 72B and offer four of them in GGUF format. [The Chinese University of Hong Kong, Shenzhen, Shenzhen Institute of Big Data] [[Paper](https://arxiv.org/abs/2403.03640)] [[Code](https://github.com/FreedomIntelligence/Apollo)] [[Model](https://huggingface.co/FreedomIntelligence/Apollo-7B)] [[Link](https://huggingface.co/datasets/FreedomIntelligence/ApolloCorpus)] [[Link](https://huggingface.co/datasets/FreedomIntelligence/XMedbench)] [[cdcaf229](https://huggingface.co/FreedomIntelligence/Apollo-7B/tree/cdcaf22934b01e9684fb48dce74d81b2af8da86a)] [[0.5B](https://huggingface.co/FreedomIntelligence/Apollo-0.5B)] [[1a57c382](https://huggingface.co/FreedomIntelligence/Apollo-0.5B/tree/1a57c382aa040f76e22a40fdf2953030fcdff7f5)] [[1.8B](https://huggingface.co/FreedomIntelligence/Apollo-1.8B)] [[73072ac1](https://huggingface.co/FreedomIntelligence/Apollo-1.8B/tree/73072ac1c8ec6200f50de8f48a8019fd787faa33)] [[2B](https://huggingface.co/FreedomIntelligence/Apollo-2B)] [[4049fc07](https://huggingface.co/FreedomIntelligence/Apollo-2B/tree/4049fc07e95649c91e86be4458faf935bdc106b8)] [[6B](https://huggingface.co/FreedomIntelligence/Apollo-6B)] [[79341c13](https://huggingface.co/FreedomIntelligence/Apollo-6B/tree/79341c13933692b35ab0937e909d961e6dd51c1d)] [[34B](https://huggingface.co/FreedomIntelligence/Apollo-34B)] [[b3772a94](https://huggingface.co/FreedomIntelligence/Apollo-34B/tree/b3772a948f21f23fc7ceed89613e51d95a37008c)] [[72B](https://huggingface.co/FreedomIntelligence/Apollo-72B)] [[dd07d4ff](https://huggingface.co/FreedomIntelligence/Apollo-72B/tree/dd07d4ff68a51585b92d397a8ba73cc3eafc1b07)] [[0.5B-GGUF](https://huggingface.co/FreedomIntelligence/Apollo-0.5B-GGUF)] [[e572ff2c](https://huggingface.co/FreedomIntelligence/Apollo-0.5B-GGUF/tree/e572ff2cd7e3fae7a228fd870b28d455a1667dfb)] [[2B-GGUF](https://huggingface.co/FreedomIntelligence/Apollo-2B-GGUF)] [[48d372ef](https://huggingface.co/FreedomIntelligence/Apollo-2B-GGUF/tree/48d372efaad68b364a81819b07c30b28e15608d2)] [[6B-GGUF](https://huggingface.co/FreedomIntelligence/Apollo-6B-GGUF)] [[2c062532](https://huggingface.co/FreedomIntelligence/Apollo-6B-GGUF/tree/2c0625327cc0372ee10b3c6b866d99c2a41df91f)] [[7B-GGUF](https://huggingface.co/FreedomIntelligence/Apollo-7B-GGUF)] [[81f89fd9](https://huggingface.co/FreedomIntelligence/Apollo-7B-GGUF/tree/81f89fd9076d5b3b19d5e785bb6f97f01878b43d)] [[Link](https://doi.org/10.48550/arxiv.2403.03640)]
 
 </details>
 
@@ -308,22 +310,22 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 
 - [*arXiv*] **Qilin-Med** The team trains a Chinese medical text model in stages. The project lists separate inputs for pretraining, instruction tuning and preference learning. [Peking University, Hong Kong University of Science and Technology (Guangzhou) et al.] [[Paper](https://arxiv.org/abs/2310.09089)] [[Code](https://github.com/williamliujl/Qilin-Med)] [[Dataset](https://huggingface.co/datasets/williamliu/ChiMed)] [[Link](https://arxiv.org/abs/2310.09089v2)] [[Link](https://github.com/williamliujl/Qilin-Med/tree/9b96dc6232af1685f46db6d63f7cfc1dee9d6ed6)]
 - [*arXiv*] **BenCao (formerly HuaTuo)** BenCao, first called HuaTuo, is an instruction-tuned medical model from HIT SCIR, trained with Chinese medical knowledge. The 2023 paper is HuaTuo. [Harbin Institute of Technology] [[Paper](https://arxiv.org/abs/2304.06975)] [[Related paper](https://arxiv.org/abs/2309.04175)] [[Journal](https://doi.org/10.1145/3686807)] [[Code](https://github.com/SCIR-HI/Huatuo-Llama-Med-Chinese)]
-- **BianQue-2** Second BianQue open consultation model with stronger multi-turn questioning; a common CMB baseline. [South China University of Technology, Guangdong Key Laboratory of Digital Twin Humans] [[Code](https://github.com/scutcyr/BianQue)] [[Model](https://huggingface.co/scutcyr/BianQue-2)]
-- [*arXiv*] **BianQue** General Chinese health dialogue model trained on instructions and multi-turn consultations to ask follow-up questions. Version 1.0 provides weights and sample conversations. [South China University of Technology, Guangdong Key Laboratory of Digital Twin Humans] [[Code](https://github.com/scutcyr/BianQue)] [[Paper](https://arxiv.org/abs/2310.15896)] [[1.0](https://huggingface.co/scutcyr/BianQue-1.0)] [[ff60a237](https://huggingface.co/scutcyr/BianQue-1.0/tree/ff60a237bb50a8b4c7f8fb6f896957ea821bfbe4)]
+- **BianQue-2** BianQue 2.0 adapts ChatGLM-6B for Chinese health conversations, focusing on when to ask follow-up questions and how to respond in context. Three weight shards are listed. [South China University of Technology, Guangdong Key Laboratory of Digital Twin Humans] [[Code](https://github.com/scutcyr/BianQue)] [[Model](https://huggingface.co/scutcyr/BianQue-2)] [[e03d0191](https://huggingface.co/scutcyr/BianQue-2/tree/e03d019157e7f8480f3df1c56bda53b1b2d5360a)]
+- [*arXiv*] **BianQue** BianQue 1.0 uses ChatYuan-large-v2 for instruction responses and follow-up questions. Its release lists one weight file. Version 2.0 uses ChatGLM-6B with different upstream terms. [South China University of Technology, Guangdong Key Laboratory of Digital Twin Humans] [[Code](https://github.com/scutcyr/BianQue)] [[Paper](https://arxiv.org/abs/2310.15896)] [[1.0](https://huggingface.co/scutcyr/BianQue-1.0)] [[ff60a237](https://huggingface.co/scutcyr/BianQue-1.0/tree/ff60a237bb50a8b4c7f8fb6f896957ea821bfbe4)] [[Link](https://doi.org/10.48550/arxiv.2310.15896)]
 - **孙思邈 (Sunsimiao)** The Qwen2-7B release lists nine weight shards. Earlier Baichuan-7B releases include a merged two-shard model and two differently sized sets of fine-tuned weights. [[Code](https://github.com/X-D-Lab/Sunsimiao)] [[Qwen2-7B](https://modelscope.cn/models/X-D-Lab/Sunsimiao-Qwen2-7B)] [[0.1M](https://modelscope.cn/models/thomas/Sunsimiao-01M-Chat)] [[0.1M](https://modelscope.cn/models/thomas/Sunsimiao-01M-Chat-lora)] [[Link](https://modelscope.cn/models/thomas/Sunsimiao_lora)]
 - **QiZhenGPT** Chinese clinical QA model for drugs, diseases, procedures, and labs (QiZhenGPT). [Zhejiang University] [[Code](https://github.com/CMKRG/QiZhenGPT)]
-- **WiNGPT2** Winning Health open medical LLM on Qwen for medical QA, record understanding, and multi-turn consults; 7B/14B weights are public. [Winning Health] [[Model](https://huggingface.co/winninghealth/WiNGPT2-14B-Chat)] [[7B](https://huggingface.co/winninghealth/WiNGPT2-7B-Chat)]
-- [*arXiv*] **HuatuoGPT-II** Second HuatuoGPT generation with one-stage medical adaptation; 7B/13B use Baichuan2 backbones and remain a standard Chinese medical baseline. [The Chinese University of Hong Kong, Shenzhen, Shenzhen Institute of Big Data] [[Paper](https://arxiv.org/abs/2311.09774)] [[Code](https://github.com/FreedomIntelligence/HuatuoGPT-II)] [[Model](https://huggingface.co/FreedomIntelligence/HuatuoGPT2-7B)]
-- [*EMNLP findings*] **HuaTuoGPT** Large language model trained on Chinese medical corpora (HuaTuoGPT). [The Chinese University of Hong Kong, Shenzhen, Shenzhen Institute of Big Data] [[DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.725)] [[Paper](https://aclanthology.org/2023.findings-emnlp.725/)] [[Code](https://github.com/FreedomIntelligence/HuatuoGPT)]
-- [*arXiv*] **SoulChat** SCUT mental-health dialogue LLM from the same lab as BianQue; a common Chinese health-conversation baseline. [South China University of Technology, Guangdong Key Laboratory of Digital Twin Humans] [[Paper](https://arxiv.org/abs/2311.00273)] [[Code](https://github.com/scutcyr/SoulChat)] [[Model](https://huggingface.co/scutcyr/SoulChat)]
+- **WiNGPT2** WiNGPT2 adapts Qwen for medical questions and multi-turn dialogue. The 14B and 7B chat releases list six and four shards respectively. [Winning Health] [[Model](https://huggingface.co/winninghealth/WiNGPT2-14B-Chat)] [[7B](https://huggingface.co/winninghealth/WiNGPT2-7B-Chat)] [[Code](https://github.com/winninghealth/WiNGPT2)] [[89235168](https://huggingface.co/winninghealth/WiNGPT2-14B-Chat/tree/892351684fec04922817b0e441df39784456d500)] [[e059bb97](https://huggingface.co/winninghealth/WiNGPT2-7B-Chat/tree/e059bb9781b40c2f728c1d12c46c3923456f0632)]
+- [*arXiv*] **HuatuoGPT-II** HuatuoGPT-II uses Baichuan2 at 7B and 13B and Yi at 34B. The team publishes four- and eight-bit builds for 7B and 34B, along with 480 questions from the TCM track of the pharmacist… [The Chinese University of Hong Kong, Shenzhen, Shenzhen Institute of Big Data] [[Paper](https://arxiv.org/abs/2311.09774)] [[Code](https://github.com/FreedomIntelligence/HuatuoGPT-II)] [[Model](https://huggingface.co/FreedomIntelligence/HuatuoGPT2-7B)] [[Link](https://huggingface.co/datasets/FreedomIntelligence/HuatuoGPT2-Pretraining-Instruction)] [[Link](https://huggingface.co/datasets/FreedomIntelligence/HuatuoGPT2-SFT-GPT4-140K)] [[Link](https://huggingface.co/datasets/FreedomIntelligence/2023_Pharmacist_Licensure_Examination-TCM_track)] [[1490cc91](https://huggingface.co/FreedomIntelligence/HuatuoGPT2-7B/tree/1490cc91a93d2d0d2fdc9d3681bc1c5099cde163)] [[13B](https://huggingface.co/FreedomIntelligence/HuatuoGPT2-13B)] [[02ec6423](https://huggingface.co/FreedomIntelligence/HuatuoGPT2-13B/tree/02ec64234b0a44e2484e1e6ff5ee542d91f7d40f)] [[34B](https://huggingface.co/FreedomIntelligence/HuatuoGPT2-34B)] [[2529bc0a](https://huggingface.co/FreedomIntelligence/HuatuoGPT2-34B/tree/2529bc0a0aec119e67fcedac306b5053b3b0a453)] [[7B-4bits](https://huggingface.co/FreedomIntelligence/HuatuoGPT2-7B-4bits)] [[f24e8742](https://huggingface.co/FreedomIntelligence/HuatuoGPT2-7B-4bits/tree/f24e874220a47a67a829c219ecb6ed258adc965f)] [[7B-8bits](https://huggingface.co/FreedomIntelligence/HuatuoGPT2-7B-8bits)] [[e5e08e97](https://huggingface.co/FreedomIntelligence/HuatuoGPT2-7B-8bits/tree/e5e08e97c2ec2f87c9807f01a90e66a0c2d0904d)] [[34B-4bits](https://huggingface.co/FreedomIntelligence/HuatuoGPT2-34B-4bits)] [[8b19a704](https://huggingface.co/FreedomIntelligence/HuatuoGPT2-34B-4bits/tree/8b19a704bdba22f4cefb324e7a0c30c164254497)] [[34B-8bits](https://huggingface.co/FreedomIntelligence/HuatuoGPT2-34B-8bits)] [[f2c062da](https://huggingface.co/FreedomIntelligence/HuatuoGPT2-34B-8bits/tree/f2c062da4dfe9980bc152a984f1a43ffb0971a5c)] [[Link](https://doi.org/10.48550/arxiv.2311.09774)]
+- [*Findings of EMNLP 2023*] **HuaTuoGPT** HuatuoGPT 7B uses Baichuan-7B. The 13B release contains only weight changes and requires Ziya-LLaMA-13B-Pretrain-v1. [The Chinese University of Hong Kong, Shenzhen, Shenzhen Institute of Big Data] [[DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.725)] [[Paper](https://aclanthology.org/2023.findings-emnlp.725/)] [[Code](https://github.com/FreedomIntelligence/HuatuoGPT)] [[Link](https://huggingface.co/datasets/FreedomIntelligence/HuatuoGPT-sft-data-v1)] [[7B](https://huggingface.co/FreedomIntelligence/HuatuoGPT-7B)] [[67f06036](https://huggingface.co/FreedomIntelligence/HuatuoGPT-7B/tree/67f0603659ec598cb72c700fa15434408488f7bd)] [[13B](https://huggingface.co/FreedomIntelligence/HuatuoGPT-13b-delta)] [[4960978c](https://huggingface.co/FreedomIntelligence/HuatuoGPT-13b-delta/tree/4960978c68a8b338ea3115c3b453aae338464b10)] [[7B](https://huggingface.co/FreedomIntelligence/HuatuoGPT-reward-model-7B)] [[b8331632](https://huggingface.co/FreedomIntelligence/HuatuoGPT-reward-model-7B/tree/b83316321b349ccca1c0d2aef0256d6af86861ea)]
+- [*Findings of EMNLP 2023*] **SoulChat** SoulChat fine-tunes ChatGLM-6B to study listening, empathy and comfort in multi-turn dialogue. The authors provide three weight shards and a paper. [South China University of Technology, Guangdong Key Laboratory of Digital Twin Humans] [[Paper](https://arxiv.org/abs/2311.00273)] [[Code](https://github.com/scutcyr/SoulChat)] [[Model](https://huggingface.co/scutcyr/SoulChat)] [[aac9e279](https://huggingface.co/scutcyr/SoulChat/tree/aac9e2792191bc37cc43d952fb450c495de715bb)] [[DOI](https://doi.org/10.18653/v1/2023.findings-emnlp.83)] [[Link](https://aclanthology.org/2023.findings-emnlp.83)] [[Link](https://doi.org/10.48550/arxiv.2311.00273)]
 - [*arXiv*] **Qilin-Med-VL** Training aligns medical images with text before instruction tuning for captions and question answering. Two weight releases are listed for this general Chinese medical comparator. [[Paper](https://arxiv.org/abs/2310.17956)] [[Link](https://arxiv.org/abs/2310.17956v2)] [[Code](https://github.com/williamliujl/Qilin-Med-VL)] [[Link](https://github.com/williamliujl/Qilin-Med-VL/tree/05d04ae9b82470fe6ce45e94fa68b14174736a76)] [[Model](https://huggingface.co/williamliu/Qilin-Med-VL)] [[Chat](https://huggingface.co/williamliu/Qilin-Med-VL-Chat)] [[Dataset](https://huggingface.co/datasets/williamliu/ChiMed-VL)]
-- **PULSE** OpenMEDLab Chinese medical LLM. PULSE-7b is fine-tuned from bloomz-7b1-mt and PULSE-20b from InternLM-20B, for exams, report reading, record structuring, and simulated diagnosis. [Shanghai AI Laboratory] [[Code](https://github.com/openmedlab/PULSE)] [[Model](https://huggingface.co/OpenMEDLab/PULSE-7bv5)]
+- **PULSE** PULSE 7B and 20B use BLOOMZ-7b1-mt and InternLM-20B respectively. Both v5 releases list PyTorch and Safetensors files. The authors specify AGPL-3.0 for the weights and Apache-2. [Shanghai AI Laboratory] [[Code](https://github.com/openmedlab/PULSE)] [[Model](https://huggingface.co/OpenMEDLab/PULSE-7bv5)] [[Link](https://github.com/openmedlab/PULSE/blob/main/MODEL_LICENSE)] [[Link](https://github.com/openmedlab/PULSE/blob/main/LICENSE)] [[48a0fb09](https://huggingface.co/OpenMEDLab/PULSE-7bv5/tree/48a0fb094e3ea51aa5341415377e9a880778fe2d)] [[20B v5](https://huggingface.co/OpenMEDLab/PULSE-20bv5)] [[29198eb5](https://huggingface.co/OpenMEDLab/PULSE-20bv5/tree/29198eb50e300192760c714da0104ca0882745c1)]
 - **MedicalGPT** Open training stack for Chinese medical LLMs (pretrain/SFT/RLHF/DPO), often reused as a baseline pipeline in TCM fine-tuning. [[Code](https://github.com/shibing624/MedicalGPT)]
 - [*arXiv*] **IvyGPT** LLaMA-based Chinese medical QA model fine-tuned with curated clinical QA and RLHF; listed as an open baseline in the CMB paper. arXiv PDF authors at Macao Polytechnic University. [Macao Polytechnic University] [[Paper](https://arxiv.org/abs/2307.10512)] [[Code](https://github.com/Ivy0529/IvyGPT)]
 - [*arXiv*] **DoctorGLM** Early open Chinese consultation model on ChatGLM-6B with LoRA/P-Tuning; a frequent 2023 Chinese medical baseline. [ShanghaiTech University, United Imaging Intelligence et al.] [[Paper](https://arxiv.org/abs/2304.01097)] [[Code](https://github.com/xionghonglin/DoctorGLM)]
 - [*arXiv*] **DISC-MedLLM** Fudan’s Chinese consultation model combines rewritten conversations and knowledge graph questions on Baichuan-13B. [Fudan University] [[Paper](https://arxiv.org/abs/2308.14346)] [[Code](https://github.com/FudanDISC/DISC-MedLLM)] [[Model](https://huggingface.co/Flmc/DISC-MedLLM)] [[Dataset](https://huggingface.co/datasets/Flmc/DISC-Med-SFT)] [[Documentation](https://github.com/FudanDISC/DISC-MedLLM/blob/7e84ece91eb2eebcf0fef336b754510d3ac8c7bb/README.md)] [[Link](https://huggingface.co/Flmc/DISC-MedLLM/tree/c63decba7cb81129fba4157e1d2cc86eca3da44f)] [[Link](https://arxiv.org/abs/2308.14346v1)]
-- [*arXiv*] **ClinicalGPT** BUPT clinical Chinese medical model (BLOOM-7B) fine-tuned on records, knowledge, exams, and multi-turn consults; a common CMB-era baseline. HF hosts a medicalai snapshot. [Beijing University of Posts and Telecommunications] [[Paper](https://arxiv.org/abs/2306.09968)] [[Model](https://huggingface.co/medicalai/ClinicalGPT-base-zh)]
-- **ChatMed** ChatMed series of Chinese medical LLMs, including ChatMed-Consult trained on 500k+ online consultation dialogues. GitHub README cites Wei Zhu and Xiaoling Wang. [East China Normal University] [[Code](https://github.com/michael-wzhu/ChatMed)] [[Model](https://huggingface.co/michaelwzhu/ChatMed-Consult)]
+- [*arXiv*] **ClinicalGPT** ClinicalGPT uses records, medical knowledge, exam questions and multi-turn consultations for fine-tuning. The Chinese base release lists 16 weight shards. [Beijing University of Posts and Telecommunications] [[Paper](https://arxiv.org/abs/2306.09968)] [[Model](https://huggingface.co/medicalai/ClinicalGPT-base-zh)] [[dbbea8f6](https://huggingface.co/medicalai/ClinicalGPT-base-zh/tree/dbbea8f6ace2c98d1657825a0291c36cd17c5f78)] [[Link](https://doi.org/10.48550/arxiv.2306.09968)]
+- **ChatMed** The rank-8 ChatMed-Consult LoRA weights require Chinese-LLaMA-Alpaca-Plus-LoRA-7B. The model card reports over 500,000 training pairs and the public data card lists 110,113. [East China Normal University] [[Code](https://github.com/michael-wzhu/ChatMed)] [[Model](https://huggingface.co/michaelwzhu/ChatMed-Consult)] [[Link](https://huggingface.co/datasets/michaelwzhu/ChatMed_Consult_Dataset)] [[Link](https://github.com/michael-wzhu/ShenNong-TCM-LLM)] [[d7be8b5a](https://huggingface.co/michaelwzhu/ChatMed-Consult/tree/d7be8b5a66407ed4af07585a7cb1531e7910604b)]
 - **ChatGLM-Med** HIT-SCIR ChatGLM-6B instruction-tuned on Chinese medical KGs, sharing data lineage with BenCao/HuaTuo; a frequent CMB baseline. [Harbin Institute of Technology] [[Code](https://github.com/SCIR-HI/Med-ChatGLM)]
 - **CareGPT** Open Chinese medical LLM training stack (pretrain through DPO) with accompanying weights, often used to reproduce Chinese medical fine-tunes. [Macao Polytechnic University] [[Code](https://github.com/WangRongsheng/CareGPT)]
 
@@ -442,7 +444,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 
 </details>
 
-[Third-party GGUF conversions by source model](wiki/Models.md#gguf-conversions)
+[Third-party GGUF conversions by source model](wiki/Models_EN.md#gguf-conversions)
 
 
 </details>
@@ -452,17 +454,17 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 2861 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 2881 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (30)
-- **Multimodal** (183)
+- **Multimodal** (184)
 - **RAG / knowledge graphs** (143)
-- **Prescription** (278)
+- **Prescription** (284)
 - **Extraction / PLM** (35)
 - **Evaluation** (192)
 - **Platforms / tools** (51)
-- **Other methods** (632)
-- **Before LLMs** (1317)
+- **Other methods** (642)
+- **Before LLMs** (1320)
 
 
 </details>
@@ -472,9 +474,9 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 <summary>Datasets</summary>
 
 
-Full list of 758 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 762 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks_EN.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (206) · Formula / extract databases (73) · Clinical structured / prescription sets (30) · General Chinese medical data (19) · East Asian traditional medicine (246) · Books / pretraining corpora (31) · Benchmarks (62) · Exam datasets (14) · Instruction / dialogue datasets (25) · Knowledge graphs (45) · Other (4) · Retrieval training corpora (3)
+- **By category**: Curated lists (210) · Formula / extract databases (73) · Clinical structured / prescription sets (30) · General Chinese medical data (19) · East Asian traditional medicine (246) · Books / pretraining corpora (31) · Benchmarks (62) · Exam datasets (14) · Instruction / dialogue datasets (25) · Knowledge graphs (45) · Other (4) · Retrieval training corpora (3)
 
 
 </details>
@@ -484,7 +486,7 @@ Full list of 758 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wik
 <summary>Surveys</summary>
 
 
-Full list of 368 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 below.
+Full list of 377 surveys is on [Wiki · Surveys](wiki/Surveys_EN.md). The five latest entries follow.
 
 - [*Spectrochim Acta A Mol Biomol Spectrosc*] **Machine learning algorithms empower traditional Chinese medicine: Breakthrough approaches from chemical component analysis to pharmacological mechanism research** This review compares machine learning for compound identification, processing analysis and mechanism studies, drawing on work published from 2022 through 2026. [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42830003/)] [[Europe PMC](https://europepmc.org/article/MED/42830003)] [[DOI](https://doi.org/10.1016/j.saa.2026.128859)]
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Natural product research (2026.12.19) TCM review: Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease. [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
@@ -500,13 +502,13 @@ Full list of 368 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 <summary>Supervisors</summary>
 
 
-[Browse 762 faculty and researcher profiles](wiki/People.md) by region and institution. 352 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
+[Browse 780 faculty and researcher profiles](wiki/People_EN.md) by region and institution. 362 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
 
 **By organization type**
 
 | Category | Count |
 | --- | ---: |
-| Universities | 637 |
+| Universities | 655 |
 | Research institutes | 22 |
 | Industry | 46 |
 | Hospitals | 57 |
@@ -515,29 +517,29 @@ Full list of 368 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 
 | Category | Count |
 | --- | ---: |
-| Beijing | 97 |
+| Beijing | 95 |
 | Tianjin | 33 |
 | Hebei | 5 |
 | Shanxi | 4 |
 | Inner Mongolia | 8 |
-| Liaoning | 10 |
+| Liaoning | 9 |
 | Jilin | 4 |
 | Heilongjiang | 4 |
-| Shanghai | 60 |
-| Jiangsu | 34 |
+| Shanghai | 61 |
+| Jiangsu | 42 |
 | Zhejiang | 18 |
-| Anhui | 12 |
-| Fujian | 14 |
+| Anhui | 13 |
+| Fujian | 18 |
 | Jiangxi | 18 |
 | Shandong | 33 |
 | Henan | 13 |
 | Hubei | 16 |
 | Hunan | 18 |
 | Guangdong | 30 |
-| Guangxi | 12 |
+| Guangxi | 13 |
 | Hainan | 16 |
 | Chongqing | 11 |
-| Sichuan | 34 |
+| Sichuan | 35 |
 | Guizhou | 14 |
 | Yunnan | 9 |
 | Tibet | 3 |
@@ -548,13 +550,21 @@ Full list of 368 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 | Xinjiang | 3 |
 | Hong Kong | 36 |
 | Macao | 25 |
-| Taiwan | 20 |
-| Japan | 15 |
-| Korea | 32 |
+| Taiwan | 25 |
+| Japan | 28 |
+| Korea | 35 |
 | Singapore | 5 |
-| United States | 1 |
-| Australia | 2 |
-| Other | 53 |
+| Malaysia | 10 |
+| Viet Nam | 1 |
+| Thailand | 2 |
+| United States | 4 |
+| Australia | 12 |
+| United Kingdom | 3 |
+| Switzerland | 1 |
+| Belgium | 1 |
+| Greece | 1 |
+| Spain | 1 |
+| Other | 4 |
 
 
 </details>
@@ -575,12 +585,12 @@ Start with a task. Compare how universities teach language models, how a clinica
 <summary>Expert references</summary>
 
 
-The full list of 315 items (including selected News entries cross-listed here) is on [Wiki · Expert references](wiki/Expert.md). Only per-category counts are kept here. Clinical norms, standards, pharmacopoeia, insurance lists, classic formulas, ancient texts, talent, research programs, ethnic medicine, and materia medica—not papers. Prevention schemes, consensuses, nursing plans and CDE guidances already filed under News are cross-listed on the Wiki without duplicating catalog records.
+[Browse 464 references](wiki/Expert_EN.md) by topic, including terminology, devices, herbal materials, testing, pharmacopoeias, historical texts and projects. Relevant news items link to their existing records.
 
 | Category | Count |
 | --- | ---: |
 | Clinical norms | 17 |
-| Standards | 89 |
+| Standards | 238 |
 | Pharmacopoeia & quality | 5 |
 | Insurance & drug lists | 6 |
 | Classic formulas & preparations | 6 |
@@ -598,7 +608,7 @@ The full list of 315 items (including selected News entries cross-listed here) i
 <summary>Patents</summary>
 
 
-[Browse 699 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
+[Browse 744 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
 
 - [*CN123299704A*] **基于超图与多视图融合的中药推荐方法及系统** The proposal combines symptom co-occurrence, herb co-occurrence and links between the two. It was filed on 10 October 2026 and published on 15 December in family 102385543. Family 102385543 [[Publication](https://patents.google.com/patent/CN123299704A/zh)] [[Link](https://eureka.patsnap.com/patent/CN123299704A)]
 - [*CN123277786A*] **一种基于证候锚点与药理靶点的中药组方筛选方法及系统** The proposal organizes pattern features and herb attributes to compare candidate combinations and trace their selection. Family 102363531 [[Publication](https://patents.google.com/patent/CN123277786A/zh)] [[Patent family](https://patents.google.com/patent/CN123277786A/en)]
@@ -614,7 +624,7 @@ The full list of 315 items (including selected News entries cross-listed here) i
 <summary>News</summary>
 
 
-Full list of 161 items is on [Wiki · News](wiki/News.md); latest 5 below.
+Full list of 161 items is on [Wiki · News](wiki/News_EN.md). The five latest items follow.
 
 - [2026.12.21] Xinhua reported on Dec 21, 2026 that traditional medicine experts from Lancang-Mekong countries convened in Phnom Penh to advance regional collaboration and exchange of traditional… [[Link](https://english.news.cn/20261221/273a02f2c5d747a99efaeea618f65372/c.html)]
 - [2026.12.20] Xinhua reported on Dec 20, 2026 that over 30 years since 1996, 17 Chinese medical teams have supported acupuncture services at Katutura Hospital in Namibia. [[Link](https://www.news.cn/world/20261220/3eb6a81c1ff74ccda861a3a194a9ad85/c.html)]

@@ -2,6 +2,8 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
+中文 · [English](News_EN.md)
+
 共 161 条，按时间倒序排列。
 
 [2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2021](#catalog-year-2021)

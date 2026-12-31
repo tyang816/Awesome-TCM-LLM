@@ -145,7 +145,7 @@ tcm-r1:
 tcmchat:
   summary_en: TCMChat studies herbal knowledge questions and recommendation tasks across pretraining and instruction tuning. ZJUFanLab lists the data separately from model checkpoints.
 vitcm-llm:
-  summary_en: Qwen2.5-VL + RAG tongue multimodal clinical framework; MedTCM dataset and TDEU metric (precursor to MMIR-TCM).
+  summary_en: ViTCM-LLM combines tongue image analysis and retrieval-augmented question answering. Its configuration specifies rank-64 LoRA weights for Qwen2.5-VL-32B-Instruct. The 19-file listing contains configuration, tokenizer files and inference code, with no fine-tuned weights found.
 yaoshi-rag:
   summary_en: Uncertain-KG RAG for medicine–food homology dietary recommendation with personalization and explainability.
   name_en: Yaoshi-RAG
@@ -196,7 +196,7 @@ baize-tcm:
   orgs_en:
   - Institute of Chinese Materia Medica, CACMS
 zhifangdantai:
-  summary_en: GraphRAG plus fine-tuning for TCM formula generation, including sovereign-minister-assistant-courier roles, efficacy, contraindications, and tongue and pulse signs. The authors are at Capital Normal University and the University of Queensland. The paper says the weights and dataset are open; those addresses now return 404, so there is no downloadable public release.
+  summary_en: ZhiFangDanTai combines graph retrieval and model fine-tuning for formula generation research. The author’s release lists six Safetensors shards totalling 16.06 GB. The versioned download headers match the file index. Public access to the corresponding dataset remains unconfirmed.
   name_en: ZhiFangDanTai
   orgs_en:
   - Capital Normal University
@@ -227,13 +227,13 @@ huatuo-bencao:
   orgs_en:
   - Harbin Institute of Technology
 chatmed:
-  summary_en: ChatMed series of Chinese medical LLMs, including ChatMed-Consult trained on 500k+ online consultation dialogues. GitHub README cites Wei Zhu and Xiaoling Wang; no standalone journal paper.
+  summary_en: The rank-8 ChatMed-Consult LoRA weights require Chinese-LLaMA-Alpaca-Plus-LoRA-7B. The model card reports over 500,000 training pairs and the public data card lists 110,113. Their exact overlap is unclear. ShenNong covers the TCM branch.
   orgs_en:
   - East China Normal University
 xrayglm:
   summary_en: Chinese multimodal medical LLM for chest X-ray interpretation.
 huatuogpt:
-  summary_en: Large language model trained on Chinese medical corpora (HuaTuoGPT).
+  summary_en: HuatuoGPT 7B uses Baichuan-7B. The 13B release contains only weight changes and requires Ziya-LLaMA-13B-Pretrain-v1. The team also lists a 7B reward model for scoring answers and its instruction data.
   name_en: HuaTuoGPT
   orgs_en:
   - The Chinese University of Hong Kong, Shenzhen
@@ -246,7 +246,7 @@ qizhengpt:
 sunsimiao:
   summary_en: The Qwen2-7B release lists nine weight shards. Earlier Baichuan-7B releases include a merged two-shard model and two differently sized sets of fine-tuned weights. Licence notices differ across generations.
 bianque:
-  summary_en: General Chinese health dialogue model trained on instructions and multi-turn consultations to ask follow-up questions. Version 1.0 provides weights and sample conversations.
+  summary_en: BianQue 1.0 uses ChatYuan-large-v2 for instruction responses and follow-up questions. Its release lists one weight file. Version 2.0 uses ChatGLM-6B with different upstream terms.
   name_en: BianQue
   orgs_en:
   - South China University of Technology
@@ -254,39 +254,39 @@ bianque:
 baichuan-m1:
   title_en: Baichuan-M1
   name_en: Baichuan-M1
-  summary_en: Baichuan's from-scratch open medical LLM (14B), trained on ~20T medical+general tokens across 20+ specialties; a common base for later TCM fine-tunes.
+  summary_en: Baichuan M1 provides six weight shards each for its 14B base and instruction releases. The team reports training from scratch on about 20 trillion medical and general tokens. The project directs commercial users to contact the licensor under its model community agreement.
   orgs_en:
   - Baichuan Intelligence
 baichuan-m2:
   title_en: Baichuan-M2
   name_en: Baichuan-M2
-  summary_en: Baichuan's second open medical reasoning model (32B on Qwen2.5-32B) with a large verifier system and multi-stage RL; strong open-source HealthBench results.
+  summary_en: Baichuan M2 combines automated verification and reinforcement learning on Qwen2.5-32B for medical reasoning. The standard and four-bit releases have 14 and four main shards respectively. Each also contains a draft model for faster generation.
   orgs_en:
   - Baichuan Intelligence
 baichuan-m3:
   title_en: Baichuan-M3
   name_en: Baichuan-M3
-  summary_en: Baichuan's third open medical reasoning model (235B on Qwen3) with SPAR staged RL and fact-aware RL for active inquiry and hallucination control; strong HealthBench and SCAN-bench results.
+  summary_en: Baichuan M3 adapts Qwen3-235B-A22B to elicit missing information and reduce unsupported claims in medical dialogue. The standard release lists 95 main shards plus one draft model. The four-bit release lists 25 shards.
   orgs_en:
   - Baichuan Intelligence
 huatuogpt-ii:
   title_en: HuatuoGPT-II
   name_en: HuatuoGPT-II
-  summary_en: Second HuatuoGPT generation with one-stage medical adaptation; 7B/13B use Baichuan2 backbones and remain a standard Chinese medical baseline.
+  summary_en: HuatuoGPT-II uses Baichuan2 at 7B and 13B and Yi at 34B. The team publishes four- and eight-bit builds for 7B and 34B, along with 480 questions from the TCM track of the pharmacist licensure exam.
   orgs_en:
   - The Chinese University of Hong Kong, Shenzhen
   - Shenzhen Institute of Big Data
 huatuogpt-o1:
   title_en: HuatuoGPT-o1
   name_en: HuatuoGPT-o1
-  summary_en: HuatuoGPT medical complex-reasoning model trained with verifiable problems and a medical verifier. The repository lists 7B, 8B, and 70B checkpoints.
+  summary_en: HuatuoGPT-o1 uses medical questions with checkable answers to train reasoning models. Releases cover 7B, 8B, 70B and 72B, plus two 3B verifiers. The 70B release has conflicting base model sizes in its description and metadata.
   orgs_en:
   - The Chinese University of Hong Kong, Shenzhen
   - Shenzhen Institute of Big Data
 huatuogpt-vision:
   title_en: HuatuoGPT-Vision
   name_en: HuatuoGPT-Vision
-  summary_en: HuatuoGPT multimodal medical model that injects visual knowledge at scale; a common Chinese medical vision baseline.
+  summary_en: HuatuoGPT-Vision combines medical images and text for multimodal questions. The team lists original and Transformers releases for 7B and 34B, a 7B build based on Qwen2.5-VL and 8B alignment weights.
   orgs_en:
   - The Chinese University of Hong Kong, Shenzhen
   - Shenzhen Institute of Big Data
@@ -299,13 +299,13 @@ disc-medllm:
 pulse:
   title_en: PULSE
   name_en: PULSE
-  summary_en: OpenMEDLab Chinese medical LLM. PULSE-7b is fine-tuned from bloomz-7b1-mt and PULSE-20b from InternLM-20B, for exams, report reading, record structuring, and simulated diagnosis.
+  summary_en: PULSE 7B and 20B use BLOOMZ-7b1-mt and InternLM-20B respectively. Both v5 releases list PyTorch and Safetensors files. The authors specify AGPL-3.0 for the weights and Apache-2.0 for the code.
   orgs_en:
   - Shanghai AI Laboratory
 wingpt2:
   title_en: WiNGPT2
   name_en: WiNGPT2
-  summary_en: Winning Health open medical LLM on Qwen for medical QA, record understanding, and multi-turn consults; 7B/14B weights are public.
+  summary_en: WiNGPT2 adapts Qwen for medical questions and multi-turn dialogue. The 14B and 7B chat releases list six and four shards respectively. Check the licensing of the corresponding Qwen version as well.
   orgs_en:
   - Winning Health
 wingpt3:
@@ -344,7 +344,7 @@ chimed-gpt:
 apollo:
   title_en: Apollo
   name_en: Apollo
-  summary_en: FreedomIntelligence multilingual medical LLM (including Chinese) with ApolloCorpus and XMedBench.
+  summary_en: Apollo supports medical question answering in Chinese and other languages. The authors list seven sizes from 0.5B to 72B and offer four of them in GGUF format. Separate resources cover the training corpus and multilingual evaluation.
   orgs_en:
   - The Chinese University of Hong Kong, Shenzhen
   - Shenzhen Institute of Big Data
@@ -362,7 +362,7 @@ medicalgpt:
 soulchat:
   title_en: SoulChat
   name_en: SoulChat
-  summary_en: SCUT mental-health dialogue LLM from the same lab as BianQue; a common Chinese health-conversation baseline.
+  summary_en: SoulChat fine-tunes ChatGLM-6B to study listening, empathy and comfort in multi-turn dialogue. The authors provide three weight shards and a paper. They restrict use to non-commercial research.
   orgs_en:
   - South China University of Technology
   - Guangdong Key Laboratory of Digital Twin Humans
@@ -375,7 +375,7 @@ caregpt:
 bianque-2:
   title_en: BianQue-2
   name_en: BianQue-2
-  summary_en: Second BianQue open consultation model with stronger multi-turn questioning; a common CMB baseline.
+  summary_en: BianQue 2.0 adapts ChatGLM-6B for Chinese health conversations, focusing on when to ask follow-up questions and how to respond in context. Three weight shards are listed. The authors restrict use to non-commercial research.
   orgs_en:
   - South China University of Technology
   - Guangdong Key Laboratory of Digital Twin Humans
@@ -393,13 +393,13 @@ chatglm-med:
   - Harbin Institute of Technology
 ds-cmb:
   title_en: CMB
-  summary_en: FreedomIntelligence comprehensive Chinese medical benchmark (CMB-Exam ~280k items plus CMB-Clin cases); the most common non-TCM comparison board in TCM LLM papers.
+  summary_en: CMB-Exam has six categories and 28 subcategories. The authors report 269,359 training questions, 280 validation questions and 11,200 test items. CMB-Clin adds 74 complex consultations. Test answers were corrected in February 2024.
 ds-cmexam:
   title_en: CMExam
   summary_en: Over 60,000 examination questions have annotations such as disease group and department. The authors specify research use. The repository software label does not settle question rights.
 ds-huatuo-26m:
   title_en: Huatuo-26M
-  summary_en: Huatuo-26M is a Chinese medical QA project. The checked Huatuo26M-Lite card reports about 178,000 examples. Cite the subset separately from the full project.
+  summary_en: The authors report 25,341,578 filtered online consultations, 798,444 graph-derived questions and 364,420 encyclopaedia questions. The approximately 178,000-item Lite release and 6,000-item test subset should be counted separately from the source collections.
 ds-promptcblue:
   title_en: PromptCBLUE
   summary_en: PromptCBLUE recasts 16 Chinese medical tasks as generation instructions. It provides post-processing and scoring code with examples illustrating the format.
@@ -443,7 +443,7 @@ ds-oasis-kiom:
 clinicalgpt:
   title_en: ClinicalGPT
   name_en: ClinicalGPT
-  summary_en: BUPT clinical Chinese medical model (BLOOM-7B) fine-tuned on records, knowledge, exams, and multi-turn consults; a common CMB-era baseline. HF hosts a medicalai snapshot.
+  summary_en: ClinicalGPT uses records, medical knowledge, exam questions and multi-turn consultations for fine-tuning. The Chinese base release lists 16 weight shards. The authors specify research only and exclude commercial and clinical use.
   orgs_en:
   - Beijing University of Posts and Telecommunications
 iflytek-spark-med:
@@ -513,7 +513,7 @@ tcm-ancient-books:
   summary_en: The project lists nearly 700 transcriptions by number and title. Verify editions and editorial history before citing these texts.
 shizhen-pretrain:
   title_en: TCM-Pretrain-Data-ShizhenGPT
-  summary_en: The paper reports 11.92B tokens at stage one, including 6.3B TCM tokens. Multimodal stage two is given as 3.8B in the text and 3.84B in the appendix. All 61 listed paths and Git blob IDs match the mirror.
+  summary_en: The first stage has 11.92 billion tokens, including 6.3 billion from TCM. The main text and appendix report 3.8 and 3.84 billion multimodal tokens for stage two. All 61 entries in the CarsonnnNN listing match the original. A1C supplies the textbook subset in 20 Parquet files.
 sylvanl-pretrain:
   summary_en: SylvanL lists seven JSON files of case material, books and knowledge text plus a dataset descriptor for continued ChatTCM pretraining.
 classical-tcm-canon:
@@ -555,7 +555,7 @@ ds-tcm-tongue:
   summary_en: The 6,719 images split into 5,594 for training, 572 for validation and 553 for testing. Dryad v5 uses the title TMC-Tongue. Its prose mentions 21 classes, but the mapping is 0–19 with xinfeitu at 18 and xinfeiao at 19. Compare the last two labels across releases.
 ds-tcm-vision:
   title_en: TCM-Vision-Benchmark
-  summary_en: The ShizhenGPT visual benchmark covers herbs, tongue images, eyes and other tasks. The introduction says seven sections. Eight table rows sum to 7,204 samples before any cross-task deduplication. All four file IDs match the mirror.
+  summary_en: Shizhen’s visual benchmark covers medicinal materials, tongues and eyes. The card describes seven parts. Its eight table rows total 7,204 entries. Both listings have four identical file identifiers, including the annotations and image archive. Overlap across tasks remains unverified.
 ds-tcmbench:
   summary_en: TCMBench has three levels and 13 subtasks. The earlier repository lists three small JSON files and a factual scoring script. The newer project adds examples and further scoring tools. The availability of the full question bank remains unconfirmed.
 ds-tcmeval-sdt:
@@ -570,7 +570,7 @@ ds-med-exam:
   name_en: Chinese medical examinations for language models
 ds-tcm-text-exams:
   title_en: TCM-Text-Exams
-  summary_en: The card lists 1,088 questions. Three professional exams in 2024 contribute 802, with another 147 and 139 from two postgraduate groups.
+  summary_en: The five TCM examination sets total 1,088 questions. The 2024 pharmacist, physician and assistant physician sets contain 480, 184 and 138 items respectively. Two postgraduate entrance sets add 147 and 139 items. The listing has one JSON file.
   name_en: ShizhenGPT text exam benchmark
 ds-neijing-sft:
   title_en: neijing-sft-v1.2
@@ -584,7 +584,7 @@ ds-cmtmedqa:
   summary_en: The project reports about 70,000 Chinese medical dialogues and a separate 1,000-item test set including 200 safety questions. Coverage extends beyond TCM. Check data governance before use.
 ds-chatmed-consult:
   title_en: ChatMed_Consult_Dataset
-  summary_en: Chinese online-consultation set of 110,113 pairs. The questions come from consultation sites and the answers were written by GPT-3.5.
+  summary_en: The data card reports 110,113 online questions with GPT-3.5 responses. The model description mentions over 500,000 training pairs. Their overlap is unclear. The licence field says CC BY 4.0 and the text says CC BY-NC 4.0.
 ds-medchatzh:
   title_en: MedChatZH
   summary_en: MedChatZH lists about 764,000 medical instruction conversations and two million mixed conversations. They may overlap. Three matching mirror files are counted once. The authors limit use to non-commercial research.
@@ -594,7 +594,7 @@ ds-shennong:
   name_en: ShenNong_TCM_Dataset v0.2
 ds-shizhen-sft:
   title_en: TCM-Instruction-Tuning-ShizhenGPT
-  summary_en: The data card lists about 87K text, 67K visual and 91K speech instructions. Table 3 of the preprint also covers ECG and other signals, totalling 311,232 across eight rows. Cite the release you actually used.
+  summary_en: The card reports about 87,000 text, 67,000 image and 91,000 speech instructions. Table 3 of the preprint also includes signals such as ECG and totals 311,232 examples across eight rows. The two listings have 13 matching file identifiers. Specify the source of the counts.
   name_en: ShizhenGPT instruction data
 ds-tcmchat-600k:
   title_en: TCMChat-dataset-600k
@@ -778,7 +778,7 @@ tcm-ds:
   orgs_en:
   - Macau University of Science and Technology
 tcm-visresolve:
-  summary_en: Qwen2.5-VL-based dried-herb recognition and clinical MCQ model. The authors' model card reports 163 herb categories, 220,000 images, and 220,000 MCQs containing 880,000 answer options.
+  summary_en: TCM-VisResolve adapts Qwen2.5-VL to recognise dried herbs and answer clinical multiple-choice questions. The authors report 220,000 images across 163 classes and 220,000 questions. The current version lists four weight shards.
   name_en: TCM-VisResolve (TCM-VR)
   orgs_en:
   - Yunnan Minzu University
@@ -1968,7 +1968,7 @@ ds-famous-old-tcm-cases:
 ds-tcmle:
   summary_en: 'Chinese TCM practitioner licensing question bank with 7,956 items: 2,700 assistant-practitioner and 5,256 practitioner questions, including past papers and mocks.'
 ds-pharmacist-tcm-2023:
-  summary_en: TCM Pharmacy track items from the 2023 Chinese National Pharmacist Licensure Examination; the card says they were collected online and points to FreedomIntelligence/HuatuoGPT-II.
+  summary_en: The HuatuoGPT-II evaluation lists 480 questions from the TCM track of the 2023 pharmacist licensure exam in one JSONL file. The card says the items were collected online. Verify rights to the exam materials separately.
 ds-tw-moe-tcm-mcq:
   summary_en: Past national TCM exam questions from Taiwan's Ministry of Examination; the README gives ROC years 96–111 excluding 110, and the repository file is basic theory of traditional Chinese medicine.csv.
 ds-jtb-tw-tcm-exam:
@@ -2351,7 +2351,7 @@ gbt-iso-18668:
   name_en: Comparing GB/T 31774 and ISO 18668 codes for Chinese medicines
 gbt-12346-interpret:
   summary_en: This article interprets the 2021 revision of GB/T 12346 against the 2006 edition, covering terminology, anatomical descriptions and proportional measurements for locating points.
-  name_en: Changes to the national standard for naming and locating acupuncture points
+  name_en: 《经穴名称与定位》（GB/T 12346–2021）标准解读
 kampo-icd-modules:
   summary_en: At a Kampo clinic, relates ICD-10 diagnoses of patients aged 20 or older, seen from October 2014 through June 2019, to ICD-11 traditional-medicine modules such as heat–cold and excess–deficiency.
 icd11-ch26-supplement:
@@ -2562,11 +2562,11 @@ breast-tcm-nn:
 ggn-tcm-risk:
   summary_en: Assesses how pulmonary ground-glass nodules may progress, combining imaging with traditional Chinese medicine symptoms. Journal of Integrative Medicine, 2026.
 tcm-qwen25-7b-sft:
-  summary_en: TCM fine-tuning of Qwen2.5-7B. The original repository provides full weights. A third party lists twelve GGUF files.
+  summary_en: The Qwen2.5-7B TCM question answering release lists four original weight shards. A third party lists twelve GGUF files. Record the precision used when comparing results.
 qwen35-9b-tcm-cpt:
-  summary_en: 'Full weights after continued pretraining of Qwen3.5-9B on traditional Chinese medicine: one bfloat16 safetensors file of about 17.9 GB, Apache-2.0, uploaded in July 2026. The model card still calls this stage a LoRA, but the repository has no separate adapter file.'
+  summary_en: The project continues pretraining Qwen3.5-9B on TCM text. The fixed release lists one 17.91 GB Safetensors file. The author limits the intended use to academic research.
 tcm-constitution-gguf:
-  summary_en: Quantized Qwen3-8B weights for traditional Chinese medicine constitution, with q4, q5, and q8 GGUF files under Apache-2.0. Uploaded in September 2026.
+  summary_en: This Qwen3-8B release covers constitution classification and basic TCM knowledge. The listing contains Q4_K_M, Q5_K_M and Q8_0 GGUF files. The F16 file mentioned in the card is absent from this revision.
 tcmdata:
   summary_en: An R package for target-oriented network pharmacology and AI-assisted interpretation in traditional Chinese medicine. Current Molecular Pharmacology, 2026.
 who-wpro-tm-2007:
@@ -2591,11 +2591,11 @@ news-202610-hanpai-data-trade:
 news-202609-gam-data-registration:
   summary_en: China News of TCM reports on 24 September on registration of Guang’anmen’s chronic-gastritis dataset and a trusted data space for disease-specific TCM research; the report provides no public download.
 tcm-qwen35-9b-sft-r2:
-  summary_en: A Qwen3.5-9B-Base TCM CPT/SFT checkpoint reporting 616M training tokens and 21,586 SFT samples. Four BF16 shards are present. Training is text-only despite retained vision components; no tongue-diagnosis validation or added license is stated.
+  summary_en: The author reports continued pretraining on roughly 616 million tokens followed by 21,586 instruction examples. The four Qwen3.5-9B-Base weight shards retain visual components. Training was text-only and tongue image recognition remains unverified.
 mimo-tcm-andrology-lora:
-  summary_en: A downloadable LoRA adapter on MiMo-V2.6-Distill-Qwen-9B for TCM andrology diagnosis and herb-name generation, without doses. Restricted to non-commercial research; the author reports weaker follow-up matching than copying the previous prescription, and the source-data card states no IRB review or patient consent.
+  summary_en: The project lists one set of fine-tuned weights for MiMo-V2.6-Distill-Qwen-9B. The associated data card reports that ethics review and informed consent were not obtained. This entry is for documentation only.
 fu-tcm-9b:
-  summary_en: The fudanxai account hosts 9.41B BF16 parameters in eight safetensors shards under an Apache-2.0 tag. The card contains only the license, with no training, evaluation or institutional documentation; the account name is not treated as verified affiliation.
+  summary_en: Eight shards for the 9B release total 18.82 GB. Its card lists Apache-2.0 without describing training or evaluation. The materials do not establish that it used the same training protocol as the 27B model.
 ds-tcm-ancient-modern-metadata:
   summary_en: 'Public metadata for a controlled classical-to-modern TCM corpus: 9,610 indexed records, frozen splits, edition provenance and hashes, plus ten independent demonstration pairs. Experimental passages, reference translations and teacher traces are withheld; this is not 9,610 downloadable training pairs.'
 ds-fu-tcm:
@@ -2774,7 +2774,7 @@ person-hao-bowen:
   - School of Management, Capital Normal University
 person-zhou-zuojian:
   name_en: Zuojian Zhou
-  summary_en: Professor and doctoral supervisor at Nanjing University of Chinese Medicine, and lead of the TCM artificial-intelligence cross-discipline. Works on TCM AI, health IoT, and intelligent devices. The faculty profile combines connected health devices, service recommendation and Chinese medicine AI with mentoring for innovation competitions.
+  summary_en: Professor and doctoral supervisor at Nanjing University of Chinese Medicine. Zhou led the 2026 AI in Chinese medicine microprogramme and coauthored studies of digital examination methods, three-dimensional body modelling, entity recognition in the Treatise on Cold Damage and retrieval-augmented question answering.
   orgs_en:
   - School of Artificial Intelligence and Information Technology, Nanjing University of Chinese Medicine
 person-meng-zhaopeng:
@@ -3154,7 +3154,7 @@ person-liao-jie:
   - Zhejiang University
 person-yang-tao:
   name_en: Tao Yang
-  summary_en: Professor and master's supervisor in the School of Artificial Intelligence and Information Technology, Nanjing University of Chinese Medicine. Works on TCM AI, multimodal tongue diagnosis, and medical-case knowledge graphs. The school lists work in medical information education and Chinese medicine AI, including national science foundation projects and national research program subprojects.
+  summary_en: Vice dean and master’s supervisor in AI and information technology at Nanjing University of Chinese Medicine. Yang studies multimodal tongue analysis, medical case knowledge graphs and body features used in visual inspection. The university lists Yang on its 2026 AI in Chinese medicine teaching team.
   orgs_en:
   - School of Artificial Intelligence and Information Technology, Nanjing University of Chinese Medicine
 person-wang-tianshu:
@@ -3471,7 +3471,7 @@ person-yan-jianjun:
   - East China University of Science and Technology
 person-luo-zhiming:
   name_en: Zhiming Luo
-  summary_en: Associate professor and doctoral supervisor at Xiamen University. Works on temporal graphs of disease progression, clinical text extraction, and TCM evaluation platforms. One pediatric project maps changes in illness over time to study word segmentation and medical entity recognition in clinical notes.
+  summary_en: Associate professor and doctoral and master’s supervisor at Xiamen University. Luo studies tokenisation and entity recognition in paediatric TCM records and works on clinical evaluation platforms and cross-domain tongue image segmentation.
   orgs_en:
   - School of Informatics, Xiamen University
 person-zan-hongying:
@@ -3817,7 +3817,7 @@ person-cai-yiheng:
   - Faculty of Information Technology, Beijing University of Technology
 person-wang-yanhui:
   name_en: Yanhui Wang
-  summary_en: Professor and master's supervisor at Xiamen University School of Medicine. Works on clinical tongue diagnosis and tongue-diagnosis support systems.
+  summary_en: A 2023 Xiamen University lecture profile describes Wang as a professor and master’s supervisor. The university’s Xiang’an Hospital lists research on tongue features and a project to digitise Chinese medicine diagnosis and treatment in Fujian and Taiwan.
   orgs_en:
   - School of Medicine, Xiamen University
 person-zhang-shaoliang:
@@ -4520,7 +4520,7 @@ person-xie-mengzhou:
   - School of Traditional Chinese Medicine, Hunan University of Chinese Medicine
 person-lin-xuejuan:
   name_en: Xuejuan Lin
-  summary_en: Doctoral supervisor at Fujian University of Traditional Chinese Medicine. The listed direction is acquisition and standardization of four-examination information.
+  summary_en: The 2026 doctoral list at Fujian University of Traditional Chinese Medicine names Lin for data acquisition and standardisation across the four examinations. Lin is a co-inventor on a patent application for examination equipment and was a co-corresponding author of a machine learning study combining tongue coating and breath data.
   orgs_en:
   - College of Traditional Chinese Medicine, Fujian University of Traditional Chinese Medicine
 person-xiao-xiaohe:
@@ -4615,12 +4615,12 @@ person-hu-zhixi:
   - Hunan University of Chinese Medicine
 person-li-candong:
   name_en: Candong Li
-  summary_en: Fuzhou. Professor and doctoral supervisor at Fujian University of Traditional Chinese Medicine, and chief scientist at the Xinhuangpu joint innovation institute. Works on Chinese medical diagnosis.
+  summary_en: Professor at Fujian University of Traditional Chinese Medicine and chief scientist at the Xinhuangpu joint innovation institute. The university’s 2026 doctoral list included Li for health state recognition and pattern differentiation. Research includes digital examination methods, syndrome classification and tongue segmentation.
   orgs_en:
   - Fujian University of Traditional Chinese Medicine
 person-li-shaozi:
   name_en: Shaozi Li
-  summary_en: Xiamen. Professor and doctoral supervisor at Xiamen University, and doctoral supervisor in Chinese diagnostics at Fujian University of Traditional Chinese Medicine. Works on intelligent science and intelligent Chinese-medicine information processing.
+  summary_en: Professor and doctoral supervisor at Xiamen University. Fujian University of Traditional Chinese Medicine listed Li for AI and data-driven diagnostics in its 2021 doctoral catalogue. His work includes combining information from the four examinations, cross-domain tongue segmentation and syndrome classification.
   orgs_en:
   - Xiamen University
 person-liu-kunhong:
@@ -4938,7 +4938,7 @@ person-khoo-christopher:
   orgs_en:
   - Nanyang Technological University, Singapore
 fu-tcm-27b:
-  summary_en: A 27B multimodal TCM LLM from Fudan University and collaborators, trained with Bianzheng-Grounded Policy Optimization so that four-examination evidence, intermediate bianzheng fields, and syndrome labels are explicit targets. Twelve Apache-2.0 BF16 shards are on Hugging Face; accuracy figures are author-reported.
+  summary_en: Fu-TCM 27B learns to connect evidence from the four examinations to intermediate findings and syndrome patterns. Its twelve weight shards total about 54.71 GB. The card labels the weights Apache-2.0. The paper describes training and evaluation.
 fu-tcm-bgpo-paper:
   summary_en: Paper introducing the Fu-TCM multimodal diagnostic-reasoning framework and Bianzheng-Grounded Policy Optimization. The authors report that Fu-TCM-27B leads six TCM text, vision, and syndrome-differentiation benchmarks on macro-average accuracy. The internally built Fu-bianzheng and related benches are not independently released.
 chattcm-yuan2025:
@@ -6743,7 +6743,7 @@ course-cdutcm-bone-setting:
 expert-natcm-tcm-medical-technique-manual-2026: NATCM General Office notice issuing the TCM Medical Techniques Manual (2026 Edition) (国中医药综医政函〔2026〕212号), with 638-page official PDF.
 expert-iso-20255-2026-epimedium:
   summary_en: ISO 20255:2026, published in September 2026, sets minimum requirements and test methods for wild and cultivated Epimedium herb. Its catalogue title names four source species.
-  name_en: ISO 20255:2026《中医药－淫羊藿》（Traditional Chinese medicine — Epimedium herb）国际标准
+  name_en: ISO 20255:2026 · Traditional Chinese medicine — Epimedium brevicornu, Epimedium sagittatum, Epimedium pubescens, and Epimedium koreanum herb
 expert-natcm-cuba-mou-traditional-medicine-2026: NATCM and the Cuban Ministry of Public Health signed an MoU on traditional medicine cooperation in Havana (15 Dec 2026; NATCM posted 18 Dec 2026).
 expert-beijing-7th-shicheng-list-2026: Beijing Administration of TCM notice (京中医药科字〔2026〕87号, 26 Oct 2026) publishing 200 mentors and 399 apprentices for the 7th municipal TCM academic inheritance program.
 news-202612-hkbu-lzu-ace-imed: Hong Kong Baptist University and Lanzhou University launched ACE-iMed (2026-12-16), an AI-empowered clinical evidence platform for integrated Chinese-Western medicine covering 8 common diseases, 120+ clinical questions, and 120,000+ Chinese and English papers in trilingual search.
@@ -6777,7 +6777,11 @@ course-fjzyy-diagnostics:
   name_en: Diagnostics in Chinese medicine
   summary_en: The inspection chapter compares four traditional descriptions of shen. List the visible details in a teaching example before matching them to the interpretive categories used in class.
 expert-natcm-grassroots-tcm-tech-manual-2026: NATCM General Office notice (2026-10-15) issuing the Grassroots TCM Appropriate Techniques Manual (2026 Edition), with official 260-page PDF.
-expert-iso-21300-2026-cmm: ISO 21300:2026 (Edition 2, published 2026-11) specifying general guidelines and specification categories for Chinese materia medica under ISO/TC 249.
+expert-iso-21300-2026-cmm:
+  summary_en: The second edition explains how to categorize medicinal materials and prepare corresponding quality specifications.
+  name_en: ISO 21300:2026 · Traditional Chinese medicine — Guidelines and specification for Chinese materia medica
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
 expert-natcm-nmpa-88-classical-formulas-draft-2026: NATCM and NMPA joint notice (2026-10-20) seeking public comments on the Key Information Table for 88 Ancient Classical Formulas (59 Han, 10 Tibetan, 10 Mongolian, 9 Uyghur), with official PDFs.
 expert-hunan-shicheng-exam-2026: Hunan Provincial Administration of TCM notice (2026-07-14) on the 2026 traditional medicine apprenticeship and special-expertise physician qualification examinations.
 expert-gbt-46946-2025-tibetan-disease-en-2026: Release of the English edition of GB/T 46946-2025 Classification and Codes of Tibetan Medicine Diseases (2026-10-18), China's first foreign-language national standard in ethnic medicine covering 3,036 terms aligned with WHO ICD-11.
@@ -7210,7 +7214,7 @@ ds-shizhengpt-derived-kb:
   summary_en: A third party indexes text, vectors and images derived from ShizhenGPT source materials. Cite both the original and the derived release.
 ds-tcmindex-hub:
   name_en: TCM Index multilingual topic directory
-  summary_en: The publisher reports 30,324 topics. This catalogue documents versions, counting units and source links for 31 topics. Their records can overlap.
+  summary_en: The publisher reports 30,324 topics with possible overlap. Kaggle version 7 lists MIT in its licence field. Its description and the Hugging Face and GitHub pages specify CC BY 4.0. Confirm which terms cover the intended material with the publisher.
 repo-lingshu-smart-link:
   name_en: LingshuSmartLink
   summary_en: This LangChain project combines classical text processing with a multimodal consultation workflow coordinated by several agents. No license was identified in the repository metadata.
@@ -7673,13 +7677,13 @@ paper-pmid-41797935:
   name_en: Simultaneous multimodal detection of hand acupoints and reflex zones for acupuncture robots
   summary_en: MIMO-HAR combines modalities and tasks to detect hand acupoints and reflex zones. Point and region annotations need separate evaluation.
 surv-pmid-41741999:
-  name_en: 'Current research on intelligent acupuncture robots: breakthroughs and challenges in key technologies'
+  name_en: 智能针灸机器人研究现状：关键技术突破与挑战
   summary_en: The review separates research on localization, motion acquisition and human interaction to identify the evidence needed for each robotic subsystem.
 paper-pmid-43039829:
-  name_en: Dilemmas of acupuncture data in research databases and considerations for the construction of specialized databases based on literature analysis
+  name_en: 基于文献分析的研究型数据库中针灸数据困境与专项数据库建设思考
   summary_en: A source-tracing study follows 91 articles back to their databases and compares documentation needs across observational and interventional research.
 paper-pmid-42744631:
-  name_en: Research on manipulation acquisition and operational standardization assessment of dynamic moxibustion based on computer vision technology
+  name_en: 基于计算机视觉技术的动灸手法采集与操作规范性评估研究
   summary_en: The study compares computer vision measurements from 30 operators divided into three experience groups to assess movement standardization.
 paper-pmid-40708787:
   name_en: A YOLOv11-based AI system for keypoint detection of auricular acupuncture points in traditional Chinese medicine
@@ -7694,19 +7698,19 @@ paper-pmid-39806354:
   name_en: 'Exploring the role of moxibustion robots in teaching: a cross-sectional study'
   summary_en: A survey of 250 university participants examines engagement and evaluation across preparation, class participation and consolidation in robot-assisted instruction.
 paper-pmid-40954051:
-  name_en: A machine learning-based trajectory predictive modeling method for manual acupuncture manipulation
+  name_en: 一种基于机器学习的针刺手法轨迹预测建模方法
   summary_en: The study treats four motion patterns as sequences and examines how well a learning model predicts their trajectories over time.
 paper-pmid-40670162:
-  name_en: Acupuncture clinical decision support system：application of AI technology in acupuncture diagnosis and treatment
+  name_en: 针灸临床决策支持系统：AI技术在针灸诊疗中的应用
   summary_en: The paper examines AI-assisted decision support in acupuncture and discusses design challenges including data security.
 paper-pmid-40097227:
-  name_en: Development of an abdominal acupoint localization system based on AI deep learning
+  name_en: 基于人工智能深度学习的腹针穴位辅助定位系统的研发
   summary_en: A multitask convolutional network studies landmark localization in abdominal images. It provides a comparison point for work on hand and ear images.
 paper-pmid-40954048:
-  name_en: Research on machine-learning quantitative evaluative model of manual acupuncture manipulation based on three-dimensional motion tracking technology
+  name_en: 基于三维运动跟踪技术的针刺手法机器学习量化评价模型研究
   summary_en: The paper compares five algorithms including logistic regression and random forests for quantitative assessment using three-dimensional movement records.
 surv-pmid-40369913:
-  name_en: Research status of automatic localization of acupoint based on deep learning
+  name_en: 基于深度学习的腧穴自动定位研究现状
   summary_en: The review organizes deep learning studies by dataset construction, network design and localization evaluation, making differences between studies easier to trace.
 paper-pmid-39624458:
   name_en: Real-time location of acupuncture points based on anatomical landmarks and pose estimation models
@@ -8184,21 +8188,33 @@ tongue-phenotyping-pipeline:
 expert-iso-ts-16601-2026:
   name_en: ISO/TS 16601:2026 · PICO model for TCM clinical studies
   summary_en: Defines categories and attributes for extracting population, intervention, comparison and outcome data. Useful when auditing missing fields in automated evidence extraction.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 215)
 expert-iso-ts-18790-1-2015:
   name_en: ISO/TS 18790-1:2015 · Profiling and classifying TCM informatics standards
   summary_en: Provides common concepts for describing and aligning informatics standards. ISO records a 2022 confirmation of this edition.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 215)
 expert-iso-ts-22558-2019:
   name_en: ISO/TS 22558:2019 · Classification of TCM datasets
   summary_en: Covers classification and coding of TCM datasets for resource inventories and integration. ISO explicitly excludes Japanese Kampo from this specification.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 215)
 expert-iso-ts-5346-2022:
   name_en: ISO/TS 5346:2022 · Concept relations in TCM clinical decision support
   summary_en: Describes categories and relationship constraints for knowledge representation in decision support. ISO excludes the design and management of AI diagnosis and treatment.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 215)
 expert-iso-ts-16277-1-2015:
   name_en: ISO/TS 16277-1:2015 · Clinical findings in Chinese, Japanese and Korean traditional medicine
   summary_en: A framework for a subset of clinical findings in three traditions. Individual definitions and translations require separate vocabularies. ISO records a 2026 confirmation.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 215)
 expert-iso-22894-2020:
   name_en: ISO 22894:2020 · TCM pulse waveform format
   summary_en: Applies medical waveform encoding rules to pulse recordings. Compare formats before comparing signal-processing pipelines. ISO records a 2026 confirmation.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
 expert-gb-t-38327-2019:
   name_en: GB/T 38327-2019 · Classifying TCM datasets
   summary_en: Useful when assigning categories to datasets. Compare the stated scope of ISO/TS 22558. The public catalogue flags the text as unavailable there.
@@ -8566,22 +8582,22 @@ paper-pmid-41182266:
   name_en: AI in acupuncture · Research group recommendations
   summary_en: Eleven authors contributed recommendations from the Society for Acupuncture Research special interest group on AI and digital health. The article appeared online in October 2025 and in the December issue on pages 1012–1020.
 survey-pmid-41558714:
-  name_en: '[Application prospect of artificial intelligence in basic research of acupuncture and moxibustion]'
+  name_en: 人工智能在针灸基础研究中的应用前景分析
   summary_en: This review organises AI methods by research stage, including literature work and experimental analysis. The online and issue years differ.
 paper-pmid-41074510:
-  name_en: '[An interpretable machine learning modeling method for the effect of manual acupuncture manipulations on subcutaneous muscle tissue]'
+  name_en: 一种可解释的针刺操作作用于皮下肌肉组织的机器学习建模方法
   summary_en: Depth-camera hand motion and ultrasound observations are paired and transformed into interpretable features. The study illustrates synchronised measurements across devices.
 paper-pmid-40229151:
-  name_en: '[Application and considerations of artificial intelligence and neuroimaging in the study of brain effect mechanisms of acupuncture and moxibustion]'
+  name_en: 人工智能与神经影像学在针灸脑效应机制研究中的应用与思考
   summary_en: The paper discusses AI in structural, functional and metabolic imaging research. Compare the input modality and question addressed by each study.
 survey-pmid-39111799:
-  name_en: '[Research status and prospect of the application of artificial intelligence in the acupuncture and moxibustion field based on bibliometric]'
+  name_en: 文献计量视域下人工智能在针灸领域应用的研究现状及展望
   summary_en: The review searches CNKI, Wanfang, VIP, PubMed and Web of Science through 17 September 2023. Its coverage can be compared with single-index studies.
 paper-pmid-37322986:
   name_en: 'Artificial intelligence in acupuncture: A bibliometric study'
   summary_en: Maps countries, institutions, co-authorship and co-citation using Web of Science. Co-authorship alone does not establish academic supervision.
 paper-pmid-33415886:
-  name_en: '[Progress and prospect of machine learning in research of acupuncture and moxibustion]'
+  name_en: 机器学习在针灸研究领域的应用现状与展望
   summary_en: A 2020 overview of machine learning in acupoint specificity and manipulation research. It provides a historical reference for subsequent method changes.
 paper-pmid-34891785:
   name_en: A Combined Deep Learning and Anatomical Inch Measurement Approach to Robotic Acupuncture Points Positioning
@@ -9520,18 +9536,18 @@ ds-kyoto-rb00000578:
   summary_en: Letters and short essays by Gotō Konzan and correspondents preserve reading marks and red comments. Separate quoted classics from later annotation.
   orgs_en: []
 paper-pmid-43162197:
-  name_en: 'From experience to data: integration and innovation of AI in acupoint optimization and quantification of acupuncture'
-  title_en: 'From experience to data: integration and innovation of AI in acupoint optimization and quantification of acupuncture'
+  name_en: 从经验到数据：AI在穴位优选与针刺量化中的融合与创新
+  title_en: 从经验到数据：AI在穴位优选与针刺量化中的融合与创新
   summary_en: The review compares knowledge graphs from historical texts, clinical record mining and the measurement of acupuncture techniques. Point selection and motion measurement are separate tasks.
   orgs_en: []
 paper-pmid-36484197:
-  name_en: Visualization and application method of acupuncture-moxibustion knowledge of senile dementia in ancient books based on partial order structure
-  title_en: Visualization and application method of acupuncture-moxibustion knowledge of senile dementia in ancient books based on partial order structure
+  name_en: 基于偏序结构的老年痴呆古籍针灸知识可视化及应用方法探究
+  title_en: 基于偏序结构的老年痴呆古籍针灸知识可视化及应用方法探究
   summary_en: The authors use partial orders to visualise how historical acupuncture entries on dementia in older adults relate to each other.
   orgs_en: []
 paper-pmid-40518792:
-  name_en: Study on knowledge organization and representation of medical records of stroke treated with acupuncture and moxibustion in ancient time
-  title_en: Study on knowledge organization and representation of medical records of stroke treated with acupuncture and moxibustion in ancient time
+  name_en: 古代针灸治疗中风医案知识组织与表示研究
+  title_en: 古代针灸治疗中风医案知识组织与表示研究
   summary_en: The fifth edition of Zhonghua Yidian supplied 43 stroke cases from 18 historical books. The study describes 462 knowledge elements and 315 semantic associations.
   orgs_en: []
 paper-pmid-41059207:
@@ -9617,7 +9633,7 @@ paper-pmid-15762473:
 ds-nb-tcm-chm:
   name_en: NB-TCM-CHM
   title_en: NB-TCM-CHM
-  summary_en: Compare 3,384 web images with 400 pharmacy phone photos of the same 20 fruit classes. Version 2 remains the replication reference. Version 3 reports the same counts. File identity is unverified.
+  summary_en: The Ningbo University team reports 3,384 web images and 400 pharmacy photographs of 20 medicinal fruits. Releases dated 15, 20 and 21 September 2023 report the same counts. This entry retains version 2 and its contributor list. Image-level equivalence remains unverified.
   orgs_en: []
 ds-chm-figshare-31136233:
   name_en: Image dataset of toxic Chinese herbal medicines
@@ -9677,7 +9693,7 @@ protocol-deepseek-trust:
 ds-tcm-reasoning-stuart:
   name_en: TCM LLM Clinical Reasoning Evaluation Dataset
   title_en: TCM LLM Clinical Reasoning Evaluation Dataset
-  summary_en: A clinical reasoning evaluation entry by Laurel Stuart. The record identifies a dataset version. Sample size, scoring, file availability and licensing still need verification.
+  summary_en: Laurel Stuart designed 12 TCM clinical reasoning prompts and collected answers from GPT, Claude, Gemini, Heidi and OpenEvidence. The eight scoring dimensions include risk recognition, pattern identification and invented details. Responses and scores are listed in separate CSV files.
   orgs_en: []
 ds-heilongjiang-medicinal-crop-production:
   name_en: Heilongjiang medicinal crop production · 1982
@@ -10924,16 +10940,16 @@ paper-pmid-38650693:
   name_en: Prompt learning for an acupuncture and tuina graph
 paper-pmid-35272414:
   summary_en: The authors discuss three approaches to identifying terms and outline a workflow covering preprocessing, sequence labelling, training and evaluation. The workflow is a proposal for work on acupuncture papers.
-  name_en: Identifying terms in clinical acupuncture papers
+  name_en: 针刺临床文献自然语言处理中术语的智能化标注和抽取方法
 paper-pmid-36075607:
   summary_en: The paper distinguishes a point on the skin from a spatial representation of an acupoint. It separates class membership, interior–exterior pairing, location and mapping.
-  name_en: Representing meridians and acupoints in an ontology
+  name_en: 顶层本体指导下的经络腧穴语义框架构建探索研究
 paper-pmid-40369928:
   summary_en: Using the Foundational Model of Anatomy and TCMLS, the authors describe how to model anatomical entities and attributes for points on the hand Taiyin lung meridian. This is a worked example.
-  name_en: Acupoint anatomy using the lung meridian as an example
+  name_en: 腧穴解剖本体构建路径探析
 paper-pmid-36633243:
   summary_en: The authors use Protégé to represent acupuncture effects in animal experiments and clinical trials. Their implementation reports 199 classes, 1,108 instances and 5,123 axioms.
-  name_en: An ontology of acupuncture effects based on ISO/TS 16843-6:2022
+  name_en: 基于国际标准ISO/TS 16843–6:2022的针刺效应本体构建研究
 paper-pmid-28883193:
   summary_en: Experts fill out spreadsheet templates that generate an OWL ontology. Queries in SPARQL and description logic test whether the representation can retrieve the constituents of herbal formulas.
   name_en: Expert2OWL for Chinese herbal medicine
@@ -10955,21 +10971,33 @@ paper-pmid-28088255:
 expert-iso-16843-1-2025:
   summary_en: Start here when distinguishing an acupuncture point from its name, identifier and location in a terminology database. The withdrawn ISO/TS 16843-1:2016 is linked for historical references.
   name_en: ISO 16843-1:2025 · Categorial structures for acupuncture · Acupuncture points
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 215)
 expert-iso-16843-2-2025:
   summary_en: Use this part when indexing terms for needling procedures. Point names and locations belong to a separate modelling question covered by Part 1. The withdrawn ISO/TS 16843-2:2015 is linked for historical references.
   name_en: ISO 16843-2:2025 · Categorial structures for acupuncture · Needling
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 215)
 expert-iso-ts-16843-3-2017:
   summary_en: Covers the concept structure for moxibustion. Useful for separating terms for moxibustion from those for needling when indexing literature.
   name_en: ISO/TS 16843-3:2017 · Categorial structures for acupuncture · Moxibustion
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 215)
 expert-iso-ts-16843-4-2017:
   summary_en: Consult this part for channel concepts. Keeping channels and points in separate records helps preserve relationships between them when indexing texts. A revision project is listed separately. Check the edition before citing.
   name_en: ISO/TS 16843-4:2017 · Categorial structures for acupuncture · Channels
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 215)
 expert-iso-ts-16843-5-2019:
   summary_en: Covers terminology for cupping. Separate indexing of cupping methods makes technique-specific searches possible in collections of acupuncture literature.
   name_en: ISO/TS 16843-5:2019 · Categorial structures for acupuncture · Cupping
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 215)
 expert-iso-ts-16843-6-2022:
   summary_en: Use this part to describe concepts for acupuncture effects. A linked implementation shows how researchers used it to structure observations in an ontology. A revision project is listed separately. Check the edition before citing.
   name_en: ISO/TS 16843-6:2022 · Categorial structures for acupuncture · Acupuncture effects
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 215)
 paper-tpscre-2025:
   summary_en: TPSCRE jointly extracts entities and relations in Chinese herbal medicine patents. The authors report F1 scores of 94.71% and 87.56% on their own dataset. The exact experimental release needs verification.
   name_en: TPSCRE for joint extraction of entities and relations in Chinese herbal medicine patents
@@ -11163,8 +11191,8 @@ paper-pmid-40593010:
   title_en: Predictive model of ulcerative colitis syndrome with ensemble learning and interpretability methods
   summary_en: The study compares ensemble methods for pattern prediction using 8,078 records from Dongfang Hospital spanning 2006–2019. Record counts need not equal unique patient counts.
 paper-pmid-42116770:
-  name_en: '[Paradigm breakthrough in postgraduate training of acupuncture professional master''s degree in modern AI-driven medical scenes]'
-  title_en: '[Paradigm breakthrough in postgraduate training of acupuncture professional master''s degree in modern AI-driven medical scenes]'
+  name_en: 现代AI医疗场景中针灸专业硕士研究生培养的范式突破——教育赋能和临床实践的双重机遇
+  title_en: 现代AI医疗场景中针灸专业硕士研究生培养的范式突破——教育赋能和临床实践的双重机遇
   summary_en: A curricular proposal discusses AI in postgraduate acupuncture education and practical training. Learning outcomes require separate evaluation.
 paper-pmid-40669043:
   name_en: 'A Machine Learning Approach to Differentiate Cold and Hot Syndrome in Viral Pneumonia Integrating Traditional Chinese Medicine and Modern Medicine: Machine Learning Model Development and Validation'
@@ -11352,16 +11380,16 @@ paper-pmid-31405133:
   name_en: Robot-Controlled Acupuncture-An Innovative Step towards Modernization of the Ancient Traditional Medical Treatment Method
   summary_en: The paper reviews early acupuncture robot prototypes and discusses development priorities.
 paper-pmid-42618255:
-  name_en: '[A new model of precision acupuncture regulation for emotional disorders based on the AI4S paradigm]'
+  name_en: 基于AI4S范式探索针灸精准调控情志病新模式
   summary_en: The authors discuss AI-supported acupuncture research on emotion regulation and individual differences.
 paper-pmid-41074512:
-  name_en: '[Intelligent education of acupuncture and moxibustion: perspective of knowledge graph]'
+  name_en: 针灸智慧教育：知识图谱的视角
   summary_en: The paper discusses how acupuncture and moxibustion robots could support teaching, practice and assessment.
 paper-pmid-40670184:
-  name_en: '[Research status and frontier trends of acupuncture and moxibustion for gastroesophageal reflux disease: a CiteSpace visual analysis]'
+  name_en: 针灸治疗胃食管反流病的研究状况与前沿趋势：基于CiteSpace可视化分析
   summary_en: A CiteSpace analysis maps topics and changes in acupuncture research on gastroesophageal reflux disease.
 paper-pmid-40518789:
-  name_en: '[Rules of moxibustion for low back pain by ZHOU Meisheng based on data mining and knowledge graph technology]'
+  name_en: 基于数据挖掘和知识图谱技术探析名老中医周楣声灸法治疗腰痛规律
   summary_en: Manuscripts and publications by Zhou Meisheng inform a graph of symptoms, tongue features and moxibustion records.
 paper-pmid-41385121:
   name_en: 'The 28-year evolution of laser acupuncture: a CiteSpace knowledge graph visualization and analysis'
@@ -11370,7 +11398,7 @@ paper-pmid-38949930:
   name_en: Evaluation of Acupuncture Efficacy in Modulating Brain Activity With Periodic-Aperiodic EEG Measurements
   summary_en: The study uses EEG monitoring and signal analysis to investigate changes in brain activity associated with acupuncture.
 paper-pmid-37161813:
-  name_en: '[Study on the explicitation of implicit knowledge and the construction of knowledge graph on moxibustion in medical case records of ZHOU Mei-sheng ''s Jiusheng ]'
+  name_en: 周楣声《灸绳》医案的灸法隐性知识显性化及其知识图谱构建研究
   summary_en: The authors extract information from Zhou Meisheng’s case records and combine frequency analysis, networks and a graph database.
 paper-pmid-40390611:
   name_en: 针刺手法量化研究的技术革新与未来发展方向
@@ -11385,7 +11413,7 @@ paper-pmid-18002520:
   name_en: A new acupuncture point detection using the impedance measurement system based on ANF and phase-space-method
   summary_en: A phase-space measurement system is studied for impedance-based acupoint detection.
 paper-pmid-40670163:
-  name_en: '[Development and research of an AI-assisted decision-making platform in treatment of insomnia with acupuncture of Tongdu Yangxin acupoint prescription]'
+  name_en: 针刺通督养心组方治疗失眠症的人工智能辅助决策平台开发研究
   summary_en: An interactive research platform uses insomnia records associated with a defined acupuncture prescription.
 paper-pmid-41287809:
   name_en: 'AI-Assisted Knee Infrared Imaging Based Acupuncture for Treating Knee Osteoarthritis: A Randomized Controlled Study Protocol'
@@ -11412,10 +11440,10 @@ paper-pmid-39331086:
   name_en: Acupuncture navigation method integrated with augmented reality
   summary_en: An augmented reality system overlays acupoint positions on a view of the body for navigation research.
 paper-pmid-32869599:
-  name_en: '[Practical experience of virtual acupuncture and moxibustion teaching system in the operation teaching course of Acupuncture Sciences ]'
+  name_en: 虚拟针灸教学系统在《针灸学》操作教学课程的实践体会
   summary_en: The paper describes classroom use and assessment with a virtual acupuncture bronze figure.
 paper-pmid-24377234:
-  name_en: '[Study on force feedback of acupuncture at Fengchi (GB 20)]'
+  name_en: 风池穴针刺的力反馈研究
   summary_en: The authors examine how measured tactile information can support force feedback in a digital human model.
 paper-pmid-16404043:
   name_en: Virtual acupuncture human based on chinese visible human dataset
@@ -11445,7 +11473,7 @@ paper-pmid-40843449:
   name_en: 'A robot arm-assisted acupuncture system with motion and force monitoring: establishment and validation'
   summary_en: The study examines motion and force monitoring in a robot arm system for movement reproduction.
 paper-pmid-39658389:
-  name_en: '[Preliminary experiment on simulated human manual acupuncture of intelligent acupuncture robot based on Bama miniature pigs]'
+  name_en: 基于巴马小型猪的智能针灸机器人仿人针刺初步实验
   summary_en: An animal experiment compares recorded human movement parameters with robotic reproduction.
 paper-pmid-39957175:
   name_en: Research on acupuncture robots based on the OptiTrack motion capture system and a robotic arm
@@ -11454,13 +11482,13 @@ paper-pmid-32952792:
   name_en: From Basic Science to Robot-Assisted Acupuncture
   summary_en: This editorial provides a starting point for tracing research on robot-assisted acupuncture.
 paper-pmid-37068825:
-  name_en: '[Feasibility analysis of puncture robot technology for the application of acupuncture robot]'
+  name_en: 穿刺机器人技术用于针刺机器人的可行性分析
   summary_en: The paper discusses the feasibility of transferring medical robotic technologies to acupuncture research.
 paper-pmid-33859714:
   name_en: Guidance for Acupuncture Robot with Potentially Utilizing Medical Robotic Technologies
   summary_en: The authors review medical robotics methods and acupuncture prototypes and discuss research priorities.
 paper-pmid-35152587:
-  name_en: '[Research and development of intelligent medical equipment and internationalization of acupuncture and moxibustion: thoughts from researchers of acupuncture robot]'
+  name_en: 智能医疗设备研发与针灸国际化——来自针灸机器人研发者的思考
   summary_en: The article examines developments in digital measurement and automation for acupuncture equipment.
 paper-pmid-29389477:
   name_en: Inter-expert agreement and similarity analysis of traditional diagnoses and acupuncture prescriptions in textbook- and pragmatic-based practices
@@ -11987,24 +12015,38 @@ ds-csxa:
 expert-iso-ts-17938-2014:
   name_en: ISO/TS 17938:2014 · Semantic network framework for TCM terminology
   summary_en: The specification separates types of TCM concepts from the relations between them. A revision is in development. Cite the published 2014 edition by year.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 215)
 expert-iso-19465-2017:
   name_en: ISO 19465:2017 · Categories of clinical terminology systems in TCM
   summary_en: Defines upper-level categories and how their hierarchy is named. Consult a specialist vocabulary for individual terms.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
 expert-iso-ts-22990-2019:
   name_en: ISO/TS 22990:2019 · Clinical terminology categories for integrating Chinese and Western medicine
   summary_en: Provides a framework for organising technical and everyday language from Chinese and Western medicine within the same clinical record.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
 expert-iso-23961-1-2021:
   name_en: ISO 23961-1:2021 · Tongue diagnosis vocabulary
   summary_en: Covers tongue terminology and classification. Use the English names, Chinese characters and definitions to compare annotation schemes.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
 expert-iso-23961-2-2021:
   name_en: ISO 23961-2:2021 · Pulse diagnosis vocabulary
   summary_en: A reference for the vocabulary of pulse diagnosis. Waveform storage and sensor performance are covered separately.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
 expert-iso-18615-1-2026:
   name_en: ISO 18615-1:2026 · General requirements for electric radial pulse tonometry devices
   summary_en: Covers basic safety and essential performance of pressure-based radial pulse devices. Diagnostic accuracy and interpretation fall outside the scope.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
 expert-iso-19614-2017:
   name_en: ISO 19614:2017 · Force transducers for pulse graphs
   summary_en: Covers classification, technical requirements and testing of force transducers used for radial pulse graph acquisition.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
 expert-gb-t-47335-2-2026:
   name_en: GB/T 47335.2-2026 · TCM diagnostic vocabulary, part 2, pulse
   summary_en: Effective July 2026. A modified adoption of ISO 23961-2:2021 for comparing pulse terms in Chinese and English.
@@ -12270,22 +12312,22 @@ paper-pmid-39522040:
   name_en: Clinical efficacy of DSA-based features in predicting outcomes of acupuncture intervention on upper limb dysfunction following ischemic stroke
   summary_en: Medical records and digital subtraction angiography from 735 patients at two hospitals were used to study upper-limb outcomes after stroke.
 paper-pmid-40229148:
-  name_en: '[Population screening for acupuncture treatment of neck pain: a machine learning study]'
+  name_en: 针刺治疗颈痛的适宜人群筛选：一项机器学习研究
   summary_en: A study of 80 patients with neck pain used pressure tenderness assessments and machine learning to investigate features associated with response.
 paper-pmid-43162200:
-  name_en: '[Construction of a clinical efficacy prediction model based on machine learning for eye acupuncture in treatment of post-stroke cognitive impairment]'
+  name_en: 基于机器学习构建眼针治疗卒中后认知障碍的疗效预测模型
   summary_en: Researchers retrospectively analysed 577 records to model cognitive change after stroke in an eye acupuncture cohort.
 paper-pmid-42116769:
-  name_en: '[Construction of a prognostic assessment model of acupuncture intervention for lumbar disc herniation based on interpretable machine learning algorithms]'
+  name_en: 基于可解释性机器学习算法构建针刺干预腰椎间盘突出症预后评估模型
   summary_en: A retrospective study of 478 patients with lumbar disc herniation used feature selection to model follow-up outcomes.
 paper-pmid-42116768:
-  name_en: '[Efficacy prediction of acupuncture and moxibustion combined with conventional treatment for PCOS-IR based on real-world data: machine learning and interpretability analysis]'
+  name_en: 基于真实世界数据的针灸联合常规治疗对PCOS-IR疗效的预测：机器学习与可解释性分析
   summary_en: Two real-world cohorts of 284 and 132 participants supported training and validation for combined treatment in polycystic ovary syndrome with insulin resistance.
 paper-pmid-43042866:
   name_en: 'Candidate Magnetic Resonance Imaging Biomarkers of Language Recovery in Post-Stroke Aphasia: A Framework for Future Acupuncture-Response Prediction'
   summary_en: The article reviews structural, diffusion and functional MRI measures as candidate markers for language recovery after stroke.
 paper-pmid-40229150:
-  name_en: '[Current status and outlooks of acupuncture research driven by machine learning]'
+  name_en: 机器学习驱动下的针刺领域研究现状与展望
   summary_en: This Chinese article discusses prescription analysis, individual outcome prediction and problems with data consistency in acupuncture research.
 paper-pmid-39559704:
   name_en: Application of tongue image characteristics and oral-gut microbiota in predicting pre-diabetes and type 2 diabetes with machine learning
@@ -12593,7 +12635,7 @@ paper-pmid-41644463:
   name_en: '[Examining ''Ao Tou'' format in ancient traditional Chinese medical texts]'
   summary_en: The authors examine nine medical books with an Ao Tou layout alongside forty comparable works.
 paper-pmid-32869602:
-  name_en: '[Acupoint selection rules of neurogenic dysphagia treated with acupuncture and moxibustion in ancient times]'
+  name_en: 古代针灸治疗神经性吞咽障碍选穴规律分析
   summary_en: Clustering and association analysis cover 45 points in 191 prescriptions retrieved from the fifth edition of Zhonghua Yidian.
 paper-pmid-30585460:
   name_en: '[Data-mining-revealed Regularities of Application of Meridian Acupoints for Coronary Heart Disease in Ancient Chinese Medical Literature]'
@@ -15022,7 +15064,7 @@ paper-pmid-32403998:
   name_en: 'Accuracy of acupuncture point location among first-year acupuncture students: A pilot study evaluating the impact of training and use of an adjustable ruler'
   summary_en: Fourteen students learned two methods and marked three points. With the adjustable ruler, marks were closer to the study reference at all three sites.
 paper-pmid-29231334:
-  name_en: '[Design of warm-acupuncture technique training evaluation device]'
+  name_en: 温针灸技术训练考核装置的设计
   summary_en: A training device combines simulated targets, mechanical components, timing circuits and vibration cues to give observable feedback.
 paper-pmid-22492604:
   name_en: 'Acupuncture points are large fields: the fuzziness of acupuncture point localization by doctors in practice'
@@ -15031,7 +15073,7 @@ paper-pmid-23840505:
   name_en: Length of Acupuncture Training and Structural Plastic Brain Changes in Professional Acupuncturists
   summary_en: The study compares brain anatomy in acupuncturists and controls and examines associations with practice duration.
 paper-pmid-42343518:
-  name_en: '[Identification and investigation of acupoint localization based on the surface morphological characteristics of governor vessel on the head: taking Baihui (GV20) as an example]'
+  name_en: 基于头部督脉经穴表面形态学特征腧穴定位法考辨：以百会穴为例
   summary_en: Using Baihui as an example, the authors compare measured distances between surface landmarks with textual proportions and find discrepancies for some landmarks.
 paper-pmid-38649213:
   name_en: 浅议《经络腧穴学》和《针灸学》“十四五”规划教材经穴定位差异
@@ -15043,7 +15085,7 @@ paper-pmid-37596915:
   name_en: Accuracy analysis of traditional acupoint location and the coincidence of cutaneous arterial perforators and acupoints
   summary_en: Five acupuncturists helped mark lower-limb points. The team separately mapped perforating vessels with Doppler ultrasound and measured distances between the marks.
 paper-pmid-29972014:
-  name_en: '[Design of new-style embedded acupoint recognition device]'
+  name_en: 新型嵌入式穴位识别装置的设计
   summary_en: The device combines skin-resistance acquisition, embedded control and mechanical parts, with wireless transmission and an interactive display.
 paper-pmid-22398924:
   name_en: Acupuncture point localization varies among acupuncturists
@@ -15064,10 +15106,10 @@ paper-pmid-32872004:
   name_en: 'Quality grade classification of China commercial moxa floss using electronic nose: A supervised learning approach'
   summary_en: The study measured odour profiles of 15 commercial moxa samples using 12 sensors and compared classifiers including neural networks and random forests after feature selection.
 paper-pmid-41074511:
-  name_en: '[Automatic acquisition and analytic procedure of acupuncture manipulation based on optical navigation]'
+  name_en: 基于光学导航的针刺手法自动采集与分析方法
   summary_en: An optical navigation system captured motion in an experiment with one miniature pig. The authors processed the signal to study movement parameters.
 paper-pmid-35793897:
-  name_en: '[Study on the quantitative evaluation parameter system for basic acupuncture manipulations based on 3D motion tracking technology]'
+  name_en: 基于三维运动跟踪技术的基本针刺手法量化评价参数体系研究
   summary_en: The researchers recorded movements from 19 teachers. A three-dimensional tracking system quantified spatial range, timing and stability.
 paper-pmid-41566741:
   name_en: '[Acquisition and objective quantification analysis of acupuncture manipulation parameters based on the optical positioning system]'
@@ -15076,7 +15118,7 @@ paper-pmid-28664111:
   name_en: Quantification of the parameters of twisting-rotating acupuncture manipulation using a needle force measurement system
   summary_en: The experiment measured torque across combinations of rotation angle and frequency and compared readings between conditions.
 paper-pmid-31724363:
-  name_en: '[Application of the interaction teaching mode integrated with virtual anatomy platform in teaching Meridian and Acupoints ]'
+  name_en: 融合虚拟解剖平台的交互式教学模式在《经络腧穴学》实践教学中的应用
   summary_en: Sixty students studied in two groups for ten class hours each. The authors report higher scores for the interactive group on several practical and feedback measures.
 paper-pmid-28844062:
   name_en: 'Motion video-based quantitative analysis of the ''lifting-thrusting'' method: a comparison between teachers and students of acupuncture'
@@ -15112,19 +15154,19 @@ patent-kr102199189b1:
   orgs_en:
   - 아주통신(주)
 paper-pmid-31544396:
-  name_en: '[Development of teaching training and assessment system for warming acupuncture]'
+  name_en: 温针灸教学训练及考核系统的研制
   summary_en: A training system separates practice into configurable units and displays their measurements in real time.
 paper-pmid-42116788:
-  name_en: '[Application experience of Huangdi Mingtang Jing Jijiao in the teaching of the course of Selected Readings of Acupuncture and Moxibustion Medical Classics ]'
+  name_en: 《黄帝明堂经辑校》在《针灸医籍选读》课程教学中的应用体会
   summary_en: A classics lesson combines guided reading, small group discussion and textual collation.
 paper-pmid-37577897:
-  name_en: '[Development and application of visual analysis teaching software for acupoint compatibility laws]'
+  name_en: 腧穴配伍规律可视分析教学软件的研发与应用
   summary_en: An Excel plug-in uses partial orders to display patterns in combinations of acupoints.
 paper-pmid-39401817:
-  name_en: '[ CHENG Dan '' an ''s collection of books and his philosophy on traditional Chinese medicine acupuncture education]'
+  name_en: 承淡安藏书与其中医针灸教育理念初探
   summary_en: Books studied and collected by Cheng Dan'an help reconstruct his approach to Chinese and Western medical education.
 paper-pmid-31930909:
-  name_en: '[Exploration of new teaching mode of Science of Meridians and Acupoints based on three-dimensional practice platform]'
+  name_en: 基于三维实践平台的《经络腧穴学》教学新模式探讨
   summary_en: Teaching alternates theory and practice across the classroom, campus and community service.
 paper-pmid-36386571:
   name_en: 'A national survey on how to improve traditional Chinese medicine learning internationally: Perceptions from both teachers and students'
@@ -15133,7 +15175,7 @@ paper-pmid-34886699:
   name_en: Exploring the perceptions of the educational environment in online acupuncture learning during the COVID-19 pandemic
   summary_en: Students in the online group gave higher overall DREEM ratings to their learning environment.
 paper-pmid-31930908:
-  name_en: '[Exploration and practice of micro-video teaching of Characteristic Clinical Technology of Acupuncture and Moxibustion ]'
+  name_en: 《针灸临床特色技术》微视频教学探索与实践
   summary_en: The course organizes explanations and demonstrations into five to six minute videos.
 paper-pmid-31011356:
   name_en: Observational Application Comparing Problem-Based Learning with the Conventional Teaching Method for Clinical Acupuncture Education
@@ -15142,7 +15184,7 @@ paper-pmid-27501193:
   name_en: Visualizing Motion Patterns in Acupuncture Manipulation
   summary_en: A video paper demonstrates how to compare a trainee's motion trace with an intended movement.
 paper-pmid-29231578:
-  name_en: '[Learning method of self-evaluation and mutual-evaluation for practical teaching of Acupuncture and Moxibustion Technique curriculum:application and exploration]'
+  name_en: 自评互评式学习性评价在《刺法灸法学》实训课中的应用与探索
   summary_en: The 100-point rubric assigns 10 points to self-rating, 20 each to the recipient and two peer groups, and 30 to the instructor.
 paper-pmid-42491821:
   name_en: Decoding of fine hand motor control for kinematic acupuncture needling manipulation
@@ -15160,7 +15202,7 @@ paper-pmid-42130694:
   name_en: A Scoping Review of Ultrasound Visualization of Thin Acupuncture Needles Inserted into the Human Body and Reporting of Imaging Conditions
   summary_en: A scoping review of 21 studies found that incomplete reporting of equipment and imaging conditions limited replication.
 paper-pmid-42618248:
-  name_en: '[Brief summary on acupuncture-moxibustion education in ancient China and thinking on disciplinary innovation]'
+  name_en: 中国古代针灸教育管窥及创新思考
   summary_en: A historical account of acupuncture training considers how classical texts fit into modern curricula.
 paper-pmid-38239145:
   name_en: 一种可量化评价的温针灸实训教学仪的研制与实践
@@ -15339,7 +15381,7 @@ paper-pmid-16338802:
   name_en: Representing different views of acupuncture in a single ontology
   summary_en: This paper explores how a single ontology can represent several perspectives on acupuncture.
 paper-pmid-39777888:
-  name_en: '[Acupoint selection patterns for epilepsy in ancient texts based on visual network analysis]'
+  name_en: 基于可视化网络分析探讨古籍针灸治疗癫痫的选穴规律
   summary_en: The study uses network visualization to explore historical categories and point choices across 205 prescriptions related to epilepsy.
 surv-pmid-42967503:
   name_en: 'Evidence Mapping, Certainty Appraisal, and Acupoint Prescription Pattern Mining of Acupuncture for Poststroke Dysphagia: An Overview of Systematic Reviews'
@@ -15369,7 +15411,7 @@ paper-pmid-32811166:
   name_en: 'Use and reporting of risk of bias tools in 825 systematic reviews of acupuncture: a cross-sectional study'
   summary_en: Among 825 systematic reviews, 48% used the Cochrane risk of bias tool. The authors also checked handbook versions.
 paper-pmid-43162198:
-  name_en: '[Paradigm shift in acupuncture research from the perspective of AI4S]'
+  name_en: AI4S视阈下针灸科学研究的范式变革
   summary_en: The Chengdu team discusses how computation and data can support acupuncture research and the formulation of questions.
 paper-pmid-41548821:
   name_en: 'The regulations on topological organization of prefrontal-sensorimotor cortical network elicited by tonifying and reducing manipulations of acupuncture: A graph theory analysis study based on fNIRS'
@@ -15843,16 +15885,16 @@ paper-pmid-22701510:
   name_en: Intelligent ZHENG Classification of Hypertension Depending on ML-kNN and Information Fusion
   summary_en: The authors combine feature-level information fusion with multi-label nearest neighbours to classify co-occurring patterns in hypertension records.
 paper-pmid-40825702:
-  name_en: '[Key questions of translational research on international standards of acupuncture-moxibustion techniques: an example from the WFAS <i>Technical Benchmark of Acupuncture and Moxibustion</i>: <i>General Rules for Drafting</i>]'
+  name_en: 针灸技术操作国际标准转化研究的关键问题：以 WFAS《针灸技术操作规范 编写通则》为例
   summary_en: Questionnaires, literature, interviews and expert consultation inform a study of how acupuncture standards are put into practice.
 paper-pmid-39401820:
-  name_en: '[Interpretation of WFAS Clinical practice guideline on acupuncture and moxibustion : smoking cessation ]'
+  name_en: WFAS《针灸临床实践指南 戒烟》解读
   summary_en: The article explains the development and structure of WFAS 007.2-2023 on smoking cessation.
 paper-pmid-34603478:
   name_en: 'Investigation and Analysis of the Key Objectives of WFAS "Technical Specifications of Acupuncture and Moxibustion: General Rules for the Drafting"'
   summary_en: The team received 51 valid responses from nine countries after circulating 60 questionnaires on priorities for acupuncture specifications.
 paper-pmid-37429666:
-  name_en: '[Developing process and term analysis of WFAS standard: General Requirements for the Risk Control in the Safe Use of Acupuncture ]'
+  name_en: WFAS标准《针刺安全使用风险控制通则》研制过程及术语解析
   summary_en: A development history and terminology analysis help trace definitions in WFAS requirements for risk control in acupuncture.
 paper-pmid-38092547:
   name_en: 治疗方案临床价值评估在指南制定中的应用
@@ -16158,18 +16200,28 @@ pat-cn116128793a:
 expert-iso-20498-1-2019:
   name_en: 'ISO 20498-1:2019 - Traditional Chinese medicine — Computerized tongue image analysis system — Part 1: General requirements'
   summary_en: Part 1 sets out general requirements for a computerised tongue image analysis system.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
 expert-iso-20498-2-2017:
   name_en: 'ISO 20498-2:2017 - Traditional Chinese medicine — Computerized tongue image analysis system — Part 2: Light environment'
   summary_en: Part 2 covers the lighting environment for tongue imaging.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
 expert-iso-ts-20498-3-2020:
   name_en: 'ISO/TS 20498-3:2020 - Traditional Chinese medicine — Computerized tongue image analysis system — Part 3: Colour chart'
   summary_en: Part 3 is a technical specification for colour charts.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
 expert-iso-ts-20498-4-2020:
   name_en: 'ISO/TS 20498-4:2020 - Traditional Chinese medicine — Computerized tongue image analysis system — Part 4: Peripheral visual instruments'
   summary_en: Part 4 is a technical specification for peripheral visual instruments.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
 expert-iso-tr-20498-5-2019:
   name_en: 'ISO/TR 20498-5:2019 - Traditional Chinese medicine — Computerized tongue image analysis system — Part 5: Method of acquisition and expression of tongue colour and tongue coating colour'
   summary_en: Part 5 is a technical report on acquiring and expressing tongue and coating colour.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
 paper-pmid-42991496:
   name_en: Knowledge distillation-based rapid identification of Ligustici Rhizoma et Radix decoction piece varieties
   summary_en: A compact network learned from larger image classifiers. The authors report 99.73% accuracy for a student with 2.23 million parameters.
@@ -16352,7 +16404,7 @@ person-xu-baojun-bnbu:
   - Beijing Normal-Hong Kong Baptist University
 ds-viet-medi-species-2026:
   name_en: Viet Medi Species 2026
-  summary_en: ScienceDB v1 reports 310,647 images across 4,799 species, including 4,031 with Vietnamese names. A second record on Kaggle describes the same project. Verify individual image licences and avoid summing examples across deposits.
+  summary_en: ScienceDB version 1 and Kaggle version 2 both report 310,647 images of 4,799 species. Vietnamese names are available for 4,031 species. Avoid adding the archive totals. The authors release their metadata and annotations under CC BY 4.0. Check the rights of each source image separately.
 ds-herblens-vn:
   name_en: HerbLens-VN
   summary_en: Three nested tiers of 100, 200 and 500 species test incremental learning and rejection of unknown plants. The largest endpoint has 5,000 known and 600 unknown queries.
@@ -16546,7 +16598,7 @@ paper-pmid-21936390:
   name_en: '[Thoughts on and probes into computer simulation of acupuncture manipulation]'
   summary_en: This review separates mechanical and virtual simulation and discusses how to record and reproduce expert movements.
 paper-pmid-19803245:
-  name_en: '[Study on force feedback of acupuncture manipulation at Jianliao (TE 14) based on VOXEL-MAN]'
+  name_en: 基于VOXEL-MAN操作平台肩髎穴的力反馈研究
   summary_en: The team reconstructed tissue around Jianliao (TE 14) in VOXEL-MAN and linked a mechanical model to a haptic device.
 paper-pmid-34216479:
   name_en: Comparison of the 2011 and 2019 Kampo Medicine Curricula Across All Japanese Medical Schools
@@ -16579,16 +16631,16 @@ paper-pmid-41204583:
   name_en: Nationwide cross-sectional survey on the necessity of including a clinical skills assessment in the national licensure examination for Doctors of Korean Medicine
   summary_en: A national survey asked Korean medicine doctors what clinical skills a licensing exam should assess and when and how to introduce them.
 paper-pmid-24843965:
-  name_en: '[Quantitative research on operation behavior of acupuncture manipulation]'
+  name_en: 针刺手法操作行为的定量研究
   summary_en: After Delphi review, two independent raters used a scale to assess 12 acupuncturists and 12 beginners.
 paper-pmid-19994696:
-  name_en: '[Application of "Acupuncture Manipulation Information Analyzing System" in acupuncture manipulation education]'
+  name_en: “针刺手法信息分析系统”在针刺手法教学中的应用
   summary_en: A system records the teacher’s video, waveforms and movement parameters. Learners compare their practice with the recording and receive a score after training.
 paper-pmid-20458913:
   name_en: '[Progress of researches on acupuncture manipulation and its quantification]'
   summary_en: This review covers manipulation differences, parameters, recording devices and software used to analyse motion.
 paper-pmid-22493931:
-  name_en: '[Review and reflection on 2010'' Hwato Cup National University Students'' Acupuncture Manipulation Skills Competition]'
+  name_en: 2010’华佗杯全国大学生针灸操作技能大赛的回顾与思考
   summary_en: The authors examine questionnaires and performance at a 2010 student acupuncture competition to identify teaching gaps.
 paper-pmid-32632357:
   name_en: The evaluation of online course of Traditional Chinese Medicine for MBBS international students during the COVID-19 epidemic period
@@ -16704,7 +16756,7 @@ education-kyoto-fukushin:
   name_en: Case matching with Kampo simulators at Kyoto University
   summary_en: Both workshops combined video, case matching and palpation practice. The 2026 event also included participants from Kyoto Prefectural University of Medicine.
 paper-pmid-18085147:
-  name_en: '[Measurement and analysis of acupuncture manipulation]'
+  name_en: 针刺手法测定与分析
   summary_en: The authors review how engineering measurements describe needle movement and the way signals are analysed.
 paper-pmid-21089655:
   name_en: '[Design and implementation of the platform for clustering analysis on acupuncture manipulation parameters]'
@@ -16713,7 +16765,7 @@ paper-pmid-24308192:
   name_en: '[Research on action features of acupuncturist experts'' acupuncture needle twirling skills]'
   summary_en: Researchers recorded force and movement on a practice pad across repeated trials with practitioners and novices.
 paper-pmid-18652329:
-  name_en: '[Preliminary research on the standardization of acupuncture manipulation]'
+  name_en: 针刺手法操作规范化初探
   summary_en: A recording system helped compare movements that practitioners described with the same technique name.
 paper-pmid-29071901:
   name_en: '[An Introduction to A Newly-developed "Acupuncture Needle Manipulation Training-evaluation System" Based on Optical Motion Capture Technique]'
@@ -17059,7 +17111,7 @@ paper-pmid-43141237:
   name_en: 'Brain-computer interfaces in acupuncture research: current evidence and methodological challenges'
   summary_en: A review of three databases through September 2026 proposes five levels for assessing observation, decoding and feedback in acupuncture research.
 paper-pmid-42744649:
-  name_en: '[Research status and prospects of electroencephalogram characteristics in acupuncture for cognitive dysfunction]'
+  name_en: 针刺干预认知功能障碍的脑电特征研究现状与展望
   summary_en: This review compares EEG rhythms, transient states and network measures in acupuncture studies of cognition.
 paper-pmid-42908451:
   name_en: '[Discussion on the closed-loop regulation strategy for acupuncture "<i>Deqi</i>" based on brain-computer interface and its peripheral-central mechanisms]'
@@ -17967,7 +18019,7 @@ paper-pmid-28930131:
   name_en: Why We Need Minimum Basic Requirements in Science for Acupuncture Education
   summary_en: The author argues for biology, evidence appraisal and critical reasoning in acupuncture education, using study design to show how assumptions affect the choice of controls.
 paper-pmid-29231616:
-  name_en: '[Recertification and continuing education of NCCAOM Diplomates of Acupuncture and Oriental Medicine]'
+  name_en: 美国NCCAOM针灸及中医师资格再认证与继续教育
   summary_en: A Chinese article from 2017 describes NCCAOM certification status, renewal cycles and categories of continuing education credit at that time.
 paper-pmid-32008417:
   name_en: 'Traditional Chinese Medicine: A Qualitative Study for Reconsidering Nursing Care in the United States'
@@ -17988,7 +18040,7 @@ paper-pmid-41242889:
   name_en: 'The roles of traditional Chinese medicine within an interdisciplinary team in predominantly Western medical settings: A scoping review'
   summary_en: A scoping review of 31 papers maps eight roles, including symptom management and rehabilitation support. The map helps trace assessment and follow-up responsibilities.
 paper-pmid-43162199:
-  name_en: '[Development and application prospects of a research methodology system for intelligent anatomical analysis of acupoints in children based on CNC cryogenic milling and three-dimensional visualization technology]'
+  name_en: 基于数控冷冻铣削与三维可视化技术的儿童针灸腧穴智能解剖研究方法体系构建与应用前景
   summary_en: One pediatric anatomical specimen provided a series of sections for annotation, 3D reconstruction and simulation in digital anatomy education.
 paper-pmid-29634741:
   name_en: 'Trends in use of acupuncture among adults in Taiwan from 2002 to 2011: A nationwide population-based study'
@@ -18660,10 +18712,10 @@ paper-pmid-32705838:
   name_en: Exploration on the rules of acupoints selection for phlegm disorder treated with acupuncture and moxibustion based on ancient literature study
   summary_en: The study organizes points, channels and combinations in historical acupuncture passages on phlegm patterns and summarizes their frequencies.
 paper-pmid-26964186:
-  name_en: Acupoints selection rules analysis of ancient acupuncture for urinary incontinence based on data mining technology
+  name_en: 基于数据挖掘技术探析古代针灸治疗尿失禁的用穴规律
   summary_en: The authors compiled 356 historical entries involving 41 acupoints with 364 mentions in total, then explored patterns in the records.
 paper-pmid-26571908:
-  name_en: Rules of acupoints combination of ancient acupuncture for Xiaoke based on data mining technology
+  name_en: 基于数据挖掘技术探讨古代针灸治疗消渴病的腧穴配伍规律
   summary_en: The authors compile historical acupuncture material on Xiaoke and apply association analysis across grouped subsets.
 paper-pmid-19213353:
   name_en: English translation of the title of ancient Chinese medical books and documents
@@ -19153,6 +19205,8 @@ expert-gbt-44036-2024:
 expert-iso-18665-2022:
   name_en: ISO 18665:2022 Herbal decoction apparatus
   summary_en: The ISO entry for edition 2 identifies which apparatus and which part of an integrated unit are covered.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
 course-gxtcmu-diagnostics-exam:
   name_en: TCM diagnostics exam outline at Guangxi University of Chinese Medicine
   summary_en: The outline for an 88-hour, 5.5-credit foundation course in diagnostics sets out its assessment scope.
@@ -19361,7 +19415,7 @@ paper-pmid-40524310:
   name_en: Traditional Chinese Medicine five-tone intelligent diagnosis and treatment system
   summary_en: This system design connects sound capture, affect analysis, monitoring and music selection. The authors discuss virtual reality as one way of presenting the output.
 paper-pmid-41074513:
-  name_en: Current status and reflections on research of intelligent acupuncture-moxibustion medical equipment
+  name_en: 针灸智能医疗装备研究现状及思考
   summary_en: This review follows changes in the size, portability and intelligent control of acupuncture devices. It discusses gaps between development, evaluation, standards and routine deployment.
 paper-pmid-17090367:
   name_en: 智能中医诊断信息处理技术研究进展与展望
@@ -21707,3 +21761,1168 @@ paper-vn-1003-2021:
   summary_en: The paper introduces FKG-Pairs, a paired fuzzy knowledge graph model, and examines approximate reasoning for a traditional medicine diagnosis task involving obstetric cases.
 paper-vn-ct025-2023:
   summary_en: A camera, a Raspberry Pi and OpenCV measure angle, depth and speed in acupuncture practice so that instructors can compare students’ movements.
+ds-iciplab-vietnamese-herbal-leaves:
+  name_en: Vietnamese Herbal Leaves
+  summary_en: IC-IP Lab published this leaf image collection in 2024 with Vietnamese folder names and two related papers. The first listing page includes notebook checkpoint copies. Check for duplicate images. The release has not been matched to the exact samples used in either study.
+ds-huynh-medicinal-leaf-classification:
+  name_en: Medicinal Plant Classification
+  summary_en: Huỳnh Phước Hải links this collection to a comparison of five plant image datasets. The paper describes images collected in Vietnam. The file index also lists Indian medicinal leaf images. Verify the original sources and permissions for each collection.
+paper-pmid-34603432:
+  name_en: 'Leaf Recognition Based on Joint Learning Multiloss of Multimodel Convolutional Neural Networks: A Testing for Vietnamese Herb'
+  summary_en: The authors segment leaves with U-Net and train several convolutional networks together. Tests use their Vietnamese herbal leaf collection and three public datasets, Flavia, Leafsnap and Folio.
+paper-pmid-37666854:
+  name_en: 'The fuzzy Kullback–Leibler divergence for estimating parameters of the probability distribution in fuzzy data: an application to classifying Vietnamese Herb Leaves'
+  summary_en: The authors estimate uncertain parameters using Bayesian methods and compare probability distributions using a fuzzy extension of Kullback–Leibler divergence. Vietnamese herb leaf classification provides the application.
+paper-huynh-herbal-recognition-2024:
+  name_en: Enhancing Explainable Herbal Recognition with Vision Transformer Features and SVM
+  summary_en: The study uses vision transformer features for SVM classification and attention maps to show the highlighted regions. Experiments cover five image collections, including medicinal plant photographs gathered in Vietnam.
+huatuogpt-3:
+  name_en: HuatuoGPT-3
+  summary_en: HuatuoGPT-3 uses OnePO for medical reasoning. Its 9B and 27B releases use Qwen3.5-9B and Qwen3.8-27B, with a separate 8B grader. The 8B, 32B and Pangu 7B cards from March describe SeedRL. Identify the exact release in experiments.
+huatuogpt-vision-2:
+  name_en: HuatuoGPT-Vision-2
+  summary_en: HuatuoGPT-Vision-2 trains on paired medical images and captions before reinforcement learning for visual questions. The team lists 8B and 27B models plus a grader. The authors limit use to academic research and prohibit triage, diagnosis and treatment decisions.
+ds-vn-med-herb-lens:
+  name_en: Oriental Medicinal Herb Images
+  summary_en: The authors organise phone photos of seven Vietnamese medicinal plants by species or learning stage. The original collection also lists 70 classes of web images. Matching names and file sizes on the first pages suggest possible overlap across the three releases. Do not add their sample counts.
+ds-viet-medi-species-2025:
+  name_en: Viet Medi Species 2025
+  summary_en: The team matched the Vietnamese medicinal plant catalogue to GBIF taxonomy and reports 174,119 images of 2,787 species across four kingdoms. The collection began in 2025 and version 6 appeared in 2026. Image rights depend on the original publisher.
+paper-viet-herbs-incremental-2024:
+  name_en: Incremental and Zero-Shot Machine Learning for Vietnamese Medicinal Plant Image Classification
+  summary_en: The study compares incremental and zero-shot learning for Vietnamese medicinal plant recognition. The authors supply separate training and test sets for the initial and incremental stages.
+paper-viet-medi-species-2025:
+  name_en: 'Vietnamese Medicinal Species Identification: A Curated Dataset with Enhanced Metadata for AI-Based Classification'
+  summary_en: The authors organise images and taxonomic metadata for identifying Vietnamese medicinal species. The linked collection has distinct version 5 and 6 records. Specify the version used when reproducing experiments.
+pat-jp5895847b2:
+  name_en: Ｆｐ作成方法、作成プログラム、作成装置、及びｆｐ
+  summary_en: The method builds fingerprints from chromatographic peaks and retention times, chooses a reference and matches corresponding peaks in multicomponent Kampo preparations.
+  orgs_en:
+  - Tsumura & Co.
+pat-jp2016168303a:
+  name_en: 器官画像撮影装置
+  summary_en: The camera evaluates features extracted from successive frames to decide whether to keep capturing images. The specification describes tongue photography as an example.
+  orgs_en:
+  - Konica Minolta, Inc.
+pat-jp2016198141a:
+  name_en: 器官画像撮影装置
+  summary_en: The system enables an everyday device after an image has been captured. One example uses tongue colour, shape and coating features to identify the user.
+  orgs_en:
+  - Konica Minolta, Inc.
+pat-jp2022124203a:
+  name_en: ユーザ補助情報出力装置、ユーザ補助情報出力システム、およびユーザ補助情報出力方法
+  summary_en: The system presents food and cooking options using test results and daily circumstances. One example uses Kampo patterns and the qi, blood and fluid categories.
+  orgs_en:
+  - Olympus Corporation
+pat-wo2020004391a1:
+  name_en: 漢方薬処方用の情報処理システム、情報処理方法、及びプログラム
+  summary_en: The system links information about diseases and symptoms to Kampo prescription records so a user can retrieve corresponding formulations.
+  orgs_en:
+  - Kobayashi Pharmaceutical Co., Ltd.
+pat-kr960007548b1:
+  name_en: 맥파검출장치 및 그 검출방법
+  summary_en: A motorised unit positions sensors and digitises three channels of pressure changes for computer analysis of pulse waves in Korean medicine.
+  orgs_en:
+  - Kim Su-jin
+  - Sodeu Medicom Co., Ltd.
+pat-kr101121226b1:
+  name_en: 비만 변증 판별 장치 및 비만 변증 판별 방법
+  summary_en: The program combines symptom weights with pattern-specific constants, scores the candidate obesity patterns and returns the highest-scoring one.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr101715567b1:
+  name_en: 사상체질전문가의 체질 진단에서의 시진(視診) 또는 망진(望診) 상의 오류를 교정하기 위한 얼굴 분석 시스템
+  summary_en: The system compares facial proportions by region with reference values and records expert feedback to review differences in Sasang constitution assessments.
+  orgs_en:
+  - Dongguk University Gyeongju Campus Industry–Academic Cooperation Foundation
+pat-kr20110058013a:
+  name_en: 판정불능집단을 함께 분류하는 패턴 분류방법
+  summary_en: The classifier assigns ambiguous samples to an undecided group. The specification illustrates the approach with facial photographs used for Sasang constitution classification.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr20170079553a:
+  name_en: 설문 기반 체질 판단 방법 및 장치
+  summary_en: The system selects questions using response probabilities for each constitution type and updates the scores after each answer until a threshold is reached.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr20240021013a:
+  name_en: 영상진단기기를 이용한 체질진단 방법 및 시스템
+  summary_en: The application proposes classifying constitution types in Korean medicine by comparing relative organ volumes measured from medical images.
+  orgs_en:
+  - Lee Yo-han
+pat-kr101280449b1:
+  name_en: 맥진 진단에 따른 자동 시술 기능을 갖는 장갑형 다기능 전자침
+  summary_en: A glove integrates pulse sensors with electronic acupuncture contacts. A controller selects contacts according to the captured pulse readings.
+  orgs_en:
+  - Sangji University Industry–Academic Cooperation Foundation
+pat-kr102942672b1:
+  name_en: 인공지능 기반의 경옥고 제조 시스템
+  summary_en: Sensors monitor Gyeongokgo production. A model uses ingredient data and target quality characteristics to predict process settings.
+  orgs_en:
+  - Korea Institute of Industrial Technology
+pat-kr20260000538u:
+  name_en: 한약재를 유통 및 관리하기 위한 장치
+  summary_en: The system combines usage and inventory records from decoction rooms to estimate stock requirements for each medicinal ingredient over time.
+  orgs_en:
+  - DJ Medi Co., Ltd.
+pat-wo2023096300a1:
+  name_en: 한약 자동 제조 장치 및 방법
+  summary_en: A controller reads a preparation request, meters the contents of individual ingredient cartridges and transfers them to a decoction unit.
+  orgs_en:
+  - Camelotech Inc.
+pat-us20130137995a1:
+  name_en: Pulse diagnosis device using optical sensor
+  summary_en: A wrist-mounted optical sensor captures radial artery pulsations. A controller processes the optical signal into waveforms for traditional pulse diagnosis.
+  orgs_en:
+  - Korea Photonics Technology Institute
+pat-us20240277237a1:
+  name_en: Pulse condition prediction method and system
+  summary_en: The system extracts data associated with different meridians from pressure recordings of arterial waves and feeds the features into a pulse pattern prediction model.
+  orgs_en:
+  - Wistron Corporation
+pat-us20120283573a1:
+  name_en: Detection device for chinese medical inspection diagnosis
+  summary_en: A common housing integrates a light guide, light source and camera to control illumination when capturing images for visual inspection in Chinese medicine.
+  orgs_en:
+  - Shanghai Daosheng Medical Technology Co., Ltd.
+pat-us20170238843a1:
+  name_en: Degree-of-health outputting device, degree-of-health outputting system, and program
+  summary_en: The device generates comparison images from an earlier photograph of the same person and presents them alongside a current image. Examples include changes in tongue colour and coating.
+  orgs_en:
+  - Konica Minolta, Inc.
+pat-us12364646b1:
+  name_en: Method and apparatus for locating head side acupuncture points, moxibustion robot, and storage medium
+  summary_en: The method trains a model on annotated points and supporting landmarks along the gallbladder meridian to locate acupuncture points in side views of the head.
+  orgs_en:
+  - Jianghan University
+pat-us20250076263a1:
+  name_en: Chromatographic analysis system, chromatogram detection and analysis method and electronic device
+  summary_en: The system reads instrument data and selects an analysis procedure from a library of chromatographic methods. The examples include separating components of Chinese medicines.
+  orgs_en:
+  - ACCHROM Technologies Co., Ltd.
+pat-cn1335892a:
+  name_en: 植物组学;应用于草药组合物的以基因组为依据的方法
+  summary_en: The application organises ingredient, marker and response information in linked datasets to compare batches of a herbal formulation against a reference.
+  orgs_en:
+  - Yale University
+pat-cn115762692a:
+  name_en: 中医诊断智能管理系统
+  summary_en: The system combines four-examination data and constitution records, analyses links between formulations and patterns, and records patient feedback after treatment.
+  orgs_en:
+  - University of South China
+pat-cn118982080b:
+  name_en: 一种辅助中医诊断的多模态大模型的训练方法和装置
+  summary_en: The method combines blood-flow time series and Doppler-processed vascular video to fine-tune a multimodal model for Chinese medicine diagnosis.
+  orgs_en:
+  - Beijing Tongxiang Qianfang Technology Co ltd
+pat-cn119446477a:
+  name_en: 一种基于大模型的中医AI诊疗培训一体化系统
+  summary_en: The platform draws on classical texts and case records for consultation and prescription suggestions, with separate clinician review and pharmacology and toxicity checks.
+  orgs_en:
+  - Shenzhen Zeke Technology Co ltd
+pat-cn114283934a:
+  name_en: 一种根据经验方的中医诊疗推断系统
+  summary_en: The model learns from paired visit records and prescriptions written by experienced practitioners, then suggests formulations for new case histories.
+  orgs_en:
+  - Shuguang Hospital Affiliated to Shanghai University of TCM
+pat-cn114972901a:
+  name_en: 一种基于人工智能YOLOX算法的硫熏药材快速鉴别方法
+  summary_en: The method trains YOLOX on photographs of fumigated and untreated medicinal materials to flag samples that may have undergone sulphur fumigation.
+  orgs_en:
+  - Nanjing University of Chinese Medicine
+pat-cn117330655a:
+  name_en: 一种基于高光谱的胃复春制粒过程质量分析方法
+  summary_en: The method pairs hyperspectral features with measured ingredient concentrations, particle sizes and moisture levels to calibrate a model for tracking granulation.
+  orgs_en:
+  - Hangzhou Huqingyutang Co ltd
+pat-cn121306603b:
+  name_en: 基于大模型的中药鉴别方法、系统、电子设备及存储介质
+  summary_en: A structured herbal knowledge base supports two models that identify and verify a sample in parallel. The system compares the outputs before issuing an identification report.
+  orgs_en:
+  - Zhejiang Cancer Hospital
+pat-cn116187507a:
+  name_en: 一种基于人工智能的中药生产调优系统
+  summary_en: The system combines production records and user feedback with multi-objective optimisation to adjust manufacturing schedules for Chinese medicines.
+  orgs_en:
+  - Cr Sanjiu Zaozhuang Pharmaceutical Co ltd
+pat-cn115184283b:
+  name_en: 一种中药饮片的智能筛选方法及系统
+  summary_en: The system segments images of prepared herbal slices and combines texture and colour features with infrared measurements to assign quality grades.
+  orgs_en:
+  - Zhangjiagang Green Traditional Chinese Medicine Decoction Pieces Co ltd
+pat-cn111709389a:
+  name_en: 基于显微图像的中药粉末智能鉴别方法和系统
+  summary_en: A convolutional network trained on microscopy images of reference powders compares microscopic features to identify possible ingredients in an herbal sample.
+  orgs_en:
+  - Shandong Institute for Food and Drug Control
+pat-cn121147593a:
+  name_en: 基于人工智能的中药材烘干监测方法及系统
+  summary_en: The device combines environmental readings and moisture estimates with changes in surface colour and texture to calculate adjustments to drying conditions.
+  orgs_en:
+  - Hunan Huaxia Xiangzhong Pharmaceutical Pieces Co ltd
+pat-cn118657990a:
+  name_en: 一种中药饮片图像的自动识别方法及装置
+  summary_en: The method combines image quality, recognition results and user feedback into a score and issues an alert when that score falls below a threshold.
+  orgs_en:
+  - Beijing Chunfeng Pharmaceutical Co ltd
+pat-cn118800464a:
+  name_en: 一种中医四诊大模型构建方法及平台
+  summary_en: The method extracts interpretable features from the four Chinese medicine examinations and pairs them with expected diagnostic results to fine-tune a Chinese language model.
+  orgs_en:
+  - The Chinese University of Hong Kong, Shenzhen
+pat-cn121237331b:
+  name_en: 多模态数据融合的中医问诊与穴位配伍方法、装置及设备
+  summary_en: The system checks multimodal observations for gaps, asks follow-up questions and uses a pattern knowledge graph to suggest combinations of acupuncture points.
+  orgs_en:
+  - Institute of Automation
+pat-cn121839163a:
+  name_en: 中医疾病医案数据库的构建与管理系统
+  summary_en: The system standardises case histories from multiple sources and stores the structured records alongside a knowledge graph for linked queries and analysis.
+  orgs_en:
+  - Anton Health Technology Co ltd
+pat-cn121724017a:
+  name_en: 一种基于知识图谱的伤寒论教学方法
+  summary_en: The method aligns editions of the text, uses context and contrastive learning to resolve terminology, checks for inconsistent meanings and generates learning paths.
+  orgs_en:
+  - Anhui University of Chinese Medicine
+pat-cn122157706b:
+  name_en: 中医闻诊辨证分析方法、系统、电子设备、介质
+  summary_en: The method identifies speech and cough segments, extracts symptom features from each stream and relates these features to Chinese medicine patterns.
+  orgs_en:
+  - Hefei Yundian Information Technology Co ltd
+pat-cn120708872a:
+  name_en: 一种基于多模态大模型的治未病管理系统
+  summary_en: The system extracts tongue colour, coating and shape features and combines them with questionnaire responses for assessment by a pretrained model.
+  orgs_en:
+  - Jinfanye Beijing Health Technology Co ltd
+pat-cn121659249b:
+  name_en: 基于动态张量对齐的多模态中药特征融合方法及系统
+  summary_en: An index preserves links between herbs and constituents. The method encodes constituent lists of different lengths and combines the resulting features with bidirectional cross-attention.
+  orgs_en:
+  - Hunan Boji Life Technology Co ltd
+pat-cn122240681a:
+  name_en: 基于中医知识体系的实时交互数据采集与问答方法、装置及计算机设备
+  summary_en: As examination data change, the system extracts signs from multiple modalities, maps them to a knowledge graph and generates answers and prompts for missing observations.
+  orgs_en:
+  - Guangdong Provincial Hospital of Chinese Medicine
+pat-cn122245490a:
+  name_en: 一种中药口服液质控指标含量检测方法
+  summary_en: The method selects near-infrared spectral variables and uses a quantitative model to estimate marker concentrations in herbal oral liquids during production.
+  orgs_en:
+  - Shandong Academy of Chinese Medicine
+pat-cn121545685b:
+  name_en: 融合知识图谱与序列深度学习的中医智能诊疗决策系统
+  summary_en: The system combines four-examination findings and physiological measurements with herb graph features to score prescription sequences and suggest adjustments.
+  orgs_en:
+  - Shanghai Lixiang Technology Development Co ltd
+pat-cn119851866b:
+  name_en: 一种面向慢性疼痛的中医经络理疗方案智能推荐系统
+  summary_en: The system combines multimodal records with graphs of acupuncture points and anatomical relationships to suggest candidate sites and treatment plans.
+  orgs_en:
+  - Guangdong University of Technology
+person-utar-nurul-syafidah-jamil:
+  name_en: Nurul Syafidah Binti Jamil
+  orgs_en:
+  - Faculty of Information and Communication Technology, Universiti Tunku Abdul Rahman
+  summary_en: Researcher in UTAR’s Department of Digital Economy Technology working on natural language processing and sentiment analysis. Jamil led a June 2025 to May 2026 project on a voice-assisted chatbot using Transformer models for traditional Chinese medicine services at UTAR Hospital.
+person-utar-zanariah-zainudin:
+  name_en: Zanariah Binti Zainudin
+  orgs_en:
+  - Faculty of Information and Communication Technology, Universiti Tunku Abdul Rahman
+  summary_en: Researcher in UTAR’s Department of Digital Economy Technology. The university lists Zainudin as a team member on its June 2025 to May 2026 project exploring a voice-assisted chatbot for traditional Chinese medicine at UTAR Hospital.
+person-utar-ahmad-hakimi-saahiry:
+  name_en: Ahmad Hakimi Bin Ahmad Sa'ahiry
+  orgs_en:
+  - Faculty of Information and Communication Technology, Universiti Tunku Abdul Rahman
+  summary_en: UTAR researcher in computer and communication technology with interests in AI and the Internet of Things. Sa’ahiry was on the June 2025 to May 2026 team studying a voice-assisted chatbot for traditional Chinese medicine at UTAR Hospital.
+person-uniwa-angeli-chrissanthi:
+  name_en: Chrissanthi Angeli
+  orgs_en:
+  - Department of Electrical and Electronics Engineering, University of West Attica
+  summary_en: Professor of computer science at the University of West Attica, Greece. Angeli was a member of UTAR’s June 2025 to May 2026 TCM chatbot project. A 2020 conference programme also lists Angeli and project lead Nurul Syafidah Jamil as coauthors on social media text analysis.
+person-utar-mun-hou-kit:
+  name_en: Mun Hou Kit
+  orgs_en:
+  - Lee Kong Chian Faculty of Engineering and Science, Universiti Tunku Abdul Rahman
+  summary_en: Faculty member in mechatronics and biomedical engineering at UTAR. The 2025 first-cycle UTARRF notice listed Mun as the application contact for a PhD engineering project modelling the relationship between cardiovascular parameters and TCM pulse characteristics.
+person-xmum-chen-shaodong:
+  name_en: Shaodong Chen
+  orgs_en:
+  - School of Traditional Chinese Medicine, Xiamen University Malaysia
+  - School of Medicine, Xiamen University
+  summary_en: Professor and dean of the School of Traditional Chinese Medicine at Xiamen University Malaysia. Chen worked on a 2018–2021 AI project using a clinical tongue diagnosis database. Fujian University of Traditional Chinese Medicine listed Chen as a doctoral supervisor in TCM diagnostics in 2021. Xiamen University advertised a separate postdoctoral position in chronic liver disease research in 2025.
+surv-shen-2026-acupuncture-evidence:
+  name_en: 'Data-mining-based evidence mapping of acupuncture for internal medicine diseases: A scoping review'
+  summary_en: The authors mapped 478 studies applying data mining to acupuncture for internal medicine conditions. They compared the acupoints, meridians and analysis tools used across studies. The review did not assess treatment efficacy.
+person-xmum-ong-shun-seng:
+  name_en: Shun Seng Ong
+  orgs_en:
+  - School of Traditional Chinese Medicine, Xiamen University Malaysia
+  summary_en: Lecturer at Xiamen University Malaysia studying acupoint selection in clinical records and mining classical Chinese medical texts. Ong coauthored a 2024 study of electroacupuncture for functional constipation and a 2026 scoping review of data mining in acupuncture.
+paper-yusof-2021-tongue-pi:
+  name_en: Prototyping Digital Tongue Diagnosis System on Raspberry Pi
+  summary_en: The authors developed a Raspberry Pi prototype combining tongue image segmentation, tongue coating recognition and colour classification in one device.
+person-upnm-kamarudin-nur-diyana:
+  name_en: Nur Diyana Kamarudin
+  orgs_en:
+  - National Defence University of Malaysia
+  summary_en: Kamarudin coauthored Malaysian and Japanese research on tongue colour analysis using clustering and support vector machines in 2017. The 2021 Raspberry Pi tongue diagnosis paper lists Kamarudin as corresponding author at the National Defence University of Malaysia.
+person-utm-ooi-chia-yee:
+  name_en: Chia Yee Ooi
+  orgs_en:
+  - Malaysia-Japan International Institute of Technology, Universiti Teknologi Malaysia
+  summary_en: Associate professor at Universiti Teknologi Malaysia. The university lists a 2017 project on hardware acceleration for tongue diagnosis and a 2019 project on tongue characteristics and health status. Ooi worked with Kitasato University researchers on tongue segmentation and colour classification.
+person-fjtcm-gao-bizhen:
+  name_en: Bizhen Gao
+  orgs_en:
+  - College of Traditional Chinese Medicine, Fujian University of Traditional Chinese Medicine
+  summary_en: The 2026 doctoral list names Gao for basic and clinical research on TCM syndromes at Fujian University of Traditional Chinese Medicine. Gao coauthored studies of metabolic syndrome using factor analysis, clustering and multilabel classification.
+person-fjtcm-liang-wenna:
+  name_en: Wenna Liang
+  orgs_en:
+  - College of Traditional Chinese Medicine, Fujian University of Traditional Chinese Medicine
+  summary_en: The 2026 doctoral list names Liang for basic and clinical research on TCM syndromes at Fujian University of Traditional Chinese Medicine. The college credits Liang as a corresponding author on a study of Chaihu Shugan San using network pharmacology and a rat model to examine brain connectivity.
+person-fjtcm-yang-zhaoyang:
+  name_en: Zhaoyang Yang
+  orgs_en:
+  - College of Traditional Chinese Medicine, Fujian University of Traditional Chinese Medicine
+  summary_en: The 2025 international doctoral catalogue at Fujian University of Traditional Chinese Medicine lists Yang for the theory and methods of TCM health management. Yang coauthored studies of multilabel syndrome classification and associations between gut microbiota and TCM syndrome elements in type 2 diabetes.
+person-fjtcm-gan-huijuan:
+  name_en: Huijuan Gan
+  orgs_en:
+  - College of Traditional Chinese Medicine, Fujian University of Traditional Chinese Medicine
+  summary_en: Fujian University of Traditional Chinese Medicine listed Gan as a doctoral supervisor in basic and clinical syndrome research in 2021. Gan was a co-corresponding author of a network pharmacology study of licorice using chemical structure similarity, target identification and pathway analysis.
+paper-pmid-31443210:
+  name_en: Exploration in the Mechanism of Action of Licorice by Network Pharmacology
+  summary_en: The authors screened licorice compounds for drug-like properties and structural similarity, built a network linking compounds to candidate targets and examined the associated pathways.
+paper-pmid-37957852:
+  name_en: Investigation of Ginseng-Ophiopogon Injection on Enhancing Physical Function by Pharmacogenomics and Metabolomics Evaluation
+  summary_en: This study combined metabolomics, multivariate statistics and network pharmacology to relate the known constituents of a ginseng–Ophiopogon injection to candidate targets and metabolic pathways.
+paper-pmid-37751044:
+  name_en: Effects of Chaihu Shugan San on Brain Functional Network Connectivity in the Hippocampus of a Perimenopausal Depression Rat Model
+  summary_en: Network pharmacology generated hypotheses about Chaihu Shugan San. The researchers then examined brain connectivity and hippocampal energy metabolism in a rat model of perimenopausal depression.
+surv-xu-2021-tcm-diagnostics-ai:
+  name_en: 人工智能与中医诊断技术
+  summary_en: The review examines AI methods for collecting and combining observations from the four TCM examinations. It also describes the team’s work on standardising diagnostic terminology.
+surv-njucm-2024-1285:
+  name_en: 人工智能赋能中医学高质量发展面临的问题与挑战
+  summary_en: The authors discuss challenges in applying AI to diagnosis, rehabilitation, research and teaching in Chinese medicine, including terminology, annotated data and the modelling of expert reasoning.
+surv-njucm-2024-1291:
+  name_en: 智能时代背景下的智慧中医研究思考
+  summary_en: The paper surveys research priorities in smart Chinese medicine, asking how practitioners’ needs can guide study design and the translation of AI methods into practice.
+paper-njucm-2024-1303:
+  name_en: 国医大师周仲瑛辨治重大慢性疾病经验学习决策支持系统的构建与应用
+  summary_en: This decision support system organises Zhou Zhongying’s reasoning about chronic disease from clinical case records. Learners can compare cases to study the reasoning behind diagnostic decisions.
+surv-njucm-2024-1308:
+  name_en: 数字中医药的历史溯源及发展趋势
+  summary_en: The review traces the origins of digital Chinese medicine, changes in the term’s meaning and the emergence of AI applications in the field.
+surv-njucm-2024-1315:
+  name_en: 中医望诊形态特征提取研究思路与方法
+  summary_en: The authors review computer vision approaches for quantifying facial, tongue and whole-body features used in visual inspection in Chinese medicine.
+paper-njucm-2024-1323:
+  name_en: 基于机器学习的阴阳二十五人手诊体质辨识模型探索
+  summary_en: The study used hand images from 542 cardiology patients. MediaPipe landmarks, length and colour measurements, and clinician labels supported comparison of four constitution classifiers.
+paper-njucm-2024-1331:
+  name_en: 基于人体三维关键点的中医望诊步态特征定义和提取
+  summary_en: The authors estimated three-dimensional lower-limb landmarks from frontal videos recorded with one camera. They extracted eight gait features including stride width, step length and joint angles.
+paper-njucm-2024-1340:
+  name_en: 基于人体三维重建的痰湿与阴虚质辨识模型研究
+  summary_en: The authors reconstructed three-dimensional body shape from single-camera photographs, then used the measurements to distinguish phlegm-dampness, yin-deficiency and other constitution categories.
+paper-njucm-2024-1366:
+  name_en: 基于中西医双维特征构建老年高血压轻度认知障碍机器学习预测模型
+  summary_en: The authors compared six algorithms using clinical indicators and TCM constitution features to predict mild cognitive impairment in 502 older patients with hypertension. They used a 70:30 training and internal validation split.
+paper-njucm-2024-1404:
+  name_en: 基于混料设计结合G1-熵权法和神经网络的夏枯草开音颗粒制剂处方优化
+  summary_en: A mixture design was used to study excipient ratios in Xiakucao Kaiyin granules. The authors compared G1 entropy weighting and neural networks for optimising the dry granulation formulation.
+paper-njucm-2024-1414:
+  name_en: 基于多源数据融合的丹参饮片产地溯源研究
+  summary_en: The study quantified the colour and odour of prepared Danshen slices with sensors. It compared samples from different origins with principal component analysis, discriminant analysis and machine learning.
+surv-njucm-2024-1424:
+  name_en: 图表示学习在中药组合研究中的应用探讨
+  summary_en: This review surveys graph representation learning for combinations of Chinese medicinal ingredients. It considers multicomponent and multitarget relationships, data limitations and the study of synergy.
+paper-njucm-2024-1430:
+  name_en: 基于疾病模块分析的大株红景天注射液治疗冠心病心绞痛气虚血瘀证的研究
+  summary_en: The authors used DIAMOnD to expand an angina gene set. They combined it with genes linked to qi deficiency and blood stasis and candidate targets of Sofren injection to examine potential pathways.
+surv-cui-xu-2018-diagnosis-ai:
+  name_en: 人工智能背景下中医诊疗技术的应用与展望
+  summary_en: The authors review digitisation of the four examinations and AI support for clinical reasoning in Chinese medicine. They discuss inconsistent data collection, formalising pattern differentiation and limits in clinical samples.
+surv-njucm-four-diagnoses-2022:
+  name_en: 中医四诊智能化研究现状及热点分析
+  summary_en: The authors examined a decade of research on digital methods for the four TCM examinations in CNKI and Web of Science. Coauthorship and keyword networks highlight the themes studied in Chinese and English publications.
+paper-njucm-herbgat-2025:
+  name_en: 基于图神经网络的中药系统生物学信息挖掘算法研究
+  summary_en: The HERBGAT graph neural network uses attention to predict candidate herb–gene associations in a network of herbs, genes and proteins. The authors examined pathways and published evidence for the predictions.
+person-njucm-li-hongyan:
+  name_en: Hongyan Li
+  orgs_en:
+  - School of Artificial Intelligence and Information Technology, Nanjing University of Chinese Medicine
+  summary_en: Associate professor on the AI in Chinese medicine teaching team at Nanjing University of Chinese Medicine. Li led a 2022 literature analysis of the four examinations and coauthored 2024 papers on entity recognition in the Treatise on Cold Damage and retrieval-augmented question answering.
+person-njucm-lang-xufeng:
+  name_en: Xufeng Lang
+  orgs_en:
+  - School of Artificial Intelligence and Information Technology, Nanjing University of Chinese Medicine
+  summary_en: Faculty member on the AI in Chinese medicine microprogramme at Nanjing University of Chinese Medicine. Lang coauthored work on entity recognition in the Treatise on Cold Damage, retrieval-augmented question answering and gait analysis using three-dimensional body landmarks.
+person-njucm-song-yihua:
+  name_en: Yihua Song
+  orgs_en:
+  - School of Artificial Intelligence and Information Technology, Nanjing University of Chinese Medicine
+  summary_en: Associate professor on the AI in Chinese medicine teaching team at Nanjing University of Chinese Medicine. Song and Zhou Zuojian jointly advised student projects on visual assessment of yin deficiency and constitution analysis using OpenPose and a multilayer perceptron.
+person-njucm-xie-jiadong:
+  name_en: Jiadong Xie
+  orgs_en:
+  - School of Artificial Intelligence and Information Technology, Nanjing University of Chinese Medicine
+  summary_en: A 2022 Nanjing University of Chinese Medicine profile describes Xie’s work in TCM data mining and the study of experienced practitioners’ clinical reasoning. Xie coauthored studies on graph representations of herbal combinations, three-dimensional gait features and herb–gene prediction with HERBGAT.
+person-njucm-zhan-libin:
+  name_en: Libin Zhan
+  orgs_en:
+  - Nanjing University of Chinese Medicine
+  summary_en: Professor and doctoral supervisor at Nanjing University of Chinese Medicine studying the biology underlying traditional Chinese concepts of the spleen. Zhan coauthored a 2022 bibliometric analysis of digital approaches to the four examinations.
+expert-iso-4154-2022:
+  name_en: ISO 4154:2022 · Traditional Chinese medicine — Sinomenium acutum stem
+  summary_en: The material is a dried climbing stem of Sinomenium. Record the stem as the sampled organ alongside the source taxon.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-4564-2023:
+  name_en: ISO 4564:2023 · Traditional Chinese medicine — Scutellaria baicalensis root
+  summary_en: Covers roots of Scutellaria baicalensis. The sampled organ helps select matching images and chemical profiles.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-4754-2022:
+  name_en: ISO 4754:2022 · Traditional Chinese medicine — Fermented Cordyceps powder
+  summary_en: Covers identity, assay, moisture and ignition residue in fermented Cordyceps powder. The production method is a key part of the specimen record.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-4904-2023:
+  name_en: ISO 4904:2023 · Traditional Chinese medicine — Inner pack of decoction pieces
+  summary_en: Describes materials, physical properties, specifications and labels for the inner packaging of decoction pieces.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-ts-5044-2023:
+  name_en: ISO/TS 5044:2023 · Health informatics — Information model for quality control of traditional Chinese medicinal products
+  summary_en: Maps manufacturing steps to their quality checks so that records from different producers can be compared.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 215)
+expert-iso-5076-2024:
+  name_en: ISO 5076:2024 · Traditional Chinese medicine — Angelica dahurica root
+  summary_en: Covers dried Angelica dahurica roots. Species and drying state help identify comparable samples.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-5106-2025:
+  name_en: ISO 5106:2025 · Traditional Chinese medicine — Polygala tenuifolia and Polygala sibirica root
+  summary_en: Two Polygala species are in scope. Retaining the botanical name allows root samples to be separated by source.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-ts-5118-2022:
+  name_en: ISO/TS 5118:2022 · Health informatics — Categorial structure of representation for evaluation of clinical practice guidelines of traditional Chinese medicine
+  summary_en: Provides categories for recording how a clinical guideline is applied and evaluated. Guideline development falls outside its scope.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 215)
+expert-iso-5227-2022:
+  name_en: ISO 5227:2022 · Traditional Chinese medicine — Safety controls for cupping devices
+  summary_en: Covers safety controls for cups that use air suction or discharge. Match the type of cup and pressure mechanism to the product record.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-5228-2023:
+  name_en: ISO 5228:2023 · Traditional Chinese medicine — Rheum palmatum, Rheum tanguticum and Rheum officinale root and rhizome
+  summary_en: Covers dried roots and rhizomes from three Rheum species. Processing methods and processed products are excluded.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-5471-2024:
+  name_en: ISO 5471:2024 · Traditional Chinese medicine — Carthamus tinctorius flower
+  summary_en: Covers safflower flowers. The taxon Carthamus tinctorius distinguishes this material from the stigmas of Crocus sativus.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-ts-5568-2022:
+  name_en: ISO/TS 5568:2022 · Health informatics — Traditional Chinese medicine — Labelling metadata of human biological sample information
+  summary_en: Describes clinical labels for human specimens in TCM studies. Keep these metadata separate from bioinformatics annotations.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 215)
+expert-iso-ts-5569-2023:
+  name_en: ISO/TS 5569:2023 · Health informatics — Conceptual data model for Chinese medicinal herbs
+  summary_en: Organizes a herb record by medicinal attributes, botany, geography and identification. The four groups offer a checklist for database design.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 215)
+expert-iso-ts-6304-2022:
+  name_en: ISO/TS 6304:2022 · Traditional Chinese medicine — Categorial structure for disorders
+  summary_en: Separates anatomy, causes, pathological processes and manifestations when representing a disorder in a terminology resource.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-6559-2024:
+  name_en: ISO 6559:2024 · Traditional Chinese medicine — Sterile three-edge needle for single use
+  summary_en: Covers the design, dimensions, testing, packaging and labelling of single-use sterile three-edge needles.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-ts-6818-2024:
+  name_en: ISO/TS 6818:2024 · Traditional Chinese medicine — Test method for moxa floss quality — Concentration of waste particles
+  summary_en: Follows a moxa floss sample from preparation through particle measurement to calculation and reporting of waste-particle concentration.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-6904-2024:
+  name_en: ISO 6904:2024 · Traditional Chinese Medicine — General requirements for the ultrafine powder of herbs
+  summary_en: Covers quality and safety for ultrafine herbal powders. Capture the preparation form and particle-size information when indexing powder samples.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-7177-2023:
+  name_en: ISO 7177:2023 · Traditional Chinese medicine — Coptis chinensis and Coptis japonica rhizome
+  summary_en: Applies to dried rhizomes of Coptis chinensis and Coptis japonica. Traditionally processed rhizomes are excluded.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-7450-2023:
+  name_en: ISO 7450:2023 · Traditional Chinese medicine — Pinellia ternata tuber
+  summary_en: Covers testing of raw and processed Pinellia ternata tubers. The methods used to process them are outside the scope.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-7835-2026:
+  name_en: ISO 7835:2026 · Traditional Chinese medicine — Schisandra chinensis fruit
+  summary_en: Covers the fruit of Schisandra chinensis. ISO 19824 covers seeds and seedlings from the same species.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-8071-2024:
+  name_en: ISO 8071:2024 · Traditional Chinese medicine — Ligusticum chuanxiong rhizome
+  summary_en: Identifies the rhizome as the material of interest for Ligusticum chuanxiong. This field is useful for annotating specimen photographs.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-8284-2024:
+  name_en: ISO 8284:2024 · Traditional Chinese medicine — Simplified accelerated stress simulation methods
+  summary_en: Describes accelerated stress tests on finished products. The stress conditions and product form help interpret stability and degradation studies.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-8959-2024:
+  name_en: ISO 8959:2024 · Traditional Chinese medicine — Eucommia ulmoides stem bark
+  summary_en: Applies to Eucommia ulmoides stem bark. Processed decoction pieces are excluded.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-8961-2026:
+  name_en: ISO 8961:2026 · Traditional Chinese medicine — Areca catechu seed
+  summary_en: Covers Areca catechu seeds traded as medicinal material. Processed decoction pieces fall outside the scope.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-9109-2024:
+  name_en: ISO 9109:2024 · Traditional Chinese medicine — Rehmannia glutinosa root
+  summary_en: Applies to dried Rehmannia glutinosa root. Fresh and processed roots are excluded, so preparation state matters for matching.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-9299-2024:
+  name_en: ISO 9299:2024 · Traditional Chinese medicine — Curcuma longa rhizome
+  summary_en: Covers rhizomes from cultivated Curcuma longa. Botanical identity distinguishes these records from those for other Curcuma species.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-9306-2023:
+  name_en: ISO 9306:2023 · Traditional Chinese medicine — Ephedra sinica, Ephedra intermedia and Ephedra equisetina herbaceous stem
+  summary_en: Covers dried herbaceous stems from three Ephedra species. Both botanical source and plant part are needed for a precise match.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-9319-2024:
+  name_en: ISO 9319:2024 · Traditional Chinese medicine — Poria cocos sclerotium
+  summary_en: Covers Poria cocos sclerotia. Identifying this fungal structure helps distinguish the material from other fungal specimens.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-ts-13126-2023:
+  name_en: ISO/TS 13126:2023 · Traditional Chinese medicine — Determination of ochratoxin A in natural products by liquid chromatography coupled with fluorescence detector
+  summary_en: Uses liquid chromatography with fluorescence detection to measure ochratoxin A. Record the specific toxin alongside the analytical method.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-13615-2024:
+  name_en: ISO 13615:2024 · Traditional Chinese medicine — Atractylodes macrocephala rhizome
+  summary_en: The material is the rhizome of Atractylodes macrocephala. Use the species name to disambiguate records within the genus.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-13619-2024:
+  name_en: ISO 13619:2024 · Traditional Chinese medicine — Gardenia jasminoides fruit
+  summary_en: Covers fruits of Gardenia jasminoides. Records for flowers and leaves require different plant-part labels.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-17217-1-2014:
+  name_en: 'ISO 17217-1:2014 · Traditional Chinese medicine — Ginseng seeds and seedlings — Part 1: Panax ginseng C.A. Meyer'
+  summary_en: Focuses on propagation material for Panax ginseng. Seed and seedling records sit upstream of product specifications such as red ginseng.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-17218-2014:
+  name_en: ISO 17218:2014 · Sterile acupuncture needles for single use
+  summary_en: Specifies requirements for single-use sterile filiform needles. Separate records cover intradermal, three-edge and dermal needles.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-ts-17948-2014:
+  name_en: ISO/TS 17948:2014 · Health informatics — Traditional Chinese medicine literature metadata
+  summary_en: Identifies the core fields for exchanging TCM literature records, including document identity, content, distribution, restrictions and maintenance.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 215)
+expert-iso-18662-1-2017:
+  name_en: 'ISO 18662-1:2017 · Traditional Chinese medicine — Vocabulary — Part 1: Chinese Materia Medica'
+  summary_en: Aligns Chinese names, pinyin, Latin names and English names for common medicinal materials, supporting synonym checks across languages.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-18662-2-2020:
+  name_en: 'ISO 18662-2:2020 · Traditional Chinese medicine — Vocabulary — Part 2: Processing of Chinese Materia Medica'
+  summary_en: Defines terms for processing theory, techniques and methods. Japanese Kampo processing is outside the stated scope.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-18664-2015:
+  name_en: ISO 18664:2015 · Traditional Chinese Medicine — Determination of heavy metals in herbal medicines used in Traditional Chinese Medicine
+  summary_en: Covers methods for lead, arsenic, cadmium and mercury. Keep the method, value and units for each element in quality records.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-18666-2021:
+  name_en: ISO 18666:2021 · Traditional Chinese medicine — General requirements of moxibustion devices
+  summary_en: Brings together construction, materials, performance and safety for moxibustion devices, including requirements for the moxa material.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-18668-1-2016:
+  name_en: 'ISO 18668-1:2016 · Traditional Chinese medicine — Coding system for Chinese medicines — Part 1: Coding rules for Chinese medicines'
+  summary_en: Explains the coding rules for raw materials, decoction pieces and single-herb granules. Parts 2 to 4 give the respective codes.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-18668-2-2017:
+  name_en: 'ISO 18668-2:2017 · Traditional Chinese medicine — Coding system for Chinese medicines — Part 2: Codes for decoction pieces'
+  summary_en: Lists codes for 828 kinds of decoction pieces. These distinguish processed ingredients when mapping prescription text to a catalogue.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-18668-3-2017:
+  name_en: 'ISO 18668-3:2017 · Traditional Chinese medicine — Coding system for Chinese medicines — Part 3: Codes for Chinese Materia Medica'
+  summary_en: Covers 592 kinds of raw medicinal material. The identifiers can connect source-material records to a separate catalogue of decoction pieces.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-18668-4-2017:
+  name_en: 'ISO 18668-4:2017 · Traditional Chinese medicine — Coding system for Chinese medicines — Part 4: Codes for granule forms of individual medicinals for prescriptions'
+  summary_en: Covers 777 kinds of single-ingredient prescription granules. Index them separately from raw materials and decoction pieces.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-18746-2016:
+  name_en: ISO 18746:2016 · Traditional Chinese medicine — Sterile intradermal acupuncture needles for single use
+  summary_en: Covers size, materials, testing, packaging and identification for sterile single-use intradermal acupuncture needles.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-18977-2026:
+  name_en: ISO 18977:2026 · Traditional Chinese medicine — Requirements for herbal dispensing services
+  summary_en: Covers safety and quality in herbal dispensing services, including large dispensing facilities and hospital dispensaries.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-tr-18986-2024:
+  name_en: ISO/TR 18986:2024 · Traditional Chinese medicine — Report on the global industry and standardization development of Panax ginseng
+  summary_en: Reviews the history, distribution, industry and standardization of Panax ginseng. It provides context for comparing production and standards across regions.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-19015-2025:
+  name_en: ISO 19015:2025 · Traditional Chinese medicine — Glycyrrhiza uralensis and Glycyrrhiza glabra seeds and seedlings
+  summary_en: Covers propagation material for two Glycyrrhiza species. The companion specification for roots and rhizomes includes an additional species.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-19025-2024:
+  name_en: ISO 19025:2024 · Traditional Chinese medicine — Glycyrrhiza uralensis, Glycyrrhiza inflata, and Glycyrrhiza glabra root and rhizome
+  summary_en: Covers roots and rhizomes of three Glycyrrhiza species. Keep botanical source and geographic origin as distinct fields.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-19047-2025:
+  name_en: ISO 19047:2025 · Traditional Chinese Medicine — Polygonum multiflorum root
+  summary_en: Covers dried Polygonum multiflorum roots. Check the preparation state before matching a study of a processed product.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-19609-1-2021:
+  name_en: 'ISO 19609-1:2021 · Traditional Chinese medicine — Quality and safety of raw materials and finished products made with raw materials — Part 1: General requirements'
+  summary_en: Part 1 outlines the quality-control framework for raw materials and finished products. Related parts cover identity, contaminants and preservatives.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-19609-2-2021:
+  name_en: 'ISO 19609-2:2021 · Traditional Chinese medicine — Quality and safety of raw materials and finished products made with raw materials — Part 2: Identity testing of constituents of herbal origin'
+  summary_en: Part 2 covers identity testing of plant-derived constituents in raw materials and finished products. It helps classify evidence for ingredient identity.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-19609-3-2022:
+  name_en: 'ISO 19609-3:2022 · Traditional Chinese medicine — Quality and safety of raw materials and finished products made with raw materials — Part 3: Testing for contaminants'
+  summary_en: Part 3 addresses preparation of samples for heavy metal, pesticide, aflatoxin and microbial testing. This helps compare pretreatment across studies.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-19609-4-2022:
+  name_en: 'ISO 19609-4:2022 · Traditional Chinese medicine — Quality and safety of raw materials and finished products made with raw materials — Part 4: Testing for preservatives and unwanted compounds'
+  summary_en: Part 4 covers testing for preservatives and unwanted compounds in starting materials and finished products, alongside the series on contaminants.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-19610-2017:
+  name_en: ISO 19610:2017 · Traditional Chinese medicine — General requirements for industrial manufacturing process of red ginseng (Panax ginseng C.A. Meyer)
+  summary_en: Covers the industrial manufacture of red ginseng from Panax ginseng. Production records can connect batches of finished material to their source crop.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-19611-2017:
+  name_en: ISO 19611:2017 · Traditional Chinese medicine — Air extraction cupping device
+  summary_en: Covers the pressure, materials and disinfection requirements for air-extraction cups. The pressure source distinguishes them from heated glass cups.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-19617-2018:
+  name_en: ISO 19617:2018 · Traditional Chinese medicine — General requirements for the manufacturing process of natural products
+  summary_en: Covers production premises, documentation, personnel and training for manufacturing natural products used in TCM.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-19661-2026:
+  name_en: ISO 19661:2026 · Traditional Chinese medicine — Anemarrhena asphodeloides rhizome
+  summary_en: Covers the rhizome of Anemarrhena asphodeloides, linking a medicinal material name to its botanical source and organ.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-19824-2017:
+  name_en: ISO 19824:2017 · Traditional Chinese medicine — Schisandra chinensis (Turcz.) Baill. seeds and seedlings
+  summary_en: Focuses on seed and seedling quality for Schisandra chinensis. These records can be linked to later fruit harvests.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-19836-2025:
+  name_en: ISO 19836:2025 · Traditional Chinese medicine — Platycodon grandiflorus root
+  summary_en: Applies to Platycodon grandiflorus roots. Whole-plant photographs need a plant-part label to connect them to tested material.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-19842-2025:
+  name_en: ISO 19842:2025 · Traditional Chinese medicine — Dioscorea opposita rhizome
+  summary_en: Specifies Dioscorea opposita rhizomes. The species name narrows a search across the wider Dioscorea genus.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-19851-2025:
+  name_en: ISO 19851:2025 · Traditional Chinese medicine — Cinnamomum cassia branch
+  summary_en: The material is a branch of Cinnamomum cassia. Botanical part distinguishes it from bark collected from the same tree.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-20308-2017:
+  name_en: ISO 20308:2017 · Traditional Chinese medicine — Gua Sha instruments
+  summary_en: Lists characteristics for comparing gua sha instruments, including surface roughness, wear resistance and cleaning requirements.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-20311-2017:
+  name_en: ISO 20311:2017 · Traditional Chinese medicine — Salvia miltiorrhiza seeds and seedlings
+  summary_en: Covers seeds and seedlings of Salvia miltiorrhiza. Related entries address the roots and rhizomes and the granules made from their aqueous extract.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-20333-2017:
+  name_en: ISO 20333:2017 · Traditional Chinese medicine — Coding rules for Chinese medicines in supply chain management
+  summary_en: Covers trade identifiers, origin, grade, production date and lot number for following medicines through a supply chain.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-20334-2018:
+  name_en: ISO 20334:2018 · Traditional Chinese medicine — Coding system of formulae
+  summary_en: Gives coding rules and identifiers for 1,233 common formulas. Its coverage excludes Chinese patent medicines and Japanese Kampo formulas.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-20408-2017:
+  name_en: ISO 20408:2017 · Traditional Chinese medicine — Panax notoginseng seeds and seedlings
+  summary_en: Covers propagation material for Panax notoginseng. Seed-lot records can be linked to later harvests of roots and rhizomes.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-20409-2017:
+  name_en: ISO 20409:2017 · Traditional Chinese medicine — Panax notoginseng root and rhizome
+  summary_en: Covers roots and rhizomes of Panax notoginseng collected as medicinal material. ISO 20408 covers the corresponding seeds and seedlings.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-20487-2019:
+  name_en: ISO 20487:2019 · Traditional Chinese medicine — Test method of single-use acupuncture needles for electrical stimulation
+  summary_en: Describes how to test the corrosion resistance of single-use needles intended for electroacupuncture. A separate standard covers the stimulator.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-20493-2018:
+  name_en: ISO 20493:2018 · Traditional Chinese medicine — Infrared moxibustion-like instrument
+  summary_en: Covers medical devices that simulate moxibustion using infrared radiation. The heat source helps distinguish these from other moxibustion devices.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-20495-2018:
+  name_en: ISO 20495:2018 · Traditional Chinese medicine — Skin electrical resistance measurement devices
+  summary_en: Covers device performance and test methods for skin resistance measurements. Instrument details matter when comparing measurements across studies.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-tr-20520-2018:
+  name_en: ISO/TR 20520:2018 · Traditional Chinese medicine — Infection control for acupuncture treatment
+  summary_en: A technical report on infection control in acupuncture settings. It leaves clinical acupuncture procedures outside its scope.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-ts-20758-2019:
+  name_en: ISO/TS 20758:2019 · Traditional Chinese medicine — Abdominal physiological parameter detectors
+  summary_en: Describes materials, parameters and tests for abdominal sensors. Instrument readings and clinical interpretations should be recorded separately.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-20759-2023:
+  name_en: ISO 20759:2023 · Traditional Chinese medicine — Artemisia argyi leaf
+  summary_en: Covers identification and quality control of Artemisia argyi leaves. Leaf, processed floss and the finished device form separate records.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-21291-2019:
+  name_en: ISO 21291:2019 · Traditional Chinese medicine —Therapeutic fumigation devices
+  summary_en: Applies to therapeutic fumigation equipment. The medicinal ingredients used with the equipment fall outside its scope.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-21292-2020:
+  name_en: ISO 21292:2020 · Traditional Chinese medicine — Electric heating moxibustion equipment
+  summary_en: Covers electrically heated moxibustion equipment. Infrared instruments and smokeless devices have separate specifications.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-ts-21310-2025:
+  name_en: ISO/TS 21310:2025 · Traditional Chinese medicine — Microscopic examination of medicinal herbs
+  summary_en: Covers equipment, sampling, slide preparation and observation. These details help assess whether a microscopy dataset documents how images were obtained.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-21314-2026:
+  name_en: ISO 21314:2026 · Traditional Chinese medicine — Salvia miltiorrhiza root and rhizome
+  summary_en: Covers roots and rhizomes of Salvia miltiorrhiza. This is the material linking seedling records to aqueous extract granules.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-21315-2026:
+  name_en: ISO 21315:2026 · Traditional Chinese medicine — Ganoderma lucidum fruiting body
+  summary_en: Applies to the fruiting body of Ganoderma lucidum. A separate specification covers powder from its spores.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-21316-2026:
+  name_en: ISO 21316:2026 · Traditional Chinese medicine — Isatis indigotica root
+  summary_en: Covers roots of Isatis indigotica. The botanical name and organ narrow the search for matching identification and quality data.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-21317-2019:
+  name_en: ISO 21317:2019 · Traditional Chinese medicine — Lonicera japonica flower
+  summary_en: The specification covers flowers from Lonicera japonica. Check image labels against the species when a collection includes other honeysuckles.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-21366-2026:
+  name_en: ISO 21366:2026 · Traditional Chinese medicine — General requirements for smokeless moxibustion devices
+  summary_en: Covers smoke density, temperature and harmful gas measurements for smokeless moxibustion devices. Sample preparation matters when comparing results.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-21370-2026:
+  name_en: ISO 21370:2026 · Traditional Chinese medicine — Dendrobium officinale stem
+  summary_en: Focuses on stems from cultivated Dendrobium officinale. Cultivation status and plant part help identify eligible specimens.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-21371-2018:
+  name_en: ISO 21371:2018 · Traditional Chinese medicine — Labelling requirements of products intended for oral or topical use
+  summary_en: Covers labelling of oral and topical products. Intended use is a useful field to retain when extracting text from packaging images.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-21590-2026:
+  name_en: ISO 21590:2026 · Traditional Chinese medicine — Crocus sativus stigma
+  summary_en: Covers the stigmas of Crocus sativus. The organ and botanical name distinguish saffron from safflower in multilingual retrieval.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-21756-2026:
+  name_en: ISO 21756:2026 · Traditional Chinese medicine — Salvia miltiorrhiza root and rhizome aqueous extract granules
+  summary_en: Addresses industrial production and quality of granules made from an aqueous extract of Salvia miltiorrhiza roots and rhizomes.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-ts-21758-2026:
+  name_en: ISO/TS 21758:2026 · Traditional Chinese medicine — General requirements of stick-type package for viscous extracts
+  summary_en: Addresses safety and quality of single-dose stick packaging for viscous extracts. Solid dosage forms fall outside its scope.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-ts-21831-2020:
+  name_en: ISO/TS 21831:2020 · Information model of Chinese materia medica processing
+  summary_en: Models the processing of medicinal materials into decoction pieces. It can link a starting material to the operations and their output.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 215)
+expert-iso-22212-2025:
+  name_en: ISO 22212:2025 · Traditional Chinese medicine — Gastrodia elata tuber
+  summary_en: Covers Gastrodia elata tubers from cultivation and artificial propagation. Wild material is excluded.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-22213-2020:
+  name_en: ISO 22213:2020 · Traditional Chinese medicine — Glass cupping device
+  summary_en: Addresses glass cups that use an internal heat source to create negative pressure, complementing the specification for air-extraction devices.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-22217-2020:
+  name_en: ISO 22217:2020 · Traditional Chinese medicine —Storage requirements for raw materials and decoction pieces
+  summary_en: Covers storage of raw materials and decoction pieces. Storage conditions are useful context when comparing quality across origins and batches.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-22236-2020:
+  name_en: ISO 22236:2020 · Traditional Chinese medicine —Thread-embedding acupuncture needle for single use
+  summary_en: Covers the needle component of a single-use thread-embedding device. The medical thread itself requires a separate record.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-22256-2020:
+  name_en: ISO 22256:2020 · Traditional Chinese medicine — Detection of irradiated natural products by photostimulated luminescence
+  summary_en: Uses photostimulated luminescence to check irradiation status in raw materials, processed materials and solid finished products.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-22258-2020:
+  name_en: ISO 22258:2020 · Traditional Chinese medicine — Determination of pesticide residues in natural products by gas chromatography
+  summary_en: Uses gas chromatography to determine pesticide residues. Preserve the analytes, sample preparation and test conditions when comparing records.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-22283-2020:
+  name_en: ISO 22283:2020 · Traditional Chinese medicine — Determination of aflatoxins in natural products by LC-FLD
+  summary_en: Uses LC-FLD for four aflatoxins in natural products. The analytes are B1, B2, G1 and G2.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-ts-22358-2026:
+  name_en: ISO/TS 22358:2026 · Traditional Chinese medicine — Procedure for reporting indoor air quality when combusting moxibustion devices
+  summary_en: Describes how to report indoor pollutant measurements from burning moxibustion devices when commercial parties agree to use the procedure.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-22466-2021:
+  name_en: ISO 22466:2021 · Traditional Chinese medicine — Laser acupoint devices
+  summary_en: Covers requirements and tests for laser acupoint devices. Its scope is limited to the laser component of combined systems and excludes CO₂ lasers.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-22467-2021:
+  name_en: ISO 22467:2021 · Traditional Chinese medicine — Determination of microorganisms in natural products
+  summary_en: Covers microbial testing of natural products used in TCM. Sample type, testing method and units are key to interpreting results.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-22584-2026:
+  name_en: ISO 22584:2026 · Traditional Chinese medicine — Angelica sinensis root
+  summary_en: The 2026 second edition covers Angelica sinensis root and derived decoction pieces. The earlier edition is linked for interpreting studies that cite the 2019 specification.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-22585-2022:
+  name_en: ISO 22585:2022 · Traditional Chinese medicine — Codonopsis pilosula root
+  summary_en: Identifies Codonopsis pilosula as the source of the root. A genus-only record needs a more specific identification before matching.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-22586-2022:
+  name_en: ISO 22586:2022 · Traditional Chinese medicine — Paeonia lactiflora root — White peony root
+  summary_en: Applies to white peony root derived from Paeonia lactiflora. Red peony root is excluded, so the material name matters alongside the species.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-22587-2023:
+  name_en: ISO 22587:2023 · Traditional Chinese medicine — Acupoint magnetotherapy plasters for single use
+  summary_en: Covers single-use acupoint magnetotherapy patches. For products with added medicinal ingredients it addresses the magnetic function alone.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-22590-2020:
+  name_en: ISO 22590:2020 · Traditional Chinese medicine — Determination of sulfur dioxide in natural products by titration
+  summary_en: Describes a titration method for sulfur dioxide in natural products, including equipment, reagents and operating conditions.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-ts-22773-2019:
+  name_en: ISO/TS 22773:2019 · Health Informatics — Categorial structures for the representation of the decocting process in traditional Chinese medicine
+  summary_en: Structures the concepts and relationships in a decoction procedure. Codes for the ingredients are a separate concern.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 215)
+expert-iso-22988-2020:
+  name_en: ISO 22988:2020 · Traditional Chinese medicine — Astragalus mongholicus root
+  summary_en: The title uses Astragalus mongholicus. The scope also names Astragalus membranaceus var. mongholicus, helping link records under both names.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-tr-23021-2018:
+  name_en: ISO/TR 23021:2018 · Traditional Chinese medicine — Controlled vocabulary on Japanese Kampo crude drugs
+  summary_en: Links the names of crude drugs used in Kampo formulas to their definitions. This helps resolve ambiguous ingredient names across catalogues.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-tr-23022-2018:
+  name_en: ISO/TR 23022:2018 · Traditional Chinese medicine — Controlled vocabulary on Japanese Kampo formulas and the indication codes for the products
+  summary_en: Maps Kampo formula terminology to product-specific indication codes. The companion vocabulary covers crude drugs.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-ts-23030-2020:
+  name_en: ISO/TS 23030:2020 · Traditional Chinese medicine — Clinical document specification for prescription of traditional Chinese medicine decoction pieces
+  summary_en: Supplies a template based on HL7 CDA Release 2 for exchanging the core elements of electronic decoction-piece prescriptions.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-23190-2021:
+  name_en: ISO 23190:2021 · Traditional Chinese medicine — Determination of aristolochic acids in natural products by high-performance liquid chromatography (HPLC)
+  summary_en: The published scope identifies aristolochic acid I as the target of the HPLC method. Retain that analyte identifier in test records.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-23191-2020:
+  name_en: ISO 23191:2020 · Traditional Chinese medicine — Determination of selected Aconitum alkaloids by high-performance liquid chromatography (HPLC)
+  summary_en: Describes HPLC methods for selected Aconitum alkaloids. The name and measured value of each analyte belong together in a test record.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-23193-2020:
+  name_en: ISO 23193:2020 · Traditional Chinese medicine — Lycium barbarum and Lycium chinense fruit
+  summary_en: Covers fruits of Lycium barbarum and Lycium chinense. Species-level labels support comparisons between image and composition data.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-ts-23303-2020:
+  name_en: ISO/TS 23303:2020 · Health informatics — Categorial structure for Chinese materia medica products manufacturing process
+  summary_en: Defines categories and relationships for describing the stages in manufacturing Chinese materia medica products.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 215)
+expert-iso-23419-2021:
+  name_en: ISO 23419:2021 · Traditional Chinese medicine — General requirements for manufacturing procedures and quality assurance of granules
+  summary_en: Covers manufacturing and quality assurance for granules and compactates made from herbal extracts or powders.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-23723-2021:
+  name_en: ISO 23723:2021 · Traditional Chinese medicine — General requirements for herbal raw material and materia medica
+  summary_en: Summarizes common requirements and tests for herbal raw materials. Compare it with the monograph for the particular plant or preparation.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-23956-2022:
+  name_en: ISO 23956:2022 · Traditional Chinese medicine — Determination of benzopyrene in processed natural products
+  summary_en: Covers measurement of benzopyrene in processed natural products. The starting material and processing method provide context for comparisons.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-23958-1-2022:
+  name_en: 'ISO 23958-1:2022 · Traditional Chinese medicine — Dermal needles for single use — Part 1: Tapping-type'
+  summary_en: Part 1 addresses basic safety and essential performance for single-use tapping-type dermal needles. Part 2 covers rollers.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-23958-2-2022:
+  name_en: 'ISO 23958-2:2022 · Traditional Chinese medicine — Dermal needles for single use — Part 2: Roller-type'
+  summary_en: Part 2 covers the safety and performance of single-use roller-type dermal needles, allowing records to be grouped by operating mechanism.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-23959-2021:
+  name_en: ISO 23959:2021 · Traditional Chinese medicine — Glehnia littoralis root
+  summary_en: Covers Glehnia littoralis root. The source species helps resolve ambiguous records retrieved under the common name Shashen.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-ts-23961-3-2024:
+  name_en: 'ISO/TS 23961-3:2024 · Traditional Chinese medicine — Vocabulary for diagnostics — Part 3: Abdomen'
+  summary_en: Defines terms used in abdominal diagnosis. An annex aligns Chinese characters and pinyin with Japanese and Korean equivalents.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-23962-2021:
+  name_en: ISO 23962:2021 · Traditional Chinese medicine — Processed Aconitum carmichaelii lateral root
+  summary_en: Applies to processed lateral roots of Aconitum carmichaelii. Processing methods are excluded. Root type and preparation state distinguish this material from the parent root.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-23963-1-2022:
+  name_en: 'ISO 23963-1:2022 · Traditional Chinese medicine — Requirements for process traceability systems in Chinese materia medica and decoction pieces — Part 1: Components'
+  summary_en: Identifies checkpoints for tracing medicinal materials and decoction pieces from cultivation or breeding through distribution.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-23963-2-2022:
+  name_en: 'ISO 23963-2:2022 · Traditional Chinese medicine — Requirements for process traceability system of Chinese materia medica and decoction pieces — Part 2: Electronic labelling'
+  summary_en: Describes traceability information carried by QR codes on outer packaging. Part 1 identifies the checkpoints to which the labels refer.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-23964-2022:
+  name_en: ISO 23964:2022 · Traditional Chinese medicine — Saposhnikovia divaricata root and rhizome
+  summary_en: Specifies roots and rhizomes of Saposhnikovia divaricata, providing the species and plant-part labels for matching Fangfeng specimens.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-23965-2022:
+  name_en: ISO 23965:2022 · Traditional Chinese medicine — Bupleurum chinense, Bupleurum scorzonerifolium and Bupleurum falcatum root
+  summary_en: Covers roots from three Bupleurum species. Their scientific names distinguish specimens catalogued under a shared medicinal name.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-23972-2021:
+  name_en: ISO 23972:2021 · Traditional Chinese medicine — Zingiber officinale rhizome
+  summary_en: Applies to Zingiber officinale rhizomes used as medicine. Ginger traded and used as a food or spice is excluded.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-tr-23975-2025:
+  name_en: ISO/TR 23975:2025 · Traditional Chinese medicine — Priority list of single herbal medicines for developing standards
+  summary_en: Explains how individual herbs are prioritized for international standardization. Use it to compare the priority list with available monographs.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-24049-2025:
+  name_en: ISO 24049:2025 · Traditional Chinese medicine — Aconitum carmichaelii parent root tuber
+  summary_en: Covers the parent root tuber of Aconitum carmichaelii. Processing and processed products are excluded. A separate record covers prepared lateral roots.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-24063-2026:
+  name_en: ISO 24063:2026 · Traditional Chinese medicine — Ziziphus jujuba fruit
+  summary_en: Covers the fruit of Ziziphus jujuba. Species and sampled organ narrow a search across records indexed under jujube.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-24066-2026:
+  name_en: ISO 24066:2026 · Traditional Chinese medicine — Euodia (syn. Evodia or Tetradium) fruit
+  summary_en: The title brings together Euodia, Evodia and Tetradium. Searching all three names helps retrieve older fruit records.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-24571-2022:
+  name_en: ISO 24571:2022 · Traditional Chinese medicine — General requirements for the basic safety and essential performance of electro-acupuncture stimulators
+  summary_en: Covers the safety and essential performance of electroacupuncture stimulators. Needles and transcutaneous stimulators are treated separately.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-24825-2026:
+  name_en: ISO 24825:2026 · Traditional Chinese medicine — General principles for the establishment of herbal reference substances
+  summary_en: Covers production, quality control, reporting and labelling of herbal reference substances. These records help trace the reference material used in an assay.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-24898-2026:
+  name_en: ISO 24898:2026 · Traditional Chinese medicine — General requirements for the cultivation and primary processing of herbal materials
+  summary_en: Covers site selection, propagation materials, cultivation and collection. The records can connect a growing site to an initial processing batch.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-24900-2026:
+  name_en: ISO 24900:2026 · Traditional Chinese medicine — Sophora tonkinensis root and rhizome
+  summary_en: Covers roots and rhizomes of Sophora tonkinensis. The taxon provides an anchor for records indexed under variant medicinal names.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-24902-2026:
+  name_en: ISO 24902:2026 · Traditional Chinese medicine — Zanthoxylum nitidum root
+  summary_en: Addresses roots of Zanthoxylum nitidum. Match both the species and the organ when comparing materials from this genus.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-ts-24943-2026:
+  name_en: ISO/TS 24943:2026 · Traditional Chinese medicine — Requirements for decoction pieces prescription
+  summary_en: Describes the content and preparation of prescriptions for decoction pieces. It complements the separate electronic document template.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-24976-2026:
+  name_en: ISO 24976:2026 · Traditional Chinese medicine — Pueraria lobata root
+  summary_en: Covers Pueraria lobata root. Check the source taxon when other members of the genus appear in the same collection.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-24996-2026:
+  name_en: ISO 24996:2026 · Traditional Chinese medicine — General requirements and recommendations for the basic safety and essential performance of the transcutaneous electrical acupoint stimulators
+  summary_en: Addresses transcutaneous electrical acupoint stimulators. Recording how current reaches the acupoint distinguishes these devices from electroacupuncture systems.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-25003-2026:
+  name_en: ISO 25003:2026 · Traditional Chinese medicine — Gentiana scabra, Gentiana manshurica, and Gentiana triflora root and rhizome
+  summary_en: Covers roots and rhizomes of three Gentiana species. Retaining species-level annotations helps compare specimens grouped under one medicinal name.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-ts-25006-2025:
+  name_en: ISO/TS 25006:2025 · Traditional Chinese medicine — Sporoderm-broken Ganoderma lucidum spore powder
+  summary_en: Specifies requirements and tests for Ganoderma lucidum spore powder with broken spore walls. Fruiting bodies have a separate specification.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-25099-2026:
+  name_en: ISO 25099:2026 · Traditional Chinese medicine — Curcuma phaeocaulis, Curcuma kwangsiensis and Curcuma wenyujin rhizome
+  summary_en: Covers rhizomes from three Curcuma species and excludes processing methods and processed products. Curcuma longa has a separate specification.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-25115-2026:
+  name_en: ISO 25115:2026 · Traditional Chinese medicine — Cultivated Cistanche deserticola stem
+  summary_en: Applies to stems of cultivated Cistanche deserticola. Cultivation status and source species are central to matching a product record.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-ts-25144-1-2026:
+  name_en: 'ISO/TS 25144-1:2026 · Traditional Chinese medicine — Vocabulary for device — Part 1: moxibustion device'
+  summary_en: Defines terms for combustion-based moxibustion devices. It excludes devices that produce heat by other means, such as electricity.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-ts-25198-2026:
+  name_en: ISO/TS 25198:2026 · Traditional Chinese medicine — Sample preparation methods for smoke density test of smokeless moxibustion device
+  summary_en: Describes how device shape affects sample preparation for the smoke-density test specified in ISO 21366.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-ts-25427-2026:
+  name_en: ISO/TS 25427:2026 · Traditional Chinese medicine — Chuzhen instruments
+  summary_en: Covers requirements and test methods for reusable Chuzhen instruments. Single-use instruments fall outside its scope.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-25490-2026:
+  name_en: ISO 25490:2026 · Traditional Chinese medicine — Citrus reticulata pericarp
+  summary_en: Includes Citrus reticulata and several cultivars such as Chachi. Cultivar labels help relate peel specimens to origin and processing data.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-25584-2026:
+  name_en: ISO 25584:2026 · Traditional Chinese medicine — Phellodendron chinense and Phellodendron amurense bark
+  summary_en: Covers bark from Phellodendron chinense and Phellodendron amurense. Preserve the species when combining test reports for the two materials.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-25657-2026:
+  name_en: ISO 25657:2026 · Traditional Chinese medicine — Curculigo orchioides rhizome
+  summary_en: Addresses dried rhizomes of Curculigo orchioides. Drying state and sampled organ help match photographs to specimen records.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-25660-2026:
+  name_en: ISO 25660:2026 · Traditional Chinese medicine — Coix lacryma-jobi var. ma-yuen seed
+  summary_en: Covers seed of Coix lacryma-jobi var. ma-yuen. The variety in the title helps resolve records with less precise botanical labels.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-25661-2026:
+  name_en: ISO 25661:2026 · Traditional Chinese medicine — Polygonatum kingianum, Polygonatum sibiricum, and Polygonatum cyrtonema rhizome
+  summary_en: Covers rhizomes of Polygonatum kingianum, P. sibiricum and P. cyrtonema. Preserve the three botanical sources when grouping samples.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-25662-2026:
+  name_en: ISO 25662:2026 · Traditional Chinese medicine — Leonurus japonicus herb
+  summary_en: Specifies requirements and tests for Leonurus japonicus herb. The scientific name separates this material from other members of the genus.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 249/SC 1)
+expert-iso-25664-1-2026:
+  name_en: 'ISO 25664-1:2026 · Health informatics — Categorial structure for semantic representation in traditional Chinese medicine informatics — Part 1: Framework'
+  summary_en: Sets out the top-level concepts and relations of TCM informatics. It can help align categories before knowledge graphs are combined.
+  orgs_en:
+  - International Organization for Standardization (ISO/TC 215)
+paper-hbu-yhct-chatbot-2026:
+  summary_en: At Hoa Binh University, 386 traditional medicine students rated a course-specific chatbot and general AI across eight criteria. Alignment with course materials showed the widest gap. Exam performance was not assessed.
+paper-vmj-7184-2023:
+  summary_en: The authors built a liver-pattern dataset from traditional medicine texts and explored follow-up questions. They screened over 62,500 candidate associations, retaining 46 pattern–herb links for comparison with a drug reference.

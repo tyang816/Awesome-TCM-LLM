@@ -1053,5 +1053,68 @@ class OriginalTitleAndFamilyEvidence(unittest.TestCase):
             self.assertTrue(self.check([x], en))
 
 
+class BilingualCatalogues(unittest.TestCase):
+    def test_source_title_and_year_survive_switch(self):
+        row = {"id": "review", "type": "survey", "name": "Historical heading", "year": 2024,
+               "paper_title": "発表時の題名", "summary_zh": "研究综述", "links": {"DOI": "https://doi.org/10.1000/test"}}
+        buckets = {"survey": [row]}
+        zh = build_readme.build_wiki_surveys(buckets)
+        en = build_readme.build_wiki_surveys(buckets, "en", {"review": {"name_en": "Alternate", "summary_en": "Study overview"}})
+        self.assertIn("Surveys_EN.md", zh)
+        self.assertIn("Surveys.md", en)
+        for page in (zh, en):
+            self.assertEqual(page.count("発表時の題名"), 1)
+            self.assertNotIn("Alternate", page)
+        self.assertIn("Study overview", en)
+        self.assertNotIn("summary_en", row)
+
+    def test_campus_over_parent(self):
+        cases = [
+            ("东北大学（日本）", "日本"), ("东北大学", "辽宁"), ("香港中文大学（深圳）", "广东"),
+            ("厦门大学马来西亚分校中医学院", "马来西亚"), ("厦门大学", "福建"),
+            ("清华大学资讯工程学系（台湾）", "台湾"), ("清华大学", "北京"),
+            ("西交利物浦大学", "江苏"), ("利物浦大学", "英国"),
+        ]
+        for primary, expected in cases:
+            with self.subTest(primary=primary):
+                self.assertEqual(build_readme._person_group(
+                    {"section": "高校", "orgs": [primary, "上海交通大学"]})[0], expected)
+
+    def test_localized_person_keeps_evidence_and_name(self):
+        researcher = {"id": "p", "type": "person", "name": "研究者甲", "orgs": ["厦门大学马来西亚分校"],
+                      "section": "高校", "supervision_level": "doctoral", "supervision_source_year": 2024,
+                      "supervision_checked_at": "2026-12-01", "supervision_source_page": 8,
+                      "supervision_source": "https://example.org/admissions.pdf"}
+        en = build_readme.build_wiki_people({"person": [researcher]}, "en", {
+            "p": {"name_en": "Author A", "orgs_en": ["Xiamen University Malaysia"], "summary_en": "Research profile"}})
+        self.assertIn("## Malaysia", en)
+        self.assertIn("Author A (研究者甲)", en)
+        self.assertIn("2024 source", en)
+        self.assertIn("admissions.pdf#page=8", en)
+        self.assertNotIn("name_en", researcher)
+
+    def test_standard_group_attribution_and_source(self):
+        entry = {"id": "s", "name": "甲", "type": "expert", "section": "标准", "edition": 2,
+                 "standard_number": "ISO 12345:2025", "iso_id": "12345", "original_title": "Original name",
+                 "iso_committee": "ISO/TC 215", "links": {"ISO": "https://www.iso.org/standard/12345.html",
+                 "ODC-By 1.0": "https://opendatacommons.org/licenses/by/1-0/"}}
+        en = build_readme.build_wiki_expert({"expert": [entry]}, [], "en", {"s": "A useful guide."})
+        self.assertIn("ISO 12345:2025 · Original name", en)
+        self.assertIn("edition 2", en)
+        self.assertEqual(en.count("https://opendatacommons.org/licenses/by/1-0/"), 1)
+        self.assertEqual(en.count("https://www.iso.org/standard/12345.html"), 1)
+        self.assertIn("iso_deliverables_metadata", en)
+        self.assertIn("#standards-data", en)
+
+    def test_benchmark_language_and_nav(self):
+        row = {"id": "d", "name": "评测集", "type": "dataset", "section": "评测基准"}
+        buckets = {"dataset": [row], "eval": []}
+        en = build_readme.build_wiki_benchmarks(buckets, "en", {"d": {"name_en": "Test set"}})
+        self.assertIn("Models_EN.md", en)
+        self.assertIn("Test set", en)
+        self.assertIn("#catalog-topic-1", en)
+        self.assertIn("#catalog-topic-2", en)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -61,6 +61,9 @@ SECTION_EN = {
 }
 
 LINK_LABEL_EN = {
+    "原刊题名": "Original title",
+    "原刊目录": "Journal contents",
+    "VJOL 期目": "VJOL issue",
     "DOI解析": "DOI resolver",
     "个人简历": "CV",
     "主讲人简介": "Speaker bio",
@@ -1579,19 +1582,19 @@ def reading_paths(buckets: dict[str, list[dict]], lang: str, portal: str) -> lis
 
     paths = [
         (t("查论文", "Research"), f"[{t('论文与工具', 'Papers and tools')} {n['papers']}](wiki/Papers{t('', '_EN')}.md) · "
-         f"[{t('综述', 'Surveys')} {n['surveys']}](wiki/Surveys.md) · " + jump(1, "附代码", "With code"), "papers"),
+         f"[{t('综述', 'Surveys')} {n['surveys']}](wiki/Surveys{t('', '_EN')}.md) · " + jump(1, "附代码", "With code"), "papers"),
         (t("找数据", "Datasets"), f"[{t('完整目录', 'All datasets')} {n['datasets']}]({t(WIKI_DATASETS, WIKI_DATASETS_EN)}) · "
          + jump(2, "版本与访问", "Versions and access"), "datasets"),
-        (t("选模型", "Models"), f"[{t('模型与产品', 'Models and products')} {n['models']}](wiki/Models.md) · "
+        (t("选模型", "Models"), f"[{t('模型与产品', 'Models and products')} {n['models']}](wiki/Models{t('', '_EN')}.md) · "
          + jump(0, "中医权重入口", "TCM checkpoints"), "models"),
-        (t("做评测", "Evaluation"), f"[{t('评测集', 'Benchmarks')}](wiki/Benchmarks.md#catalog-topic-1) · "
-         f"[{t('评测论文', 'Evaluation papers')}](wiki/Benchmarks.md#catalog-topic-2)", "benchmarks"),
-        (t("找导师", "People"), f"[{t('按地区与机构', 'By region and institution')} {n['people']}](wiki/People.md) · "
-         f"[{t('专家与规范', 'Experts and standards')}](wiki/Expert.md)", "people"),
+        (t("做评测", "Evaluation"), f"[{t('评测集', 'Benchmarks')}](wiki/Benchmarks{t('', '_EN')}.md#catalog-topic-1) · "
+         f"[{t('评测论文', 'Evaluation papers')}](wiki/Benchmarks{t('', '_EN')}.md#catalog-topic-2)", "benchmarks"),
+        (t("找导师", "People"), f"[{t('按地区与机构', 'By region and institution')} {n['people']}](wiki/People{t('', '_EN')}.md) · "
+         f"[{t('专家与规范', 'Experts and standards')}](wiki/Expert{t('', '_EN')}.md)", "people"),
         (t("学中医", "Learn"), f"[{t('课程与大纲', 'Courses')} {n['courses']}](wiki/Courses{t('', '_EN')}.md) · "
          f"[{t('入门指南', 'Getting started')}](wiki/Getting-Started{t('', '_EN')}.md)", "materials"),
         (t("追踪进展", "Updates"), f"[{t('专利', 'Patents')} {n['patents']}]({t(WIKI_PATENTS, WIKI_PATENTS_EN)}) · "
-         f"[{t('新闻', 'News')} {n['news']}](wiki/News.md) · " + jump(3, "期刊更正", "Corrections"), "news"),
+         f"[{t('新闻', 'News')} {n['news']}](wiki/News{t('', '_EN')}.md) · " + jump(3, "期刊更正", "Corrections"), "news"),
     ]
     lines = [t("| 目标 | GitHub 目录 | 官网 |", "| Task | GitHub collections | Website |"),
              "| --- | --- | --- |"]
@@ -2044,23 +2047,32 @@ def build_model_section(buckets: dict[str, list[dict]], lang: str) -> list[str]:
     if conversions:
         text = ("第三方 GGUF 转换与原模型对照" if lang == "zh"
                 else "Third-party GGUF conversions by source model")
-        lines += [f"[{text}](wiki/Models.md#gguf-conversions)", ""]
+        page = "Models.md" if lang == "zh" else "Models_EN.md"
+        lines += [f"[{text}](wiki/{page}#gguf-conversions)", ""]
     return lines
 
 
 # First match wins. More specific campuses go before the parent city.
 REGION_RULES: list[tuple[str, str, tuple[str, ...]]] = [
+    ("马来西亚", "Malaysia", ("马来西亚", "马来亚大学", "拉曼大学", "Universiti Tunku Abdul Rahman")),
+    ("越南", "Viet Nam", ("西贡大学", "越南", "Saigon University")),
+    ("泰国", "Thailand", ("朱拉隆功大学", "泰国国家电子", "Chulalongkorn University")),
+    ("英国", "United Kingdom", ("杜伦大学", "爱丁堡大学", "利物浦大学", "University of Edinburgh")),
+    ("瑞士", "Switzerland", ("苏黎世大学", "University of Zurich")),
+    ("比利时", "Belgium", ("布鲁塞尔自由大学", "Vrije Universiteit Brussel")),
+    ("希腊", "Greece", ("西阿提卡大学", "University of West Attica")),
+    ("西班牙", "Spain", ("马德里理工大学", "Universidad Politécnica de Madrid")),
     ("广东", "Guangdong", ("哈尔滨工业大学（深圳）", "香港中文大学（深圳）", "深圳", "广州", "横琴", "广东", "华南理工", "暨南", "广药", "招联", "腾讯", "固生堂", "华为云")),
     ("山东", "Shandong", ("哈尔滨工业大学（威海）", "山东", "齐鲁工业", "步长", "东阿")),
-    ("上海", "Shanghai", ("上海", "复旦", "同济", "华东师范", "华东理工", "道生")),
-    ("江苏", "Jiangsu", ("苏州", "南京", "江苏", "中国药科", "康缘", "大经中医")),
+    ("上海", "Shanghai", ("上海", "龙华医院妇科学术传承", "复旦", "同济", "华东师范", "华东理工", "道生")),
+    ("江苏", "Jiangsu", ("苏州", "江南大学", "南京", "江苏", "中国药科", "康缘", "大经中医")),
     ("浙江", "Zhejiang", ("浙江", "杭州", "脉景", "微医")),
-    ("安徽", "Anhui", ("安徽", "合肥工业", "科大讯飞")),
+    ("安徽", "Anhui", ("安徽", "合肥工业", "中国科学技术大学", "科大讯飞")),
     ("福建", "Fujian", ("福建", "厦门", "福耀", "观健在")),
     ("江西", "Jiangxi", ("江西", "华润江中")),
     ("天津", "Tianjin", ("天津", "天士力", "依脉", "天大智图", "国家超级计算天津", "南开")),
     ("北京", "Beijing", ("北京", "清华", "北京大学", "首都", "中国中医科学院", "中国科学院计算", "国家蛋白质", "博奥", "同仁堂", "中日友好", "解放军总医院", "中科闻歌", "传神")),
-    ("日本", "Japan", ("日本东北大学", "千叶", "北里", "富山大学", "東海大学医学部")),
+    ("日本", "Japan", ("日本东北大学", "広島大学病院", "庆应义塾大学", "明治药科大学", "福岛县立医科大学", "东京大学", "鹿儿岛大学", "名古屋大学", "九州工业大学", "国际医疗福祉大学", "冈山大学", "森之宫医疗大学", "千叶", "北里", "富山大学", "東海大学医学部")),
     ("辽宁", "Liaoning", ("辽宁", "沈阳", "东北大学", "大连化学")),
     ("吉林", "Jilin", ("长春", "吉林")),
     ("黑龙江", "Heilongjiang", ("黑龙江", "哈尔滨")),
@@ -2069,7 +2081,7 @@ REGION_RULES: list[tuple[str, str, tuple[str, ...]]] = [
     ("河南", "Henan", ("河南", "郑州")),
     ("湖北", "Hubei", ("湖北", "武汉")),
     ("湖南", "Hunan", ("湖南", "智慧眼", "吉首")),
-    ("广西", "Guangxi", ("广西",)),
+    ("广西", "Guangxi", ("广西", "南宁师范大学",)),
     ("海南", "Hainan", ("海南",)),
     ("重庆", "Chongqing", ("重庆", "西南大学")),
     ("四川", "Sichuan", ("四川", "成都")),
@@ -2084,18 +2096,19 @@ REGION_RULES: list[tuple[str, str, tuple[str, ...]]] = [
     ("内蒙古", "Inner Mongolia", ("内蒙古", "包头")),
     ("香港", "Hong Kong", ("香港",)),
     ("澳门", "Macao", ("澳门",)),
-    ("台湾", "Taiwan", ("中国医药大学", "长庚", "东华大学")),
-    ("韩国", "Korea", ("庆熙", "釜山", "圆光", "大邱", "韩国韩医学研究院")),
+    ("台湾", "Taiwan", ("中国医药大学", "亚洲大学（台湾）", "阳明交通大学", "长庚", "国立东华大学")),
+    ("韩国", "Korea", ("庆熙", "嘉泉大学", "尚志大学", "东新大学", "釜山", "圆光", "大邱", "韩国韩医学研究院")),
     ("新加坡", "Singapore", ("新加坡", "南洋理工大学")),
-    ("美国", "United States", ("密苏里",)),
-    ("澳大利亚", "Australia", ("西悉尼",)),
+    ("美国", "United States", ("密苏里", "University of California", "加州大学圣迭戈分校", "波特兰州立大学",)),
+    ("澳大利亚", "Australia", ("西悉尼", "Western Sydney University", "RMIT University",)),
 ]
 REGION_ORDER = [
     "北京", "天津", "河北", "山西", "内蒙古", "辽宁", "吉林", "黑龙江",
     "上海", "江苏", "浙江", "安徽", "福建", "江西", "山东", "河南",
     "湖北", "湖南", "广东", "广西", "海南", "重庆", "四川", "贵州", "云南",
     "西藏", "陕西", "甘肃", "青海", "宁夏", "新疆",
-    "香港", "澳门", "台湾", "日本", "韩国", "新加坡", "美国", "澳大利亚", "其他",
+    "香港", "澳门", "台湾", "日本", "韩国", "新加坡", "马来西亚", "越南", "泰国",
+    "美国", "澳大利亚", "英国", "瑞士", "比利时", "希腊", "西班牙", "其他",
 ]
 REGION_EN = {zh: en for zh, en, _ in REGION_RULES}
 REGION_EN["其他"] = "Other"
@@ -2257,21 +2270,48 @@ def _orgs_zh(entry: dict) -> list[str]:
     return [str(x) for x in orgs]
 
 
+# A campus or explicit disambiguator takes priority over the parent university.
+CAMPUS_LABELS = (
+    ("厦门大学马来西亚分校", "马来西亚", "厦门大学马来西亚分校"),
+    ("Xiamen University Malaysia", "马来西亚", "厦门大学马来西亚分校"),
+    ("东北大学（日本）", "日本", "东北大学（日本）"),
+    ("日本东北大学", "日本", "东北大学（日本）"),
+    ("西交利物浦大学", "江苏", "西交利物浦大学"),
+    ("香港中文大学（深圳）", "广东", "香港中文大学（深圳）"),
+    ("哈尔滨工业大学（深圳）", "广东", "哈尔滨工业大学（深圳）"),
+    ("哈尔滨工业大学（威海）", "山东", "哈尔滨工业大学（威海）"),
+)
+
+
+def _campus(primary: str) -> tuple[str, str] | None:
+    for term, region, label in CAMPUS_LABELS:
+        if term in primary:
+            return region, label
+    if "清华大学" in primary and "（台湾）" in primary:
+        return "台湾", "清华大学（台湾）"
+    if "东华大学资讯工程学系" in primary:
+        return "台湾", "东华大学（台湾）"
+    return None
+
+
 def _region_of(orgs: list[str], summary: str) -> str:
+    if orgs and (campus := _campus(orgs[0])):
+        return campus[0]
     prefix = re.match(r"^([\u4e00-\u9fff·]{2,8})[。．]", summary or "")
     if prefix and prefix.group(1) in CITY_REGION:
         return CITY_REGION[prefix.group(1)]
-    blob = " ".join(orgs)
-    for region, _en, keys in REGION_RULES:
-        if any(key in blob for key in keys):
-            return region
+    for org in orgs:
+        for region, _en, keys in REGION_RULES:
+            if any(key in org for key in keys):
+                return region
     return "其他"
 
 
 def _university_of(orgs: list[str]) -> str:
-    blob = " ".join(orgs)
+    if orgs and (campus := _campus(orgs[0])):
+        return campus[1]
     for name in UNIVERSITIES:
-        if name in blob:
+        if orgs and name in orgs[0]:
             return name
     return orgs[0] if orgs else "其他"
 
@@ -2334,7 +2374,7 @@ def format_expert_related_line(entry: dict, lang: str) -> str:
     line = format_expert_line(entry, lang)
     note = "（原在新闻栏）" if lang == "zh" else " (listed under News)"
     if " — " in line:
-        left, right = line.split(" — ", 1)
+        left, right = line.rsplit(" — ", 1)
         return f"{left}{note} — {right}"
     return line + note
 
@@ -2402,7 +2442,7 @@ def build_person_section(people: list[dict], lang: str) -> list[str]:
     else:
         title = "## Supervisors"
         intro = (
-            f"[Browse {len(people)} faculty and researcher profiles]({WIKI_PEOPLE}) by region and institution. "
+            f"[Browse {len(people)} faculty and researcher profiles](wiki/People_EN.md) by region and institution. "
             f"{checked} entries have separately checked links documenting supervision roles. "
             "Check the current admissions notice for openings."
         )
@@ -2452,9 +2492,14 @@ def format_expert_line(entry: dict, lang: str) -> str:
     else:
         text = compact_blurb(entry.get("summary_zh") or entry.get("name") or "", "zh")
     name = display_name(entry, lang)
-    line = f"- **{name}** ({year}) — {text}"
-    line += format_links(entry.get("links") or {}, lang)
-    return line
+    links = entry.get("links") or {}
+    if entry.get("iso_id"):
+        if lang == "en" and entry.get("original_title"):
+            name = f"{entry['standard_number']} · {entry['original_title']}"
+        links = {k: u for k, u in links.items() if k not in {"ISO Open Data", "ODC-By 1.0"}}
+        edition = entry.get("edition")
+        year = (f"第 {edition} 版" if lang == "zh" else f"edition {edition}") if edition else year
+    return f"- **{name}** ({year}) — {text}" + format_links(links, lang)
 
 
 def build_expert_section(experts: list[dict], lang: str, all_items: list[dict] | None = None) -> list[str]:
@@ -2473,20 +2518,16 @@ def build_expert_section(experts: list[dict], lang: str, all_items: list[dict] |
     if lang == "zh":
         title = "## 专家资料"
         intro = (
-            f"完整列表共 {total} 条（含已在新闻栏收录、并在专家资料中交叉列出的条目），写在 [Wiki · 专家资料]({WIKI_EXPERT})。"
-            "这里只保留各类数量。收录诊疗指南与共识、标准、药典与质量规范、医保与药品目录、"
-            "经典名方与制剂、古籍与医案、传承与人才、科研与项目、民族医药与国际化、药材与产业等专家常查正式发布，不进论文栏。"
-            "已在新闻栏的防治方案、共识、护理方案与药审指导原则等，在 Wiki 中按类列出并标注原在新闻栏，不重复建档。"
+            f"[专业资料与标准]({WIKI_EXPERT}) 共 {total} 条。按术语与数据模型、仪器、药材和检测等主题查标准，"
+            "也可查药典、古籍与项目。相关新闻指向原有记录。"
         )
         col_type, col_n = "分类", "数量"
         label = lambda name: name
     else:
         title = "## Expert references"
         intro = (
-            f"The full list of {total} items (including selected News entries cross-listed here) is on [Wiki · Expert references]({WIKI_EXPERT}). "
-            "Only per-category counts are kept here. Clinical norms, standards, pharmacopoeia, insurance lists, "
-            "classic formulas, ancient texts, talent, research programs, ethnic medicine, and materia medica—not papers. "
-            "Prevention schemes, consensuses, nursing plans and CDE guidances already filed under News are cross-listed on the Wiki without duplicating catalog records."
+            f"[Browse {total} references](wiki/Expert_EN.md) by topic, including terminology, devices, herbal materials, "
+            "testing, pharmacopoeias, historical texts and projects. Relevant news items link to their existing records."
         )
         col_type, col_n = "Category", "Count"
         label = lambda name: EXPERT_SECTION_EN.get(name, name)
@@ -2679,42 +2720,106 @@ def study_guide(buckets: dict, lang: str = "zh", i18n: dict | None = None) -> st
     return render_catalog_page(lines, lang)
 
 
-def build_wiki_expert(buckets: dict[str, list[dict]], all_items: list[dict] | None = None) -> str:
+def edition_links(name: str, lang: str) -> str:
+    if lang == "zh":
+        return f"中文 · [English]({name}_EN.md)"
+    return f"[中文]({name}.md) · English"
+
+
+def wiki_entry(entry: dict, lang: str, i18n: dict | None = None) -> dict:
+    return apply_i18n(entry, i18n or {}) if lang == "en" else entry
+
+
+def standard_group(entry: dict) -> str:
+    """Group by intended use. Leave other issuers' records in their established section."""
+    if not entry.get("iso_id"):
+        return "other"
+    tags = tags_of(entry)
+    if entry.get("iso_committee") == "ISO/TC 215" or tags & {
+        "coding", "terminology", "traceability", "health-informatics", "prescription"
+    }:
+        return "data"
+    if tags & {"acupuncture", "diagnostics", "cupping", "device", "moxibustion", "gua-sha"}:
+        return "devices"
+    if tags & {"manufacturing", "storage", "packaging", "testing", "standardization"} or entry["iso_id"] in {"70976", "76765", "91414"}:
+        return "quality"
+    if tags & {"cultivation", "herbal", "fungi", "ginseng"}:
+        return "materials"
+    return "quality"
+
+
+def standards_index(rows: list[tuple[dict, str]], lang: str, i18n: dict | None = None) -> list[str]:
+    zh = lang == "zh"
+    sections = [
+        ("data", "术语、编码与信息模型", "Terminology, codes and data models"),
+        ("devices", "诊断、针灸与器具", "Diagnostics, acupuncture and devices"),
+        ("materials", "药材、种苗与加工品", "Materia medica, propagation and preparations"),
+        ("quality", "检测、生产与流通", "Testing, production and distribution"),
+        ("other", "其他标准与指南", "Other standards and guidelines"),
+    ]
+    groups = defaultdict(list)
+    for entry, kind in rows:
+        groups[standard_group(entry)].append((entry, kind))
+    headings = [(key, cn if zh else en) for key, cn, en in sections if groups[key]]
+    lines = [" · ".join(f"[{label} ({len(groups[key])})](#standards-{key})" for key, label in headings), ""]
+    attribution = (
+        "ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 "
+        "[iso_deliverables_metadata](https://www.iso.org/open-data.html#iso_deliverables_metadata) 整理，"
+        "采用 [ODC-By 1.0](https://opendatacommons.org/licenses/by/1-0/)。标准正文的获取和使用条件请查各出版页。"
+        if zh else
+        "ISO references are based on the [iso_deliverables_metadata](https://www.iso.org/open-data.html#iso_deliverables_metadata) "
+        "dataset from [ISO Open Data](https://www.iso.org/open-data.html), licensed under "
+        "[ODC-By 1.0](https://opendatacommons.org/licenses/by/1-0/). Consult the publisher for access to each standard."
+    )
+    lines += [attribution, ""]
+    for key, label in headings:
+        lines += [f'<a name="standards-{key}"></a>', "", f"### {label}", ""]
+        group = groups[key]
+        if key != "other":
+            group.sort(key=lambda pair: tuple(map(int, re.findall(r"\d+", pair[0]["standard_number"]))))
+        for entry, kind in group:
+            render = format_expert_related_line if kind == "news" else format_expert_line
+            lines.append(render(wiki_entry(entry, lang, i18n), lang))
+        lines.append("")
+    return lines
+
+
+def build_wiki_expert(buckets: dict[str, list[dict]], all_items: list[dict] | None = None,
+                      lang: str = "zh", i18n: dict | None = None) -> str:
+    zh = lang == "zh"
     experts = list(buckets.get("expert") or [])
     related = related_news_by_expert_section(all_items or [])
-    by_section: dict[str, list[tuple[dict, str]]] = {}
+    by_section: dict[str, list[tuple[dict, str]]] = defaultdict(list)
     for entry in experts:
-        sec = entry.get("section") or "其他"
-        by_section.setdefault(sec, []).append((entry, "expert"))
+        by_section[entry.get("section") or "其他"].append((entry, "expert"))
     for sec, rows in related.items():
-        for entry in rows:
-            by_section.setdefault(sec, []).append((entry, "news"))
+        by_section[sec].extend((entry, "news") for entry in rows)
     sections = [name for name in EXPERT_SECTION_ORDER if by_section.get(name)]
     sections += [name for name in by_section if name not in sections]
-    total = sum(len(v) for v in by_section.values())
+    crosslisted = sum(len(v) for v in related.values())
     lines = [
-        "# 专家资料",
-        "",
-        f"共 {total} 条，包括 {len(experts)} 份专业资料和 {total - len(experts)} 份在新闻栏同步列出的文件。"
-        "同一文件只建一条记录。",
-        "",
+        "# 专业资料与标准" if zh else "# Reference materials and standards", "",
+        edition_links("Expert", lang), "",
+        (f"{len(experts)} 份专业资料，另附 {crosslisted} 条已收录的相关新闻。"
+         if zh else f"{len(experts)} references plus {crosslisted} cross-listed news items."), "",
     ]
     if any(x.get("clinical_registry") for x in experts):
-        lines.extend(["[按研究设计与入组人数查登记和关联论文](ClinicalStudies.md) · [English](ClinicalStudies_EN.md)", ""])
+        lines += [("[按研究设计与入组人数查登记和关联论文](ClinicalStudies.md)" if zh else
+                   "[Study designs, enrolment and linked papers](ClinicalStudies_EN.md)"), ""]
     for sec in sections:
         rows = by_section[sec]
-        rows.sort(
-            key=lambda pair: (year_of(pair[0]), pair[0].get("date") or "", pair[0].get("name") or ""),
-            reverse=True,
-        )
-        lines += [f"## {sec}", "", f"{len(rows)} 条。", ""]
+        rows.sort(key=lambda p: (year_of(p[0]), p[0].get("date") or "", p[0].get("name") or ""), reverse=True)
+        label = sec if zh else EXPERT_SECTION_EN.get(sec, "Other")
+        lines += [f"## {label}", "", (f"{len(rows)} 条。" if zh else f"{len(rows)} records."), ""]
+        if sec == "标准" and any(x.get("iso_id") for x, _ in rows):
+            lines += standards_index(rows, lang, i18n)
+            continue
         for entry, kind in rows:
-            if kind == "news":
-                lines.append(format_expert_related_line(entry, "zh"))
-            else:
-                lines.append(format_expert_line(entry, "zh"))
+            render = format_expert_related_line if kind == "news" else format_expert_line
+            lines.append(render(wiki_entry(entry, lang, i18n), lang))
         lines.append("")
-    return render_catalog_page(lines)
+    return render_catalog_page(lines, lang)
+
 
 PAPER_SPECS = [
     ("agent", "Agent", "Agents", "问诊流程、多智能体"),
@@ -2734,7 +2839,7 @@ def build_news_section(news: list[dict], lang: str) -> list[str]:
     intro = (
         f"完整列表共 {len(news)} 条，写在 [Wiki · 新闻]({WIKI_NEWS})，按时间倒序收着；这里列最近 5 条。"
         if lang == "zh"
-        else f"Full list of {len(news)} items is on [Wiki · News]({WIKI_NEWS}); latest 5 below."
+        else f"Full list of {len(news)} items is on [Wiki · News](wiki/News_EN.md). The five latest items follow."
     )
     lines = [title, "", intro, ""]
     lines += [format_news_line(e, lang) for e in news[:5]]
@@ -2747,7 +2852,7 @@ def build_survey_section(surveys: list[dict], lang: str) -> list[str]:
     intro = (
         f"完整列表共 {len(surveys)} 篇，写在 [Wiki · 综述]({WIKI_SURVEYS})，按年份收着；这里列最近 5 篇。"
         if lang == "zh"
-        else f"Full list of {len(surveys)} surveys is on [Wiki · Surveys]({WIKI_SURVEYS}); latest 5 below."
+        else f"Full list of {len(surveys)} surveys is on [Wiki · Surveys](wiki/Surveys_EN.md). The five latest entries follow."
     )
     lines = [title, "", intro, ""]
     lines += [format_resource_line(e, lang) for e in surveys[:5]]
@@ -2803,7 +2908,7 @@ def build_dataset_section(datasets: list[dict], lang: str) -> list[str]:
     intro = (
         f"完整列表共 {total} 个，写在 [Wiki · 数据集]({WIKI_DATASETS}) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页]({PORTAL_ZH}) 检索。"
         if lang == "zh"
-        else f"Full list of {total} datasets is on [Wiki · Datasets]({WIKI_DATASETS_EN}) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page]({PORTAL_ZH})."
+        else f"Full list of {total} datasets is on [Wiki · Datasets]({WIKI_DATASETS_EN}) and [Wiki · Benchmarks](wiki/Benchmarks_EN.md), also searchable on the [project page]({PORTAL_ZH})."
     )
     lines = [title, "", intro, ""]
     seen = set()
@@ -2940,49 +3045,59 @@ def conversion_table(entries: list[dict]) -> list[str]:
     ]
 
 
-def build_wiki_models(buckets: dict[str, list[dict]]) -> str:
-    tcm = buckets["model_tcm"]
-    general = buckets["model_general"]
-    products = buckets["model_product"]
-    east_asian = buckets["model_east_asian"]
-    hf = buckets["model_hf"]
+def build_wiki_models(buckets: dict[str, list[dict]], lang: str = "zh", i18n: dict | None = None) -> str:
+    def t(cn, en):
+        return cn if lang == "zh" else en
+
+    def group(category):
+        return [wiki_entry(x, lang, i18n) for x in buckets.get(category, [])]
+
+    tcm = group("model_tcm")
+    general = group("model_general")
+    products = group("model_product")
+    east_asian = group("model_east_asian")
+    hf = group("model_hf")
     open_tcm = [e for e in tcm if is_open_weights(e)]
     paper_tcm = [e for e in tcm if not is_open_weights(e)]
     lines = [
-        "# Models",
-        "",
-        "按研究任务选择模型，再核对底座、权重和使用条件。配套资源见[数据集](Datasets.md)和[评测基准](Benchmarks.md)。",
-        "",
-        "## 怎么选",
-        "",
-        "| 场景 | 优先看 |",
-        "| --- | --- |",
-        "| 本地推理 / 复现论文 | 开源权重 + 代码 + 配套数据 |",
-        "| 中医问诊对话 | **MedChatZH**（论文 + 权重 + 代码 + 问诊数据） |",
-        "| 舌诊 / 四诊 | 标签含 `multimodal` 的模型（如 ShizhenGPT、TongueVLM） |",
-        "| 问诊工作流 | `agent` 或配套 GraphRAG 系统，而不是单模型 |",
-        "| 当底座继续微调 | 同系列 Base / Instruct，以及通用中文医疗模型 |",
-        "| 只做对照实验 | 通用中文医疗栏（华佗、孙思邈等） |",
-        "",
-        f"中医专用 {len(tcm)} · 其中开源权重 {len(open_tcm)} · 通用医疗 {len(general)} · 闭源产品 {len(products)} · 日韩 {len(east_asian)} · HF 精选 {len(hf)}。",
-        "",
-        "## 开源权重",
-        "",
+        t("# 模型与产品", "# Models and products"), "", edition_links("Models", lang), "",
+        t("按研究任务选择模型，再查底座、权重和使用条件。配套资源见[数据集](Datasets.md)和[评测基准](Benchmarks.md)。",
+          "Start with a research task, then check the base model, weight files and usage terms. "
+          "See also [datasets](Datasets_EN.md) and [benchmarks](Benchmarks_EN.md)."), "",
+        t("## 怎么选", "## Choosing a model"), "",
+        t("| 研究任务 | 先查什么 |", "| Research task | What to check |"), "| --- | --- |",
+        t("| 中医问诊对话 | **MedChatZH** 的论文、代码、问诊数据和模型权重 |",
+          "| Consultation dialogue | **MedChatZH** paper, code, dialogue data and weights |"),
+        t("| 本地推理与论文复现 | 权重版本、代码、训练和测试数据的获取条件 |",
+          "| Reproduction | Checkpoint revision, code and access to training and test data |"),
+        t("| 舌诊与四诊 | ShizhenGPT、TongueVLM 等模型支持的图像和文本输入 |",
+          "| Tongue images and multimodal tasks | Image and text inputs supported by ShizhenGPT, TongueVLM and related models |"),
+        t("| 多轮问诊 | 智能体的对话流程、检索来源和工具调用 |",
+          "| Multi-turn consultations | Dialogue flow, retrieval sources and tool use |"),
+        t("| 微调与对照实验 | 同系列基础版、指令版及通用医疗模型 |",
+          "| Fine-tuning and comparisons | Base and instruction-tuned releases, plus general medical models |"), "",
+        t(f"中医模型 {len(tcm)} 个，其中 {len(open_tcm)} 个列出权重入口。另列通用医疗 {len(general)} 个、闭源产品 {len(products)} 个、"
+          f"日韩传统医学 {len(east_asian)} 个和 Hugging Face 条目 {len(hf)} 个。",
+          f"{len(tcm)} TCM models, including {len(open_tcm)} with weight links. Also listed are {len(general)} general medical models, "
+          f"{len(products)} closed products, {len(east_asian)} Kampo or Korean medicine systems and {len(hf)} Hugging Face entries."), "",
+        t("## 有权重入口的中医模型", "## TCM models with weight links"), "",
+        t("模型卡、文件、代码和训练数据可能有不同的使用条件，请先查对应版本。",
+          "Check each release. Files, code and training data can have different access and reuse terms."), "",
     ]
-    lines += model_table(open_tcm, "zh")
-    lines += ["", "## 论文或产品向（无公开权重）", ""]
-    lines += _wiki_list(paper_tcm) or ["（无）"]
-    lines += ["", "## 通用中文医疗模型", ""]
-    lines += _wiki_list(general)
-    lines += ["", "## 闭源中文医疗产品", ""]
-    lines += _wiki_list(products) or ["（无）"]
-    lines += ["", "## 日韩汉方 / 韩医", ""]
-    lines += _wiki_list(east_asian) or ["（无）"]
-    lines += ["", "## Hugging Face 精选", ""]
-    for entry in hf:
-        lines.append(format_dataset_line(entry, "zh"))
+    lines += model_table(open_tcm, lang)
+    for entries, zh_title, en_title in (
+        (paper_tcm, "论文或产品记录，权重待核", "Paper or product records awaiting weight verification"),
+        (general, "通用中文医疗模型", "General Chinese medical models"),
+        (products, "闭源中文医疗产品", "Closed Chinese medical products"),
+        (east_asian, "日本汉方与韩医", "Japanese Kampo and Korean medicine"),
+    ):
+        if entries:
+            lines += ["", "## " + t(zh_title, en_title), ""] + _wiki_list(entries, lang)
+    if hf:
+        lines += ["", t("## Hugging Face 精选", "## Selected Hugging Face releases"), ""]
+        lines.extend(format_dataset_line(entry, lang) for entry in hf)
     lines += conversion_table([*tcm, *hf])
-    return render_catalog_page(lines)
+    return render_catalog_page(lines, lang)
 
 
 def build_wiki_datasets(buckets: dict[str, list[dict]], lang: str = "zh", i18n: dict | None = None) -> str:
@@ -3025,7 +3140,7 @@ def build_wiki_datasets(buckets: dict[str, list[dict]], lang: str = "zh", i18n: 
             "[中文](Datasets.md) · English",
             "",
             f"Browse {sum(map(len, by_section.values())) + sum(map(len, editions.values()))} datasets and catalogues by topic. "
-            "For task-specific test sets, see [Benchmarks](Benchmarks.md).",
+            "For task-specific test sets, see [Benchmarks](Benchmarks_EN.md).",
             "",
             "File counts include documentation, code and archives. A public listing may have restricted files. "
             "Check the terms for each component at the source.",
@@ -3095,107 +3210,122 @@ def benchmark_release_table(items: list[dict]) -> list[str]:
     ]
 
 
-def build_wiki_benchmarks(buckets: dict[str, list[dict]]) -> str:
-    bench_ds = [
-        e
-        for e in buckets["dataset"]
-        if (e.get("section") == "评测基准") or "benchmark" in tags_of(e)
-    ]
-    bench_papers = buckets["eval"]
+def build_wiki_benchmarks(buckets: dict[str, list[dict]], lang: str = "zh", i18n: dict | None = None) -> str:
+    zh = lang == "zh"
+    bench_ds = [x for x in buckets["dataset"] if x.get("section") == "评测基准" or "benchmark" in tags_of(x)]
+    papers = buckets["eval"]
     lines = [
-        "# Benchmarks",
-        "",
-        "先选评测集，再查对应论文。模型权重和接入方式见[模型目录](Models.md)。",
-        "",
-        "## 评测集",
-        "",
+        "# 评测基准" if zh else "# Benchmarks", "", edition_links("Benchmarks", lang), "",
+        (f"共 {len(bench_ds)} 份评测数据和 {len(papers)} 篇评测论文。模型权重和接入方式见[模型目录](Models.md)。"
+         if zh else f"{len(bench_ds)} benchmark datasets and {len(papers)} evaluation papers. "
+         "See [models](Models_EN.md) for weights and access."), "",
+        "## 评测集" if zh else "## Benchmark datasets", "",
     ]
     lines.extend(benchmark_release_table(buckets["dataset"]))
-    for entry in bench_ds:
-        lines.append(format_dataset_line(entry, "zh"))
-    lines += ["", "## 评测与评估论文", ""]
-    lines += _wiki_list(bench_papers)
+    lines.extend(format_dataset_line(wiki_entry(x, lang, i18n), lang) for x in bench_ds)
+    lines += ["", "## 评测论文" if zh else "## Evaluation papers", ""]
+    lines += _wiki_list([wiki_entry(x, lang, i18n) for x in papers], lang)
     lines += [
-        "",
-        "## 阅读提示",
-        "",
-        "- 名称相近不一定是同一套：例如存在多个 **TCM-Eval**。",
-        "- 考试类（执业医师 / 考研）测的是知识回忆，不等于临床辨证能力。",
-        "- 多模态基准（TCM-Ladder、舌象集）需要看输入模态是否与模型匹配。",
-        "",
+        "", "## 阅读提示" if zh else "## Reading the results", "",
+        ("- 多个团队使用 **TCM-Eval** 这个名字。对照发布人、版本和任务后再比较分数。"
+         if zh else "- Several projects use the name **TCM-Eval**. Match the publisher, version and task before comparing scores."),
+        ("- 考试题侧重知识回忆。临床辨证能力还需结合相应任务评估。"
+         if zh else "- Exam questions emphasize knowledge recall. Evaluating clinical reasoning requires separate tasks."),
+        ("- 比较多模态基准的结果前，先核对模型支持的输入和测试时实际使用的输入。"
+         if zh else "- For multimodal results, check the supported inputs and the inputs actually used in the test."),
         "",
     ]
-    return render_catalog_page(lines)
+    return render_catalog_page(lines, lang)
 
 
-def build_wiki_people(buckets: dict[str, list[dict]]) -> str:
+def build_wiki_people(buckets: dict[str, list[dict]], lang: str = "zh", i18n: dict | None = None) -> str:
+    zh = lang == "zh"
     people = buckets.get("person") or []
     grouped: dict[str, dict[str, list[dict]]] = defaultdict(lambda: defaultdict(list))
     for entry in people:
+        # Group in the original language before rendering either edition.
         region, unit = _person_group(entry)
-        grouped[region][unit].append(entry)
+        localized = wiki_entry(entry, lang, i18n)
+        if not zh and localized.get("name_en") and entry["name"] != localized["name_en"]:
+            localized["name_en"] = f"{localized['name_en']} ({entry['name']})"
+        grouped[region][unit].append(localized)
     regions = [name for name in REGION_ORDER if grouped.get(name)]
     regions += [name for name in grouped if name not in regions]
     doctorate = sum(x.get("supervision_level") == "doctoral" for x in people)
     masters = sum(x.get("supervision_level") == "masters" for x in people)
+    checked = doctorate + masters
+
+    def place(region):
+        return region if zh else REGION_EN.get(region, region)
+
+    def institution(unit, members):
+        if zh:
+            return unit
+        labels = [_unit_label(x, unit, lang) for x in members]
+        translated = [s for s in labels if s != unit and not re.search(r"[\u4e00-\u9fff]", s)]
+        if not translated:
+            return unit
+        best = max(sorted(set(translated)), key=translated.count)
+        return f"{best} · {unit}" if re.search(r"[\u4e00-\u9fff]", unit) else unit
+
     lines = [
-        "# 导师与研究人员",
-        "",
-        f"共 {len(people)} 份人物档案。已单列 {doctorate + masters} 份校方导师依据，"
-        f"其中博士生导师 {doctorate} 份、硕士生导师 {masters} 份。每人只列一个核到的层次，可能还具备其他资格。",
-        "",
-        "点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。",
-        "",
+        "# 导师与研究人员" if zh else "# Supervisors and researchers", "",
+        edition_links("People", lang), "",
+        (f"共 {len(people)} 份人物档案，其中 {checked} 份列出校方导师依据。博士生导师 {doctorate} 人，硕士生导师 {masters} 人。"
+         if zh else f"{len(people)} profiles. University records document {doctorate} doctoral and {masters} master’s supervisors."), "",
+        ("按档案的首列机构和校区归类。每人展示一个已核实的指导层次，资料年份和核查日期分别标注。"
+         "PDF 页码从第一页起算。招生单位可能与任职机构不同，名额请查当年简章。"
+         if zh else "Profiles are grouped by the first listed institution and campus. Each shows one verified level of supervision. "
+         "Source years and check dates are separate. PDF page numbers start at 1. Consult the admitting institution for current openings."), "",
         "<details>",
-        f"<summary>按地区和机构查看 {doctorate + masters} 份导师依据 · Doctoral and master’s supervision</summary>",
-        "",
-        "| 地区 | 档案所列机构 | 博导依据 | 硕导依据 |",
+        (f"<summary>按地区和机构查看 {checked} 份导师依据</summary>" if zh else
+         f"<summary>University records for {checked} supervisors by region and institution</summary>"), "",
+        ("| 地区 | 档案所列机构 | 博导依据 | 硕导依据 |" if zh else
+         "| Region | Institution | Doctoral supervision | Master’s supervision |"),
         "| --- | --- | --- | --- |",
     ]
     for region in regions:
         for unit, members in sorted(grouped[region].items()):
             cells = []
             for level in ("doctoral", "masters"):
-                names = [f"[{x['name']}]({supervision_link(x)})"
+                names = [f"[{display_name(x, lang).replace('|', '／')}]({supervision_link(x)})"
                          for x in sorted(members, key=lambda row: row["name"])
                          if x.get("supervision_level") == level]
                 cells.append(" · ".join(names))
             if any(cells):
-                lines.append(f"| {region} | {unit.replace('|', '／')} | {cells[0] or '—'} | {cells[1] or '—'} |")
+                label = institution(unit, members).replace("|", "／")
+                lines.append(f"| {place(region)} | {label} | {cells[0] or '—'} | {cells[1] or '—'} |")
     lines += ["", "</details>", ""]
     for region in regions:
         units = grouped[region]
         n = sum(len(members) for members in units.values())
-        lines += [f"## {region}（{n}）", ""]
+        lines += [f"## {region}（{n}）" if zh else f"## {place(region)}", ""]
         for unit in sorted(units, key=lambda name: (-len(units[name]), name)):
-            lines += [f"### {unit}（{len(units[unit])}）", ""]
-            lines += _wiki_list(units[unit])
+            members = units[unit]
+            title = institution(unit, members)
+            lines += [f"### {title}（{len(members)}）" if zh else f"### {title} ({len(members)})", ""]
+            lines += _wiki_list(members, lang)
             lines.append("")
-    return render_catalog_page(lines)
+    return render_catalog_page(lines, lang)
 
 
-def build_wiki_news(buckets: dict[str, list[dict]]) -> str:
-    news = buckets.get("news") or []
-    lines = [
-        "# 新闻",
-        "",
-        f"共 {len(news)} 条，按时间倒序排列。",
-        "",
-    ]
-    lines += emit_list(news, "zh", format_news_line)
-    return render_catalog_page(lines)
+def build_wiki_news(buckets: dict[str, list[dict]], lang: str = "zh", i18n: dict | None = None) -> str:
+    news = [wiki_entry(x, lang, i18n) for x in buckets.get("news", [])]
+    zh = lang == "zh"
+    lines = ["# 新闻" if zh else "# News", "", edition_links("News", lang), "",
+             f"共 {len(news)} 条，按时间倒序排列。" if zh else f"{len(news)} items, newest first.", ""]
+    lines += emit_list(news, lang, format_news_line)
+    return render_catalog_page(lines, lang)
 
 
-def build_wiki_surveys(buckets: dict[str, list[dict]]) -> str:
-    surveys = buckets.get("survey") or []
-    lines = [
-        "# 综述",
-        "",
-        f"共 {len(surveys)} 篇，按年份排列。",
-        "",
-    ]
-    lines += emit_list(surveys, "zh", format_resource_line)
-    return render_catalog_page(lines)
+def build_wiki_surveys(buckets: dict[str, list[dict]], lang: str = "zh", i18n: dict | None = None) -> str:
+    surveys = [wiki_entry(x, lang, i18n) for x in buckets.get("survey", [])]
+    zh = lang == "zh"
+    lines = ["# 综述" if zh else "# Reviews and surveys", "", edition_links("Surveys", lang), "",
+             (f"共 {len(surveys)} 篇，按年份排列。题名按原刊记录，简介可切换语言。" if zh else
+              f"{len(surveys)} reviews by year. Both editions preserve source titles and provide their own reading notes."), ""]
+    lines += emit_list(surveys, lang, format_resource_line)
+    return render_catalog_page(lines, lang)
 
 
 def patent_publications(item: dict) -> set[str]:
@@ -3600,7 +3730,7 @@ def build_wiki_papers(buckets: dict[str, list[dict]], lang: str = "zh") -> str:
         "# 论文与研究工具" if zh else "# Papers and research tools",
         "",
         ("中文 · [English](Papers_EN.md) · [综述](Surveys.md) · [模型](Models.md) · [登记与论文](ClinicalStudies.md)"
-         if zh else "[中文](Papers.md) · English · [Reviews](Surveys.md) · [Models](Models.md) · [Study registrations](ClinicalStudies_EN.md)"),
+         if zh else "[中文](Papers.md) · English · [Reviews](Surveys_EN.md) · [Models](Models_EN.md) · [Study registrations](ClinicalStudies_EN.md)"),
         "",
         (f"目录有 {total:,} 条论文和工具记录。先选方向，再按年份查看题名、出处与链接。综述单列，论文和配套代码可能各有一条记录。"
          if zh else f"Browse {total:,} paper and tool records by topic and year. Reviews have a separate index. Articles and associated software can have distinct records."),
@@ -3723,15 +3853,21 @@ def write_wiki_generated(buckets: dict[str, list[dict]], all_items: list[dict] |
         "Coverage.md": build_coverage(buckets),
         "Topics.md": build_topics(buckets),
         "Models.md": build_wiki_models(buckets),
+        "Models_EN.md": build_wiki_models(buckets, "en", i18n),
         "Datasets.md": build_wiki_datasets(buckets),
         "Datasets_EN.md": build_wiki_datasets(buckets, "en", i18n),
         "Benchmarks.md": build_wiki_benchmarks(buckets),
+        "Benchmarks_EN.md": build_wiki_benchmarks(buckets, "en", i18n),
         "People.md": build_wiki_people(buckets),
+        "People_EN.md": build_wiki_people(buckets, "en", i18n),
         "Expert.md": build_wiki_expert(buckets, all_items),
+        "Expert_EN.md": build_wiki_expert(buckets, all_items, "en", i18n),
         "ClinicalStudies.md": study_guide(buckets),
         "ClinicalStudies_EN.md": study_guide(buckets, "en", i18n),
         "News.md": build_wiki_news(buckets),
+        "News_EN.md": build_wiki_news(buckets, "en", i18n),
         "Surveys.md": build_wiki_surveys(buckets),
+        "Surveys_EN.md": build_wiki_surveys(buckets, "en", i18n),
         "Patents.md": build_wiki_patents(buckets),
         "Patents_EN.md": build_wiki_patents(buckets, "en", i18n),
         "Papers.md": build_wiki_papers(buckets),
