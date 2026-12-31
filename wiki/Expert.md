@@ -4,7 +4,7 @@
 
 中文 · [English](Expert_EN.md)
 
-472 份专业资料，另附 9 条已收录的相关新闻。
+496 份专业资料，另附 9 条已收录的相关新闻。
 
 [按研究设计与入组人数查登记和关联论文](ClinicalStudies.md)
 
@@ -38,9 +38,9 @@
 
 ## 标准
 
-238 条。
+240 条。
 
-[术语、编码与信息模型 (43)](#standards-data) · [诊断、针灸与器具 (36)](#standards-devices) · [药材、种苗与加工品 (68)](#standards-materials) · [检测、生产与流通 (29)](#standards-quality) · [其他标准与指南 (62)](#standards-other)
+[术语、编码与信息模型 (43)](#standards-data) · [诊断、针灸与器具 (36)](#standards-devices) · [药材、种苗与加工品 (68)](#standards-materials) · [检测、生产与流通 (29)](#standards-quality) · [其他标准与指南 (64)](#standards-other)
 
 ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso_deliverables_metadata](https://www.iso.org/open-data.html#iso_deliverables_metadata) 整理，采用 [ODC-By 1.0](https://opendatacommons.org/licenses/by/1-0/)。标准正文的获取和使用条件请查各出版页。
 
@@ -305,19 +305,29 @@ ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso
 - **世界卫生组织推拿培训基准（2010 年版）** (2010) — 早期推拿培训文件可作为历史参照。比较课程时，记录所用版本，再核对后续文件对培训对象和内容的划分。 [[馆藏](https://iris.who.int/handle/10665/44358)] [[出版页](https://www.who.int/publications/i/item/9789241599689)]
 - **世界卫生组织中医培训基准（2010 年版）** (2010) — 这份文件分别讨论中医从业者、中药调配人员和流通人员的培训。设计知识问答时，可先按岗位筛选题目。 [[馆藏](https://iris.who.int/handle/10665/44353)] [[出版页](https://qualityhealthservices.who.int/quality-toolkit/qt-catalog-item/benchmarks-for-training-in-traditional-complementary-and-alternative-medicine-benchmarks-for-training-in-traditional-chinese-medicine)]
 - **世界卫生组织草药安全监测指南** (2004) — 这份 2004 年指南讨论怎样在药物警戒系统中记录草药产品、收集报告并开展调查。 [[出版页](https://www.who.int/publications/i/item/9241592214)]
+- **世界卫生组织传统、补充和替代医学公众信息编写指南** (2004) — 编写公众读物时，可查怎样介绍疗法的用途、风险和信息来源。 [[馆藏](https://iris.who.int/handle/10665/42957)] [[出版页](https://www.who.int/publications/i/item/9241591706)]
+- **世界卫生组织针灸基础培训与安全指南（1999 年版）** (1999) — 按学员背景对照早期针灸课程，再看后续培训基准怎样调整要求。 [[馆藏](https://iris.who.int/handle/10665/66007)] [[培训基准说明](https://www.who.int/publications/i/item/9789240017962)]
 - **世界卫生组织 361 个经典穴名多语对照** (1993) — 这份西太区出版物解释 361 个经典穴名并列出多语对照，适合核对不同语言下的名称和同一穴位的标识。 [[馆藏](https://iris.who.int/handle/10665/207716)] [[出版页](https://www.who.int/publications/i/item/9290611057)]
 
 <a name="catalog-topic-3"></a>
 
 ## 药典与质量规范
 
-12 条。
+21 条。
 
 - **辽宁省药品监督管理局发布实施《辽宁省海洋中药饮片炮制规范》（首批25个品种）** (2026) — 辽宁省人民政府网2026年12月11日刊发辽宁日报报道：12月10日，由辽宁省药监局主办、大连医科大学和大连大学承办的辽宁省海洋中药饮片炮制规范发布会在大连召开，正式发布实施辽宁省海洋中药饮片炮制规范，海参等首批25个品种规范从即日起实施。报道称该规范是全国首部省级海洋中药饮片炮制规范，填补了辽宁海洋中药饮片标准空白。 [[辽宁省人民政府网](https://www.ln.gov.cn/web/ywdt/tjdt/2026121113133989624/index.shtml)] [[中国食品药品网](https://www.cnpharm.com/c/2026-12-11/1112430.shtml)]
+- **台湾中药典（第五版）** (2026) — 第五版于 2026 年公布，公告列明 2027 年 7 月 1 日生效。与第四版对读时可按生效日期区分版本。 [[第五版公告](https://dep.mohw.gov.tw/DOcMAP/cp-759-88571-108.html)] [[历版目录](https://dep.mohw.gov.tw/DOcMAP/lp-759-108.html)]
 - **国家中医药局 国家卫生健康委关于印发《医院中药饮片管理规范（2026版）》的通知** (2026) — 国中医药医政发〔2026〕3 号落款为 4 月 8 日。原网页日期为 4 月 16 日。第六章集中说明调剂过程中的审核、复核与质量抽查。 [[辽宁省卫生健康委全文](https://wsjk.ln.gov.cn/wsjk/zfxxgk/zc/gjjwj/2026042809553322479/index.shtml)] [[福建省卫生健康委全文](https://wjw.fj.gov.cn/jggk/csxx/zyyglcszyyglj/yzgl/202604/t20260422_7129912.htm)] [[国家中医药管理局](http://www.natcm.gov.cn/yizhengsi/zhengcewenjian/2026-04-16/37948.html)]
+- **《日本药典》第十九版生药专篇与勘误** (2026) — 生药专篇按日文药名排列。查葛根汤提取物，可从印刷页 1927（生药分册 PDF 第 33 页） 的「葛根湯エキス」开始，再对照第 7 页的生药总则和本版勘误。 [[厚生劳动省日文版](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000066530.html)] [[第十九版专页](https://www.pmda.go.jp/rs-std-jp/standards-development/jp/0260.html)] [[厚生劳动省使用说明](https://www.mhlw.go.jp/chosakuken/)]
 - **国家药监局关于实施2025年版《中华人民共和国药典》有关事宜的公告（2025年第32号）** (2025) — 国家药监局公告（2025年第32号，成文2025年3月25日）明确2025年版《中国药典》自2025年10月1日起实施，并就凡例、品种正文、通用技术要求与指导原则的执行要求作出安排。中国政府网可打开全文。 [[中国政府网](https://www.gov.cn/zhengce/zhengceku/202503/content_7015673.htm)]
 - **国家药监局 国家卫生健康委关于颁布2025年版《中华人民共和国药典》的公告（2025年第29号）** (2025) — 国家药监局、国家卫生健康委发布公告（2025年第29号，成文2025年3月20日），颁布2025年版《中华人民共和国药典》。中国政府网国务院部门文件库可打开该公告页面。 [[中国政府网](https://www.gov.cn/zhengce/zhengceku/202503/content_7015682.htm)]
+- **香港中药材标准（第一至十二册）** (2025) — 按分册查找 357 种药材的鉴别和质量标准。第十二册新增白芷、菊花、钩藤等 13 种药材。 [[中文介绍](https://www.cmro.gov.hk/html/b5/useful_information/pgcmti/innovation_and_standards_setting/hkcmms/index.html)] [[分册目录](https://www.cmro.gov.hk/html/eng/useful_information/pgcmti/innovation_and_standards_setting/hkcmms/volumes.html)] [[第十二册发布](https://www.info.gov.hk/gia/general/202512/30/P2025123000250p.htm)]
 - **中药标准管理专门规定（国家药监局2024年第93号公告）** (2024) — 国家药监局2024年第93号公告发布《中药标准管理专门规定》，自2025年1月1日起施行，对中药标准制定、修订与实施管理作出专门安排。中国政府网国务院公报刊有公告及规定全文。 [[中国政府网国务院公报](https://www.gov.cn/gongbao/2024/issue_11566/202409/content_6973169.html)]
+- **台湾中药典（第四版）** (2021) — 本版收录 394 项药材、饮片和制剂，可对照英文版查名称。大黄、川芎等八项另有 2025 年修正表。 [[第四版公告](https://dep.mohw.gov.tw/DOcMAP/fp-759-63293-108.html)] [[英文版目录](https://www.mohw.gov.tw/CH/lp-3690-2.html)] [[八项修正](https://dep.mohw.gov.tw/DOcMAP/cp-759-83251-108.html)] [[历版目录](https://dep.mohw.gov.tw/DOcMAP/lp-759-108.html)]
+- **《日本药典》第十八版生药专篇与勘误** (2021) — 查葛根汤提取物，日文版从印刷页 1893 开始，英文版从第 2046 页开始。还可对照两次增补及各自的勘误。两种文本有出入时以日文为准。 [[厚生劳动省日文版](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000066530.html)] [[厚生劳动省英文版](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000066597.html)] [[厚生劳动省使用说明](https://www.mhlw.go.jp/chosakuken/)]
+- **台湾中药典（第三版）** (2018) — 按药材名称查第三版规格。引文涉及检验项目时，可以用勘误表里的页码回查。 [[第三版公告](https://dep.mohw.gov.tw/DOcMAP/cp-759-45746-108.html)] [[修正对照表](https://dep.mohw.gov.tw/DOcMAP/cp-759-45987-108.html)] [[历版目录](https://dep.mohw.gov.tw/DOcMAP/lp-759-108.html)]
+- **世界卫生组织药物制剂规格专家委员会第 52 号报告（含草药加工与生产指南）** (2018) — 按原书页码查附录一的草药加工指南（81–152 页）和附录二的草药生产质量管理指南（153–178 页）。 [[馆藏](https://iris.who.int/handle/10665/272452)] [[出版页](https://www.who.int/publications/b/31079)]
+- **台湾中药典（第二版）** (2013) — 本版开始使用《台湾中药典》书名，收录 300 种药材。可以用来查旧资料中的药名和质量规格。 [[第二版公告](https://dep.mohw.gov.tw/DOcMAP/cp-759-5514-108.html)] [[英文版](https://dep.mohw.gov.tw/DOcMAP/cp-759-5509-108.html)] [[历版目录](https://dep.mohw.gov.tw/DOcMAP/lp-759-108.html)]
 - **世界卫生组织草药原料质量控制方法** (2011) — 查草药原料取样、鉴别和质量检查的相关术语和方法。 [[出版页](https://www.who.int/publications/i/item/9789241500739)]
 - **世界卫生组织药用植物专论（第 4 卷）** (2009) — 对读石榴树皮和果皮两篇专论，也可以用附录索引跨卷查找药材。 [[馆藏](https://iris.who.int/handle/10665/42052)]
 - **世界卫生组织药用植物专论（第 3 卷）** (2007) — 并排读红花和西红花两篇专论，比较植物来源、药用部位和鉴别特征。 [[馆藏](https://iris.who.int/handle/10665/42052)]
@@ -325,6 +335,7 @@ ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso
 - **世界卫生组织草药污染物和残留物质量评价指南** (2007) — 按污染物和残留物种类查找草药质量评价项目。 [[出版页](https://www.who.int/publications/i/item/9789241594448)]
 - **世界卫生组织药用植物专论（第 2 卷）** (2002) — 从目录查找穿心莲、当归等条目。馆藏扫描件止于正文第 351 页，缺目录所列的三个附录。 [[馆藏](https://iris.who.int/handle/10665/42052)]
 - **世界卫生组织药用植物专论（第 1 卷）** (1999) — 查每种药用植物的学名、别名和药用部位，再对照鉴别特征与适用范围。 [[出版页](https://www.who.int/publications/i/item/9241545178)] [[馆藏](https://iris.who.int/handle/10665/42052)]
+- **世界卫生组织草药评价指南（1991 年版）** (1991) — 查早期草药评价指南怎样区分质量、安全性和有效性的资料要求。 [[馆藏](https://iris.who.int/handle/10665/58865)] [[出版页](https://www.who.int/publications/i/item/WHO-TRM-91.4)]
 
 <a name="catalog-topic-4"></a>
 
@@ -356,13 +367,17 @@ ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso
 
 ## 古籍与医案
 
-15 条。
+25 条。
 
 - **《中华医藏·内科卷》发布** (2026) — 国家中医药管理局官网2026年11月25日发布消息，《中华医藏·内科卷》图书发布会在南京举行，继《养生卷》《丛书卷》《温病卷》《藏医药卷》之后取得阶段性成果。《中华医藏》是在“中华古籍保护计划”框架下实施的中医药古籍再生性保护项目。 [[国家中医药管理局](http://www.natcm.gov.cn/kejisi/gongzuodongtai/2026-11-25/39249.html)]
 - **《中华医藏·藏医药卷》出版发行（收录藏医药古籍94种）** (2026) — 国家重大基础文化工程《中华医藏》标志性成果《中华医藏·藏医药卷》于2026年4月在京发布，由西藏自治区藏医院、西南民族大学、青海省藏医药研究院联合编撰，系统影印整理收录历代藏医药经典古籍94种。 [[中国古籍保护网](https://www.nlc.cn/pcab/xctg/bd/20260427_2652640.shtml)]
+- **黄帝内经素问（庆应藏九册刊本）** (馆藏核查 2026) — 按册翻看经文和眉批。第五册第 28 幅从卷五转入卷六，卷七从第六册开始，卷八分见第七、八册。 [[第一册](https://dcollections.lib.keio.ac.jp/en/koisho/f-ko-31-1)] [[第二册](https://dcollections.lib.keio.ac.jp/en/koisho/f-ko-31-2)] [[第三册](https://dcollections.lib.keio.ac.jp/en/koisho/f-ko-31-3)] [[第四册](https://dcollections.lib.keio.ac.jp/en/koisho/f-ko-31-4)] [[第五册](https://dcollections.lib.keio.ac.jp/en/koisho/f-ko-31-5)] [[第六册](https://dcollections.lib.keio.ac.jp/en/koisho/f-ko-31-6)] [[第七册](https://dcollections.lib.keio.ac.jp/en/koisho/f-ko-31-7)] [[第八册](https://dcollections.lib.keio.ac.jp/en/koisho/f-ko-31-8)] [[第九册](https://dcollections.lib.keio.ac.jp/en/koisho/f-ko-31-9)] [[使用说明](https://dcollections.lib.keio.ac.jp/ja/about)]
 - **黄帝内经素问（九卷刊本）** (馆藏核查 2026) — 富士川文库藏，九卷九册。页面按卷浏览，适合作为版面识别、分卷核对和引文定位的底本线索。 [[馆藏](https://rmda.kulib.kyoto-u.ac.jp/item/rb00002406)] [[使用说明](https://rmda.kulib.kyoto-u.ac.jp/reuse)] [[DOI](https://doi.org/10.82748/rb00002406)] [[图幅清单 RB00002406](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00002406/manifest.json)]
+- **黄帝内经素问讲义（庆应藏写本）** (馆藏核查 2026) — 从卷首的讲义序读起，再与《素问》刊本对照，看看讲授者怎样解释经文。 [[馆藏](https://dcollections.lib.keio.ac.jp/en/koisho/f-ko-37)] [[使用说明](https://dcollections.lib.keio.ac.jp/ja/about)]
 - **黄帝内经素问、灵枢注证发微（马莳注）** (馆藏核查 2026) — 《素问》和《灵枢》各九卷。馆方注明两部藏本同版，封面及印刷质量有别，便于比照模糊字和版面差异。 [[第一藏本](https://rmda.kulib.kyoto-u.ac.jp/item/rb00013647)] [[第二藏本](https://rmda.kulib.kyoto-u.ac.jp/item/rb00013648)] [[使用说明](https://rmda.kulib.kyoto-u.ac.jp/reuse)] [[图幅清单 RB00013647](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00013647/manifest.json)] [[藏本 RB00013647](https://doi.org/10.82748/rb00013647)] [[图幅清单 RB00013648](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00013648/manifest.json)] [[藏本 RB00013648](https://doi.org/10.82748/rb00013648)]
+- **黄帝内经灵枢（庆应藏五册残本）** (馆藏核查 2026) — 此本缺卷五至八。馆藏目录将第四册标到卷十九，第 27 幅左页已进入卷二十，第 34 幅还有卷末题名。 [[第一册](https://dcollections.lib.keio.ac.jp/en/koisho/f-ko-39-1)] [[第二册](https://dcollections.lib.keio.ac.jp/en/koisho/f-ko-39-2)] [[第三册](https://dcollections.lib.keio.ac.jp/en/koisho/f-ko-39-3)] [[第四册](https://dcollections.lib.keio.ac.jp/en/koisho/f-ko-39-4)] [[第五册](https://dcollections.lib.keio.ac.jp/en/koisho/f-ko-39-5)] [[使用说明](https://dcollections.lib.keio.ac.jp/ja/about)]
 - **黄帝内经太素（杨上善注，残本）** (馆藏核查 2026) — 馆方注明缺第一、四、七、十八、二十至二十二卷，另有两卷未标卷次。做语料对齐时应保留缺卷信息。 [[馆藏](https://rmda.kulib.kyoto-u.ac.jp/item/rb00013384)] [[使用说明](https://rmda.kulib.kyoto-u.ac.jp/reuse)] [[DOI](https://doi.org/10.82748/rb00013384)] [[图幅清单 RB00013384](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00013384/manifest.json)]
+- **黄帝内经太素（庆应藏卷二、卷五写本）** (馆藏核查 2026) — 打开卷二可见顺养、六气等篇目，卷五可对读大字正文和小字注文。馆藏目录题作《黄帝内経大素》。 [[卷二](https://dcollections.lib.keio.ac.jp/en/koisho/f-ko-38-1)] [[卷五](https://dcollections.lib.keio.ac.jp/en/koisho/f-ko-38-2)] [[使用说明](https://dcollections.lib.keio.ac.jp/ja/about)]
 - **针灸资生经（七卷，另有序目）** (馆藏核查 2026) — 1669 年刊本共六册，正文七卷，另有序目。封面题名与馆藏规范题名不同，检索时可同时参考两种写法。 [[馆藏](https://rmda.kulib.kyoto-u.ac.jp/item/rb00003434)] [[使用说明](https://rmda.kulib.kyoto-u.ac.jp/reuse)] [[DOI](https://doi.org/10.82748/rb00003434)] [[图幅清单 RB00003434](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003434/manifest.json)]
 - **金匮要略闻书（四卷讲录）** (馆藏核查 2026) — 日本写本，题录列吉益南涯讲述、伊藤祐义笔记。可同原著和后世注本分开检索，核对讲授与抄录关系。 [[馆藏](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000539)] [[使用说明](https://rmda.kulib.kyoto-u.ac.jp/reuse)] [[DOI](https://doi.org/10.82748/rb00000539)] [[图幅清单 RB00000539](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000539/manifest.json)]
 - **金匮存疑（自笔稿本）** (馆藏核查 2026) — 馆方按五册著录，注明为作者自笔稿本，并列出内题和尾题的不同写法。可查《金匮要略》在日本的注释和流传。 [[馆藏](https://rmda.kulib.kyoto-u.ac.jp/item/rb00013378)] [[使用说明](https://rmda.kulib.kyoto-u.ac.jp/reuse)] [[图幅清单 RB00013378](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00013378/manifest.json)] [[藏本 RB00013378](https://doi.org/10.82748/rb00013378)]
@@ -370,7 +385,13 @@ ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso
 - **重刊本草纲目（含序目、图及五十二卷）** (馆藏核查 2026) — 1672 年刊本，共三十八册。目录同时标出序目、图和正文，可用于回查药名异写及插图和正文的对应关系。 [[馆藏](https://rmda.kulib.kyoto-u.ac.jp/item/rb00005153)] [[使用说明](https://rmda.kulib.kyoto-u.ac.jp/reuse)] [[DOI](https://doi.org/10.82748/rb00005153)] [[图幅清单 RB00005153](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005153/manifest.json)]
 - **英国 Wellcome 馆藏十七世纪手太阴肺经木刻图** (2026) — 馆藏记录展示经脉走向及带文字的穴位标记，可用作古图文识别的单幅样例。馆方对这件作品标注 Public Domain Mark，其他图版须逐件核对。 [[链接](https://wellcomecollection.org/works/w3kgurqw)]
 - **法国国家图书馆中法交流专题中的本草图谱** (2026) — 法语专题将 1655 年版《本草纲目》与 1781 年出版的中国药用植物彩图集列在一起。适合按版本追查植物图像的来源，图版与药名的对应仍要逐项核实。 [[链接](https://heritage.bnf.fr/france-chine/botanique)]
+- **扁鹊心书（庆应藏两册）** (馆藏核查 2026) — 首册书名页署窦材重集。第二册开篇是扁鹊传，书后可查《神方》。 [[第一册](https://dcollections.lib.keio.ac.jp/en/koisho/f-he-10-1)] [[第二册](https://dcollections.lib.keio.ac.jp/en/koisho/f-he-10-2)] [[使用说明](https://dcollections.lib.keio.ac.jp/ja/about)]
+- **增订本草备要（庆应藏两册）** (馆藏核查 2026) — 按目录找药名。上册第 32、33 叶装订顺序颠倒，下册第 62 叶重复，引用时留意原叶号。 [[上册](https://dcollections.lib.keio.ac.jp/en/koisho/f-ho-50-1)] [[下册](https://dcollections.lib.keio.ac.jp/en/koisho/f-ho-50-2)] [[使用说明](https://dcollections.lib.keio.ac.jp/ja/about)]
+- **吴氏重订本草纲目（庆应藏卷序及三卷药图）** (馆藏核查 2026) — 这两册收书序及上、中、下三卷药图。第二册第 3 幅可对照菟丝子、五味子等药名和图形。 [[卷序及图卷上](https://dcollections.lib.keio.ac.jp/ja/koisho/f-ho-47-1)] [[图卷中及图卷下](https://dcollections.lib.keio.ac.jp/en/koisho/f-ho-47-2)] [[使用说明](https://dcollections.lib.keio.ac.jp/ja/about)]
+- **冯氏锦囊劳瘵秘录（庆应藏上下卷）** (馆藏核查 2026) — 上卷从劳瘵论证治谈起，下卷按方名列方。可以把两卷对读，追踪同一术语在论述和方名中的用法。 [[上卷](https://dcollections.lib.keio.ac.jp/en/koisho/f-hi-35-1)] [[下卷](https://dcollections.lib.keio.ac.jp/en/koisho/f-hi-35-2)] [[使用说明](https://dcollections.lib.keio.ac.jp/ja/about)]
+- **伤寒论（庆应藏两种再版本）** (馆藏核查 2026) — 对读 1801 年和 1823 年的日本再版本，比较卷首、眉批和卷末的书坊刊记。 [[1801 年本](https://dcollections.lib.keio.ac.jp/ja/koisho/f-shi-86)] [[1823 年本](https://dcollections.lib.keio.ac.jp/ja/koisho/f-shi-87)] [[使用说明](https://dcollections.lib.keio.ac.jp/ja/about)]
 - **伤寒论（三种馆藏版本）** (馆藏核查 2026) — 合并康治二年写本、1839 年附片假名刊本和 1856 年十卷刊本。三种版本可用于比较异文、训读提示和分卷差异。 [[康治写本](https://rmda.kulib.kyoto-u.ac.jp/item/rb00003127)] [[1839 年本](https://rmda.kulib.kyoto-u.ac.jp/item/rb00003125)] [[1856 年本](https://rmda.kulib.kyoto-u.ac.jp/item/rb00003126)] [[使用说明](https://rmda.kulib.kyoto-u.ac.jp/reuse)] [[图幅清单 RB00003127](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003127/manifest.json)] [[藏本 RB00003127](https://doi.org/10.82748/rb00003127)] [[图幅清单 RB00003125](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003125/manifest.json)] [[藏本 RB00003125](https://doi.org/10.82748/rb00003125)] [[图幅清单 RB00003126](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00003126/manifest.json)] [[藏本 RB00003126](https://doi.org/10.82748/rb00003126)]
+- **伤寒论附金匮要略（庆应合订本）** (馆藏核查 2026) — 同一册收《伤寒论》和《金匮要略》。第 164 幅可看到《金匮要略》卷中，书末附方目。 [[馆藏](https://dcollections.lib.keio.ac.jp/ja/koisho/f-shi-89)] [[使用说明](https://dcollections.lib.keio.ac.jp/ja/about)]
 - **大型中医古籍整理项目《针灸古典聚珍》（全42册）出版** (2025) — 历时三十年编纂的国家出版基金与古籍整理出版项目《针灸古典聚珍》（王雪苔主编，黄龙祥、王宗欣副主编，全42册）由中国科学技术出版社出版，采用古籍图版影印与点校排印对照并附眉批，系统梳理中国针灸古籍文献与学术史脉络。 [[新华网](http://www.news.cn/health/20250113/3a738716e51c474f97d7d8127c612c29/c.html)]
 - **《中华医藏》首批成果《中华医藏·养生卷》发布** (2023) — 我国大型中医药古籍整理保护项目《中华医藏》首批成果《中华医藏·养生卷》2023年7月13日在国家图书馆发布，遴选收录74部养生典籍；项目拟影印中医药古籍元典2289种，并列入“中华古籍保护计划”。中国政府网刊发新华社报道，可核验发布事实与项目背景。 [[中国政府网](https://www.gov.cn/yaowen/liebiao/202307/content_6891784.htm)]
 
@@ -401,7 +422,7 @@ ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso
 
 ## 科研与项目
 
-150 条。
+151 条。
 
 - **国际传统医学临床试验注册平台（ITMCTR）** (2026) — 国际传统医学临床试验注册平台（ITMCTR）为世界卫生组织国际临床试验注册平台（ICTRP）一级注册机构，承接传统医学领域临床试验注册与检索。官网可核验机构定位、注册入口与公告。核验日期记为2026-12-12。 [[官网](https://itmctr.ccebtcm.org.cn/)]
 - [NCT07985380](https://clinicaltrials.gov/study/NCT07985380) · **用中西医信息预测溃疡性结肠炎病变范围** (2026) · 实际 704
@@ -553,12 +574,13 @@ ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso
 - **中西药联用警示系统项目 CCMP96-RD-020** (2007) — 项目登记列出医院如何建设中西药联用提示机制，记录林圣兴、谢庆良等参与者。 [[机构说明](https://dhi.cmu.edu.tw/ccmp/ccmp1.php?GrantNumber=CCMP96-RD-020)]
 - [NCT00357838](https://clinicaltrials.gov/study/NCT00357838) · **月经周期不同阶段的舌象与脉波记录** (2006) · 入组数未填
 - **中西药交互作用资讯网** (2004) — 校方介绍了从 2004 年起整理中西药联用文献的历程，记录 2008 年和 2011 年的扩充及专业人员参与的讨论。 [[机构说明](https://dhi.cmu.edu.tw/info/)]
+- **世界卫生组织传统医学研究与评价方法指南** (2000) — 查传统医学研究的常用定义、研究设计和评价方法，了解草药和非药物疗法分别怎样收集证据。 [[馆藏](https://iris.who.int/handle/10665/66783)] [[出版页](https://www.who.int/publications/i/item/9789241506090)]
 
 <a name="catalog-topic-9"></a>
 
 ## 民族医药与国际化
 
-15 条。
+17 条。
 
 - **国家中医药管理局与古巴公共卫生部签署传统医药领域合作谅解备忘录** (2026) — 国家中医药管理局国际合作司工作动态，官网发布时间2026-12-18 18:23。2026年12月15日，国家中医药管理局副局长黄璐琦与古巴公共卫生部副部长胡利奥·格拉在古巴哈瓦那共同签署《中华人民共和国国家中医药管理局与古巴共和国公共卫生部关于传统医药领域合作的谅解备忘录》。 [[国家中医药管理局](http://www.natcm.gov.cn/guohesi/gongzuodongtai/2026-12-18/39416.html)]
 - **国家中医药管理局关于十四届全国人大四次会议第2031号建议的答复（国中医药建字〔2026〕16号）：促进中医药及少数民族医药规范发展** (2026) — 国家中医药管理局2026年12月15日公开发布对十四届全国人大四次会议第2031号建议的答复（国中医药建字〔2026〕16号），系统介绍少数民族医药特色品种与优势病种科研专项资助、传承创新中心建设以及院内制剂备案与调剂使用等规范发展举措。 [[国家中医药管理局](http://www.natcm.gov.cn/bangongshi/gongzuodongtai/2026-12-15/39355.html)]
@@ -571,10 +593,12 @@ ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso
 - **世界卫生组织传统、补充与整合医学纳入卫生体系的概念框架** (2025) — 比较各地如何把传统医学纳入卫生服务，查看人员、经费和信息系统各自承担的工作。 [[出版页](https://www.who.int/publications/i/item/9789240110397)]
 - **世界卫生组织传统、补充与整合医学全球报告（2024）** (2025) — 查各国在传统医学服务、人才和产品管理方面的调查结果，可与 2019 年报告对读。 [[出版页](https://www.who.int/publications/i/item/9789240111387)]
 - **世界卫生组织西太平洋区域传统与补充医学框架** (2022) — 了解西太平洋地区怎样把传统与补充医学用于社区健康服务。 [[出版页](https://www.who.int/publications/i/item/9789290619888)]
+- **世界卫生组织东南亚区域传统医学进展回顾（2014–2019 年）** (2020) — 按国家了解东南亚区域的传统医学服务、教育与管理，并查阅各国资料页。 [[馆藏](https://iris.who.int/handle/10665/340393)] [[出版页](https://www.who.int/publications/i/item/9789290228295)]
 - **世界卫生组织传统与补充医学全球报告（2019）** (2019) — 按国家和地区比较传统与补充医学政策、从业人员管理和教育情况。 [[出版页](https://www.who.int/publications/i/item/978924151536)] [[馆藏](https://iris.who.int/handle/10665/312342)]
 - **关于加强新时代少数民族医药工作的若干意见（国中医药医政发〔2018〕15号）** (2018) — 十三部门印发《关于加强新时代少数民族医药工作的若干意见》（国中医药医政发〔2018〕15号，成文2018年7月12日），就藏、蒙、维、壮等少数民族医药的服务体系、人才培养、科技创新与产业发展提出政策要求。中国政府网可打开全文。 [[中国政府网](https://www.gov.cn/zhengce/zhengceku/2018-12/31/content_5429167.htm)]
 - **越南药用植物名录（2016）** (2016) — 《Danh lục cây thuốc Việt Nam》共 1,191 页。研究院列出 5,117 个种及种下分类单元，涉及 1,823 属、360 科。 [[研究院](https://www.vienduoclieu.org.vn/tin-tuc/Vien_Duoc_lieu_xuat_ban_cuon_sach_Danh_luc_cay_thuoc_Viet_Nam_358)] [[国家书目](https://nlv.gov.vn/dmdocuments/TMQG_2017_Q2.pdf#page=646)] [[馆藏](https://lib.hpmu.edu.vn/Catalog/BibInfo.aspx?bib_id=5008)]
 - **世界卫生组织传统医学战略（2014–2023 年）** (2013) — 查看这一时期的三项战略目标，可与 2025 年起的新一轮战略对照。 [[出版页](https://www.who.int/publications/i/item/9789241506096)] [[馆藏](https://iris.who.int/handle/10665/92455)]
+- **世界卫生组织传统医学战略（2002–2005 年）** (2002) — 对读中英文版，了解世界卫生组织首份全球传统医学战略如何讨论政策、安全和服务可及性。 [[馆藏](https://iris.who.int/handle/10665/67163)]
 
 <a name="catalog-topic-10"></a>
 

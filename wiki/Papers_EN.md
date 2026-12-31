@@ -4,7 +4,7 @@
 
 [中文](Papers.md) · English · [Reviews](Surveys_EN.md) · [Models](Models_EN.md) · [Study registrations](ClinicalStudies_EN.md)
 
-Browse 2,888 paper and tool records by topic and year. Reviews have a separate index. Articles and associated software can have distinct records.
+Browse 2,950 paper and tool records by topic and year. Reviews have a separate index. Articles and associated software can have distinct records.
 
 [Search papers](https://tcmlm.cn/papers/?lang=en) · [Public subset trends](https://tcmlm.cn/en/topics/paper-trends/) · [Coverage and methods](https://tcmlm.cn/en/about/methodology/)
 
@@ -15,10 +15,10 @@ Browse 2,888 paper and tool records by topic and year. Reviews have a separate i
 | [Retrieval and knowledge graphs](Papers-rag-kg_EN.md) | 143 | 2023–2026 | [Read a guide](https://tcmlm.cn/en/topics/graph-versions/) |
 | [Herbs and formula recommendation](Papers-prescription_EN.md) | 287 | 2023–2027 | [Read a guide](https://tcmlm.cn/en/topics/prescription-ranking/) |
 | [Entity and relation extraction](Papers-extract_EN.md) | 35 | 2023–2026 | [Read a guide](https://tcmlm.cn/en/topics/entity-recognition/) |
-| [Benchmarks and evaluation](Papers-eval_EN.md) | 192 | 2023–2026 | [Read a guide](https://tcmlm.cn/en/topics/tcm-assessment/) |
+| [Benchmarks and evaluation](Papers-eval_EN.md) | 193 | 2023–2026 | [Read a guide](https://tcmlm.cn/en/topics/tcm-assessment/) |
 | [Databases and research tools](Papers-tool_EN.md) | 51 | 2023–2026 | [Read a guide](https://tcmlm.cn/en/topics/source-map/) |
-| [Training and specialist tasks](Papers-method_EN.md) | 644 | 2023–2027 | [Read a guide](https://tcmlm.cn/en/topics/model-selection/) |
-| [Earlier work and terminology](Papers-history_EN.md) | 1,322 | 1973–2026 | [Read a guide](https://tcmlm.cn/en/topics/text-mining/) |
+| [Training and specialist tasks](Papers-method_EN.md) | 672 | 2023–2027 | [Read a guide](https://tcmlm.cn/en/topics/model-selection/) |
+| [Earlier work and terminology](Papers-history_EN.md) | 1,355 | 1973–2026 | [Read a guide](https://tcmlm.cn/en/topics/text-mining/) |
 
 **Terminology series** · [Sources by year](Terminology_EN.md) · [A worked example with MedChatZH](https://tcmlm.cn/en/topics/medchatzh/)
 
@@ -58,7 +58,7 @@ Browse 2,888 paper and tool records by topic and year. Reviews have a separate i
 
 ## Benchmarks and evaluation
 
-[2026 · 120](Papers-eval_EN.md#year-2026) · [2025 · 37](Papers-eval_EN.md#year-2025) · [2024 · 24](Papers-eval_EN.md#year-2024) · [2023 · 11](Papers-eval_EN.md#year-2023)
+[2026 · 121](Papers-eval_EN.md#year-2026) · [2025 · 37](Papers-eval_EN.md#year-2025) · [2024 · 24](Papers-eval_EN.md#year-2024) · [2023 · 11](Papers-eval_EN.md#year-2023)
 
 <a name="catalog-topic-7"></a>
 
@@ -70,12 +70,12 @@ Browse 2,888 paper and tool records by topic and year. Reviews have a separate i
 
 ## Training and specialist tasks
 
-[2027 · 4](Papers-method_EN.md#year-2027) · [2026 · 237](Papers-method_EN.md#year-2026) · [2025 · 177](Papers-method_EN.md#year-2025) · [2024 · 136](Papers-method_EN.md#year-2024) · [2023 · 90](Papers-method_EN.md#year-2023)
+[2027 · 4](Papers-method_EN.md#year-2027) · [2026 · 250](Papers-method_EN.md#year-2026) · [2025 · 186](Papers-method_EN.md#year-2025) · [2024 · 141](Papers-method_EN.md#year-2024) · [2023 · 91](Papers-method_EN.md#year-2023)
 
 <a name="catalog-topic-9"></a>
 
 ## Earlier work and terminology
 
-[2026 · 1](Papers-history_EN.md#year-2026) · [2025 · 4](Papers-history_EN.md#year-2025) · [2024 · 4](Papers-history_EN.md#year-2024) · [2023 · 6](Papers-history_EN.md#year-2023) · [2022 · 198](Papers-history_EN.md#year-2022) · [2021 · 142](Papers-history_EN.md#year-2021) · [2020 · 119](Papers-history_EN.md#year-2020) · [2019 · 96](Papers-history_EN.md#year-2019) · [2018 · 70](Papers-history_EN.md#year-2018) · [2017 · 72](Papers-history_EN.md#year-2017) · [2016 · 65](Papers-history_EN.md#year-2016) · [2015 · 66](Papers-history_EN.md#year-2015) · [2014 · 64](Papers-history_EN.md#year-2014) · [2013 · 65](Papers-history_EN.md#year-2013) · [2012 · 78](Papers-history_EN.md#year-2012) · [2011 · 47](Papers-history_EN.md#year-2011) · [2010 · 48](Papers-history_EN.md#year-2010) · [2009 · 42](Papers-history_EN.md#year-2009) · [2008 · 42](Papers-history_EN.md#year-2008) · [2007 · 33](Papers-history_EN.md#year-2007) · [2006 · 11](Papers-history_EN.md#year-2006) · [2005 · 15](Papers-history_EN.md#year-2005) · [2004 · 12](Papers-history_EN.md#year-2004) · [2003 · 3](Papers-history_EN.md#year-2003) · [2002 · 1](Papers-history_EN.md#year-2002) · [2001 · 4](Papers-history_EN.md#year-2001) · [2000 · 4](Papers-history_EN.md#year-2000) · [1999 · 1](Papers-history_EN.md#year-1999) · [1998 · 1](Papers-history_EN.md#year-1998) · [1994 · 2](Papers-history_EN.md#year-1994) · [1987 · 2](Papers-history_EN.md#year-1987) · [1985 · 1](Papers-history_EN.md#year-1985) · [1981 · 1](Papers-history_EN.md#year-1981) · [1979 · 1](Papers-history_EN.md#year-1979) · [1973 · 1](Papers-history_EN.md#year-1973)
+[2026 · 1](Papers-history_EN.md#year-2026) · [2025 · 4](Papers-history_EN.md#year-2025) · [2024 · 4](Papers-history_EN.md#year-2024) · [2023 · 6](Papers-history_EN.md#year-2023) · [2022 · 209](Papers-history_EN.md#year-2022) · [2021 · 147](Papers-history_EN.md#year-2021) · [2020 · 121](Papers-history_EN.md#year-2020) · [2019 · 99](Papers-history_EN.md#year-2019) · [2018 · 73](Papers-history_EN.md#year-2018) · [2017 · 72](Papers-history_EN.md#year-2017) · [2016 · 65](Papers-history_EN.md#year-2016) · [2015 · 68](Papers-history_EN.md#year-2015) · [2014 · 64](Papers-history_EN.md#year-2014) · [2013 · 68](Papers-history_EN.md#year-2013) · [2012 · 79](Papers-history_EN.md#year-2012) · [2011 · 47](Papers-history_EN.md#year-2011) · [2010 · 48](Papers-history_EN.md#year-2010) · [2009 · 42](Papers-history_EN.md#year-2009) · [2008 · 42](Papers-history_EN.md#year-2008) · [2007 · 33](Papers-history_EN.md#year-2007) · [2006 · 12](Papers-history_EN.md#year-2006) · [2005 · 15](Papers-history_EN.md#year-2005) · [2004 · 12](Papers-history_EN.md#year-2004) · [2003 · 3](Papers-history_EN.md#year-2003) · [2002 · 1](Papers-history_EN.md#year-2002) · [2001 · 4](Papers-history_EN.md#year-2001) · [2000 · 4](Papers-history_EN.md#year-2000) · [1999 · 1](Papers-history_EN.md#year-1999) · [1998 · 2](Papers-history_EN.md#year-1998) · [1994 · 2](Papers-history_EN.md#year-1994) · [1987 · 2](Papers-history_EN.md#year-1987) · [1985 · 1](Papers-history_EN.md#year-1985) · [1984 · 1](Papers-history_EN.md#year-1984) · [1981 · 1](Papers-history_EN.md#year-1981) · [1979 · 1](Papers-history_EN.md#year-1979) · [1973 · 1](Papers-history_EN.md#year-1973)
 
 [Home](../README_EN.md) · [Topics](Topics.md) · [Quick lookup](QuickFind.md) · [Coverage](Coverage.md)

@@ -4,7 +4,7 @@
 
 [中文](Courses.md) · [Compare AI courses](https://tcmlm.cn/en/topics/ai-courses/) · [Getting started](Getting-Started_EN.md)
 
-211 source records. The date is qualified for 196 records, including 173 with a listed course run. Entries include programmes, syllabi, lectures and exams. Separate identifiers may refer to the same course.
+212 source records. The date is qualified for 196 records, including 173 with a listed course run. Entries include programmes, syllabi, lectures and exams. Separate identifiers may refer to the same course.
 
 [Source notes and open questions](../data/research/2026-12-30-course-catalogue.md) · Names retain their original spelling.
 
@@ -12,7 +12,7 @@ Select a title to open its source. Publication and verification dates do not est
 
 For dates, providers, named staff and available hour breakdowns, look for <code>course_info</code> in the [public catalogue](../data/catalog.json).
 
-[AI and data science (20)](#catalog-topic-1) · [Introductions and health education (28)](#catalog-topic-2) · [Examination, patterns and research methods (13)](#catalog-topic-3) · [Classics and medical Chinese (29)](#catalog-topic-4) · [History, regions and languages (25)](#catalog-topic-5) · [Clinical subjects and nursing (27)](#catalog-topic-6) · [Materia medica, formulas and safety (24)](#catalog-topic-7) · [Processing, pharmaceutics and chemistry (15)](#catalog-topic-8) · [Acupuncture, tuina and movement (30)](#catalog-topic-9)
+[AI and data science (20)](#catalog-topic-1) · [Introductions and health education (28)](#catalog-topic-2) · [Examination, patterns and research methods (13)](#catalog-topic-3) · [Classics and medical Chinese (29)](#catalog-topic-4) · [History, regions and languages (25)](#catalog-topic-5) · [Clinical subjects and nursing (27)](#catalog-topic-6) · [Materia medica, formulas and safety (24)](#catalog-topic-7) · [Processing, pharmaceutics and chemistry (15)](#catalog-topic-8) · [Acupuncture, tuina and movement (30)](#catalog-topic-9) · [Other teaching materials (1)](#catalog-topic-10)
 
 <a name="catalog-topic-1"></a>
 
@@ -22,9 +22,9 @@ For dates, providers, named staff and available hour breakdowns, look for <code>
 
 | Course and source | Edition and date | What to look for |
 | --- | --- | --- |
-| [Developing and applying language models for Chinese medicine](https://xxgc.ahtcm.edu.cn/info/1571/60873.htm)<br>Anhui University of Chinese Medicine | Microprogramme<br>Document date 2026-09-29<br>176 hours, added from rows | Five courses over one year move from model fundamentals and fine-tuning to agents, knowledge graphs and research writing. Anhui University of Chinese Medicine and iFLYTEK jointly offer this 11-credit programme. |
+| [2026 admissions guide to the microprogramme in developing and applying large language models for Chinese medicine](https://xxgc.ahtcm.edu.cn/info/1571/60873.htm)<br>Anhui University of Chinese Medicine | Microprogramme<br>Document date 2026-09-29<br>176 hours, added from rows | Five courses over two terms cover language model fundamentals, deployment and fine-tuning, agents for Chinese medicine, applied projects and research writing. The programme carries 11 credits. |
 | [AI applications in Chinese medicine](https://xxjs.njucm.edu.cn/2026/0521/c494a168913/page.htm)<br>Nanjing University of Chinese Medicine | Microprogramme<br>Document date 2026-05-21 | Six required courses total 13.5 credits and 306 teaching hours. Data science precedes machine learning and computer vision. The last term combines natural language processing with an applied project. |
-| [Intelligent Chinese medicine](https://xxgc.ahtcm.edu.cn/info/1571/57553.htm)<br>Anhui University of Chinese Medicine | Microprogramme<br>Document date 2026-03-11<br>240 hours, added from rows | This three-term track has five subjects. Data preparation and Python come in the middle term. Image analysis and a 64-hour language model practicum follow in the last term. |
+| [2026 admissions guide to the microprogramme in intelligent Chinese medicine](https://xxgc.ahtcm.edu.cn/info/1571/57553.htm)<br>Anhui University of Chinese Medicine | Microprogramme<br>Document date 2026-03-11<br>240 hours, added from rows | Five courses span three terms. The second covers data processing and Python, followed by medical imaging and a 64-hour course on using large models in Chinese medicine. |
 | [AI for Chinese medicine](https://xxy.hbucm.edu.cn/info/1431/13322.htm)<br>Hubei University of Chinese Medicine | Microprogramme<br>Document date 2025-07-02 | The plan pairs machine learning for Chinese medicine with sensing, medical knowledge graphs and a practical project. Five subjects total 176 hours and 11 credits across the two terms shown for 2026. |
 | [Specialized Korean Medicine Data Analysis and Clinical Decision Support System Applications](https://www.kmooc.kr/view/course/detail/21471)<br>Daegu Haany University<br>한의학 특화 데이터 분석 및 임상 의사결정 시스템 응용 | MOOC series<br>21471<br>Listed term 2026-11-01 to 2026-12-31 | Week 2 covers Sasang constitution and pattern data, week 5 symptom narratives and week 6 clinical decision support. Compare structured fields, free text and the output of a decision support system. |
 | [Language models and their applications in Chinese medicine](https://www.jxutcm.edu.cn/info/1323/98850.htm)<br>Jiangxi University of Chinese Medicine<br>Speaker 程春雷 | Lecture notice<br>Scheduled lecture 2025-05-29 | The two-hour lecture notice names Chunlei Cheng and covers attention, local models, agents and question answering with a Chinese medicine knowledge graph. |
@@ -289,5 +289,13 @@ For dates, providers, named staff and available hour breakdowns, look for <code>
 | [Needling and moxibustion techniques at Chengdu University of Traditional Chinese Medicine](https://higher.smartedu.cn/course/6a5e9ceab44e493c768f8fd4) | Index year 2026 | Chengdu University of TCM Needling and Moxibustion Techniques course on XuetangX. |
 | [Tuina at Chengdu University of Traditional Chinese Medicine](https://www.chinaooc.com.cn/course/66a96cc8711dc30c34d55201) | Index year 2026 | Chengdu University of Traditional Chinese Medicine offers the course Tuina (Chinese therapeutic massage) on the National Smart Education Platform for Higher Education, with XuetangX as the offering platform. The instructors are Peng Dezhong, Feng Yue, Zhao Zhengyu, Zhu Jun, Su Chengguo and Shi Yunzhou. The platform page lists a term from 23 July 2026 to 12 January 2027 (25 weeks, currently in session), a page update date of 8 December 2026, and more than 20,000 learners. The description explains that tuina technique courses are mainly hands-on, so the MOOC filmed demonstrations of the techniques and divides the course into micro-lessons of about ten minutes. The syllabus covers the one-finger meditation pushing technique, rolling, kneading, pulling and pressing/rubbing techniques, then conditions such as stiff neck, cervical spondylosis, frozen shoulder, lumbar muscle strain, lumbar disc herniation and knee osteoarthritis, followed by pediatric tuina and a final examination. This update opened the official platform course page. It is a formal university course, not the already catalogued tuina courses from Hunan University of Chinese Medicine, Zhejiang Chinese Medical University, or the pediatric tuina courses at Nanjing and Fujian, and no video files were downloaded. |
 | [Acupuncture and moxibustion at Henan University of Chinese Medicine](https://www.icourse163.org/course/HACTCM-1456089164) | Index year 2020 | Gao Xiyan teaches the history of acupuncture, meridian theory and applications. Review the syllabus before choosing exercises. |
+
+<a name="catalog-topic-10"></a>
+
+## Other teaching materials (1)
+
+| Course and source | Edition and date | What to look for |
+| --- | --- | --- |
+| [Five syllabi for Prescriptions of Traditional Chinese Medicine at Anhui University of Chinese Medicine](https://gjjk.ahtcm.edu.cn/fjx/jxsj/jxdg.htm) | Index year 2023 | The Chinese medicine and acupuncture and tuina programmes both devote 96 hours to formulas, with 12 and 8 hours of independent study respectively. Three further syllabi cover integrated medicine, Chinese pharmacy and the degree completion route in acupuncture and tuina. |
 
 [Home](../README_EN.md) · [Topics](Topics.md) · [Quick lookup](QuickFind.md) · [Coverage](Coverage.md)

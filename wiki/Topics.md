@@ -483,7 +483,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（313）
+## 针灸 · Acupuncture（331）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -518,12 +518,14 @@
 | 2026 | 研究 | Simultaneous multimodal detection of hand acupoints and reflex zones for acupuncture robots | [DOI](<https://doi.org/10.1016/j.isci.2026.114938>) |
 | 2026 | 综述 | Data Mining-Based Analysis of Acupoint Selection Patterns in Acupuncture Treatment for Lumbar Disc Herniation | [DOI](<https://doi.org/10.2147/jpr.s576514>) |
 | 2026 | 综述 | Exploration of Acupoint Compatibility Patterns in Acupuncture Treatment for Infertility Based on Data Mining | [DOI](<https://doi.org/10.2147/ijwh.s578082>) |
+| 2026 | 研究 | From data mining to experimental validation: ST36 and CV12 as core acupoint combination for acupuncture in functional dyspepsia | [DOI](<https://doi.org/10.3389/fmed.2026.1728742>) |
 | 2026 | 研究 | Common auricular acupoint patterns for postoperative recovery across laparoscopic surgeries: a data mining-based systematic analysis | [DOI](<https://doi.org/10.3389/fmed.2026.1708106>) |
 | 2026 | 研究 | Data Mining of Acupuncture Prescriptions for Lateral Epicondylitis: A Literature-Based Analysis of Acupoint Patterns and Parameters | [DOI](<https://doi.org/10.2147/jpr.s583466>) |
 | 2026 | 研究 | [Design of an Automated Multi-Point Acupoint Moxibustion Robot] | [DOI](<https://doi.org/10.12455/j.issn.1671-7104.250582>) |
 | 2026 | 研究 | Portable Moxibustion Robot With Intelligent Acupoint Positioning Guided by Visual Sensing | [DOI](<https://doi.org/10.1002/rcs.70177>) |
 | 2026 | 研究 | 基于真实世界数据的针灸联合常规治疗对PCOS-IR疗效的预测：机器学习与可解释性分析 | [DOI](<https://doi.org/10.13703/j.0255-2930.20250530-k0003>) |
 | 2026 | 研究 | 基于可解释性机器学习算法构建针刺干预腰椎间盘突出症预后评估模型 | [DOI](<https://doi.org/10.13703/j.0255-2930.20250510-k0001>) |
+| 2026 | 综述 | Core acupoint selection strategies and multifactorial analysis for acute musculoskeletal pain | [DOI](<https://doi.org/10.3389/fmed.2026.1805633>) |
 | 2026 | 研究 | Mapping Acupoint Networks for Chronic Pelvic Pain: A Review-Based Network Analysis of Randomized Trials | [DOI](<https://doi.org/10.1155/prm/5799642>) |
 | 2026 | 研究 | Cross-View Multimodal Vision-Based Assessment Framework for Traditional Chinese Medicine Rehabilitation Training | [DOI](<https://doi.org/10.1109/tnsre.2026.3705649>) · [代码](<https://github.com/FrancisXZhang/cme-aqa>) · [数据](<https://researchdata.durham.ac.uk/collections/r1jm214p229>) |
 | 2026 | 研究 | 基于头部督脉经穴表面形态学特征腧穴定位法考辨：以百会穴为例 | [DOI](<https://doi.org/10.13703/j.0255-2930.20250402-k0003>) |
@@ -532,6 +534,7 @@
 | 2026 | 研究 | Combining electroacupuncture and transcutaneous electrical acupoint stimulation for psychiatric disorders in women victims of domestic violence: An assessor-blinded, randomised controlled trial | [DOI](<https://doi.org/10.1002/gps3.70035>) |
 | 2026 | 研究 | Core Acupoints and Acupoint Combination Patterns for Acupuncture Treatment of Discogenic Low Back Pain: A Data Mining Study | [DOI](<https://doi.org/10.2147/jpr.s624742>) |
 | 2026 | 研究 | 基于AI4S范式探索针灸精准调控情志病新模式 | [DOI](<https://doi.org/10.13703/j.0255-2930.20250804-k0004>) |
+| 2026 | 综述 | Evidence-based precision in TCM: A systematic review and Meta-Analysis of data mining for syndrome-specific acupoint combinations in acute asthma exacerbations | [DOI](<https://doi.org/10.1097/md.0000000000050394>) |
 | 2026 | 研究 | 针灸治疗干预下脑梗死恢复期患者并发肺部感染的列线图预测模型构建及验证 | [DOI](<https://doi.org/10.12182/20260760504>) |
 | 2026 | 研究 | Acupoint Selection Patterns and Potential Mechanisms of Acupuncture in Knee Osteoarthritis: A Combined Data Mining and Network Pharmacology Study | [DOI](<https://doi.org/10.2147/jpr.s633375>) |
 | 2026 | 研究 | Immersive virtual reality for acupuncture knowledge and practical skills: a comparative educational study | [DOI](<https://doi.org/10.3389/fpubh.2026.1922688>) |
@@ -626,6 +629,7 @@
 | 2025 | 综述 | 针灸智能医疗装备研究现状及思考 | [DOI](<https://doi.org/10.13703/j.0255-2930.20240524-k0003>) |
 | 2025 | 研究 | Predicting Individual Response to Acupuncture in Sensorineural Tinnitus Using Integrated Functional Near-Infrared Spectroscopy and Machine Learning: Protocol for a Model Development and Validation Study | [DOI](<https://doi.org/10.2147/jmdh.s550296>) |
 | 2025 | 研究 | Machine learning predicts significant improvement in motor aphasia with tongue acupuncture | [DOI](<https://doi.org/10.3389/fneur.2025.1554208>) |
+| 2025 | 综述 | The effect of acupuncture-related therapies in animal model of postmenopausal osteoporosis: a meta-analysis and data mining approach | [DOI](<https://doi.org/10.3389/fendo.2025.1617154>) |
 | 2025 | 研究 | Artificial Intelligence in Acupuncture: Recommendations from the Society for Acupuncture Research Special Interest Group Artificial Intelligence and Digital Health | [DOI](<https://doi.org/10.1177/27683605251389440>) |
 | 2025 | 研究 | Effect of Contralateral Acupuncture (Geoja Technique) in Musculoskeletal Disorders Stratified by Pulse Strength Differences: A Retrospective Study | [DOI](<https://doi.org/10.2147/jpr.s559379>) |
 | 2025 | 研究 | AI-Assisted Knee Infrared Imaging Based Acupuncture for Treating Knee Osteoarthritis: A Randomized Controlled Study Protocol | [DOI](<https://doi.org/10.2147/jpr.s560805>) |
@@ -661,11 +665,13 @@
 | 2024 | 研究 | Acupuncture Point Selection Patterns for Chemotherapy-Induced Nausea and Vomiting: A Data Mining Analysis | [DOI](<https://doi.org/10.1159/000538839>) |
 | 2024 | 研究 | A tree-based corpus annotated with Cyber-Syndrome, symptoms, and acupoints | [DOI](<https://doi.org/10.1038/s41597-024-03321-0>) · [数据](<https://doi.org/10.6084/m9.figshare.c.7030580.v1>) |
 | 2024 | 研究 | A novel acupuncture technique at the Zusanli point based on virtual reality and EEG: a pilot study | [DOI](<https://doi.org/10.3389/fnins.2024.1269903>) |
+| 2024 | 综述 | Exploring the rules of related parameters in acupuncture for post-stroke dysphagia based on data mining | [DOI](<https://doi.org/10.3389/fneur.2024.1394348>) |
 | 2024 | 研究 | Evaluation of Acupuncture Efficacy in Modulating Brain Activity With Periodic-Aperiodic EEG Measurements | [DOI](<https://doi.org/10.1109/tnsre.2024.3421648>) |
 | 2024 | 研究 | 基于数据挖掘技术探析针灸治疗肿瘤相关性失眠的选穴规律 | [DOI](<https://doi.org/10.13702/j.1000-0607.20240085>) |
 | 2024 | 研究 | Acupuncture navigation method integrated with augmented reality | [DOI](<https://doi.org/10.3233/bme-240073>) |
 | 2024 | 综述 | Acupuncture: A Review of the Safety and Adverse Events and the Strategy of Potential Risk Prevention | [DOI](<https://doi.org/10.1142/s0192415x24500617>) |
 | 2024 | 研究 | Clinical efficacy of DSA-based features in predicting outcomes of acupuncture intervention on upper limb dysfunction following ischemic stroke | [DOI](<https://doi.org/10.1186/s13020-024-01026-5>) |
+| 2024 | 综述 | Acupuncture in the treatment of chemotherapy-induced peripheral neuropathy: a meta-analysis and data mining | [DOI](<https://doi.org/10.3389/fneur.2024.1442841>) |
 | 2024 | 研究 | Accurate Acupoint Localization in 2D Hand Images: Evaluating HRNet and ResNet Architectures for Enhanced Detection Performance | [DOI](<https://doi.org/10.2174/0115734056315235240820080406>) |
 | 2024 | 研究 | Real-time location of acupuncture points based on anatomical landmarks and pose estimation models | [DOI](<https://doi.org/10.3389/fnbot.2024.1484038>) |
 | 2024 | 研究 | 基于巴马小型猪的智能针灸机器人仿人针刺初步实验 | [DOI](<https://doi.org/10.13703/j.0255-2930.20240729-k0003>) |
@@ -703,6 +709,7 @@
 | 2023 | 研究 | Hand acupuncture point localization method based on a dual-attention mechanism and cascade network model | [DOI](<https://doi.org/10.1364/boe.501663>) |
 | 2023 | 研究 | 基于病例注册登记研究平台构建针灸对卵巢低反应患者妊娠结局的临床预测模型 | [DOI](<https://doi.org/10.13703/j.0255-2930.20230706-k0001>) |
 | 2023 | 研究 | 基于文献研究探讨针刺治疗周围性面瘫的分期、证型、症状选穴规律 | [DOI](<https://doi.org/10.13703/j.0255-2930.20230505-0002>) |
+| 2023 | 综述 | A study on the use of acupoint catgut embedding in the treatment of pre-diabetes: a meta-analysis and data mining approach | [DOI](<https://doi.org/10.3389/fpubh.2023.1282720>) |
 | 2023 | 研究 | 一种基于三轴姿态传感器和计算机视觉的针刺手法分类系统 | [DOI](<https://doi.org/10.13702/j.1000-0607.20221145>) · [PubMed](<https://pubmed.ncbi.nlm.nih.gov/38146251/>) |
 | 2023 | 研究 | Thiết kế mô hình hỗ trợ giảng dạy thực hành châm cứu bằng kỹ thuật thị giác máy tính | [DOI](<https://doi.org/10.22144/ctu.jvn.2023.025>) |
 | 2022 | 研究 | Characteristics of five-phase acupoints from data mining of randomized controlled clinical trials followed by multidimensional scaling | [DOI](<https://doi.org/10.1016/j.imr.2021.100829>) |
@@ -710,18 +717,24 @@
 | 2022 | 研究 | 针刺临床文献自然语言处理中术语的智能化标注和抽取方法 | [DOI](<https://doi.org/10.13703/j.0255-2930.20211107-k0002>) |
 | 2022 | 研究 | Predicting acupuncture efficacy for functional dyspepsia based on routine clinical features: a machine learning study in the framework of predictive, preventive, and personalized medicine | [DOI](<https://doi.org/10.1007/s13167-022-00271-8>) |
 | 2022 | 研究 | Predicting Prognostic Effects of Acupuncture for Depression Using the Electroencephalogram | [DOI](<https://doi.org/10.1155/2022/1381683>) |
+| 2022 | 研究 | Combined Acupoints for the Treatment of Patients with Obesity: An Association Rule Analysis | [DOI](<https://doi.org/10.1155/2022/7252213>) |
 | 2022 | 研究 | The changing clinical landscape in acupuncture for women's health: a cross-sectional online survey in New Zealand and Australia | [DOI](<https://doi.org/10.1186/s12906-022-03576-3>) |
 | 2022 | 研究 | Diachronic analysis of major acupoints used in ancient and current acupuncture treatments: Changes in main acupoints over time | [DOI](<https://doi.org/10.1016/j.imr.2022.100865>) |
 | 2022 | 研究 | Do patients' pre-treatment expectations about acupuncture effectiveness predict treatment outcome in patients with chronic low back pain? A secondary analysis of data from a randomised controlled clinical trial | [DOI](<https://doi.org/10.1371/journal.pone.0268646>) · [数据](<https://doi.org/10.5281/zenodo.23537175>) |
 | 2022 | 研究 | [Analysis on combination regularities of Houxi (SI3) in ancient times of China based on latent structure model] | [DOI](<https://doi.org/10.13702/j.1000-0607.20210134>) |
 | 2022 | 研究 | 3D Localization of Hand Acupoints Using Hand Geometry and Landmark Points Based on RGB-D CNN Fusion | [DOI](<https://doi.org/10.1007/s10439-022-02986-1>) |
 | 2022 | 研究 | Analysis on Acupoint Selection and Combination for Amyotrophic Lateral Sclerosis Treated with Acupuncture Based on Data Mining | [DOI](<https://doi.org/10.1155/2022/6541600>) |
+| 2022 | 研究 | Combination of Acupoints for Alzheimer’s Disease: An Association Rule Analysis | [DOI](<https://doi.org/10.3389/fnins.2022.872392>) |
 | 2022 | 研究 | 基于三维运动跟踪技术的基本针刺手法量化评价参数体系研究 | [DOI](<https://doi.org/10.13703/j.0255-2930.20210708-k0006>) |
+| 2022 | 综述 | Combinations of scalp acupuncture location for the treatment of post-stroke hemiparesis: A systematic review and Apriori algorithm-based association rule analysis | [DOI](<https://doi.org/10.3389/fnins.2022.956854>) |
+| 2022 | 研究 | Research on electroacupuncture parameters for knee osteoarthritis based on data mining | [DOI](<https://doi.org/10.1186/s40001-022-00795-9>) |
 | 2022 | 研究 | An Initial Study on Automated Acupoint Positioning for Laser Acupuncture | [DOI](<https://doi.org/10.1155/2022/8997051>) |
 | 2022 | 研究 | 顶层本体指导下的经络腧穴语义框架构建探索研究 | [DOI](<https://doi.org/10.13703/j.0255-2930.20210914-0002>) |
+| 2022 | 研究 | An Improved Apriori Association Rule for the Identification of Acupoints Combination in Treating COVID-19 Patients | [DOI](<https://doi.org/10.1155/2022/3900094>) |
 | 2022 | 研究 | Deqi Sensation to Predict Acupuncture Effect on Functional Dyspepsia: A Machine Learning Study | [DOI](<https://doi.org/10.1155/2022/4824575>) |
 | 2022 | 研究 | Efficacy prediction of acupuncture treatment for migraine without aura based on multimodal MRI: A study protocol | [DOI](<https://doi.org/10.3389/fneur.2022.953921>) |
 | 2022 | 研究 | [Biblio-metrology analysis on clinical application of Chengshan (BL57) in ancient Chinese medical literature] | [DOI](<https://doi.org/10.13702/j.1000-0607.20210777>) |
+| 2022 | 研究 | Analysis of Acupoints Combination for Cancer-Related Anorexia Based on Association Rule Mining | [DOI](<https://doi.org/10.1155/2022/4251458>) |
 | 2022 | 研究 | 基于偏序结构的老年痴呆古籍针灸知识可视化及应用方法探究 | [DOI](<https://doi.org/10.13703/j.0255-2930.20210907-0001>) |
 | 2022 | 研究 | The Future of Laser Acupuncture-Robot-Assisted Laser Stimulation and Evaluation | [DOI](<https://doi.org/10.3390/life13010096>) |
 | 2022 | 综述 | Artificial intelligence-directed acupuncture: a review | [DOI](<https://doi.org/10.1186/s13020-022-00636-1>) |
@@ -730,6 +743,7 @@
 | 2021 | 研究 | Exploring traditional acupuncture point selection patterns for pain control: data mining of randomised controlled clinical trials | [DOI](<https://doi.org/10.1177/0964528420926173>) |
 | 2021 | 研究 | Professionals' experiences and attitudes toward use of Traditional Chinese Medicine in hospice palliative inpatient care units: A multicenter survey in Taiwan | [DOI](<https://doi.org/10.1016/j.imr.2020.100642>) |
 | 2021 | 研究 | Interpretation of acupoint location in traditional Chinese medicine teaching: Implications for acupuncture in research and clinical practice | [DOI](<https://doi.org/10.1002/ar.24618>) |
+| 2021 | 综述 | Acupoints for Tension-Type Headache: A Literature Study Based on Data Mining Technology | [DOI](<https://doi.org/10.1155/2021/5567697>) |
 | 2021 | 研究 | Guidance for Acupuncture Robot with Potentially Utilizing Medical Robotic Technologies | [DOI](<https://doi.org/10.1155/2021/8883598>) |
 | 2021 | 研究 | Diversity of Acupuncture Point Selections According to the Acupuncture Styles and Their Relations to Theoretical Elements in Traditional Asian Medicine: A Data-Mining-Based Literature Study | [DOI](<https://doi.org/10.3390/jcm10102059>) |
 | 2021 | 研究 | 机器学习与针灸学领域结合的研究进展 | [DOI](<https://doi.org/10.13702/j.1000-0607.20210160>) |
@@ -742,6 +756,7 @@
 | 2020 | 研究 | Efficacy of electroacupuncture on acute abdomen emergency care: study protocol for a randomized controlled trial | [DOI](<https://doi.org/10.1186/s13063-020-4071-3>) |
 | 2020 | 研究 | [Knowledge structure of lumbago's symptoms and employed acupoints in book A-B Classic of Acupuncture and Moxibustion and Compendium of Acupuncture and Moxibustion based on Weka preprocessing association rules] | [DOI](<https://doi.org/10.13702/j.1000-0607.1803016>) |
 | 2020 | 研究 | A Clinical Randomized Controlled Trial of Acupuncture Treatment of Gastroparesis Using Different Acupoints | [DOI](<https://doi.org/10.1155/2020/8751958>) |
+| 2020 | 研究 | Combination of Acupoints in Treating Patients with Chronic Obstructive Pulmonary Disease: An Apriori Algorithm-Based Association Rule Analysis | [DOI](<https://doi.org/10.1155/2020/8165296>) |
 | 2020 | 研究 | Exploration on the rules of acupoints selection for phlegm disorder treated with acupuncture and moxibustion based on ancient literature study | [DOI](<https://doi.org/10.13702/j.1000-0607.190669>) |
 | 2020 | 研究 | 虚拟针灸教学系统在《针灸学》操作教学课程的实践体会 | [DOI](<https://doi.org/10.13703/j.0255-2930.20190708-k0002>) |
 | 2020 | 研究 | 古代针灸治疗神经性吞咽障碍选穴规律分析 | [DOI](<https://doi.org/10.13703/j.0255-2930.20190708-k0001>) |
@@ -765,9 +780,11 @@
 | 2016 | 研究 | Why We Need Minimum Basic Requirements in Science for Acupuncture Education | [DOI](<https://doi.org/10.3390/medicines3030021>) |
 | 2015 | 研究 | Effect of Acupuncture on Functional Connectivity of Anterior Cingulate Cortex for Bell’s Palsy Patients with Different Clinical Duration | [DOI](<https://doi.org/10.1155/2015/646872>) |
 | 2015 | 研究 | Evaluation of phantom-based education system for acupuncture manipulation | [DOI](<https://doi.org/10.1371/journal.pone.0117992>) |
+| 2015 | 综述 | Application of Acupoints and Meridians for the Treatment of Primary Dysmenorrhea: A Data Mining-Based Literature Study | [DOI](<https://doi.org/10.1155/2015/752194>) |
 | 2015 | 研究 | A precise and accurate acupoint location obtained on the face using consistency matrix pointwise fusion method | [DOI](<https://doi.org/10.1016/s0254-6272(15)30017-0>) |
 | 2015 | 研究 | Effects of diagnostic errors in pattern differentiation and acupuncture prescription: a single-blinded, interrater agreement study | [DOI](<https://doi.org/10.1155/2015/469675>) |
 | 2015 | 研究 | Partially Automated Method for Localizing Standardized Acupuncture Points on the Heads of Digital Human Models | [DOI](<https://doi.org/10.1155/2015/483805>) |
+| 2015 | 研究 | Discovery of Acupoints and Combinations with Potential to Treat Vascular Dementia: A Data Mining Analysis | [DOI](<https://doi.org/10.1155/2015/310591>) |
 | 2015 | 研究 | Spatial Patterns of the Indications of Acupoints Using Data Mining in Classic Medical Text: A Possible Visualization of the Meridian System | [DOI](<https://doi.org/10.1155/2015/457071>) |
 | 2015 | 研究 | 基于数据挖掘技术探讨古代针灸治疗消渴病的腧穴配伍规律 | [DOI](<https://doi.org/10.13703/j.0255-2930.2015.08.025>) |
 | 2015 | 综述 | Traditional Chinese medicine in patients with osteoarthritis of the knee | [DOI](<https://doi.org/10.1016/j.jtcme.2015.06.002>) |
@@ -800,6 +817,7 @@
 | 2004 | 研究 | Segmentation of muscles for 3D representation of acupoints | [DOI](<https://doi.org/10.1109/iembs.2004.1403520>) |
 | 2003 | 研究 | A haptic needle manipulation simulator for Chinese acupuncture | [DOI](<https://doi.org/10.3233/978-1-60750-938-7-187>) |
 | 2001 | 研究 | Variation in diagnosis and treatment of chronic low back pain by traditional Chinese medicine acupuncturists | [DOI](<https://doi.org/10.1054/ctim.2001.0457>) |
+| 1984 | 研究 | 脈波の分析と東洋医学との対応 (その2) | [DOI](<https://doi.org/10.3777/jjsam.33.266>) |
 
 <a name="catalog-topic-5"></a>
 
