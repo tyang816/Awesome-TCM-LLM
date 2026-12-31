@@ -127,21 +127,21 @@
 
 | 论文 | 年份 | 卷（期）· 页码 | 出处 |
 | --- | --- | --- | --- |
-| 中医英译中的句子结构 | 2007 | 5 (3) · 355–358 | [17498502](https://pubmed.ncbi.nlm.nih.gov/17498502/) · [DOI](https://doi.org/10.3736/jcim20070326) |
-| 回看自己的中医英译 | 2007 | 5 (5) · 598–603 | [17854571](https://pubmed.ncbi.nlm.nih.gov/17854571/) · [DOI](https://doi.org/10.3736/jcim20070528) |
-| 中医词语何时采用音译 | 2007 | 5 (6) · 712–714 | [17997953](https://pubmed.ncbi.nlm.nih.gov/17997953/) · [DOI](https://doi.org/10.3736/jcim20070623) |
-| 中医常用句英译（1） | 2008 | 6 (1) · 107–110 | [18184556](https://pubmed.ncbi.nlm.nih.gov/18184556/) · [DOI](https://doi.org/10.3736/jcim20080120) |
-| 中医常用句英译（2） | 2008 | 6 (2) · 213–216 | [18241662](https://pubmed.ncbi.nlm.nih.gov/18241662/) · [DOI](https://doi.org/10.3736/jcim20080222) |
-| 中医常用句英译（3） | 2008 | 6 (3) · 320–323 | [18334157](https://pubmed.ncbi.nlm.nih.gov/18334157/) · [DOI](https://doi.org/10.3736/jcim20080320) |
-| 中医常用句英译（4） | 2008 | 6 (4) · 433–436 | [18405616](https://pubmed.ncbi.nlm.nih.gov/18405616/) · [DOI](https://doi.org/10.3736/jcim20080421) |
-| 中医常用句英译（5） | 2008 | 6 (5) · 545–549 | [18471424](https://pubmed.ncbi.nlm.nih.gov/18471424/) · [DOI](https://doi.org/10.3736/jcim20080522) |
-| 中医常用句英译（6） | 2008 | 6 (6) · 654–657 | [18559249](https://pubmed.ncbi.nlm.nih.gov/18559249/) · [DOI](https://doi.org/10.3736/jcim20080622) |
-| 从 WHO 疾病分类到 ISO 中医药标准 | 2010 | 8 (10) · 989–996 | [20939992](https://pubmed.ncbi.nlm.nih.gov/20939992/) · [DOI](https://doi.org/10.3736/jcim20101013) |
-| 1995 年和 1997 年中医临床术语国标的英译 | 2010 | 8 (11) · 1090–1096 | [21078276](https://pubmed.ncbi.nlm.nih.gov/21078276/) · [DOI](https://doi.org/10.3736/jcim20101115) |
-| 中医专科名称的英译 | 2010 | 8 (12) · 1199–1206 | [21144465](https://pubmed.ncbi.nlm.nih.gov/21144465/) · [DOI](https://doi.org/10.3736/jcim20101214) |
+| Sentence structure in English translation of traditional Chinese medicine | 2007 | 5 (3) · 355–358 | [17498502](https://pubmed.ncbi.nlm.nih.gov/17498502/) · [DOI](https://doi.org/10.3736/jcim20070326) |
+| Self-criticism on the English translation of traditional Chinese medicine | 2007 | 5 (5) · 598–603 | [17854571](https://pubmed.ncbi.nlm.nih.gov/17854571/) · [DOI](https://doi.org/10.3736/jcim20070528) |
+| Transliteration in English translation of traditional Chinese medicine | 2007 | 5 (6) · 712–714 | [17997953](https://pubmed.ncbi.nlm.nih.gov/17997953/) · [DOI](https://doi.org/10.3736/jcim20070623) |
+| Discussion on English translation of commonly used sentences in traditional Chinese medicine: part one | 2008 | 6 (1) · 107–110 | [18184556](https://pubmed.ncbi.nlm.nih.gov/18184556/) · [DOI](https://doi.org/10.3736/jcim20080120) |
+| Discussion on English translation of commonly used sentences in traditional Chinese medicine: part two | 2008 | 6 (2) · 213–216 | [18241662](https://pubmed.ncbi.nlm.nih.gov/18241662/) · [DOI](https://doi.org/10.3736/jcim20080222) |
+| Discussion on English translation of commonly used sentences in traditional Chinese medicine: part three | 2008 | 6 (3) · 320–323 | [18334157](https://pubmed.ncbi.nlm.nih.gov/18334157/) · [DOI](https://doi.org/10.3736/jcim20080320) |
+| Discussion on English translation of commonly used sentences in traditional Chinese medicine: part four | 2008 | 6 (4) · 433–436 | [18405616](https://pubmed.ncbi.nlm.nih.gov/18405616/) · [DOI](https://doi.org/10.3736/jcim20080421) |
+| Discussion on English translation of commonly used sentences in traditional Chinese medicine: part five | 2008 | 6 (5) · 545–549 | [18471424](https://pubmed.ncbi.nlm.nih.gov/18471424/) · [DOI](https://doi.org/10.3736/jcim20080522) |
+| Discussion on English translation of commonly used sentences in traditional Chinese medicine: part six | 2008 | 6 (6) · 654–657 | [18559249](https://pubmed.ncbi.nlm.nih.gov/18559249/) · [DOI](https://doi.org/10.3736/jcim20080622) |
+| Issues on international standardization of traditional Chinese medical terminologies: from WHO/ICD-11 to ISO/TC249 | 2010 | 8 (10) · 989–996 | [20939992](https://pubmed.ncbi.nlm.nih.gov/20939992/) · [DOI](https://doi.org/10.3736/jcim20101013) |
+| A discussion of English translation of 1995 and 1997 Chinese National Standards of Traditional Chinese Medical Terminologies for Clinical Diagnosis and Treatment | 2010 | 8 (11) · 1090–1096 | [21078276](https://pubmed.ncbi.nlm.nih.gov/21078276/) · [DOI](https://doi.org/10.3736/jcim20101115) |
+| Studies on English translation of the titles of traditional Chinese medicine specialties | 2010 | 8 (12) · 1199–1206 | [21144465](https://pubmed.ncbi.nlm.nih.gov/21144465/) · [DOI](https://doi.org/10.3736/jcim20101214) |
 | Development of international standardization of traditional Chinese medical terminologies: a review of WHO's second conference on International Classification of Traditional Medicine held in Tokyo | 2011 | 9 (1) · 113–115 | [21227043](https://pubmed.ncbi.nlm.nih.gov/21227043/) · [DOI](https://doi.org/10.3736/jcim20110119) |
-| 关于 WHO 传统医学国际分类术语的建议 | 2012 | 10 (1) · 114–116 | [22237283](https://pubmed.ncbi.nlm.nih.gov/22237283/) · [DOI](https://doi.org/10.3736/jcim20120117) |
-| 临床中医术语的英译问题 | 2012 | 10 (5) · 591–596 | [22587983](https://pubmed.ncbi.nlm.nih.gov/22587983/) · [DOI](https://doi.org/10.3736/jcim20120516) |
+| Some suggestions on WHO/ICTM terminologies | 2012 | 10 (1) · 114–116 | [22237283](https://pubmed.ncbi.nlm.nih.gov/22237283/) · [DOI](https://doi.org/10.3736/jcim20120117) |
+| Issues on translation of terms in traditional Chinese medicine clinical practice | 2012 | 10 (5) · 591–596 | [22587983](https://pubmed.ncbi.nlm.nih.gov/22587983/) · [DOI](https://doi.org/10.3736/jcim20120516) |
 
 ### 引用前核对
 

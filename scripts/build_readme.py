@@ -523,7 +523,7 @@ def apply_i18n(entry: dict, i18n: dict) -> dict:
     patch = i18n.get(entry.get("id")) or {}
     if isinstance(patch, str):
         patch = {"summary_en": patch}
-    for key in ("summary_en", "title_en", "name_en", "venue_en"):
+    for key in ("summary_en", "title_en", "name_en", "venue_en", "family_note_en"):
         if patch.get(key) and not out.get(key):
             out[key] = patch[key]
     if patch.get("venue_en") and not out.get("venue"):
@@ -620,7 +620,24 @@ def issue_mark(entry: dict, lang: str) -> str:
     return ""
 
 
+def publication_title(entry: dict) -> str:
+    """Use the source title in both indexes. A model card remains a model card."""
+    kind = entry.get("type")
+    tags = tags_of(entry)
+    if kind == "patent":
+        title = entry.get("original_title")
+    elif kind == "survey" or (kind == "resource" and "course" not in tags
+                              and ("model" not in tags or "plm" in tags)):
+        title = (entry.get("original_title") or entry.get("original_title_ko")
+                 or entry.get("paper_title"))
+    else:
+        return ""
+    return " ".join((title or "").split())
+
+
 def display_name(entry: dict, lang: str) -> str:
+    if title := publication_title(entry):
+        return title
     if lang == "en":
         return entry.get("name_en") or entry.get("title_en") or entry.get("name", "")
     return entry.get("title_zh") or entry.get("name", "")
@@ -3239,6 +3256,13 @@ def build_wiki_patents(buckets: dict[str, list[dict]], lang: str = "zh", i18n: d
         ])))
         if applications:
             line += (" · Application " if en else " · 申请号 ") + " / ".join(applications)
+        if variants := item.get("family_identifiers"):
+            note = item.get("family_note_en" if en else "family_note", "")
+            citations = " · ".join(
+                f"[{v['source']} {v['id']} · {v['publication']}]({v['url']})"
+                for v in variants
+            )
+            line += f"\n  - {note} {citations}"
         return line
     lines += emit_list(patents, lang, patent_line)
     return render_catalog_page(lines, lang)
@@ -3495,7 +3519,7 @@ def build_terminology(buckets: dict[str, list[dict]], lang: str = "zh") -> str:
                       t("| 论文 | 年份 | 卷（期）· 页码 | 出处 |",
                         "| Article | Year | Volume (issue) · Pages | Sources |"), "| --- | --- | --- | --- |"])
         for x in extra:
-            name = x["paper_title"] if english else x.get("title_zh", x["name"])
+            name = display_name(x, lang).replace("|", "\\|")
             pmid = link(x["id"], x["pmid"], "PubMed")
             doi = link(x["id"], "DOI", "DOI")
             detail = f"{x['volume']} ({x['issue']}) · {x['pages'].replace('-', '–')}"

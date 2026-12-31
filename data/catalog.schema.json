@@ -169,6 +169,63 @@
           "type": "string",
           "minLength": 1
         },
+        "family_identifiers": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "description": "Source-specific family identifiers for publications with a verified shared application chain.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "source",
+              "id",
+              "publication",
+              "url"
+            ],
+            "properties": {
+              "source": {
+                "enum": [
+                  "Google Patents",
+                  "EPO Linked open EP data"
+                ]
+              },
+              "id": {
+                "type": "string",
+                "pattern": "^[0-9]+$"
+              },
+              "publication": {
+                "type": "string",
+                "pattern": "^(?:JPWO|[A-Z]{2,3})[0-9]+[A-Z][0-9]?$"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              }
+            }
+          }
+        },
+        "family_note": {
+          "type": "string",
+          "minLength": 1
+        },
+        "title_source": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://"
+        },
+        "indexed_title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "indexed_authors": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
         "family_members": {
           "description": "Other publications in the same patent family, with individual dates and source links.",
           "type": "array",

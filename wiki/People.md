@@ -2,12 +2,12 @@
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
 
-共 753 份人物档案。已单列 346 份校方导师依据，其中博士生导师 205 份、硕士生导师 141 份。每人只列一个核到的层次，可能还具备其他资格。
+共 762 份人物档案。已单列 352 份校方导师依据，其中博士生导师 206 份、硕士生导师 146 份。每人只列一个核到的层次，可能还具备其他资格。
 
 点击姓名查校方依据。标注的年份对应招生批次或资料年份，核查日期另列。PDF 页码从文件第一页起算。档案机构和招生单位可能不同，请向学校确认当年名额。
 
 <details>
-<summary>按地区和机构查看 346 份导师依据 · Doctoral and master’s supervision</summary>
+<summary>按地区和机构查看 352 份导师依据 · Doctoral and master’s supervision</summary>
 
 | 地区 | 档案所列机构 | 博导依据 | 硕导依据 |
 | --- | --- | --- | --- |
@@ -77,13 +77,14 @@
 | 重庆 | 重庆中医药学院中医学院 | — | [任毅](https://www.cqctcm.edu.cn/zyxy/2024/0312/c466a2680/page.htm) · [刘华宝](https://www.cqctcm.edu.cn/zyxy/2024/0312/c466a2677/page.htm) · [洪蕾](https://www.cqctcm.edu.cn/zyxy/2024/0312/c466a2678/page.htm) |
 | 重庆 | 重庆中医药学院中西医结合学院 | [庄静](https://www.cqctcm.edu.cn/zxyjh/2026/0915/c538a10969/page.htm) | — |
 | 重庆 | 重庆大学微电子与通信工程学院 | [田逢春](https://faculty.cqu.edu.cn/FengchunTian/en/index/212571/list/index.htm) | — |
-| 四川 | 成都中医药大学 | [吴纯洁](https://zyd.cdutcm.edu.cn/yjs/dsfc/bsyjsds/content_89740) · [宋驰](https://www.cdutcm.edu.cn/yxy/szdw/bssds/zyzyx.htm) · [张三印](https://zyd.cdutcm.edu.cn/jcyxy/szdw/yjsds/zxyjh/zxyjhjc/bsyjsds/content_46786) · [张杨](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/zyrgzndsjtd/content_143521) · [曾芳](https://zyd.cdutcm.edu.cn/glxy/szdw/jzsd1/content_143805) · [梁繁荣](https://zyd.cdutcm.edu.cn/zjtnxydsfsyy/szdw/bssds/content_60082) · [温川飙](https://zyd.cdutcm.edu.cn/glxy/szdw/jzsd1_1) · [蒋涛](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_144014) · [赵凌](https://zyd.cdutcm.edu.cn/zjtnxydsfsyy/szdw/bssds/content_59928) · [陈伟](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj/content_137883) | [余阳](https://zyd.cdutcm.edu.cn/jcyxy/szdw/yjsds/zyx/zyjcll/content_144027) · [叶桦](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj/content_52362) · [叶莹](https://zyd.cdutcm.edu.cn/jcyxy/szdw/yjsds/zyx/zylcjc/content_85347) · [孙涛](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj/content_52335) · [孟繁博](https://www.cdutcm.edu.cn/yxy/info/2111/36002.htm) · [宋海贝](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj) · [康娟娟](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj) · [张林帅](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_124420) · [张鹏飞](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_127790) · [彭勇](https://zyd.cdutcm.edu.cn/jcyxy/szdw/yjsds/zxyjh/zxyjhjc/ssyjsds/content_137892) · [杨书](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj) · [王德贤](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_98904) · [申重阳](https://zyd.cdutcm.edu.cn/jcyxy/szdw/yjsds/zxyjh/zxyjhjc/ssyjsds/content_69597) · [谭超群](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_143550) · [贾安强](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj) · [赵智慧](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj/content_143579) |
+| 四川 | 成都中医药大学 | [吴纯洁](https://zyd.cdutcm.edu.cn/yjs/dsfc/bsyjsds/content_89740) · [宋驰](https://www.cdutcm.edu.cn/yxy/szdw/bssds/zyzyx.htm) · [张三印](https://zyd.cdutcm.edu.cn/jcyxy/szdw/yjsds/zxyjh/zxyjhjc/bsyjsds/content_46786) · [张杨](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/zyrgzndsjtd/content_143521) · [张艺](https://www.cdutcm.edu.cn/info/1075/74381.htm) · [曾芳](https://zyd.cdutcm.edu.cn/glxy/szdw/jzsd1/content_143805) · [梁繁荣](https://zyd.cdutcm.edu.cn/zjtnxydsfsyy/szdw/bssds/content_60082) · [温川飙](https://zyd.cdutcm.edu.cn/glxy/szdw/jzsd1_1) · [蒋涛](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_144014) · [赵凌](https://zyd.cdutcm.edu.cn/zjtnxydsfsyy/szdw/bssds/content_59928) · [陈伟](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj/content_137883) | [余阳](https://zyd.cdutcm.edu.cn/jcyxy/szdw/yjsds/zyx/zyjcll/content_144027) · [叶桦](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj/content_52362) · [叶莹](https://zyd.cdutcm.edu.cn/jcyxy/szdw/yjsds/zyx/zylcjc/content_85347) · [孙涛](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj/content_52335) · [孟繁博](https://www.cdutcm.edu.cn/yxy/info/2111/36002.htm) · [宋海贝](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj) · [康娟娟](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj) · [张林帅](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_124420) · [张鹏飞](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_127790) · [彭勇](https://zyd.cdutcm.edu.cn/jcyxy/szdw/yjsds/zxyjh/zxyjhjc/ssyjsds/content_137892) · [杨书](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj) · [王德贤](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_98904) · [申重阳](https://zyd.cdutcm.edu.cn/jcyxy/szdw/yjsds/zxyjh/zxyjhjc/ssyjsds/content_69597) · [谭超群](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_143550) · [贾安强](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj) · [赵智慧](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj/content_143579) |
 | 贵州 | 贵州中医药大学 | — | [杨教童](https://yaoxue.gzy.edu.cn/info/1458/3700.htm) · [江洪](https://yaoxue.gzy.edu.cn/info/1383/3020.htm) · [肖巧巧](https://yaoxue.gzy.edu.cn/info/1458/3695.htm) · [胡成刚](https://yaoxue.gzy.edu.cn/info/1458/3599.htm) · [郭正红](https://yaoxue.gzy.edu.cn/info/1458/3571.htm) |
 | 贵州 | 贵阳道生健康产业有限公司 | — | [张建锋](https://yaoxue.gzy.edu.cn/info/1458/3562.htm) |
 | 云南 | 云南中医药大学 | [张超](https://dym.ynucm.edu.cn/info/1011/1049.htm) · [温伟波](https://mbfzsys.ynucm.edu.cn/info/1020/1049.htm) · [钱子刚](https://dym.ynucm.edu.cn/info/1011/1049.htm) | — |
 | 甘肃 | 甘肃中医药大学药学院 | [任远](https://yxx.gszy.edu.cn/show/id/1315.html) · [晋玲](https://yxx.gszy.edu.cn/show/id/1339.html) · [李成义](https://yxx.gszy.edu.cn/show/id/1376.html) · [李越峰](https://yxx.gszy.edu.cn/show/id/1292.html) · [王引权](https://yxx.gszy.edu.cn/show/id/1362.html) · [邓毅](https://yxx.gszy.edu.cn/show/id/1279.html) · [邵晶](https://yxx.gszy.edu.cn/show/id/2612.html) · [邸多隆](https://yxx.gszy.edu.cn/show/id/1561.html) · [郭玫](https://yxx.gszy.edu.cn/show/id/1393.html) · [靳晓杰](https://yxx.gszy.edu.cn/html/cid/83.html?page=1) · [魏舒畅](https://yxx.gszy.edu.cn/show/id/1568.html) | — |
 | 甘肃 | 甘肃省中医院 | [张志明](https://kjc.xzhmu.edu.cn/info/1013/3544.htm) | — |
-| 青海 | 青海大学 | [仁青东主](https://zyxy.qhu.edu.cn/szdw/qnjstd/29952.htm) · [李先加](https://zyxy.qhu.edu.cn/szdw/qnjstd/29964.htm) · [贡却坚赞](https://zyxy.qhu.edu.cn/szdw/qnjstd/29965.htm) | [普措多杰](https://zyxy.qhu.edu.cn/szdw/qnjstd/4b5c32277b274851b046aec0a4fb6513.htm) · [索南才旦](https://zyxy.qhu.edu.cn/szdw/qnjstd/755bf599766f417bae86b785331feef4.htm) |
+| 青海 | 青海大学 | [仁青东主](https://zyxy.qhu.edu.cn/szdw/qnjstd/29952.htm) · [李先加](https://zyxy.qhu.edu.cn/szdw/qnjstd/29964.htm) · [贡却坚赞](https://zyxy.qhu.edu.cn/szdw/qnjstd/29965.htm) | [切羊让忠](https://zyxy.qhu.edu.cn/docs/2024-09/d9c0ca6a0e6c405e8b41602d73033a65.pdf#page=28) · [子巴](https://zyxy.qhu.edu.cn/docs/2024-09/d9c0ca6a0e6c405e8b41602d73033a65.pdf#page=28) · [扎西东主](https://zyxy.qhu.edu.cn/docs/2024-09/d9c0ca6a0e6c405e8b41602d73033a65.pdf#page=28) · [普措多杰](https://zyxy.qhu.edu.cn/szdw/qnjstd/4b5c32277b274851b046aec0a4fb6513.htm) · [索南才旦](https://zyxy.qhu.edu.cn/szdw/qnjstd/755bf599766f417bae86b785331feef4.htm) · [角巴加](https://zyxy.qhu.edu.cn/docs/2024-09/d9c0ca6a0e6c405e8b41602d73033a65.pdf#page=28) |
+| 青海 | 青海民族大学药学院 | — | [才让南加](https://www.tmst.org.cn/xuehuidongtai/1246.html) |
 | 宁夏 | 宁夏医科大学 | — | [张文学](https://www.nxmu.edu.cn/lxy/info/1051/1123.htm) · [杨德仁](https://www.nxmu.edu.cn/lxy/info/1051/1122.htm) · [陈耀庚](https://www.nxmu.edu.cn/lxy/info/1051/1120.htm) |
 | 宁夏 | 宁夏医科大学中医学院 | [朱向东](https://www.nxmu.edu.cn/zyxy/info/1028/1630.htm) · [马科](https://www.nxmu.edu.cn/zyxy/info/1028/1625.htm) | [周波](https://www.nxmu.edu.cn/zyxy/info/1028/1627.htm) |
 | 新疆 | 新疆大学 | — | [夏静静](https://imm.xju.edu.cn/info/1059/1372.htm) |
@@ -1038,13 +1039,15 @@
 
 <a name="catalog-topic-22"></a>
 
-## 重庆（9）
+## 重庆（11）
 
-### 重庆中医药学院（3）
+### 重庆中医药学院（5）
 
-- **张伟** 重庆中医药学院通识学院医学信息教研室副教授，讲授智慧医学语言基础与中医药人工智能基础，研究方向包括中医药知识图谱与语言大模型理论与应用。 [重庆中医药学院] [[主页](https://www.cqctcm.edu.cn/tsxy/2023/1220/c820a2307/page.htm)]
-- **叶华群** 重庆中医药学院通识学院医学信息教研室高级工程师，讲授智慧医学语言基础，研究方向为中医药大数据及智能信息处理。 [重庆中医药学院] [[主页](https://www.cqctcm.edu.cn/tsxy/2023/1220/c820a2307/page.htm)]
-- **王秋杰** 重庆中医药学院通识学院医学信息教研室主任、正高级工程师，中国中医药信息学会人工智能分会理事，讲授中医药人工智能基础，研究方向包括医疗健康数据分析。 [重庆中医药学院] [[主页](https://www.cqctcm.edu.cn/tsxy/2023/1220/c820a2307/page.htm)]
+- **张伟** 重庆中医药学院医学信息教研室副教授，讲授中医药人工智能基础。研究中医药知识图谱、语言大模型和人工智能辅助药物发现。 [重庆中医药学院] [[主页](https://www.cqctcm.edu.cn/tsxy/2023/1220/c820a2307/page.htm)]
+- **叶华群** 重庆中医药学院医学信息教研室高级工程师，讲授智慧医学语言基础，研究中医药大数据与智能信息处理。 [重庆中医药学院] [[主页](https://www.cqctcm.edu.cn/tsxy/2023/1220/c820a2307/page.htm)]
+- **王秋杰** 重庆中医药学院医学信息教研室主任、正高级工程师。讲授中医药人工智能基础，研究医疗健康数据分析和疾病预测。 [重庆中医药学院] [[主页](https://www.cqctcm.edu.cn/tsxy/2023/1220/c820a2307/page.htm)]
+- **侯国平** 重庆中医药学院医学信息教研室副教授，讲授中医药人工智能基础。个人研究方向为网络规划与信息安全。 [重庆中医药学院] [[教研室教师介绍](https://www.cqctcm.edu.cn/tsxy/2023/1220/c820a2307/page.htm)]
+- **刘国炜** 重庆中医药学院医学信息教研室高级工程师，讲授智慧医学语言基础，研究知识图谱、数据挖掘与遗传规划。 [重庆中医药学院] [[教研室教师介绍](https://www.cqctcm.edu.cn/tsxy/2023/1220/c820a2307/page.htm)]
 
 ### 重庆中医药学院中医学院（3）
 
@@ -1066,9 +1069,9 @@
 
 <a name="catalog-topic-23"></a>
 
-## 四川（33）
+## 四川（34）
 
-### 成都中医药大学（32）
+### 成都中医药大学（33）
 
 - **温川飙** 成都中医药大学博士生导师。校方列温川飙为中医智能装备研究院执行院长，介绍了团队开发的循证针灸临床决策支持平台和中医药人工智能数据集。 [成都中医药大学] [博导 · 核查 2026-12-31](https://zyd.cdutcm.edu.cn/glxy/szdw/jzsd1_1) [[招生](https://zyd.cdutcm.edu.cn/yjs/dsfc/bsyjsds)] [[新闻](https://www.cdutcm.edu.cn/info/1074/138321.htm)] [[论坛](https://www.cdutcm.edu.cn/info/1074/136241.htm)] [[中医药信息学个人页](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj/content_52346)] [[校方导师资料](https://zyd.cdutcm.edu.cn/glxy/szdw/jzsd1_1)]
 - **陈伟** 成都中医药大学教授、博士研究生导师、博士后合作导师。担任中药全产业链大模型“本草智库”技术负责人，与宋驰共同担任中医药知识发现平台 TCMKD 论文的通讯作者。 [成都中医药大学] [博导 · 核查 2026-12-31](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj/content_137883) [[新闻](https://www.cdutcm.edu.cn/info/1080/4591.htm)] [[本草智库发布](https://zyd.cdutcm.edu.cn/bcjyzxyjy/xydt/content_141044)] [[TCMKD 研究成果](https://zyd.cdutcm.edu.cn/bcjyzxyjy/jxgl/content_141039)] [[TCMKD 论文](https://pubmed.ncbi.nlm.nih.gov/40635974/)] [[本草基因组学研究团队](https://zyd.cdutcm.edu.cn/bcjyzxyjy/tdcy2/tdcy1)] [[校方导师资料](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj/content_137883)]
@@ -1076,7 +1079,7 @@
 - **蒋涛** 成都中医药大学教授、博士和硕士研究生导师，中医药人工智能四川省工程研究中心主任。研究将四诊数据和中医算法用于智能诊疗机器人及设备。 [成都中医药大学智能医学学院] [博导 · 核查 2026-12-31](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_144014) [[论文](https://arxiv.org/abs/2509.19834)] [[中医药人工智能师资](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj)] [[生物与医药导师页](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/zyrgzndsjtd/content_144015)] [[本校导师资料](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_144014)]
 - **王德贤** 成都中医药大学副教授、硕士生导师，研究智能针灸、名老中医经验传承和多模态医学数据分析。校方还列出知识图谱、联邦学习与大模型等方法。 [成都中医药大学智能医学学院] [硕导 · 核查 2026-12-31](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_98904) [[主页](https://www.ntu.edu.cn/2026/1008/c8083a300123/page.htm)] [[中医药人工智能师资](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj)] [[本校导师资料](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_98904)]
 - **吴纯洁** 成都中医药大学研究生院列出吴纯洁为博士研究生导师，研究涉及中药饮片的性状、质量评价和智能感官分析。研究生院的博士生导师页给出学科与研究方向。学校的研究员报道补充了中药饮片研究背景。 [成都中医药大学药学院] [博导 · 核查 2026-12-29](https://zyd.cdutcm.edu.cn/yjs/dsfc/bsyjsds/content_89740) [[导师页](https://zyd.cdutcm.edu.cn/yjs/dsfc/bsyjsds/content_89740)] [[高校报道](https://www.cdutcm.edu.cn/info/1074/15711.htm)] [[主页](https://www.cscsh.com/kj/198805.html)]
-- **张艺** 成都。成都中医药大学民族医药学术传承创新研究中心博士生导师。主持西南少数民族医药文献数据库，对象包括藏、傣、彝、苗等文献，团队建成藏医药古籍和《四部医典》地理信息平台。 [成都中医药大学] [[主页](https://www.cdutcm.edu.cn/info/1080/52121.htm)] [[新闻](http://hgxy.hunnu.edu.cn/info/1175/5651.htm)]
+- **张艺** 成都中医药大学 2016 年讲座资料列张艺为民族医药学院博士生导师。其主持的西南少数民族医药文献数据库项目在 2023 年展示了文本及多媒体数据库、地理信息可视化与数据挖掘功能。 [成都中医药大学] [博导 · 核查 2026-12-31](https://www.cdutcm.edu.cn/info/1075/74381.htm) [[主页](https://www.cdutcm.edu.cn/info/1080/52121.htm)] [[新闻](http://hgxy.hunnu.edu.cn/info/1175/5651.htm)] [[项目成果评审](https://www.cdutcm.edu.cn/info/1074/24951.htm)] [[校方报告人简介](https://www.cdutcm.edu.cn/info/1075/74381.htm)]
 - **张鹏飞** 成都中医药大学特聘教授，负责多模态医学智能与多粒度认知计算研究组。指导中医药人工智能学术硕士、生物与医药专业硕士，另任成都医学院兼职硕士生导师。 [成都中医药大学智能医学学院] [硕导 · 核查 2026-12-31](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_127790) [[主页](https://dzy.cmc.edu.cn/info/1061/2697.htm)] [[中医药人工智能师资](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj)] [[本校导师资料](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_127790)]
 - **谭超群** 硕士生导师，研究用图像和成分数据评价药材与饮片质量。代表作比较药用植物的图像识别，以及新增种类只有少量样本时怎样保留旧类别的识别能力。 [成都中医药大学智能医学学院] [硕导 · 核查 2026-12-26](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_143550) [[主页](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/dsjjsyzylczjdyj/content_143550)] [[2024 · Plant Methods](https://pubmed.ncbi.nlm.nih.gov/38822406/)] [[2026 · Front Plant Sci](https://pubmed.ncbi.nlm.nih.gov/41768052/)]
 - [*成都中医药大学*] **叶莹** 校方列为中医临床基础方向硕士生导师。研究仲景辨证思维和中医文本处理，参与病历语料标注与中医文本信息抽取综述。 [成都中医药大学] [硕导 · 核查 2026-12-27](https://zyd.cdutcm.edu.cn/jcyxy/szdw/yjsds/zyx/zylcjc/content_85347) [[导师主页](https://zyd.cdutcm.edu.cn/jcyxy/szdw/yjsds/zyx/zylcjc/content_85347)] [[病历语料论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC7132896/)] [[信息抽取综述](https://pubmed.ncbi.nlm.nih.gov/35600940/)]
@@ -1102,6 +1105,7 @@
 - **孙涛** 成都中医药大学智能医学学院教授、硕士研究生导师，列入中医药信息学师资名录。校方资料列为中国中医药信息学会人工智能分会常务理事。 [成都中医药大学] [硕导 · 核查 2026-12-31](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj/content_52335) [[中医药信息学师资](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj)] [[校方导师资料](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj/content_52335)]
 - **康娟娟** 成都中医药大学中医药信息学师资名录列为副研究员、硕士生导师。具有生物医学工程博士及生物学博士后研究背景。 [成都中医药大学] [硕导 · 核查 2026-12-31](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj) [[校方导师资料](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj)]
 - **杨书** 成都中医药大学中医药信息学师资名录列为教授、硕士研究生导师，具有流行病与卫生统计学背景。 [成都中医药大学] [硕导 · 核查 2026-12-31](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj) [[校方导师资料](https://zyd.cdutcm.edu.cn/yxxxgcxy/szdw/sssdsjtd/bxszyyznjkzbyj)]
+- **俞佳** 成都中医药大学民族医药学院讲师。主持项目 81803851，应用地理信息系统和语义发掘，从藏医古籍提取高原病诊疗知识。参与 2021 年以偏序结构分析藏药方剂、药味和剂量关联的研究。 [成都中医药大学民族医药学院] [[偏序结构研究](https://www.syfjxzz.com/cn/article/doi/10.13422/j.cnki.syfjx.20210515)] [[学院个人页](https://zyd.cdutcm.edu.cn/mzyyxy/szdw/zzjs/content_112785)]
 
 ### 成都信息工程大学（1）
 
@@ -1200,25 +1204,35 @@
 
 <a name="catalog-topic-29"></a>
 
-## 青海（15）
+## 青海（19）
 
 ### 青海大学（15）
 
-- **周则** 青海大学藏医学院教师，讲授藏药方剂学、藏药鉴定学等课程。研究涉及药用植物图像和古籍中的藏药方剂。 [青海大学藏医学院] [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/29957.htm)]
+- **周则** 青海大学藏医学院 2017 年个人页列其讲授藏医药理学、藏药方剂学和藏药鉴定学等课程。该院 2022 年示范中心人员表另列同名硕士生导师，跨年度身份仍待确认。 [青海大学藏医学院] [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/29957.htm)] [[2022 年同名记录](https://zyxy.qhu.edu.cn/docs/2024-09/d9c0ca6a0e6c405e8b41602d73033a65.pdf#page=28)]
 - **多杰** 西宁。青海大学藏医学院硕士生导师。参与藏医药文献数字化和传统医籍加工。 [青海大学藏医学院] [[主页](https://zyxy.qhu.edu.cn/kxyj/yjxm/27856.htm)]
 - **仁青东主** 西宁。青海大学藏医学院教授、博士生导师。学院青年教师团队官方简介页（发布日期2017年5月21日）写明：藏族，1973年生，博士；2017年于成都中医药大学民族医药学院获博士学位；为本科生讲授《藏医热病学》《藏医疫病学》《藏医外伤学》等课程；2001年7月至2024年3月任该院副教授，2024年4月至今任教授。 [青海大学藏医学院] [博导 · 核查 2026-12-26](https://zyxy.qhu.edu.cn/szdw/qnjstd/29952.htm) [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/29952.htm)]
-- **李先加** 西宁。青海大学藏医学院院长、教授、博士生导师。学院青年教师团队官方简介页（发布日期2017年5月21日）写明：藏族，1966年生；曾任青海省海南州藏医院副院长、青海医学院藏医学系副主任、青海大学医学院藏医学系主任，2016年起任青海大学藏医学院院长、党委副书记。 [青海大学藏医学院] [博导 · 核查 2026-12-26](https://zyxy.qhu.edu.cn/szdw/qnjstd/29964.htm) [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/29964.htm)]
-- **尕藏多吉** 西宁。青海大学藏医学院教授、医学博士。学院青年教师团队官方简介页（发布日期2017年5月21日）写明：藏族，青海省循化县人，1978年6月出生；先后在西藏藏医学院获学士、硕士学位，2014年于青海大学获医学博士学位，2005年11月起在青海大学藏医学院工作。 [青海大学藏医学院] [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/29958.htm)]
-- **扎西东主** 西宁。青海大学藏医学院官方个人页（栏目为青年教师团队）写明：扎西东主，男，藏族，1982年生，博士，教授。教育经历写明：2003年青海医学院医学学士，2006年青海大学医学院医学硕士，2014年青海大学医学院医学博士。工作经历写明：2014年起任青海大学附属医院藏医门诊副主任，2017年起任该门诊主任。 [青海大学藏医学院] [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/29955.htm)]
-- **子巴** 西宁。青海大学藏医学院官方个人页写明：子巴，男，藏族，青海尖扎人，1967年6月出生，教授；青海省藏医药学会会员，青海大学藏医学院藏医药综合实验室主任。教育与研修经历写明：1992–1993年在拉萨西藏藏医学院学习，其后在青海医学院学习藏医专业，2007年在日本国阿如拉藏医学中心研修。工作经历写明：1998年4月至今在青海医学院藏医系任教。 [青海大学藏医学院] [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/29967.htm)]
-- **切羊让忠** 西宁。青海大学藏医学院官方个人页写明：切羊让忠，男，藏族，青海省贵德县人，1982年12月出生，教授、医学博士。教育经历写明：2001–2005年在青海医学院获学士学位；2007–2010年在青海大学藏医学院获硕士学位；2010–2011年在四川大学华西药学院国内访问学习。 [青海大学藏医学院] [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/29947.htm)]
-- **贡却坚赞** 西宁。青海大学藏医学院官方个人页写明：贡却坚赞，男，藏族，1965年出生，留美博士，副教授，硕博士生导师。教育经历写明：2000年获泰国玛希隆大学初级保健护理管理学硕士，2001年获美国佛蒙特国际研修学院国际及跨文化间管理学硕士，2010年获美国洛杉矶加州大学（UCLA）公共卫生学院公共卫生学博士。 [青海大学藏医学院] [博导 · 核查 2026-12-26](https://zyxy.qhu.edu.cn/szdw/qnjstd/29965.htm) [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/29965.htm)]
+- **李先加** 李先加的青海大学藏医学院 2017 年简介列为教授、博士生导师，研究藏医药医史文献与基础理论。学院论文目录并列署名 Lhusham Gyal 和 Li Xianjia。 [青海大学藏医学院] [博导 · 2017 年资料 · 核查 2026-12-31](https://zyxy.qhu.edu.cn/szdw/qnjstd/29964.htm) [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/29964.htm)] [[署名核对](https://pubmed.ncbi.nlm.nih.gov/25555773/)]
+- **尕藏多吉** 青海大学藏医学院 2017 年个人页列为教授，研究藏药药理机制和藏医临床诊疗标准化。该院 2022 年示范中心人员表另列同名硕士生导师，跨年度身份仍待确认。 [青海大学藏医学院] [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/29958.htm)] [[2022 年同名记录](https://zyxy.qhu.edu.cn/docs/2024-09/d9c0ca6a0e6c405e8b41602d73033a65.pdf#page=28)]
+- **扎西东主** 青海大学藏医药学国家级实验教学示范中心 2022 年人员表列扎西东主为硕士生导师。个人页列其研究藏药植物的生长和分布，以及藏药药效理论。 [青海大学藏医学院] [硕导 · 2022 年资料 · 第 28 页 · 核查 2026-12-31](https://zyxy.qhu.edu.cn/docs/2024-09/d9c0ca6a0e6c405e8b41602d73033a65.pdf#page=28) [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/29955.htm)] [[2022 年人员表](https://zyxy.qhu.edu.cn/docs/2024-09/d9c0ca6a0e6c405e8b41602d73033a65.pdf)]
+- **子巴** 青海大学藏医药学国家级实验教学示范中心 2022 年人员表列子巴为硕士生导师。校方个人页列出的研究方向为藏药炮制与标本建设。 [青海大学藏医学院] [硕导 · 2022 年资料 · 第 28 页 · 核查 2026-12-31](https://zyxy.qhu.edu.cn/docs/2024-09/d9c0ca6a0e6c405e8b41602d73033a65.pdf#page=28) [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/29967.htm)] [[2022 年人员表](https://zyxy.qhu.edu.cn/docs/2024-09/d9c0ca6a0e6c405e8b41602d73033a65.pdf)]
+- **切羊让忠** 青海大学藏医药学国家级实验教学示范中心 2022 年人员表列切羊让忠为硕士生导师。校方个人页列其讲授藏药方剂学、炮制学和藏医药理学。 [青海大学藏医学院] [硕导 · 2022 年资料 · 第 28 页 · 核查 2026-12-31](https://zyxy.qhu.edu.cn/docs/2024-09/d9c0ca6a0e6c405e8b41602d73033a65.pdf#page=28) [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/29947.htm)] [[2022 年人员表](https://zyxy.qhu.edu.cn/docs/2024-09/d9c0ca6a0e6c405e8b41602d73033a65.pdf)]
+- **贡却坚赞** 青海大学藏医学院 2017 年资料列贡却坚赞为副教授、硕士和博士生导师，研究藏医养生与公共卫生。校方论文目录将 Kunchok Gyaltsen 和 Gongque Jianzan 并列。 [青海大学藏医学院] [博导 · 2017 年资料 · 核查 2026-12-31](https://zyxy.qhu.edu.cn/szdw/qnjstd/29965.htm) [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/29965.htm)] [[署名核对](https://pubmed.ncbi.nlm.nih.gov/25555773/)]
 - **仁青多杰** 西宁。青海大学藏医学院官方个人页写明：仁青多杰，男，藏族，1987年出生，博士，副教授。页面写明其为青海省“高端创新人才千人计划：藏药防治重大疾病研究创新团队”培养团队成员，并曾为美国洛杉矶加州大学公卫学院、弗吉尼亚大学医学院访问学者，以及北京大学医学部医学人文研究院、中国中医科学院中国医史文献研究所访问学者。 [青海大学藏医学院] [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/29953.htm)]
-- **角巴加** 西宁。青海大学藏医学院官方个人页写明：角巴加，男，藏族，青海省尖扎县人，1979年4月出生，副教授、医学博士。教育经历写明：1998–2003年在青海医学院获学士学位；2006–2009年在青海大学藏医学院获硕士学位；2008–2009年在四川大学华西医学中心国内访问学习。 [青海大学藏医学院] [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/29959.htm)]
+- **角巴加** 青海大学藏医药学国家级实验教学示范中心 2022 年人员表列角巴加为硕士生导师。个人页列其讲授藏医人体学、治疗学与医药史等课程。 [青海大学藏医学院] [硕导 · 2022 年资料 · 第 28 页 · 核查 2026-12-31](https://zyxy.qhu.edu.cn/docs/2024-09/d9c0ca6a0e6c405e8b41602d73033a65.pdf#page=28) [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/29959.htm)] [[2022 年人员表](https://zyxy.qhu.edu.cn/docs/2024-09/d9c0ca6a0e6c405e8b41602d73033a65.pdf)]
 - **赵成周** 西宁。青海大学藏医学院官方个人页页首写明：赵成周，男，汉族，1986年生，博士，副教授。教育经历写明：2006–2010年西南民族大学生命科学与技术学院学士，2010–2016年兰州大学生命科学学院植物学硕博连读。工作经历栏写明：“2016年9月至今，青海大学藏医学院，讲师”。教学栏写明，为本科生讲授药用植物学、生物化学、分子生物学等课程，并列出英文论文。 [青海大学藏医学院] [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/29956.htm)]
 - **娘去先** 西宁。青海大学藏医学院官方个人页写明：娘去先，甘肃甘南人，中共党员，医学博士，副教授。页面写明其曾分别在甘肃中医药大学藏医学院、西藏藏医药大学、青海大学藏医学院攻读本科、硕士和博士学位；2013–2021年在基层担任藏医全科医生；2021年9月开始在青海大学藏医学院工作；2021年被评为青海省“昆仑英才·高端创新创业人才”计划直接认定拔尖人才。 [青海大学藏医学院] [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/c30ecc94d98a4cec9096752f43f6cc26.htm)]
 - **普措多杰** 西宁。青海大学藏医学院官方个人页写明：普措多杰，男，博士，副教授，副主任医师，硕士研究生导师，青海省“昆仑英才·高端创新创业人才”拔尖人才；现任青海大学藏医学院研究生教育与学科建设办公室主任。研究方向写明为藏医人体学与内科学核心理论、藏医特色外治疗法，以及《四部医典》版本与语言学研究。教育与工作经历写明：在青海大学完成藏医学学士、硕士与藏医药学博士。 [青海大学藏医学院] [硕导 · 核查 2026-12-26](https://zyxy.qhu.edu.cn/szdw/qnjstd/4b5c32277b274851b046aec0a4fb6513.htm) [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/4b5c32277b274851b046aec0a4fb6513.htm)]
-- **索南才旦** 西宁。青海大学藏医学院官方个人页写明：索南才旦，男，博士，副教授，藏医主治医师，硕士研究生导师。研究方向写明包括藏医核心理论、藏医医史文献、内生细菌促进植物生长机理，以及藏医内科学。教育与工作经历写明：2008–2019年在青海大学完成藏医学（藏西医结合）学士、民族医学（藏医学）硕士和民族医学（藏医藏药）博士，2019年9月至今在青海大学藏医学院任副教授。 [青海大学藏医学院] [硕导 · 核查 2026-12-26](https://zyxy.qhu.edu.cn/szdw/qnjstd/755bf599766f417bae86b785331feef4.htm) [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/755bf599766f417bae86b785331feef4.htm)]
+- **索南才旦** 青海大学藏医学院 2023 年个人页列索南才旦为副教授、藏医主治医师和硕士研究生导师，研究藏医医史文献及“昌狄”学派。2026 年参与 TMIP_ED 藏医药古籍实体数据集论文，负责整理与核对文本。 [青海大学藏医学院] [硕导 · 核查 2026-12-31](https://zyxy.qhu.edu.cn/szdw/qnjstd/755bf599766f417bae86b785331feef4.htm) [[主页](https://zyxy.qhu.edu.cn/szdw/qnjstd/755bf599766f417bae86b785331feef4.htm)] [[作者简介与分工](https://www.sciengine.com/doi/10.11922/11-6035.csd.2025.0226.zh)]
+
+### 青海民族大学药学院（3）
+
+- **文成当智** 青海民族大学药学院教授，研究藏医药信息化。2026 年 TMIP_ED 数据论文第一作者，承担数据处理和模型构建。此前与同事构建藏族药方剂信息库，研究处方配伍规律。 [青海民族大学药学院] [[配套数据集](https://doi.org/10.57760/sciencedb.36239)] [[作者简介与分工](https://www.sciengine.com/doi/10.11922/11-6035.csd.2025.0226.zh)] [[方剂信息库研究](https://gszy.irtree.com/articles/article_detail.aspx?id=e8a479464e49400280aaa4fb9065993a)] [[2021 年 Python 研究](https://gszy.irtree.com/articles/article_detail.aspx?id=68dd4c7d8ecb4c36a5d5687be6a571d7)]
+- **东改措** 2026 年 TMIP_ED 数据论文署名单位为青海民族大学药学院。东改措为主治医师、共同通讯作者及数据作者，负责核对实体筛选结果并参与撰写论文。 [青海民族大学药学院] [[配套数据集](https://doi.org/10.57760/sciencedb.36239)] [[作者简介与分工](https://www.sciengine.com/doi/10.11922/11-6035.csd.2025.0226.zh)] [[方剂信息库研究](https://gszy.irtree.com/articles/article_detail.aspx?id=e8a479464e49400280aaa4fb9065993a)]
+- **才让南加** 青海省藏医药学会会议报道列才让南加为青海民族大学药学院教授、硕士研究生导师。主持《四部医典》方剂配伍理论项目，2022 年综述数据挖掘在藏药配伍研究中的应用，另参与藏族药方剂信息库研究。 [青海民族大学药学院] [硕导 · 核查 2026-12-31](https://www.tmst.org.cn/xuehuidongtai/1246.html) [[配伍研究综述](https://files.sciengine.com/pdfs/1674-3849/50C2D136AAC8428F951A2B245DA4C5F1.pdf)] [[方剂信息库研究](https://gszy.irtree.com/articles/article_detail.aspx?id=e8a479464e49400280aaa4fb9065993a)] [[项目 20XMZ026](https://fz.people.com.cn/skygb/sk/index.php/index/seach/2556)] [[学会会议报道](https://www.tmst.org.cn/xuehuidongtai/1246.html)]
+
+### 青海民族大学智能科学与工程学院（1）
+
+- **周毛克** 青海民族大学智能科学与工程学院讲师，研究自然语言处理、古籍数字化与数字人文。作为 2026 年 TMIP_ED 论文共同通讯作者和数据作者，周毛克参与构思研究及修订论文。 [青海民族大学智能科学与工程学院] [[配套数据集](https://doi.org/10.57760/sciencedb.36239)] [[作者简介与分工](https://www.sciengine.com/doi/10.11922/11-6035.csd.2025.0226.zh)]
 
 <a name="catalog-topic-30"></a>
 
@@ -1471,19 +1485,24 @@
 
 <a name="catalog-topic-37"></a>
 
-## 新加坡（3）
+## 新加坡（5）
+
+### 新加坡国立大学（2）
+
+- **陈宇综** 新加坡国立大学药学系终身教授。维护中医药数据库 TCM-ID，并用机器学习研究草药作用。 [新加坡国立大学药学系] [[主页](https://bidd.group/)]
+- **Faizah Binte Zakaria** 新加坡国立大学东南亚研究系和马来研究系助理教授。南洋理工大学列为 Polyglot Asian Medicine 项目成员，参与其多语医药知识图谱系统论文。 [新加坡国立大学] [[项目团队](https://libguides.ntu.edu.sg/SGORawards2026/StanleyBaker)] [[系统论文目录](https://link.springer.com/book/10.1007/978-981-99-8088-8)] [[知识图谱](https://kgraph.sg/polyglot/)] [[校方师资资料](https://discovery.nus.edu.sg/23757)]
 
 ### 南洋理工大学（1）
 
-- **Christopher Khoo** 南洋理工大学黄金辉传播与信息学院副教授，主导面向东南亚传统与草药的多语医学知识图谱 Polyglot Medicine Knowledge Graph。 [南洋理工大学] [[主页](https://blogs.ntu.edu.sg/chriskhoo/2023/06/polyglot-medicine-knowledge-graph/)] [[系统](https://kgraph.sg/polyglot/)] [[论文](https://doi.org/10.1007/978-981-99-8088-8_1)]
+- **Christopher Khoo** 新加坡南洋理工大学黄金辉传播与信息学院副教授。参与 Polyglot Asian Medicine 项目，是其多语医药知识图谱系统论文第一作者。图谱将传统药名与别名、学名及药用部位关联。 [南洋理工大学] [[主页](https://blogs.ntu.edu.sg/chriskhoo/2023/06/polyglot-medicine-knowledge-graph/)] [[系统](https://kgraph.sg/polyglot/)] [[论文](https://doi.org/10.1007/978-981-99-8088-8_1)] [[项目团队](https://libguides.ntu.edu.sg/SGORawards2026/StanleyBaker)] [[系统论文目录](https://link.springer.com/book/10.1007/978-981-99-8088-8)] [[校方师资资料](https://www.ntu.edu.sg/hass/about-us/faculty-staff/faculty-profile/Khoo-Soo-Guan-Christopher)]
+
+### 新加坡南洋理工大学（1）
+
+- **Michael Stanley-Baker** 新加坡南洋理工大学人文学院和李光前医学院副教授，主持 Polyglot Asian Medicine 项目。其知识图谱将中文、马来文传统药名与现代植物分类及中医药数据库关联。 [新加坡南洋理工大学] [[项目团队](https://libguides.ntu.edu.sg/SGORawards2026/StanleyBaker)] [[系统论文目录](https://link.springer.com/book/10.1007/978-981-99-8088-8)] [[知识图谱](https://kgraph.sg/polyglot/)] [[校方师资资料](https://www.ntu.edu.sg/hass/about-us/faculty-staff/faculty-profile/Michael-Stanley-Baker)]
 
 ### 新加坡南洋理工大学生物科学学院（1）
 
 - **Mingxiao Yang** 助理教授，iHEALTH 团队研究针灸、中药及整合医学，关注数字工具、人工智能与远程服务。实验室页可查团队和合作方向。 [新加坡南洋理工大学生物科学学院] [[主页](https://www.ntu.edu.sg/sbs/Research/lab-pages/yang-mingxiao-lab)] [[实验室](https://yamiming.github.io/iHealth-Lab/)]
-
-### 新加坡国立大学（1）
-
-- **陈宇综** 新加坡国立大学药学系终身教授。维护中医药数据库 TCM-ID，并用机器学习研究草药作用。 [新加坡国立大学药学系] [[主页](https://bidd.group/)]
 
 <a name="catalog-topic-38"></a>
 
@@ -1610,7 +1629,7 @@
 
 ### 広島大学病院漢方診療センター（1）
 
-- **小川恵子** 广岛。広島大学病院漢方診療センター教授，学位为名古屋大学博士（医学）。学校研究者総覧官方页写明英文名 KEIKO OGAWA，Last Updated :2026/11/05；页面列出2026年本科及硕士、博士课程授课任务。 [広島大学病院漢方診療センター] [[主页](https://seeds.office.hiroshima-u.ac.jp/profile/ja.bae84918205fbaba520e17560c007669.html)] [[研究室](https://www.hiroshima-u.ac.jp/med/research/lab/hospital/Kampo_Medicine)]
+- **小川恵子** 广岛大学医院汉方诊疗中心教授。广岛大学汉方医学研究室开展机器学习辅助望诊研究，并研究难治性疾病的汉方治疗。 [広島大学病院漢方診療センター] [[主页](https://seeds.office.hiroshima-u.ac.jp/profile/ja.bae84918205fbaba520e17560c007669.html)] [[研究室](https://www.hiroshima-u.ac.jp/med/research/lab/hospital/Kampo_Medicine)] [[英文研究者资料](https://seeds.office.hiroshima-u.ac.jp/profile/en.bae84918205fbaba520e17560c007669.html)]
 
 ### 庆应义塾大学（1）
 

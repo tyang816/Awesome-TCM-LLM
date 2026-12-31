@@ -259,6 +259,51 @@ def validate_patent_links(patents: list[dict], errors: list[str]) -> None:
             seen.add(number)
 
 
+def validate_family_sources(patents: list[dict], i18n: dict, errors: list[str]) -> None:
+    """Keep differing reported family IDs attached to one evidenced record."""
+    owners = {}
+    for item in patents:
+        key = item["id"]
+        primary = str(item.get("patent_family_id") or "")
+        variants = item.get("family_identifiers")
+        ids = {primary} if primary else set()
+        if isinstance(variants, list):
+            en = i18n.get(key) or {}
+            if (not str(item.get("family_note") or "").strip() or not isinstance(en, dict)
+                    or not str(en.get("family_note_en") or "").strip()):
+                errors.append(f"{key}: explain differing family identifiers in both languages")
+            seen = set()
+            numbers = build_readme.patent_publications(item)
+            for variant in variants:
+                if not isinstance(variant, dict):
+                    continue  # Report malformed objects through JSON Schema.
+                pub = str(variant.get("publication") or "")
+                number = str(variant.get("id") or "")
+                source = str(variant.get("source") or "")
+                ref = str(variant.get("url") or "")
+                if (source, pub) in seen or pub not in numbers:
+                    errors.append(f"{key}: repeated source or unlisted family publication {pub}")
+                seen.add((source, pub))
+                if source == "Google Patents":
+                    valid = ref.startswith(f"https://patents.google.com/patent/{pub}/")
+                elif source == "EPO Linked open EP data":
+                    valid = pub.startswith("EP") and ref.startswith("https://data.epo.org/linked-data/")
+                else:
+                    valid = False
+                if not valid:
+                    errors.append(f"{key}: verify the family identifier source for {pub}")
+                if number:
+                    ids.add(number)
+            if (len(ids) < 2 or not primary or not any(
+                    isinstance(v, dict) and v.get("publication") == item.get("venue")
+                    and v.get("id") == primary for v in variants)):
+                errors.append(f"{key}: include a primary and an alternate family identifier")
+        for number in sorted(ids):
+            owner = owners.setdefault(number, key)
+            if owner != key:
+                errors.append(f"{key}: family identifier {number} already listed under {owner}")
+
+
 def validate_related_ids(items: list[dict], errors: list[str]) -> None:
     """A public cross-reference must point to a distinct, public, canonical record."""
     active = build_readme.published(items)
@@ -703,6 +748,7 @@ def main() -> int:
 
     patents = [x for x in items if x.get("type") == "patent" and x.get("status") == "published"]
     validate_patent_links(patents, errors)
+    validate_family_sources(patents, i18n, errors)
     validate_book_identifiers(items, errors)
     for field in ("venue", "patent_family_id"):
         numbers = Counter(x.get(field) for x in patents if x.get(field))

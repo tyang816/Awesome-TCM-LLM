@@ -25,7 +25,7 @@ python3 scripts/validate_catalog.py
 
 Wiki 手写页（导航、选型、分类法）在 [`wiki/`](wiki/)；如何发布到 GitHub Wiki 见 [`wiki/PUBLISH.md`](wiki/PUBLISH.md)。
 
-项目页 [tcmlm.cn](https://tcmlm.cn/) 读取 `data/catalog.json`，无需单独维护第二份列表。作者站点：[中文主页](https://tyang816.github.io/zh/) · [English](https://tyang816.github.io/)。
+[TCMLM 主站](https://tcmlm.cn/) 另行核对资料、建立关联并发布。仓库的公开索引更新后，请分开记录主站的入库和发布进度。作者站点：[中文主页](https://tyang816.github.io/zh/) · [English](https://tyang816.github.io/)。
 
 ## 条目字段
 
@@ -44,7 +44,13 @@ Wiki 手写页（导航、选型、分类法）在 [`wiki/`](wiki/)；如何发�
 
 通用医疗（非中医主线）请加标签 `general-medical`；闭源产品加 `product`（不要标 `open-weights`）；汉方/韩医加 `east-asian-tm`。门户默认可隐藏 `general-medical`。
 
-### 论文去重
+### 保留原题与出处
+
+两种语言的索引保留同一篇论文或同一份专利的原文题名，导读分别用中文和英文撰写。论文用 `paper_title` 存原题，专利用 `original_title` 存主公报题名。外文题录有翻译而原刊另有原题时，用 DOI、卷期、页码与作者交叉核对，将索引题名另存到 `indexed_title`，在 `title_source` 及链接栏列出原刊。模型名称、课程名称和论文题名分开维护。
+
+专利族号不一致时先查申请号、PCT 及优先权链。确认来自同一申请链的公报合列，保留主件族号。用 `family_identifiers` 分列来源、族号、公报号及核验链接，以 `family_note` 和 `family_note_en` 解释依据。仅凭发明人、题名或申请日相似，暂不合并。
+
+## 论文去重
 
 新论文请填写 `doi` 并保留出版方链接。已有相同 DOI 时，向原条目补充链接或摘要，避免另建条目。校验器会比对论文和综述中的 DOI，也兼容只在链接中填写 DOI 的历史记录。课程、模型、数据集和勘误链接不参与此项比对。
 

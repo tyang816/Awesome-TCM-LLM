@@ -1000,5 +1000,58 @@ class TerminologyNavigationTests(unittest.TestCase):
         self.assertFalse(build_readme.is_terminology_article({"series": "other"}))
 
 
+class OriginalTitleAndFamilyEvidence(unittest.TestCase):
+    def test_publications_keep_source_language_in_both_indexes(self):
+        for lang in ("zh", "en"):
+            for kind in ("resource", "survey", "patent"):
+                x = dict(type=kind, name="Short label", title_zh="导读", name_en="Short note",
+                         paper_title="Registry title", original_title="한의학 처방 연구")
+                self.assertEqual(build_readme.display_name(x, lang), "한의학 처방 연구")
+            x = dict(type="resource", name="简称", title_zh="导读", paper_title="Source\n  title")
+            self.assertEqual(build_readme.display_name(x, lang), "Source title")
+            for kind, tags in (("resource", ["course"]), ("resource", ["model"]),
+                               ("dataset", []), ("model_hf", []), ("person", [])):
+                self.assertEqual(build_readme.display_name(dict(x, type=kind, tags=tags),
+                                                          "zh"), "导读")
+
+    def family(self):
+        jp = "https://patents.google.com/patent/JP111B2/ja"
+        ep = "https://patents.google.com/patent/EP222B1/en"
+        item = dict(type="patent", id="p", name="short", original_title="原題", year=2023,
+                    venue="JP111B2", links={"JP": jp, "EP": ep}, patent_family_id="101",
+                    family_note="以同一件国际申请核对。", family_identifiers=[
+                        dict(id="101", source="Google Patents", publication="JP111B2", url=jp),
+                        dict(id="102", source="EPO Linked open EP data", publication="EP222B1",
+                             url="https://data.epo.org/linked-data/query?query=example")])
+        en = {"p": {"family_note_en": "One application chain."}}
+        return item, en
+
+    def check(self, records, en):
+        from validate_catalog import validate_family_sources
+        errors = []
+        validate_family_sources(records, en, errors)
+        return errors
+
+    def test_two_source_ids_do_not_inflate_publication_counts(self):
+        x, en = self.family()
+        self.assertFalse(self.check([x], en))
+        self.assertEqual(build_readme.patent_publications(x), {"JP111B2", "EP222B1"})
+        for lang, note in (("zh", x["family_note"]), ("en", en["p"]["family_note_en"])):
+            page = build_readme.build_wiki_patents({"patent": [x]}, lang, en)
+            for token in ("原題", "101", "102", note):
+                self.assertIn(token, page)
+
+    def test_mismatched_evidence_and_duplicate_families_are_rejected(self):
+        x, en = self.family()
+        self.assertTrue(self.check([x], {}))
+        self.assertTrue(self.check([x, dict(id="q", patent_family_id="102")], en))
+        self.assertTrue(self.check([dict(id="q", patent_family_id="102"), x], en))
+        for field, value in (("publication", "EP999B1"), ("id", "101"),
+                             ("url", "https://example.org/linked-data/")):
+            x, en = self.family()
+            x["family_identifiers"][1][field] = value
+            self.assertTrue(self.check([x], en))
+
+
 if __name__ == "__main__":
     unittest.main()

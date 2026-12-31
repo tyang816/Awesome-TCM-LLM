@@ -173,127 +173,127 @@
 
 按登记号排列。同一登记号可能对应多篇论文，一篇论文也可合用多项研究。导出时每篇只保留一次。可从上方导出期刊题录。
 
-- **NCT01486186 · 方案 · 2012** [轻中度慢阻肺研究最初如何设定结局](https://doi.org/10.1186/1745-6215-13-109) · [摘要](https://pubmed.ncbi.nlm.nih.gov/22799753/) · [PMID 22799753](https://pubmed.ncbi.nlm.nih.gov/22799753/)
+- **NCT01486186 · 方案 · 2012** [Effect of traditional Chinese medicine on outcomes in patients with mild/moderate chronic obstructive pulmonary disease: study protocol for a randomized placebo-controlled trial](https://doi.org/10.1186/1745-6215-13-109) · [摘要](https://pubmed.ncbi.nlm.nih.gov/22799753/) · [PMID 22799753](https://pubmed.ncbi.nlm.nih.gov/22799753/)
   研究方案预计招募 504 人，每组 252 人。主要观察肺功能中的第一秒用力呼气容积及急性加重情况。
 
-- **NCT01486186 · 试验报告 · 2025** [轻中度慢阻肺研究从随机分组到结题还剩多少人](https://doi.org/10.1111/jebm.70023) · [摘要](https://pubmed.ncbi.nlm.nih.gov/40207428/) · [PMID 40207428](https://pubmed.ncbi.nlm.nih.gov/40207428/)
+- **NCT01486186 · 试验报告 · 2025** [A Randomized, Double-Blinded, Placebo-Controlled Study of the Use of Traditional Chinese Medicine for Treating Patients With Mild/Moderate Chronic Obstructive Pulmonary Disease](https://doi.org/10.1111/jebm.70023) · [摘要](https://pubmed.ncbi.nlm.nih.gov/40207428/) · [PMID 40207428](https://pubmed.ncbi.nlm.nih.gov/40207428/)
   这项多中心双盲试验实际随机分配 502 人，432 人完成研究。论文分别报告了 12 个月干预期和后续 12 个月的观察安排。
 
-- **NCT01806233 · 预后分析 · 2020** [卒中早期症状与一年后运动功能的关系](https://doi.org/10.1155/2020/1520851) · [摘要](https://pubmed.ncbi.nlm.nih.gov/32733577/) · [PMID 32733577](https://pubmed.ncbi.nlm.nih.gov/32733577/) · 样本关系待核
+- **NCT01806233 · 预后分析 · 2020** [The Prognostic Value of Traditional Chinese Medicine Symptoms in Acute Ischemic Stroke: A Pilot Study](https://doi.org/10.1155/2020/1520851) · [摘要](https://pubmed.ncbi.nlm.nih.gov/32733577/) · [PMID 32733577](https://pubmed.ncbi.nlm.nih.gov/32733577/) · 样本关系待核
   作者回顾 315 名患者的记录，用回归分析早期症状与一年后运动功能及生活自理能力的关系。论文列出 NCT01806233。
 
-- **NCT01864837 · 方案 · 2013** [如何检验舌诊仪测量舌苔厚度的稳定性](https://doi.org/10.1155/2013/348272) · [摘要](https://pubmed.ncbi.nlm.nih.gov/24159343/) · [PMID 24159343](https://pubmed.ncbi.nlm.nih.gov/24159343/)
+- **NCT01864837 · 方案 · 2013** [Availability of tongue diagnosis system for assessing tongue coating thickness in patients with functional dyspepsia](https://doi.org/10.1155/2013/348272) · [摘要](https://pubmed.ncbi.nlm.nih.gov/24159343/) · [PMID 24159343](https://pubmed.ncbi.nlm.nih.gov/24159343/)
   韩国研究团队计划为 60 名功能性消化不良患者间隔半小时拍摄两次舌像。五名临床医生还会在两周后重新判读打乱顺序的图片。
 
-- **NCT01864837 · 设备验证 · 2014** [舌苔厚度判读，0.840 和 0.851 各衡量什么？](https://doi.org/10.1016/j.jep.2014.06.010) · [期刊正文方法](https://www.sciencedirect.com/science/article/pii/S0378874114004589) · [PMID 24933221](https://pubmed.ncbi.nlm.nih.gov/24933221/)
+- **NCT01864837 · 设备验证 · 2014** [Tongue diagnosis system for quantitative assessment of tongue coating in patients with functional dyspepsia: a clinical trial](https://doi.org/10.1016/j.jep.2014.06.010) · [期刊正文方法](https://www.sciencedirect.com/science/article/pii/S0378874114004589) · [PMID 24933221](https://pubmed.ncbi.nlm.nih.gov/24933221/)
   60 名参与者在 30 分钟内各做两次舌图采集。系统与五名评定者建立的参照比较时，加权 κ 为 0.840。系统自身重测的加权 κ 为 0.851。
 
-- **NCT01864837 · 观察分析 · 2019** [如何用舌苔湿重检验图像测量](https://doi.org/10.1097/md.0000000000016106) · [方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC6641834/) · [PMID 31305393](https://pubmed.ncbi.nlm.nih.gov/31305393/)
+- **NCT01864837 · 观察分析 · 2019** [Association between tongue coating thickness and ultraviolet fluorescence in patients with functional dyspepsia: A prospective observational study](https://doi.org/10.1097/md.0000000000016106) · [方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC6641834/) · [PMID 31305393](https://pubmed.ncbi.nlm.nih.gov/31305393/)
   60 名功能性消化不良患者接受两次成像。作者比较可见光下的舌苔面积、近紫外光下的荧光指标与舌苔湿重，校正亮度与湿重的相关系数为 0.785。
 
-- **NCT02346682 · 观察分析 · 2018** [抑郁症两种中医证型的代谢物比较](https://doi.org/10.1186/s13020-018-0211-z) · [摘要](https://pubmed.ncbi.nlm.nih.gov/30386416/) · [PMID 30386416](https://pubmed.ncbi.nlm.nih.gov/30386416/)
+- **NCT02346682 · 观察分析 · 2018** [Blood and urinary metabolomic evidence validating traditional Chinese medicine diagnostic classification of major depressive disorder](https://doi.org/10.1186/s13020-018-0211-z) · [摘要](https://pubmed.ncbi.nlm.nih.gov/30386416/) · [PMID 30386416](https://pubmed.ncbi.nlm.nih.gov/30386416/)
   研究人员分析了 50 名抑郁症患者和 28 名健康对照的血清与尿液。患者中肝气郁结 30 人，心脾两虚 20 人。
 
-- **NCT02346682 · 观察分析 · 2019** [两种抑郁症证型与脑白质连接有何关联](https://doi.org/10.1186/s13020-019-0239-8) · [摘要](https://pubmed.ncbi.nlm.nih.gov/31044001/) · [PMID 31044001](https://pubmed.ncbi.nlm.nih.gov/31044001/)
+- **NCT02346682 · 观察分析 · 2019** [Brain connectomic associations with traditional Chinese medicine diagnostic classification of major depressive disorder: a diffusion tensor imaging study](https://doi.org/10.1186/s13020-019-0239-8) · [摘要](https://pubmed.ncbi.nlm.nih.gov/31044001/) · [PMID 31044001](https://pubmed.ncbi.nlm.nih.gov/31044001/)
   研究用弥散张量成像比较 44 名患者与 28 名健康对照的脑连接。肝气郁结组 26 人，心脾两虚组 18 人。
 
-- **NCT02564913 · 观察分析 · 2016** [糖尿病研究中的甲襞微循环影像怎样分组](https://doi.org/10.1097/md.0000000000005714) · [方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC5207569/) · [PMID 28033273](https://pubmed.ncbi.nlm.nih.gov/28033273/)
+- **NCT02564913 · 观察分析 · 2016** [Nailfold capillary abnormalities are associated with type 2 diabetes progression and correlated with peripheral neuropathy](https://doi.org/10.1097/md.0000000000005714) · [方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC5207569/) · [PMID 28033273](https://pubmed.ncbi.nlm.nih.gov/28033273/)
   研究团队比较 115 名 2 型糖尿病患者、41 名糖尿病前期参与者和 37 名健康对照的甲襞微循环影像，共 193 人。
 
-- **NCT02594397 · 试验报告 · 2020** [胃轻瘫针灸研究的三组比较](https://doi.org/10.1155/2020/8751958) · [摘要](https://pubmed.ncbi.nlm.nih.gov/32399130/) · [PMID 32399130](https://pubmed.ncbi.nlm.nih.gov/32399130/)
+- **NCT02594397 · 试验报告 · 2020** [A Clinical Randomized Controlled Trial of Acupuncture Treatment of Gastroparesis Using Different Acupoints](https://doi.org/10.1155/2020/8751958) · [摘要](https://pubmed.ncbi.nlm.nih.gov/32399130/) · [PMID 32399130](https://pubmed.ncbi.nlm.nih.gov/32399130/)
   三家中心共纳入 99 人，每组随机分配 33 人。作者分别比较胃轻瘫症状评分、生活质量和胃排空情况。
 
-- **NCT03005301 · 方案 · 2020** [怎样比较两种电针仪对颈痛评分的影响](https://doi.org/10.1007/s11655-019-3038-2) · [摘要](https://pubmed.ncbi.nlm.nih.gov/31372917/) · [PMID 31372917](https://pubmed.ncbi.nlm.nih.gov/31372917/)
+- **NCT03005301 · 方案 · 2020** [Effect and Safety of CX-DZ-II Intelligent Electroacupuncture Therapeutic Instrument for Neck Pain Caused by Cervical Spondylos: Study Protocol for A Randomized Controlled Trial](https://doi.org/10.1007/s11655-019-3038-2) · [摘要](https://pubmed.ncbi.nlm.nih.gov/31372917/) · [PMID 31372917](https://pubmed.ncbi.nlm.nih.gov/31372917/)
   这份两中心研究方案计划将 160 人随机分成两组，以两周后的疼痛评分变化比较两种电针仪。
 
-- **NCT03005301 · 试验报告 · 2022** [两种电针仪的疼痛评分变化相差多少](https://doi.org/10.3389/fnins.2022.910574) · [研究设计](https://pmc.ncbi.nlm.nih.gov/articles/PMC9366011/) · [PMID 35968361](https://pubmed.ncbi.nlm.nih.gov/35968361/)
+- **NCT03005301 · 试验报告 · 2022** [The CX-DZ-II intelligent electronic stimulator for neck pain caused by cervical spondylosis: A two-center, randomized, controlled, and non-inferiority trial](https://doi.org/10.3389/fnins.2022.910574) · [研究设计](https://pmc.ncbi.nlm.nih.gov/articles/PMC9366011/) · [PMID 35968361](https://pubmed.ncbi.nlm.nih.gov/35968361/)
   结果论文报告随机分组 164 人。两种设备的疼痛评分变化相差 0.17 分，95% 置信区间为 −0.36 至 0.69 分。
 
-- **NCT03091634 · 方案 · 2018** [不同疾病怎样共用一套气滞血瘀证量表](https://doi.org/10.1186/s13063-018-2908-9) · [摘要](https://pubmed.ncbi.nlm.nih.gov/30241562/) · [PMID 30241562](https://pubmed.ncbi.nlm.nih.gov/30241562/)
+- **NCT03091634 · 方案 · 2018** [Xue-Fu-Zhu-Yu capsule in the treatment of qi stagnation and blood stasis syndrome: a study protocol for a randomised controlled pilot and feasibility trial](https://doi.org/10.1186/s13063-018-2908-9) · [摘要](https://pubmed.ncbi.nlm.nih.gov/30241562/) · [PMID 30241562](https://pubmed.ncbi.nlm.nih.gov/30241562/)
   这份三家医院参与的先导研究方案计划随机分配 120 人，比较患者自评、单项症状体征和疼痛等指标。
 
-- **NCT03091634 · 巢式分析 · 2019** [气滞血瘀证试验怎样挑选进一步分析的样本](https://doi.org/10.1155/2019/7182865) · [原试验出处](https://pmc.ncbi.nlm.nih.gov/articles/PMC6885824/) · [PMID 31827557](https://pubmed.ncbi.nlm.nih.gov/31827557/)
+- **NCT03091634 · 巢式分析 · 2019** [Sensitive Biomarker Analysis of Xue-Fu-Zhu-Yu Capsule for Patients with Qi Stagnation and Blood Stasis Pattern: A Nested Case-Control Study](https://doi.org/10.1155/2019/7182865) · [原试验出处](https://pmc.ncbi.nlm.nih.gov/articles/PMC6885824/) · [PMID 31827557](https://pubmed.ncbi.nlm.nih.gov/31827557/)
   这项巢式病例对照研究从此前的随机试验选取 15 人，分为有反应、无反应及安慰剂三组，每组 5 人。
 
-- **NCT03169504 · 试验报告 · 2025** [慢阻肺三组研究怎样衡量活动能力](https://doi.org/10.1016/j.ctim.2025.103146) · [摘要](https://pubmed.ncbi.nlm.nih.gov/39956529/) · [PMID 39956529](https://pubmed.ncbi.nlm.nih.gov/39956529/)
+- **NCT03169504 · 试验报告 · 2025** [Effect of acupuncture on patients with chronic obstructive pulmonary disease: A multicenter randomized controlled trial](https://doi.org/10.1016/j.ctim.2025.103146) · [摘要](https://pubmed.ncbi.nlm.nih.gov/39956529/) · [PMID 39956529](https://pubmed.ncbi.nlm.nih.gov/39956529/)
   研究将 150 人随机分到三组，干预和随访各 12 周。论文把六分钟步行距离和圣乔治呼吸问卷列为主要指标。
 
-- **NCT03199495 · 方案 · 2020** [急腹症电针研究原先打算比较哪些结局](https://doi.org/10.1186/s13063-020-4071-3) · [摘要](https://pubmed.ncbi.nlm.nih.gov/32093785/) · [PMID 32093785](https://pubmed.ncbi.nlm.nih.gov/32093785/)
+- **NCT03199495 · 方案 · 2020** [Efficacy of electroacupuncture on acute abdomen emergency care: study protocol for a randomized controlled trial](https://doi.org/10.1186/s13063-020-4071-3) · [摘要](https://pubmed.ncbi.nlm.nih.gov/32093785/) · [PMID 32093785](https://pubmed.ncbi.nlm.nih.gov/32093785/)
   论文计划将 500 人随机分组，比较腹痛、急诊留观时间和再次就诊的比例。
 
-- **NCT03258216 · 方案 · 2018** [上消化道疾病舌象研究计划分成哪几组](https://doi.org/10.1097/md.0000000000009607) · [伦理声明](https://pmc.ncbi.nlm.nih.gov/articles/PMC5943858/) · [PMID 29480863](https://pubmed.ncbi.nlm.nih.gov/29480863/)
+- **NCT03258216 · 方案 · 2018** [Tongue diagnosis indices for upper gastrointestinal disorders: Protocol for a cross-sectional, case-controlled observational study](https://doi.org/10.1097/md.0000000000009607) · [伦理声明](https://pmc.ncbi.nlm.nih.gov/articles/PMC5943858/) · [PMID 29480863](https://pubmed.ncbi.nlm.nih.gov/29480863/)
   这份方案拟根据内镜结果分成胃炎、消化性溃疡、胃食管反流和健康对照四组，比较自动舌诊系统测量的九项特征。
 
-- **NCT03258216 · 观察分析 · 2020** [舌象指标能在多大程度上区分胃食管反流病例](https://doi.org/10.1097/md.0000000000020471) · [摘要](https://pubmed.ncbi.nlm.nih.gov/32702810/) · [PMID 32702810](https://pubmed.ncbi.nlm.nih.gov/32702810/)
+- **NCT03258216 · 观察分析 · 2020** [Tongue diagnosis indices for gastroesophageal reflux disease: A cross-sectional, case-controlled observational study](https://doi.org/10.1097/md.0000000000020471) · [摘要](https://pubmed.ncbi.nlm.nih.gov/32702810/) · [PMID 32702810](https://pubmed.ncbi.nlm.nih.gov/32702810/)
   病例组和对照组各 67 人。唾液量与脾胃区舌苔占比的受试者工作特征曲线下面积分别为 0.606 和 0.615。
 
-- **NCT03274908 · 模型评估 · 2020** [肺病辨证模型究竟用了多少份病历](https://doi.org/10.2196/23082) · [摘要](https://pubmed.ncbi.nlm.nih.gov/33346740/) · [PMID 33346740](https://pubmed.ncbi.nlm.nih.gov/33346740/)
+- **NCT03274908 · 模型评估 · 2020** [Model-Based Reasoning of Clinical Diagnosis in Integrative Medicine: Real-World Methodological Study of Electronic Medical Records and Natural Language Processing Methods](https://doi.org/10.2196/23082) · [摘要](https://pubmed.ncbi.nlm.nih.gov/33346740/) · [PMID 33346740](https://pubmed.ncbi.nlm.nih.gov/33346740/)
   作者用 14,075 份病历开发模型，另取 1,000 份独立病历测试。Word2Vec 与卷积神经网络组合的测试准确率为 95.86%。
 
-- **NCT03501771 · 方案 · 2019** [腰痛针刺前后的桡动脉脉象怎样比较](https://doi.org/10.1016/j.conctc.2019.100384) · [伦理声明](https://pmc.ncbi.nlm.nih.gov/articles/PMC6556812/) · [PMID 31198880](https://pubmed.ncbi.nlm.nih.gov/31198880/)
+- **NCT03501771 · 方案 · 2019** [An investigation into the effects of acupuncture on radial pressure pulse waves in patients with low back pain: A protocol for a quasi-experimental study](https://doi.org/10.1016/j.conctc.2019.100384) · [伦理声明](https://pmc.ncbi.nlm.nih.gov/articles/PMC6556812/) · [PMID 31198880](https://pubmed.ncbi.nlm.nih.gov/31198880/)
   研究方案预计招募 80 名腰痛参与者，记录针刺前后的脉象、疼痛感受和活动能力。
 
-- **NCT03501771 · 观察分析 · 2019** [腰痛人群中脉搏频谱与疼痛类型的关系](https://doi.org/10.1155/2019/4024501) · [伦理声明](https://pmc.ncbi.nlm.nih.gov/articles/PMC6907064/) · [PMID 31871481](https://pubmed.ncbi.nlm.nih.gov/31871481/)
+- **NCT03501771 · 观察分析 · 2019** [Acupuncture Differentially Affects the High-Frequency Spectral Energy in Radial Pulse Positions Depending on Type of Lower Back Pain](https://doi.org/10.1155/2019/4024501) · [伦理声明](https://pmc.ncbi.nlm.nih.gov/articles/PMC6907064/) · [PMID 31871481](https://pubmed.ncbi.nlm.nih.gov/31871481/)
   论文比较 41 名腰痛参与者单次针刺前后的桡动脉脉搏频谱，并按疼痛感受分组分析。
 
-- **NCT03925467 · 试验报告 · 2021** [膝骨关节炎研究怎样比较脉波和活动范围](https://doi.org/10.1155/2021/4827123) · [方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC8387169/) · [PMID 34457022](https://pubmed.ncbi.nlm.nih.gov/34457022/)
+- **NCT03925467 · 试验报告 · 2021** [Distal Acupoints Outperform Proximal Acupoints in Treating Knee Osteoarthritis: A Randomized Controlled Trial](https://doi.org/10.1155/2021/4827123) · [方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC8387169/) · [PMID 34457022](https://pubmed.ncbi.nlm.nih.gov/34457022/)
   作者报告 92 人随机分入三组，比较一次干预前后的疼痛与膝关节活动范围，同时测量寸口脉波。
 
-- **NCT04559958 · 观察分析 · 2023** [长庚医院的慢性肾病舌象研究如何分组](https://doi.org/10.1016/j.bj.2022.02.001) · [方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC10104955/) · [PMID 35158075](https://pubmed.ncbi.nlm.nih.gov/35158075/)
+- **NCT04559958 · 观察分析 · 2023** [Tongue diagnosis index of chronic kidney disease](https://doi.org/10.1016/j.bj.2022.02.001) · [方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC10104955/) · [PMID 35158075](https://pubmed.ncbi.nlm.nih.gov/35158075/)
   这项横断面研究分析 117 人的八项舌象特征。对照组 16 人，非透析慢性肾病组 38 人，终末期肾病组 63 人。
 
-- **NCT04708743 · 方案 · 2021** [慢性肾病舌象研究准备测量哪些特征](https://doi.org/10.1097/md.0000000000025037) · [摘要](https://pubmed.ncbi.nlm.nih.gov/33655979/) · [PMID 33655979](https://pubmed.ncbi.nlm.nih.gov/33655979/)
+- **NCT04708743 · 方案 · 2021** [The tongue features associated with chronic kidney disease](https://doi.org/10.1097/md.0000000000025037) · [摘要](https://pubmed.ncbi.nlm.nih.gov/33655979/) · [PMID 33655979](https://pubmed.ncbi.nlm.nih.gov/33655979/)
   这份方案把舌形、舌色、齿痕、裂纹等九项特征列为比较对象，拟分析慢性肾病组与健康组的差异。
 
-- **NCT04708743 · 观察分析 · 2024** [按肾功能分组后，哪些舌象特征出现差异](https://doi.org/10.3389/fdata.2024.1443646) · [伦理声明](https://pmc.ncbi.nlm.nih.gov/articles/PMC11739136/) · [PMID 39831189](https://pubmed.ncbi.nlm.nih.gov/39831189/)
+- **NCT04708743 · 观察分析 · 2024** [Exploring the pivotal variables of tongue diagnosis between patients with chronic kidney disease and health participants](https://doi.org/10.3389/fdata.2024.1443646) · [伦理声明](https://pmc.ncbi.nlm.nih.gov/articles/PMC11739136/) · [PMID 39831189](https://pubmed.ncbi.nlm.nih.gov/39831189/)
   研究依照估算的肾小球滤过率分成三组，比较舌色、苔厚、瘀点和津液等特征，并用有序逻辑回归分析组间关联。
 
-- **NCT04793672 · 模型评估 · 2026** [用舌苔代谢物识别胃癌风险，研究怎样验证？](https://doi.org/10.1016/j.xcrm.2026.103195) · [方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC13913887/) · [PMID 43139029](https://pubmed.ncbi.nlm.nih.gov/43139029/)
+- **NCT04793672 · 模型评估 · 2026** [Tongue coating metabolites as a tool for the diagnosis of gastric cancer: A large-scale, multicenter prospective study](https://doi.org/10.1016/j.xcrm.2026.103195) · [方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC13913887/) · [PMID 43139029](https://pubmed.ncbi.nlm.nih.gov/43139029/)
   论文在八家中心的 1,648 人中评估舌苔代谢物模型。五家中心的 1,224 人用于训练及内部验证，另三家中心的 424 人用于独立验证。
 
-- **NCT04909632 · 观察分析 · 2025** [糖尿病肾损害的甲襞影像分析用了哪些人](https://doi.org/10.1080/07853890.2025.2458766) · [伦理声明](https://pmc.ncbi.nlm.nih.gov/articles/PMC11792153/) · [PMID 39898556](https://pubmed.ncbi.nlm.nih.gov/39898556/) · 样本关系待核
+- **NCT04909632 · 观察分析 · 2025** [Nailfold capillary abnormalities as indicators of diabetic nephropathy progression: a cross-sectional study in type 2 diabetes](https://doi.org/10.1080/07853890.2025.2458766) · [伦理声明](https://pmc.ncbi.nlm.nih.gov/articles/PMC11792153/) · [PMID 39898556](https://pubmed.ncbi.nlm.nih.gov/39898556/) · 样本关系待核
   论文对 453 名 2 型糖尿病患者做横断面分析，按肾功能和尿白蛋白相关指标分组，比较甲襞微血管的影像特征。
 
-- **NCT05102253 · 方案 · 2025** [如何评估门诊和居家穴位刺激对抑郁症状的影响](https://doi.org/10.1186/s12906-025-05033-3) · [摘要](https://pubmed.ncbi.nlm.nih.gov/40890795/) · [PMID 40890795](https://pubmed.ncbi.nlm.nih.gov/40890795/)
+- **NCT05102253 · 方案 · 2025** [Electrical acupoint stimulation for psychiatric sequelae in women victims of domestic violence: study protocol for an assessor-blind randomized controlled trial](https://doi.org/10.1186/s12906-025-05033-3) · [摘要](https://pubmed.ncbi.nlm.nih.gov/40890795/) · [PMID 40890795](https://pubmed.ncbi.nlm.nih.gov/40890795/)
   研究方案计划招募 110 名经历家庭暴力的女性。两组都接受常规照护，研究人员将在第 12 周比较抑郁量表得分的变化。
 
-- **NCT05102253 · 试验报告 · 2026** [抑郁症状研究中有多少人完成了随访](https://doi.org/10.1002/gps3.70035) · [摘要](https://pubmed.ncbi.nlm.nih.gov/42415722/) · [PMID 42415722](https://pubmed.ncbi.nlm.nih.gov/42415722/)
+- **NCT05102253 · 试验报告 · 2026** [Combining electroacupuncture and transcutaneous electrical acupoint stimulation for psychiatric disorders in women victims of domestic violence: An assessor-blinded, randomised controlled trial](https://doi.org/10.1002/gps3.70035) · [摘要](https://pubmed.ncbi.nlm.nih.gov/42415722/) · [PMID 42415722](https://pubmed.ncbi.nlm.nih.gov/42415722/)
   110 人随机分组，101 人完成研究。12 周时，联合干预组与常规照护组的 BDI-II 评分变化相差 −10.9 分，95% 置信区间为 −16.5 至 −5.4 分。
 
-- **NCT05462197 · 试验报告 · 2024** [五禽戏研究怎样记录老年人的舌象与疼痛](https://doi.org/10.1097/jnr.0000000000000646) · [登记栏](https://pubmed.ncbi.nlm.nih.gov/39593225/) · [PMID 39593225](https://pubmed.ncbi.nlm.nih.gov/39593225/)
+- **NCT05462197 · 试验报告 · 2024** [Influence of Qigong Wuqinxi on Pain, Sleep, and Tongue Features in Older Adults](https://doi.org/10.1097/jnr.0000000000000646) · [登记栏](https://pubmed.ncbi.nlm.nih.gov/39593225/) · [PMID 39593225](https://pubmed.ncbi.nlm.nih.gov/39593225/)
   这项整群随机研究来自两家社区照护中心，共 63 人。研究人员在开始及 12 周后评估疼痛、睡眠、体质和舌象。
 
-- **NCT05563090 · 方案 · 2024** [新加坡糖尿病辨证研究如何采集舌脉资料](https://doi.org/10.2196/56024) · [摘要](https://pubmed.ncbi.nlm.nih.gov/39265161/) · [PMID 39265161](https://pubmed.ncbi.nlm.nih.gov/39265161/)
+- **NCT05563090 · 方案 · 2024** [Objective Analysis of Traditional Chinese Medicine Syndrome Differentiation of Patients With Diabetes and Prediabetes: Protocol for a Nonrandomized, Exploratory, Observational Case-Control Study Using Digitalized Traditional Chinese Medicine Diagnostic Tools](https://doi.org/10.2196/56024) · [摘要](https://pubmed.ncbi.nlm.nih.gov/39265161/) · [PMID 39265161](https://pubmed.ncbi.nlm.nih.gov/39265161/)
   团队计划在同一次访视中完成问卷、桡动脉脉诊和舌诊。方案报告截至 2024 年 7 月 15 日已招募 140 人。
 
-- **NCT05690737 · 方案 · 2023** [太极训练与偏头痛研究为什么要随访 48 周](https://doi.org/10.1186/s12906-023-04154-x) · [摘要](https://pubmed.ncbi.nlm.nih.gov/37723467/) · [PMID 37723467](https://pubmed.ncbi.nlm.nih.gov/37723467/)
+- **NCT05690737 · 方案 · 2023** [Tai Chi for the prophylaxis of episodic migraine: protocol of a non-inferiority randomized controlled trial with mechanism exploration](https://doi.org/10.1186/s12906-023-04154-x) · [摘要](https://pubmed.ncbi.nlm.nih.gov/37723467/) · [PMID 37723467](https://pubmed.ncbi.nlm.nih.gov/37723467/)
   方案计划将 220 名女性随机分到两组。用偏头痛日记记录发作频率，用磁共振影像追踪脑白质高信号的体积与数量。
 
-- **NCT05799586 · 访谈 · 2026** [香港参与者如何看待中医生活方式项目](https://doi.org/10.1186/s12906-025-05217-x) · [摘要](https://pubmed.ncbi.nlm.nih.gov/41540402/) · [PMID 41540402](https://pubmed.ncbi.nlm.nih.gov/41540402/)
+- **NCT05799586 · 访谈 · 2026** [Perceptions and experiences of a multicomponent traditional Chinese medicine lifestyle medicine program for depression: a qualitative study](https://doi.org/10.1186/s12906-025-05217-x) · [摘要](https://pubmed.ncbi.nlm.nih.gov/41540402/) · [PMID 41540402](https://pubmed.ncbi.nlm.nih.gov/41540402/)
   研究团队访谈了 31 名参加生活方式项目的成年人，整理他们的体验以及在社区持续实践时遇到的困难。
 
-- **NCT05897749 · 方案 · 2025** [晚期结直肠癌研究如何界定观察终点](https://doi.org/10.3389/fphar.2025.1610575) · [摘要](https://pubmed.ncbi.nlm.nih.gov/40761400/) · [PMID 40761400](https://pubmed.ncbi.nlm.nih.gov/40761400/)
+- **NCT05897749 · 方案 · 2025** [Brucea javanica oil emulsion plus supportive care for refractory advanced colorectal cancer: a pilot RCT protocol](https://doi.org/10.3389/fphar.2025.1610575) · [摘要](https://pubmed.ncbi.nlm.nih.gov/40761400/) · [PMID 40761400](https://pubmed.ncbi.nlm.nih.gov/40761400/)
   这份方案计划将 60 人随机分成两组，主要观察无进展生存期，同时记录生活质量、总生存期与不良事件。
 
-- **NCT06364670 · 方案 · 2025** [如何用近红外脑成像预测耳鸣患者的针刺反应](https://doi.org/10.2147/jmdh.s550296) · [摘要](https://pubmed.ncbi.nlm.nih.gov/41089742/) · [PMID 41089742](https://pubmed.ncbi.nlm.nih.gov/41089742/)
+- **NCT06364670 · 方案 · 2025** [Predicting Individual Response to Acupuncture in Sensorineural Tinnitus Using Integrated Functional Near-Infrared Spectroscopy and Machine Learning: Protocol for a Model Development and Validation Study](https://doi.org/10.2147/jmdh.s550296) · [摘要](https://pubmed.ncbi.nlm.nih.gov/41089742/) · [PMID 41089742](https://pubmed.ncbi.nlm.nih.gov/41089742/)
   研究方案计划纳入 500 人，用功能性近红外脑成像与临床资料建立预测模型，按七比三划分训练集和测试集。
 
-- **NCT06703684 · 方案 · 2026** [糖尿病合并代谢综合征的证型如何划分](https://doi.org/10.2196/86217) · [摘要](https://pubmed.ncbi.nlm.nih.gov/41576380/) · [PMID 41576380](https://pubmed.ncbi.nlm.nih.gov/41576380/)
+- **NCT06703684 · 方案 · 2026** [Traditional Chinese Medicine Syndrome Differentiation of Adult Patients With Type 2 Diabetes and Metabolic Syndrome: Protocol for a Cross-Sectional Study](https://doi.org/10.2196/86217) · [摘要](https://pubmed.ncbi.nlm.nih.gov/41576380/) · [PMID 41576380](https://pubmed.ncbi.nlm.nih.gov/41576380/)
   方案列出潜在类别分析、因子分析和聚类等方法。作者报告到 2025 年 10 月已有超过 450 名符合条件的参与者完成资料采集。
 
-- **NCT06703684 · 观察分析 · 2026** [同一批症状用两种方法会怎样分组](https://doi.org/10.3389/fendo.2026.1843491) · [摘要](https://pubmed.ncbi.nlm.nih.gov/42388871/) · [PMID 42388871](https://pubmed.ncbi.nlm.nih.gov/42388871/)
+- **NCT06703684 · 观察分析 · 2026** [Traditional Chinese medicine syndrome patterns and associated factors in adults with type 2 diabetes and metabolic syndrome: a data-driven analysis](https://doi.org/10.3389/fendo.2026.1843491) · [摘要](https://pubmed.ncbi.nlm.nih.gov/42388871/) · [PMID 42388871](https://pubmed.ncbi.nlm.nih.gov/42388871/)
   论文分析香港 505 名成年人的资料。主成分分析配合聚类和潜在类别分析都得到五组，但组名和人数占比并不一致。
 
-- **NCT06918353 · 方案 · 2026** [慢阻肺急性加重时，病情轻重如何分级](https://doi.org/10.1136/bmjresp-2025-003781) · [摘要](https://pubmed.ncbi.nlm.nih.gov/42425737/) · [PMID 42425737](https://pubmed.ncbi.nlm.nih.gov/42425737/)
+- **NCT06918353 · 方案 · 2026** [Development and validation of a disease-syndrome integrated assessment model for AECOPD severity: protocol for a nationwide multicentre cross-sectional study](https://doi.org/10.1136/bmjresp-2025-003781) · [摘要](https://pubmed.ncbi.nlm.nih.gov/42425737/) · [PMID 42425737](https://pubmed.ncbi.nlm.nih.gov/42425737/)
   研究团队计划先做多中心横断面调查，再用中医证候和临床变量建立分类回归树与神经网络，比较它们对严重程度的判断。
 
-- **NCT06967909 / NCT05690737 · 模型评估 · 2026** [偏头痛特征与脑白质高信号的机器学习分析](https://doi.org/10.1186/s10194-026-02488-8) · [方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC13721521/) · [PMID 42963542](https://pubmed.ncbi.nlm.nih.gov/42963542/)
+- **NCT06967909 / NCT05690737 · 模型评估 · 2026** [Explainable machine learning reveals threshold associations and distinct phenotypes linking migraine features to white matter hyperintensities in women with episodic migraine](https://doi.org/10.1186/s10194-026-02488-8) · [方法](https://pmc.ncbi.nlm.nih.gov/articles/PMC13721521/) · [PMID 42963542](https://pubmed.ncbi.nlm.nih.gov/42963542/)
   作者汇合两项试验的干预前资料，最终分析 171 名女性。模型解释连续体积差异的 R² 为 0.221，区分高负荷人群的 AUC 为 0.801。
 
-- **NCT06974227 · 设备验证 · 2026** [远程脉诊设备能重现哪些脉象特征](https://doi.org/10.2196/77740) · [伦理声明](https://pmc.ncbi.nlm.nih.gov/articles/PMC12978882/) · [PMID 41813224](https://pubmed.ncbi.nlm.nih.gov/41813224/)
+- **NCT06974227 · 设备验证 · 2026** [Assistive Technologies for Pulse-Based Tele-Practice in Traditional Chinese Medicine: Two-Phase, Dual-Method Feasibility and Pilot Study](https://doi.org/10.2196/77740) · [伦理声明](https://pmc.ncbi.nlm.nih.gov/articles/PMC12978882/) · [PMID 41813224](https://pubmed.ncbi.nlm.nih.gov/41813224/)
   试用阶段有 10 名中医师评估 42 名参与者的脉象。在五分量表上，频率和节律的平均认同分高于宽度和力度。
 
-- **NCT07208019 · 方案 · 2026** [卒中后认知研究如何分开观察针刺和电刺激](https://doi.org/10.3389/fneur.2026.1949773) · [摘要](https://pubmed.ncbi.nlm.nih.gov/43162541/) · [PMID 43162541](https://pubmed.ncbi.nlm.nih.gov/43162541/) · ITMCTR2025000986
+- **NCT07208019 · 方案 · 2026** [Electroacupuncture for post-stroke cognitive impairment: study protocol for a multicenter randomized sham-controlled trial](https://doi.org/10.3389/fneur.2026.1949773) · [摘要](https://pubmed.ncbi.nlm.nih.gov/43162541/) · [PMID 43162541](https://pubmed.ncbi.nlm.nih.gov/43162541/) · ITMCTR2025000986
   方案计划在五家医院招募 340 人。两组都接受针刺，区别在于是否有电流输出。研究团队将在第 24 周比较三项认知测验的变化。
 
 <a name="catalog-topic-6"></a>

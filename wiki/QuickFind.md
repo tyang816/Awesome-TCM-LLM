@@ -124,12 +124,12 @@
 | 2026 | DeepRoot | [代码](<https://github.com/CarlisleMa/deeprootv1>) · [论文](<https://arxiv.org/abs/2606.15931>) |
 | 2026 | Precious3GPT 用于中药来源抗衰老配方的筛选与设计 | [代码](<https://github.com/Insilico-org/TCMxPlore>) · [论文](<https://www.aginganddisease.org/EN/10.14336/AD.2024.1697>) |
 | 2026 | KM-Agent | [代码](<https://github.com/wonyung-lee/km-agent>) · [论文](<https://www.mdpi.com/2076-3417/16/7/3377>) |
-| 2026 | LingLanMedBench（灵兰） | [代码](<https://github.com/TCMAI-BJTU/LingLan>) · [论文](<https://arxiv.org/abs/2602.01779v2>) |
+| 2026 | LingLanMedBench: A Unified Benchmark for Evaluating Large Language Models in Traditional Chinese Medicine | [代码](<https://github.com/TCMAI-BJTU/LingLan>) · [论文](<https://arxiv.org/abs/2602.01779v2>) |
 | 2026 | Med-Bench-Arena | [代码](<https://github.com/pariskang/Med-Bench-Arena>) |
-| 2026 | MTCMB | [代码](<https://github.com/Wayyuanyuan/MTCMB>) · [论文](<https://doi.org/10.1038/s41597-026-07967-w>) |
-| 2026 | AVDD-TCMI 结合面部区域特征和声音的多模态研究 | [代码](<https://github.com/Mar-rill3/AVDD-TCMI>) · [数据](<https://github.com/Mar-rill3/AVDD-TCMI-dataset>) · [论文](<https://doi.org/10.1016/j.eswa.2026.132655>) |
-| 2026 | MFF-TDF 舌照与生理指标的多来源融合 | [代码](<https://github.com/MLDMXM2017/MFF-TDF>) · [论文](<https://doi.org/10.1016/j.jare.2025.10.003>) |
-| 2026 | CME-AQA 怎样从两个视角评估针灸与推拿训练？ | [代码](<https://github.com/FrancisXZhang/cme-aqa>) · [数据](<https://researchdata.durham.ac.uk/collections/r1jm214p229>) · [论文](<https://doi.org/10.1109/tnsre.2026.3705649>) |
+| 2026 | A multi-task benchmark dataset for assessing large language models in traditional Chinese medicine | [代码](<https://github.com/Wayyuanyuan/MTCMB>) · [论文](<https://doi.org/10.1038/s41597-026-07967-w>) |
+| 2026 | When audio-visual deep learning meets TCM facial inspection: A novel depression detection method for Chinese population | [代码](<https://github.com/Mar-rill3/AVDD-TCMI>) · [数据](<https://github.com/Mar-rill3/AVDD-TCMI-dataset>) · [论文](<https://doi.org/10.1016/j.eswa.2026.132655>) |
+| 2026 | Accurate fatty liver disease diagnosis with a multi-source feature fusion model on the segmented tongue image dataset | [代码](<https://github.com/MLDMXM2017/MFF-TDF>) · [论文](<https://doi.org/10.1016/j.jare.2025.10.003>) |
+| 2026 | Cross-View Multimodal Vision-Based Assessment Framework for Traditional Chinese Medicine Rehabilitation Training | [代码](<https://github.com/FrancisXZhang/cme-aqa>) · [数据](<https://researchdata.durham.ac.uk/collections/r1jm214p229>) · [论文](<https://doi.org/10.1109/tnsre.2026.3705649>) |
 | 2026 | 将韩医院电子病历转换到 OMOP CDM：方法与意义 | [代码](<https://github.com/ManYoungPark/KCDM_OMOP>) · [论文](<https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/s12911-026-03418-z>) |
 | 2026 | 11010tianyi/awesome-Traditional_Chinese_medicine | [代码](<https://github.com/11010tianyi/awesome-Traditional_Chinese_medicine>) |
 | 2026 | Able034/TCMSeek-Web-Frontend | [代码](<https://github.com/Able034/TCMSeek-Web-Frontend>) |
@@ -147,10 +147,10 @@
 | 2026 | zskyai/RLHGT | [代码](<https://github.com/zskyai/RLHGT>) |
 | 2026 | SEAT: Sign-Type Evidence-Audited Transport for Multi-Label Tongue Diagnosis | [代码](<https://github.com/NEU-TCM-Lab/Sign-type-Evidence-Audited-Transport>) · [论文](<https://arxiv.org/abs/2611.19748>) |
 | 2026 | TCM-Agent | [代码](<https://github.com/AITCM/TCM-Agent>) · [论文](<https://doi.org/10.1016/j.jpha.2026.101581>) |
-| 2026 | TCM-BEST4SDT | [代码](<https://github.com/DYJG-research/TCM-BEST4SDT>) · [数据](<https://doi.org/10.6084/m9.figshare.30615956.v8>) · [论文](<https://doi.org/10.1038/s41597-026-07587-4>) |
+| 2026 | A benchmark dataset for evaluating Syndrome Differentiation and Treatment in large language models | [代码](<https://github.com/DYJG-research/TCM-BEST4SDT>) · [数据](<https://doi.org/10.6084/m9.figshare.30615956.v8>) · [论文](<https://doi.org/10.1038/s41597-026-07587-4>) |
 | 2026 | tcm-cli | [代码](<https://github.com/tigerneil/tcm-cli>) |
-| 2026 | TCMClinicalReason-Bench | [代码](<https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench>) · [论文](<https://arxiv.org/abs/2610.04215>) |
-| 2026 | TCM-DiffRAG | [代码](<https://github.com/LiJianmin6706/Tcm_Diff_RAG>) · [论文](<https://doi.org/10.3389/fmed.2026.1804478>) |
+| 2026 | TCMClinicalReason-Bench: Can Language Models Reason from Pathogenesis to Prescription over Real-World Clinical Cases? | [代码](<https://github.com/NJUCM-BJUCM-TCM-AI/TCMClinicalReason-Bench>) · [论文](<https://arxiv.org/abs/2610.04215>) |
+| 2026 | TCM-DiffRAG: personalized syndrome differentiation reasoning method for traditional Chinese medicine based on knowledge graph and chain of thought | [代码](<https://github.com/LiJianmin6706/Tcm_Diff_RAG>) · [论文](<https://doi.org/10.3389/fmed.2026.1804478>) |
 | 2026 | TCMDATA | [代码](<https://github.com/YuLab-SMU/TCMDATA>) · [论文](<https://doi.org/10.1016/j.cmp.2026.09.003>) |
 | 2026 | TCMI-F-6D | [代码](<https://github.com/123adf-dev/TCMI-F-6D-Benchmark>) · [论文](<https://doi.org/10.3389/frai.2026.1780967>) |
 | 2026 | MLLM-Enhanced Region-Aware Bidirectional Evidence-Based Model for Tongue Diagnosis | [代码](<https://github.com/NJU-MedAI-Lab/CycleTCM>) · [论文](<https://doi.org/10.1007/978-3-032-38098-2_44>) |
@@ -161,36 +161,36 @@
 | 2026 | SC-DHG | [代码](<https://github.com/wudachui3215-glitch/SC-DHG>) · [数据](<https://doi.org/10.5281/zenodo.21438148>) |
 | 2026 | UniTCM | [代码](<https://doi.org/10.5281/zenodo.21711675>) |
 | 2026 | 吴鞠通温病技能 | [代码](<https://github.com/jangviktor-web/wujutong>) |
-| 2025 | Memory-SAM 如何自动勾出舌体边界 | [代码](<https://github.com/jw-chae/memory-sam>) · [数据](<https://huggingface.co/datasets/Mark-CHAE/SM-Tongue-Public-Original512>) · [论文](<https://arxiv.org/abs/2510.15849>) |
+| 2025 | Memory-SAM: Human-Prompt-Free Tongue Segmentation via Retrieval-to-Prompt | [代码](<https://github.com/jw-chae/memory-sam>) · [数据](<https://huggingface.co/datasets/Mark-CHAE/SM-Tongue-Public-Original512>) · [论文](<https://arxiv.org/abs/2510.15849>) |
 | 2025 | OpenTCM | [代码](<https://github.com/OpenTCM01/OpenTCM>) · [论文](<https://arxiv.org/abs/2504.20118>) |
-| 2025 | SinoMedminer 如何把处方整理成可分析的表？ | [代码](<https://github.com/Tianyi-TCM/SinoMedMiner>) · [论文](<https://doi.org/10.1186/s13020-025-01127-9>) |
-| 2025 | MedKA 怎样把医学知识图谱变成问答材料 | [代码](<https://github.com/Yai017/MedKA>) · [论文](<https://doi.org/10.1016/j.jbi.2025.104871>) |
-| 2025 | VietMedKG 如何把中医知识图谱用于越南传统医学问答 | [代码](<https://github.com/HySonLab/VietMedKG>) · [论文](<https://doi.org/10.1145/3744740>) |
+| 2025 | SinoMedminer: an R package and shiny application for mining and visualizing traditional Chinese medicine herbal formulas | [代码](<https://github.com/Tianyi-TCM/SinoMedMiner>) · [论文](<https://doi.org/10.1186/s13020-025-01127-9>) |
+| 2025 | MedKA: A knowledge graph-augmented approach to improve factuality in medical Large Language Models | [代码](<https://github.com/Yai017/MedKA>) · [论文](<https://doi.org/10.1016/j.jbi.2025.104871>) |
+| 2025 | VietMedKG: Knowledge Graph and Benchmark for Traditional Vietnamese Medicine | [代码](<https://github.com/HySonLab/VietMedKG>) · [论文](<https://doi.org/10.1145/3744740>) |
 | 2025 | pro_TCMLLM | [代码](<https://github.com/GT-Kai/TCMLLM>) |
 | 2025 | 仁术AI (RenShu-AI) | [代码](<https://github.com/yanlinPeng-code/RenShu-AI>) |
 | 2025 | APUS 医疗问答 MCP 服务 | [代码](<https://github.com/quafulz/apus-medical-mcp-server>) |
 | 2025 | 灵枢智联多模态中医智能体 | [代码](<https://github.com/LiangRichard13/LingshuSmartLink>) |
 | 2025 | 神农Alpha | [代码](<https://github.com/shennong-program/shennongname>) · [论文](<https://www.nature.com/articles/s41421-025-00776-2>) |
-| 2025 | 图注意力网络预测中药相互作用 | [代码](<https://github.com/dooliu/DGAT4TCMDDI>) · [论文](<https://doi.org/10.1038/s41598-025-00725-9>) |
+| 2025 | Drug-drug interaction prediction of traditional Chinese medicine based on graph attention networks | [代码](<https://github.com/dooliu/DGAT4TCMDDI>) · [论文](<https://doi.org/10.1038/s41598-025-00725-9>) |
 | 2025 | TCM-Ladder | [代码](<https://github.com/orangeshushu/TCM-Ladder>) · [数据](<https://huggingface.co/datasets/timzzyus/TCM-Ladder>) · [论文](<https://proceedings.neurips.cc/paper_files/paper/2025/file/cbdd26a4490f5a8dad0d732508714029-Paper-Datasets_and_Benchmarks_Track.pdf>) |
 | 2025 | TCM-Sage | [代码](<https://github.com/AndyZHENG0715/TCM-Sage>) |
-| 2025 | TCM-TBOSD 辨证论治评测 | [代码](<https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation>) · [论文](<https://aclanthology.org/2025.ccl-2.45/>) |
+| 2025 | CCL25-Eval任务9总结报告：中医辨证辨病及中药处方生成评测 | [代码](<https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation>) · [论文](<https://aclanthology.org/2025.ccl-2.45/>) |
 | 2025 | 胰腺癌病历的证型识别 | [代码](<https://github.com/wangzaimieyoutou/PCSD_Bert>) · [论文](<https://doi.org/10.2196/70602>) |
 | 2025 | AcuGRL 异构图学习代码存档 | [代码](<https://github.com/8-K/AcuGRL/tree/AcuGRL>) · [论文](<https://doi.org/10.5281/zenodo.16037103>) |
 | 2025 | DGAT4TCMDDI · 中药成分相互作用预测代码和数据 | [代码](<https://github.com/dooliu/DGAT4TCMDDI>) |
 | 2024 | Chinese-LLaVA-Med | [代码](<https://github.com/BUAADreamer/Chinese-LLaVA-Med>) |
-| 2024 | 灵丹 JAMIA：面向临床推理的中医知识编码 | [代码](<https://github.com/TCMAI-BJTU/LingdanLLM>) · [论文](<https://doi.org/10.1093/jamia/ocae087>) |
-| 2024 | ViHerbQA 越南传统草药问答模型 | [代码](<https://github.com/queenley/ViHerbQA>) · [论文](<https://aclanthology.org/2024.paclic-1.45/>) |
+| 2024 | Lingdan: enhancing encoding of traditional Chinese medicine knowledge for clinical reasoning tasks with large language models | [代码](<https://github.com/TCMAI-BJTU/LingdanLLM>) · [论文](<https://doi.org/10.1093/jamia/ocae087>) |
+| 2024 | ViHerbQA: A Robust QA Model for Vietnamese Traditional Herbal Medicine | [代码](<https://github.com/queenley/ViHerbQA>) · [论文](<https://aclanthology.org/2024.paclic-1.45/>) |
 | 2024 | ABL-TCM: An Abductive Framework for Named Entity Recognition in Traditional Chinese Medicine | [代码](<https://github.com/Zshiner/ABL-TCM>) · [论文](<https://doi.org/10.1109/access.2024.3454278>) |
 | 2024 | A joint entity Relation Extraction method for document level Traditional Chinese Medicine texts | [代码](<https://github.com/xxxxwx/TCMERE/tree/8d69994a5c7d95789a16af8737257a98a4ab1e26/TCMERE/TCMERE-main>) · [论文](<https://doi.org/10.1016/j.artmed.2024.102915>) |
-| 2024 | HTINet2 将知识图谱引入中药靶点预测 | [代码](<https://github.com/2020MEAI/HTINet2>) · [论文](<https://doi.org/10.1093/bib/bbae414>) |
+| 2024 | HTINet2: herb-target prediction via knowledge graph embedding and residual-like graph neural network | [代码](<https://github.com/2020MEAI/HTINet2>) · [论文](<https://doi.org/10.1093/bib/bbae414>) |
 | 2024 | TCMLLM-PR: evaluation of large language models for prescription recommendation in traditional Chinese medicine | [代码](<https://github.com/2020MEAI/TCMLLM>) · [论文](<https://doi.org/10.1016/j.dcmed.2025.01.007>) |
 | 2024 | PresRecRF | [代码](<https://github.com/2020MEAI/PresRecRF>) · [论文](<https://doi.org/10.1016/j.phymed.2024.156116>) |
 | 2024 | PresRecST | [代码](<https://github.com/2020MEAI/PresRecST>) · [论文](<https://doi.org/10.1093/jamia/ocae066>) |
 | 2024 | 用 InternLM2 微调中药问答模型的示例 | [代码](<https://github.com/kofancy2023/internlm2-chat-cmed>) |
 | 2024 | HTINet2 中药靶点预测代码 | [代码](<https://github.com/2020MEAI/HTINet2>) |
-| 2023 | TCM2Vec · 用无标签方剂学习药物关系 | [代码](<https://github.com/Gao-WQ/TCM2Vec>) · [论文](<https://link.springer.com/article/10.1007/s11042-023-14701-w>) |
-| 2023 | TongueSAM 怎样自动分割舌像 | [代码](<https://github.com/cshan-github/TongueSAM>) · [论文](<https://doi.org/10.1109/bibm58861.2023.10385570>) |
+| 2023 | TCM2Vec: a detached feature extraction deep learning approach of traditional Chinese medicine for formula efficacy prediction | [代码](<https://github.com/Gao-WQ/TCM2Vec>) · [论文](<https://link.springer.com/article/10.1007/s11042-023-14701-w>) |
+| 2023 | TongueSAM: An Universal Tongue Segmentation Model Based on SAM with Zero-Shot | [代码](<https://github.com/cshan-github/TongueSAM>) · [论文](<https://doi.org/10.1109/bibm58861.2023.10385570>) |
 | 2023 | TCM2Vec · 药物向量与方剂分类代码 | [代码](<https://github.com/Gao-WQ/TCM2Vec>) |
 | 2023 | XrayGLM | [代码](<https://github.com/WangRongsheng/XrayGLM>) |
 | 2022 | KDHR | [代码](<https://github.com/Rao-Yulong/KDHR>) · [论文](<https://doi.org/10.1016/j.neunet.2021.11.010>) |
@@ -201,13 +201,13 @@
 | 2019 | A general approach for improving deep learning-based medical relation extraction using a pre-trained model and fine-tuning | [代码](<https://github.com/chentao1999/MedicalRelationExtraction/tree/f91d4bd8821982fb1afb9f51dfe2122fca88cb99>) · [论文](<https://doi.org/10.1093/database/baz116>) |
 | 2019 | TCM-BERT | [代码](<https://github.com/yao8839836/tcm_bert>) · [论文](<https://doi.org/10.1093/jamia/ocz164>) |
 | 2019 | 用机器学习预测中药归经 | [代码](<https://github.com/herb-medicne/meridian-prediction>) · [论文](<https://doi.org/10.1371/journal.pcbi.1007249>) |
-| 2018 | 用主题模型描述中医处方中的症状和药物 | [代码](<https://github.com/yao8839836/PTM>) · [论文](<https://doi.org/10.1109/tkde.2017.2787158>) |
-| 2017 | cMedQA 的中文医疗问答匹配基线 | [代码](<https://github.com/zhangsheng93/cMedQA>) · [论文](<https://doi.org/10.3390/app7080767>) |
+| 2018 | A Topic Modeling Approach for Traditional Chinese Medicine Prescriptions | [代码](<https://github.com/yao8839836/PTM>) · [论文](<https://doi.org/10.1109/tkde.2017.2787158>) |
+| 2017 | Chinese Medical Question Answer Matching Using End-to-End Character-Level Multi-Scale CNNs | [代码](<https://github.com/zhangsheng93/cMedQA>) · [论文](<https://doi.org/10.3390/app7080767>) |
 | 2017 | OpenCV 舌像与视频处理早期示例 | [代码](<https://github.com/acharzuo/opencv_tongue>) |
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（753）
+## 数据版本与访问（758）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -332,6 +332,7 @@
 | 2026 | 同一根人参的多角度照片 · 2 · 公开记录 | [记录](<https://doi.org/10.17632/z57msctftm.2>) |
 | 2026 | 全球传统、补充与整合医学临床试验图谱 · 1.0 · 项目目录 | [记录](<https://dataverse.harvard.edu/citation?persistentId=doi:10.7910/DVN/VS1LQN>) · [出处](<https://doi.org/10.7910/dvn/vs1lqn>) |
 | 2026 | 桂枝汤相关的异构图学习评测资料 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.24771271>) |
+| 2026 | 东亚汉文古籍 OCR 样品集 · 439c9094 · 仅样本或子集 | [记录](<https://modelscope.cn/datasets/SGNZDS/hanji-classical-chinese-ocr>) |
 | 2026 | 汉派中医骨伤诊疗数据集 · 授权使用 | [记录](<https://www.cntcm.com.cn/content/202610/16/c505880.html>) |
 | 2026 | Chinese Herbal Efficacy Relations · 2.1 · 文件可见 | [记录](<https://zenodo.org/records/18207409>) · [出处](<https://doi.org/10.1055/a-2841-4549>) |
 | 2026 | 失眠中药试验 · 研究设计与偏倚评估资料 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25295682>) |
@@ -491,6 +492,7 @@
 | 2026 | Meridian Bridge 双语表 · 127 条基础理论资料 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24546827>) |
 | 2026 | MLEC-QA 中医试题答案复核记录 · 26463d80 · 文件可见 | [记录](<https://huggingface.co/datasets/agent-embassy/mlec-qa-tcm-checked-answers-slice-1>) · [版本](<https://huggingface.co/datasets/agent-embassy/mlec-qa-tcm-checked-answers-slice-1/tree/26463d80453a1ffeb5304e2b672dd41f67e1bc74>) |
 | 2026 | 达卡自然场景药用植物图像 MPBD-18 · 2 · 公开记录 | [记录](<https://doi.org/10.17632/26mb4gpzdn.2>) |
+| 2026 | 中医病名术语数据集 · 23299ba0 · 核对发布页 | [记录](<https://modelscope.cn/datasets/xihuyisheng/TCMDiseaseTerminologyDataset>) |
 | 2026 | MTCMB 中医多任务评测基准（知识/推理/安全） · 10.5281/zenodo.20465629 · 核对发布页 | [记录](<https://github.com/Wayyuanyuan/MTCMB>) · [出处](<https://doi.org/10.1038/s41597-026-07967-w>) |
 | 2026 | 黄帝内经SFT指令集 · 75ba8126 · 文件可见 | [记录](<https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2>) · [版本](<https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2/tree/75ba812677835672720b8047b228e6443cacd49c>) |
 | 2026 | 杏核《黄帝内经》指令集 v3 · 7e98625a · 文件可见 | [记录](<https://huggingface.co/datasets/zsyjsld/neijing-sft-v3>) · [版本](<https://huggingface.co/datasets/zsyjsld/neijing-sft-v3/tree/7e98625a0479fec9785304e81501264893ca1143>) |
@@ -620,6 +622,7 @@
 | 2026 | 孙德胜大学药学院药用植物园 · 可在线查阅 | [记录](<https://pharmacy.tdtu.edu.vn/duoc-lieu>) |
 | 2026 | 丹参、黄芪、三七的中国发明专利标注 · V1 · 核对发布页 | [记录](<https://doi.org/10.57760/sciencedb.01g92>) |
 | 2026 | TibMed-CSP 藏医病历结构化与术语对照 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.24151220>) |
+| 2026 | TMIP_ED：藏医药古籍实体数据集 · V1 · 公开记录 | [记录](<https://doi.org/10.57760/sciencedb.36239>) |
 | 2026 | 东京大学藏《医事报简》转录本 · 0.1.0 · 公开记录 | [记录](<https://doi.org/10.5281/zenodo.24765495>) |
 | 2026 | Tongue-FLD 舌照与超声分组研究资料 · 核对发布页 | [记录](<https://github.com/MLDMXM2017/HSM-TDF>) |
 | 2026 | TongueBench · 10.5281/zenodo.20701289 · 文件可见 | [记录](<https://zenodo.org/records/20701288>) · [出处](<https://doi.org/10.3389/frai.2026.1943004>) |
@@ -707,6 +710,7 @@
 | 2025 | TCM-m3 检索训练数据 · 9df87f1b · 文件可见 | [记录](<https://huggingface.co/datasets/cduoduo/TCM-m3-SFT-dataset>) · [版本](<https://huggingface.co/datasets/cduoduo/TCM-m3-SFT-dataset/tree/9df87f1b4320fc75e2eac9dcb50a65c2653c817d>) |
 | 2025 | TCM-MKG 中医药多维知识图谱 · 公开记录 | [记录](<https://zenodo.org/records/15395588>) · [出处](<https://doi.org/10.1016/j.jpha.2025.101342>) |
 | 2025 | 中药复方提取工艺与质量指标研究资料 · V1 · 核对发布页 | [记录](<https://doi.org/10.57760/sciencedb.33227>) |
+| 2025 | 中医卒中评测 TCM-SED 三类题型结果表 · 145ef11c · 文件可见 | [记录](<https://github.com/LongHL0729/TCM-SED>) |
 | 2025 | 中医辨证辨病与处方推荐评测数据 · 访问受限 | [记录](<https://github.com/QLU-NLP/TCM-Syndrome-and-Disease-Differentiation-and-Prescription-Recommendation/blob/963e075696566a5d63d7cd929424582fdf2e46e9/README.md>) |
 | 2025 | TCM-Text-Exams 近年中医执业/考研真题文本基准 · fb0a6e45 · 文件可见 | [记录](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Text-Exams>) · [版本](<https://huggingface.co/datasets/FreedomIntelligence/TCM-Text-Exams/tree/fb0a6e45f97cefa6e0d60b747e60a582c23d8927>) |
 | 2025 | 标准化舌象病理标注数据集 · 核对发布页 | [记录](<https://doi.org/10.5061/dryad.1c59zw48r>) · [出处](<https://arxiv.org/abs/2507.18288>) |
@@ -819,6 +823,7 @@
 | 2023 | ITCM 整合中医药与药效转录组平台 · 文件可见 | [记录](<http://itcm.biotcm.net/>) · [出处](<https://doi.org/10.1093/bib/bbad027>) |
 | 2023 | 韩医处方资料的申请与文件目录 · 17a8982a · 文件受限 | [记录](<https://huggingface.co/datasets/brainer/korean-medicine-prescription>) |
 | 2023 | 甘草质量综合评价的附图与统计表 · 1 · 文件可见 | [记录](<https://doi.org/10.6084/m9.figshare.23797295.v1>) · [出处](<https://doi.org/10.1186/s13020-023-00782-0>) |
+| 2023 | MC-TCMNER 中医实体标注语料 · c56a8f01 · 文件可见 | [记录](<https://github.com/cshan-github/TCM_NER_datasets>) |
 | 2023 | MedChatZH 中医问诊数据集 · c3ec8b78 · 文件可见 | [记录](<https://huggingface.co/datasets/tyang816/MedChatZH>) · [版本](<https://huggingface.co/datasets/tyang816/MedChatZH/tree/c3ec8b78a39f103e8b608a44d092baea00485769>) |
 | 2023 | 宁波中药果实图像集 NB-TCM-CHM · 2 · 核对发布页 | [记录](<https://doi.org/10.17632/2kjmzjyrmd.2>) · [出处](<https://doi.org/10.1016/j.dib.2024.110405>) |
 | 2023 | 内蒙古自治区民族药目录 · 公开文本 | [记录](<https://ylbzj.nmg.gov.cn/zwgk/zfxxgk/fdzdgknr/bmwj/202312/P020231225623619008689.pdf>) |
@@ -975,21 +980,21 @@
 
 | 年份 | 资料 | 直接打开 |
 | --- | --- | --- |
-| 2026 | 用舌像研究放化疗期间的营养风险评分 | [论文](<https://doi.org/10.3389/fnut.2025.1752250>) · [更正](<https://doi.org/10.3389/fnut.2026.1846974>) |
-| 2026 | 如何把面部多维影像与证候分类对照 | [论文](<https://doi.org/10.3389/fmed.2026.1810077>) · [更正](<https://doi.org/10.3389/fmed.2026.1895485>) |
-| 2026 | 高光谱舌像与糖尿病研究中的舌苔特征 | [论文](<https://doi.org/10.3389/fendo.2026.1936566>) · [更正](<https://doi.org/10.3389/fendo.2026.2030428>) |
-| 2024 | 如何从古方文献检索药物组合 | [论文](<https://doi.org/10.3389/fphar.2024.1347882>) · [更正](<https://doi.org/10.3389/fphar.2026.1788574>) |
-| 2024 | 寒热四类预测如何筛选样本 | [论文](<https://doi.org/10.3389/fphar.2024.1412593>) · [更正](<https://doi.org/10.3389/fphar.2026.1789439>) |
-| 2023 | GPT-4 在韩国韩医师资格考试中的表现 | [论文](<https://doi.org/10.1371/journal.pdig.0000416>) · [更正](<https://doi.org/10.1371/journal.pdig.0001000>) |
-| 2023 | 《伤寒论》问题意图分类（TinyBERT-CNN） | [论文](<https://doi.org/10.1016/j.compbiomed.2023.107075>) · [更正](<https://doi.org/10.1016/j.compbiomed.2026.112150>) |
-| 2022 | 全景舌像与糖尿病分类的卷积模型 | [论文](<https://doi.org/10.1038/s41598-021-03879-4>) · [更正](<https://doi.org/10.1038/s41598-022-23610-1>) |
+| 2026 | Tongue image analysis for accurate prediction of nutritional risk screening in cancer patients during radiochemotherapy: a feature selection network and aliasing attention mechanism approach | [论文](<https://doi.org/10.3389/fnut.2025.1752250>) · [更正](<https://doi.org/10.3389/fnut.2026.1846974>) |
+| 2026 | Integrative analysis links traditional Chinese medicine syndrome differentiation to multi-dimensional skin phenotypes and predicts therapeutic response in photographs | [论文](<https://doi.org/10.3389/fmed.2026.1810077>) · [更正](<https://doi.org/10.3389/fmed.2026.1895485>) |
+| 2026 | Correlation analysis between tongue hyperspectral imaging and tongue coating microbiota and feasibility study for early screening of type 2 diabetes mellitus status | [论文](<https://doi.org/10.3389/fendo.2026.1936566>) · [更正](<https://doi.org/10.3389/fendo.2026.2030428>) |
+| 2024 | AI-assisted literature exploration of innovative Chinese medicine formulas | [论文](<https://doi.org/10.3389/fphar.2024.1347882>) · [更正](<https://doi.org/10.3389/fphar.2026.1788574>) |
+| 2024 | Machine learning model for predicting the cold-heat pattern in Kampo medicine: a multicenter prospective observational study | [论文](<https://doi.org/10.3389/fphar.2024.1412593>) · [更正](<https://doi.org/10.3389/fphar.2026.1789439>) |
+| 2023 | GPT-4 can pass the Korean National Licensing Examination for Korean Medicine Doctors | [论文](<https://doi.org/10.1371/journal.pdig.0000416>) · [更正](<https://doi.org/10.1371/journal.pdig.0001000>) |
+| 2023 | An intent classification method for questions in "Treatise on Febrile diseases" based on TinyBERT-CNN fusion model | [论文](<https://doi.org/10.1016/j.compbiomed.2023.107075>) · [更正](<https://doi.org/10.1016/j.compbiomed.2026.112150>) |
+| 2022 | Panoramic tongue imaging and deep convolutional machine learning model for diabetes diagnosis in humans | [论文](<https://doi.org/10.1038/s41598-021-03879-4>) · [更正](<https://doi.org/10.1038/s41598-022-23610-1>) |
 | 2021 | StrokeKG 卒中文献知识图谱材料 | [论文](<https://doi.org/10.1186/s12859-021-04292-4>) · [更正](<https://doi.org/10.1186/s12859-021-04502-z>) |
-| 2021 | StrokeKG 怎样连接中医和现代医学文献 | [论文](<https://doi.org/10.1186/s12859-021-04292-4>) · [更正](<https://doi.org/10.1186/s12859-021-04502-z>) |
-| 2017 | 脉搏波指标与体质分组研究及勘误 | [论文](<https://doi.org/10.1016/j.ctim.2016.12.005>) · [更正](<https://doi.org/10.1016/j.ctim.2017.09.004>) |
-| 2017 | 用机器学习梳理稳心颗粒的候选靶点 | [论文](<https://doi.org/10.1039/c7mb00003k>) · [更正](<https://doi.org/10.1039/c7mb90035j>) |
-| 2016 | 从中药数据库筛选候选化合物 | [论文](<https://doi.org/10.1038/srep25462>) · [更正](<https://doi.org/10.1038/srep34972>) |
-| 2012 | 舌苔观察与微生物研究的早期对照 | [论文](<https://doi.org/10.1038/srep00936>) · [更正](<https://doi.org/10.1038/srep01019>) |
+| 2021 | Mining a stroke knowledge graph from literature | [论文](<https://doi.org/10.1186/s12859-021-04292-4>) · [更正](<https://doi.org/10.1186/s12859-021-04502-z>) |
+| 2017 | The correlation between pulse diagnosis and constitution identification in traditional Chinese medicine | [论文](<https://doi.org/10.1016/j.ctim.2016.12.005>) · [更正](<https://doi.org/10.1016/j.ctim.2017.09.004>) |
+| 2017 | An integrated anti-arrhythmic target network of compound Chinese medicine Wenxin Keli revealed by combined machine learning and molecular pathway analysis [corrected] | [论文](<https://doi.org/10.1039/c7mb00003k>) · [更正](<https://doi.org/10.1039/c7mb90035j>) |
+| 2016 | In silico identification of anti-cancer compounds and plants from traditional Chinese medicine database | [论文](<https://doi.org/10.1038/srep25462>) · [更正](<https://doi.org/10.1038/srep34972>) |
+| 2012 | Integrating next-generation sequencing and traditional tongue diagnosis to determine tongue coating microbiome | [论文](<https://doi.org/10.1038/srep00936>) · [更正](<https://doi.org/10.1038/srep01019>) |
 | 2006 | TCM-ID 中医药信息数据库（NUS BIDD） | [论文](<https://doi.org/10.1038/sj.bjp.0706945>) · [更正](<https://doi.org/10.1111/bph.15297>) |
-| 2006 | TCM-ID 初版如何组织方剂、药材和成分 | [论文](<https://doi.org/10.1038/sj.bjp.0706945>) · [更正](<https://doi.org/10.1111/bph.15297>) |
+| 2006 | Database of traditional Chinese medicine and its application to studies of mechanism and to prescription validation | [论文](<https://doi.org/10.1038/sj.bjp.0706945>) · [更正](<https://doi.org/10.1111/bph.15297>) |
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)
