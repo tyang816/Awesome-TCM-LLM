@@ -2,19 +2,21 @@
 
 [All topics](Papers_EN.md) · [中文](Papers-eval.md) · [Research guide](https://tcmlm.cn/en/topics/tcm-assessment/)
 
-187 records. Jump to a year and expand it for primary links. Use the publication or release page for the original title and authors.
+190 records. Jump to a year and expand it for primary links. Use the publication or release page for the original title and authors.
 
-[2026 · 116](#year-2026) · [2025 · 37](#year-2025) · [2024 · 24](#year-2024) · [2023 · 10](#year-2023)
+[2026 · 118](#year-2026) · [2025 · 37](#year-2025) · [2024 · 24](#year-2024) · [2023 · 11](#year-2023)
 
 <a name="year-2026"></a>
 
 <details>
-<summary>2026 · 116</summary>
+<summary>2026 · 118</summary>
 
+- [*Zenodo*] **Domain-Specific LoRA Fine-Tuning of Open Multimodal LLMs for Korean Medicine: A Seven-Model Evaluation and Comparison of Two Dataset Versions** The preprint evaluates seven models on 517 Korean medicine and herbal pharmacy exam items, 450 control items and held-out generation tasks. [[DOI](https://doi.org/10.5281/zenodo.25782961)] [[Link](https://zenodo.org/records/25782961)] [[Dataset](https://huggingface.co/datasets/jonpark0/korean-medicine-sft-ko)] [[Link](https://huggingface.co/collections/jonpark0/lora-6b33d9b7a52a093d065fa8db)] [[DOI](https://doi.org/10.5281/zenodo.25782960)]
 - [*Zenodo*] **TCM-SD · group-controlled evaluation** Tests how well classifiers handle rare labels. Grouped evaluation separates calibration and abstention fitting. Synthetic checks are included. [[DOI](https://doi.org/10.5281/zenodo.25367336)] [[Link](https://zenodo.org/doi/10.5281/zenodo.25367336)] [[Companion data](https://arxiv.org/abs/2203.10839)] [[Link](https://zenodo.org/records/25367336)]
 - [*Technol Health Care*] **A vision-based projection and laser guidance system for back acupoint localization: system design and evaluation** The study evaluates back acupoint localization at both the image model and integrated projection system levels. [[DOI](https://doi.org/10.1177/09287329261515559)] [[Europe PMC](https://europepmc.org/article/MED/43208884)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43208884/)]
 - [*Curr Pharm Teach Learn*] **"Artificial natural intelligence"? Testing the ability of generative AI platforms to provide accurate medical advice about drug-herb interactions in a natural medicines course** Researchers compared ChatGPT 4.0 and Bard PaLM 2 with reference sources using risk categories and confusion matrices. Both often returned tentative answers. [[DOI](https://doi.org/10.1016/j.cptl.2026.102842)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43211277/)] [[Europe PMC](https://europepmc.org/article/MED/43211277)]
 - [*Zenodo*] **Comparison code for a Chinese medicine reporting audit** A two-cohort audit of Chinese medicine network pharmacology distinguishes planned analyses from later checks and figure preparation. [[DOI](https://doi.org/10.5281/zenodo.25316419)] [[Link](https://zenodo.org/records/25316419)] [[DOI](https://doi.org/10.5281/zenodo.25316418)]
+- [*Zenodo*] **Open-set medicinal plant recognition benchmark companion** Version 2 supplies duplicate checks for four image sources, reference evaluation code and operating-point calibration. Its partitions cover 1,972 images across 11 shared species. [[Version DOI](https://doi.org/10.5281/zenodo.25247299)] [[Link](https://zenodo.org/records/25247299)] [[DOI](https://doi.org/10.5281/zenodo.22640947)] [[Link](https://doi.org/10.5281/zenodo.25247601)]
 - [*arXiv*] **Chen C 等 2026：脉象能预测年龄吗？公开中医脉诊数据集的受试者级协变量控制重分析（arXiv）** Chen C et al. (arXiv:2612.27769, 17 Dec 2026): Subject-level, covariate-controlled re-analysis of a public TCM radial pulse-diagnosis dataset for vascular-age estimation. [[arXiv](https://arxiv.org/abs/2612.27769)] [[PDF](https://arxiv.org/pdf/2612.27769.pdf)]
 - [*JMIR Medical Informatics*] **Wu Q 等 2026：面向中医临床医案相似病例检索的结构感知临床证据检索框架（JMIR Med Inform）** Wu Q et al. (JMIR Med Inform, 16 Dec 2026, OA, PMC13876305): Structure-aware clinical evidence retrieval framework for similar-case search in TCM clinical case records. [[DOI](https://doi.org/10.2196/99934)] [[PMC](https://europepmc.org/articles/PMC13876305)]
 - **ONANAONA/provenance-tcm-graphrag** Official code, benchmarks, and evaluation artifacts for provenance-aware multi-source GraphRAG in transparent TCM consultation. [ONANAONA] [[Code](https://github.com/ONANAONA/provenance-tcm-graphrag)]
@@ -213,9 +215,10 @@
 <a name="year-2023"></a>
 
 <details>
-<summary>2023 · 10</summary>
+<summary>2023 · 11</summary>
 
 - [*PLOS Digit Health*] **GPT-4 can pass the Korean National Licensing Examination for Korean Medicine Doctors** The study compared prompting strategies on the Korean licensing examination. A 2025 correction concerns authorship details. Exam scores do not establish clinical competence. [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38100393/)] [[DOI](https://doi.org/10.1371/journal.pdig.0000416)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10723673/)] [[Correction](https://doi.org/10.1371/journal.pdig.0001000)] [[Europe PMC](https://europepmc.org/article/MED/38100393)] [[Link](https://pubmed.ncbi.nlm.nih.gov/40901813/)] [[v2](https://arxiv.org/abs/2303.17807v2)] [[Link](https://api.datacite.org/dois/10.48550/arxiv.2303.17807)]
+- [*Chinese Medicine*] **A quality-comprehensive-evaluation-index-based model for evaluating traditional Chinese medicine quality** Using licorice as a case study, the authors combine quality indicators associated with growing region, age and harvest season in a weighted index. [[DOI](https://doi.org/10.1186/s13020-023-00782-0)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37501143/)] [[Link](https://doi.org/10.6084/m9.figshare.23797295.v1)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10375775/)]
 - [*J Vis Exp*] **Objectification of Tongue Diagnosis in Traditional Medicine, Data Analysis, and Study Application** This video article compares tongue segmentation using pixel accuracy, recall and mean intersection over union. It discusses challenges under less controlled imaging conditions. [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37125807/)] [[DOI](https://doi.org/10.3791/65140)] [[Europe PMC](https://europepmc.org/article/MED/37125807)]
 - [*World Journal of Traditional Chinese Medicine*] **中医脉诊重测信度与评分者一致性** Test–retest reliability and inter-rater agreement of TCM pulse diagnosis by two practitioners on 300 participants. [[DOI](https://doi.org/10.4103/2311-8571.388728)]
 - **中医新冠文献 LLM 命名实体识别** Comparative study of LLMs for named entity recognition in TCM COVID-19 literature (preprint). [[DOI](https://doi.org/10.2196/preprints.54346)]

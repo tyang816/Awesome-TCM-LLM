@@ -2,15 +2,16 @@
 
 [全部方向](Papers.md) · [English](Papers-tool_EN.md) · [主站案例](https://tcmlm.cn/topics/source-map/)
 
-45 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
+46 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
 
-[2026 · 33](#year-2026) · [2025 · 7](#year-2025) · [2024 · 2](#year-2024) · [2023 · 3](#year-2023)
+[2026 · 33](#year-2026) · [2025 · 7](#year-2025) · [2024 · 3](#year-2024) · [2023 · 3](#year-2023)
 
 <a name="year-2026"></a>
 
 <details>
 <summary>2026 · 33</summary>
 
+- [*Zenodo*] **tcmnetpharma 网络药理学 R 工具包** 0.2.2 版公开了随包提供的 Shiny 前端源码，补充了构建校验和来源说明。R 代码适用 GPL-3.0-only，另行提供的 TCMNP 数据列 CC BY-NC-SA 4.0。 [[源码 DOI](https://doi.org/10.5281/zenodo.25825391)] [[更新说明](https://github.com/271705024/tcmnetpharma/blob/main/NEWS.md)] [[运行数据](https://doi.org/10.5281/zenodo.23681366)] [[历史 使用说明](https://github.com/271705024/tcmnetpharma/blob/eeb86b2f8c13c2e4cfac9532740c841a7e9c04e8/README.md)] [[历史 代码版本](https://github.com/271705024/tcmnetpharma/tree/eeb86b2f8c13c2e4cfac9532740c841a7e9c04e8)] [[历史 DATA-README.md](https://github.com/271705024/tcmnetpharma/blob/eeb86b2f8c13c2e4cfac9532740c841a7e9c04e8/inst/extdata/DATA-README.md)] [[历史 NEWS.md](https://github.com/271705024/tcmnetpharma/blob/eeb86b2f8c13c2e4cfac9532740c841a7e9c04e8/NEWS.md)] [[历史 代码许可](https://github.com/271705024/tcmnetpharma/blob/eeb86b2f8c13c2e4cfac9532740c841a7e9c04e8/LICENSE)] [[版本页](https://zenodo.org/records/25825391)] [[系列 DOI](https://doi.org/10.5281/zenodo.23688902)]
 - [*Zenodo*] **SafeKG 如何统计知识图谱遗漏的信息** 这份代码用越南传统医学知识图谱研究已导出的排序和分数，复算不同阅读量下可能遗漏多少信息。 [[DOI](https://doi.org/10.5281/zenodo.25538938)] [[文件目录](https://zenodo.org/records/25538938)] [[系列 DOI](https://doi.org/10.5281/zenodo.25538937)]
 - [*Zenodo*] **怎样评估医学模型知道何时暂不回答？** 作者公开了医学大模型拒答与置信度校准研究的代码和逐次实验记录，并在中医任务上检验。可对照见过与未见过的题目，检查模型选择回答时的正确率。 [[DOI](https://doi.org/10.5281/zenodo.25619480)] [[发布目录](https://zenodo.org/records/25619480)] [[系列 DOI](https://doi.org/10.5281/zenodo.25619479)] [[前版核对](https://doi.org/10.5281/zenodo.25205084)]
 - [*Fuyunxiong Beijing Health Technology Co., Ltd.*] **Meridian Bridge 离线穴位检索工具** 按编号、中文、拼音或英文找穴位。工具包附六张中英表，共 1,294 条记录。相同表格已按主题分别编目。 [Fuyunxiong Beijing Health Technology Co., Ltd.] [[DOI](https://doi.org/10.5281/zenodo.24554027)] [[项目说明](https://lieke-ai.com/mb/data/)] [[Zenodo](https://zenodo.org/records/24554027)]
@@ -31,7 +32,6 @@
 - [*Zenodo*] **CFHR-TCM 的共现特征实验代码** 归档版本保留 CFHR-TCM 的实现，可沿代码追查历史记录怎样转成症状与药物的共现特征，再进入排序模型。 [[DOI](https://doi.org/10.5281/zenodo.18503070)] [[文件目录](https://zenodo.org/records/18503070)] [[系列 DOI](https://doi.org/10.5281/zenodo.18502675)] [[GitHub](https://github.com/clying1115/CFHR-TCM/tree/v1.0.0)] [[早期登记](https://doi.org/10.5281/zenodo.18503025)]
 - [*Zenodo*] **中风医案实体识别实验材料** 存档题名列出代码、数据和模型权重，目录显示一个约 3.13 GB 的 ZIP。研究比较了扩充训练样本和调整损失权重的做法。 [[DOI](https://doi.org/10.5281/zenodo.18344763)] [[登记页](https://zenodo.org/records/18344763)] [[系列 DOI](https://doi.org/10.5281/zenodo.18344762)]
 - [*GitHub*] **舌面四类特征检测的训练配置** 论文指定的 YOLOv4-tiny 配置与命令示例。支持核对训练入口，未公开医院的舌像。 [[项目](https://github.com/changwsh12/Tongue-feature-detection)] [[核对版本](https://github.com/changwsh12/Tongue-feature-detection/tree/2fd4bbf782dc832f9de795647de9b7718fe59b33)]
-- [*GitHub*] **tcmnetpharma 网络药理学 R 工具包** 工具包提供中药网络药理学分析和可视化。数据说明单列各表来源、整理口径和版本日期。 [[使用说明](https://github.com/271705024/tcmnetpharma/blob/eeb86b2f8c13c2e4cfac9532740c841a7e9c04e8/README.md)] [[代码版本](https://github.com/271705024/tcmnetpharma/tree/eeb86b2f8c13c2e4cfac9532740c841a7e9c04e8)] [[DATA-README.md](https://github.com/271705024/tcmnetpharma/blob/eeb86b2f8c13c2e4cfac9532740c841a7e9c04e8/inst/extdata/DATA-README.md)] [[NEWS.md](https://github.com/271705024/tcmnetpharma/blob/eeb86b2f8c13c2e4cfac9532740c841a7e9c04e8/NEWS.md)] [[代码许可](https://github.com/271705024/tcmnetpharma/blob/eeb86b2f8c13c2e4cfac9532740c841a7e9c04e8/LICENSE)]
 - [*GitHub*] **tcm-cli** 在终端里用自然语言查中医。可以问方剂组成、从症状看证候，也可以核配伍。需要 Python 3.10 以上和一个大模型接口密钥。本地数据可以用命令拉下来，包括药材、方剂，以及 TCMSP、TCMID 等。许可是 MIT。仓库建于 2026 年 2 月。 [[代码](https://github.com/tigerneil/tcm-cli)]
 - [*GitHub*] **WSTMD 齿痕舌弱监督识别项目** 论文作者在文中指向 WSTMD。此次能核实项目和代码版本，README 仅显示项目名，复现条件尚待核查。 [[项目](https://github.com/Lsx0802/WSTMD)] [[核对版本](https://github.com/Lsx0802/WSTMD/tree/0630dfd30c933401d3f4391777bf96e88ae24d6b)]
 - [*GitHub*] **TCM-EviBase 证据检索与部署工具** 仓库列出检索服务、数据库部署设置和 PMTSP 模块。查一条中药与靶点的关系时，可先分清文献记录和计算结果。 [[使用说明](https://github.com/TCM-EviBase/TCM-EviBase/blob/c5a3ce86edfe494c2677990010e4c841e6eeb20a/README.md)] [[代码版本](https://github.com/TCM-EviBase/TCM-EviBase/tree/c5a3ce86edfe494c2677990010e4c841e6eeb20a)] [[DATA_AVAILABILITY.md](https://github.com/TCM-EviBase/TCM-EviBase/blob/c5a3ce86edfe494c2677990010e4c841e6eeb20a/DATA_AVAILABILITY.md)] [[docker-compose.yml](https://github.com/TCM-EviBase/TCM-EviBase/blob/c5a3ce86edfe494c2677990010e4c841e6eeb20a/docker-compose.yml)] [[v1.0.0](https://github.com/TCM-EviBase/TCM-EviBase/tree/5b07d8467340b0303325551c758bbd3349e211a2)] [[代码许可](https://github.com/TCM-EviBase/TCM-EviBase/blob/c5a3ce86edfe494c2677990010e4c841e6eeb20a/LICENSE)]
@@ -67,9 +67,10 @@
 <a name="year-2024"></a>
 
 <details>
-<summary>2024 · 2</summary>
+<summary>2024 · 3</summary>
 
 - [*GitHub*] **以《本草纲目》做问答微调的项目** 项目从《本草纲目》条目组织问答，目录列出表格转换、数据划分和两套 InternLM 系列微调配置。 [[GitHub](https://github.com/xiaomile/ChineseMedicalAssistant)] [[固定版本](https://github.com/xiaomile/ChineseMedicalAssistant/tree/5ae5805ccabe0378e60ffd71d90baa99b4435b37)] [[项目说明](https://github.com/xiaomile/ChineseMedicalAssistant/blob/5ae5805ccabe0378e60ffd71d90baa99b4435b37/README.md)]
+- [*TELKOMNIKA*] **SYNDIAG: an expert system for disease syndrome diagnosis of traditional Vietnamese medicine** 论文介绍越南传统医学证候的知识库、推理和解释模块，并报告医师初评。Zenodo 虽将条目标为数据集，目录仅列论文 PDF，尚未确认规则库或程序公开。 [[论文](https://doi.org/10.12928/telkomnika.v22i5.25831)] [[期刊页](https://telkomnika.uad.ac.id/index.php/TELKOMNIKA/article/view/25831)] [[作者存档](https://zenodo.org/records/14090014)]
 - [*IEEE International Conference on Computational Intelligence and Applications (IC*] **IC-BERT: An Instruction Classifier Model Alleviates the Hallucination of Large Language Models in Traditional Chinese Medicine** IC-BERT用BERT文本过滤器限制中医大模型可回答的问题范围，以减少超出能力范围时生成虚假事实。 [Hainan University] [[DOI](https://doi.org/10.1109/iccia62557.2024.10719061)]
 
 </details>

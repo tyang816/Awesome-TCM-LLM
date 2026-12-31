@@ -2,9 +2,9 @@
 
 [全部方向](Papers.md) · [English](Papers-prescription_EN.md) · [主站案例](https://tcmlm.cn/topics/prescription-ranking/)
 
-269 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
+271 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
 
-[2027 · 10](#year-2027) · [2026 · 105](#year-2026) · [2025 · 69](#year-2025) · [2024 · 45](#year-2024) · [2023 · 40](#year-2023)
+[2027 · 10](#year-2027) · [2026 · 107](#year-2026) · [2025 · 69](#year-2025) · [2024 · 45](#year-2024) · [2023 · 40](#year-2023)
 
 <a name="year-2027"></a>
 
@@ -28,13 +28,14 @@
 <a name="year-2026"></a>
 
 <details>
-<summary>2026 · 105</summary>
+<summary>2026 · 107</summary>
 
 - [*Journal of Pain Research*] **Li H 等 2026：基于君臣佐使启发的网络药理学框架解析胃肠癌术后多模式镇痛与逆向筛选中药成分（Journal of Pain Research）** Li H、Wang G、Ge M、Jiang Z 等（南京中医药大学附属医院药学部）在 Journal of Pain Research 2026年第19卷发表《A Jun-Chen-Zuo-Shi-Inspired Network Pharmacology Framework for Interpreting Multimodal Analgesia an… [南京中医药大学附属医院] [[DOI](https://doi.org/10.2147/jpr.s659305)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13863318/)]
 - [*Zenodo*] **TCM-QM data processing tools** 用于整理计算输出、核对表格和重现论文中的分析。Zenodo 条目版本为 1.0.0，说明提到的研究脚本为 1.1.2。条目标注 MIT，文件当前受限。 [[版本记录](https://doi.org/10.5281/zenodo.25030799)] [[配套数据](https://doi.org/10.5281/zenodo.25010167)] [[版本页面](https://zenodo.org/records/25030799)]
 - [*FIT.IUH SSRC 2026 · 2(2)*] **VietHerb70 怎样用专家复核扩充药用植物照片** 系统给出三个候选物种，经专家审核后再入库。论文报告 70 种植物、23,574 张图，比较 3 种冻结的视觉模型和 5 个分类器。 [[会议](https://ssrc.fit.iuh.edu.vn/conf/article/view/324)]
 - [*Pharmaceuticals*] **Han F 等 2026：CPMADR-Net——融合处方剂量与多跳路径的中成药不良反应预测（Pharmaceuticals）** 韩芳芳（Fangfang Han）、刘景新（Jingxin Liu）、吴嘉瑞（Jiarui Wu）、蔡永铭（Yongming Cai）在 Pharmaceuticals 2026年第19卷第12期发表《CPMADR-Net: Predicting Adverse Drug Reactions of Chinese Patent Medicines by In… [广东药科大学，北京中医药大学] [[论文](https://www.mdpi.com/1424-8247/19/12/1954)] [[PDF](https://www.mdpi.com/1424-8247/19/12/1954/pdf)] [[DOI](https://doi.org/10.3390/ph19121954)]
 - [*Comput Biol Chem*] **阿尔及利亚唇形科植物的叶片分类和文献查证** 研究汇总三个公开来源的 19,145 张照片，先做叶片分类，再从文献梳理候选成分和待验证的研究假设。 [[DOI](https://doi.org/10.1016/j.compbiolchem.2026.109617)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43143019/)] [[Europe PMC](https://europepmc.org/article/MED/43143019)]
+- [*Zenodo*] **中药靶点集合富集偏差评估工具** 工具构造规模或属性相近的对照集合，并区分共享靶点与药材特有靶点，帮助检查数据库条目重复对富集信号的影响。 [[版本 DOI](https://doi.org/10.5281/zenodo.24777886)] [[版本页](https://zenodo.org/records/24777886)] [[系列 DOI](https://doi.org/10.5281/zenodo.24777885)] [[项目](https://github.com/hanghang20220428/tcmbias)]
 - [*Zenodo*] **比较美日两套报告库的草药心律失常信号** 存档提供 R 代码和汇总结果，用于比较美国和日本报告库中与草药相关的心律失常报告。 [[DOI](https://doi.org/10.5281/zenodo.24720370)] [[存档](https://zenodo.org/records/24720370)]
 - [*BMC Medicine*] **The SOLID-TCM statement: reporting guideline for real-world observational studies of traditional Chinese medicine formulas** Qi Yana、Li Ling、Tan Jing 等与通讯作者 Yu Jiajie、Sun Xin 在 BMC Medicine 发表报告规范（Guideline），提出 SOLID-TCM Statement，用于规范中药方剂真实世界观察性研究的报告。 [West China Hospital, Sichuan University] [[论文](https://link.springer.com/article/10.1186/s12916-026-05443-1)] [[DOI](https://doi.org/10.1186/s12916-026-05443-1)]
 - [*Frontiers in Pharmacology*] **Cui Y 等 2026：辅助中药注射剂与缺血性卒中后90天再入院及死亡率关联——结合机器学习的真实世界研究（Frontiers in Pharmacology）** Cui Y、Zhi P、Xue G、Yuan K 等（山西中医药大学等）在 Frontiers in Pharmacology 2026年第17卷发表《Association of adjunctive traditional Chinese medicine injections with 90-day readmission and mortality… [山西中医药大学] [[DOI](https://doi.org/10.3389/fphar.2026.1825999)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13852703/)]
@@ -57,6 +58,7 @@
 - [*PLoS One*] **不同数据库会给出相同的草药相互作用提示吗** 研究比较受访者报告的草药使用情况和多套查询工具的提示，用一致性指标检查工具之间的差异。 [[DOI](https://doi.org/10.1371/journal.pone.0355046)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42536629/)] [[Europe PMC](https://europepmc.org/article/MED/42536629)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13426966/)]
 - [*Journal of Medical Theory and Technology*] **用深度学习识别复杂背景中的藏药饮片** 作者报告将 32 类藏药的 3,200 张原图扩增到 22,400 张。存档列出的文件只有论文，未见独立图像集。 [[DOI](https://doi.org/10.5281/zenodo.21635746)] [[Zenodo](https://zenodo.org/records/21635746)] [[期刊](https://airelaphimalogy.com/medicine/)]
 - [*Foods*] **怎样用挥发性成分区分黄芪的栽培方式** 研究比较两种挥发性指纹测量方法，再用随机森林、支持向量机等模型区分不同栽培方式的黄芪样品。 [[DOI](https://doi.org/10.3390/foods15152624)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42587884/)] [[Europe PMC](https://europepmc.org/article/MED/42587884)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13465424/)]
+- [*Zenodo*] **药用种子图像分类归因分析代码** 代码用于比较卷积神经网络的归因图与预先定义的图像描述量。第 1 版另附配置、说明和校验程序，配套图像独立存档。 [[版本 DOI](https://doi.org/10.5281/zenodo.21537321)] [[版本页](https://zenodo.org/records/21537321)] [[系列 DOI](https://doi.org/10.5281/zenodo.21537320)] [[代码库](https://github.com/sgn08178-bit/medicinal-seed-attribution-descriptors)] [[配套图像](https://doi.org/10.5281/zenodo.21537568)]
 - [*Front Plant Sci*] **用可见光和近红外图像识别陈皮霉变** 研究使用 26 个中心波长采集陈皮图像，比较多种算法。改进的 Inception ResNet 在独立测试中的准确率约为 94%。 [[DOI](https://doi.org/10.3389/fpls.2026.1883465)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42558629/)] [[Europe PMC](https://europepmc.org/article/MED/42558629)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13437627/)]
 - [*Current Bioinformatics*] **Song, Li and Yang 2026: Leveraging Graph Attention Networks for Identification of Disease-related Active Compounds in Traditional Chinese Medicine** 枣庄学院信息科学与工程学院宋丹、李亚东与杨斌（通讯）在 Current Bioinformatics 发表论文，提出基于图注意力网络的分子识别模块 GATMI，用图结构表示化合物并提取空间结构深层特征，以筛选与疾病相关的中药活性成分，并构建了新冠肺炎、糖尿病和荨麻疹三个疾病相关数据集。 [Zaozhuang University] [[论文](https://www.eurekaselect.com/article/157056)] [[DOI](https://doi.org/10.2174/0115748936435970260116114600)]
 - [*Molecules*] **用少量光谱波段辨认党参和枳壳相关样本** 研究以 31 个波段的灰度均值作为输入，在局部区域和整份样本两个层面检验模型。 [[DOI](https://doi.org/10.3390/molecules31142444)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42513128/)] [[Europe PMC](https://europepmc.org/article/MED/42513128)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13415804/)]

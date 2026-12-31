@@ -1987,7 +1987,7 @@ ds-tw-tcm-cot:
 ds-tcm-humanities-mcq:
   summary_en: Multiple-choice questions on medical humanities, ethics, and physician regulations, curated by the Traditional Chinese Medicine Language Model Team; the card marks the size as under 1,000.
 ds-tcm-formula-names:
-  summary_en: Cross-linguistic table of TCM formula names in Chinese, Japanese Kampo, Korean Han medicine, and English, compiled from official formularies and clinical references in Taiwan.
+  summary_en: The table maps formula names across Chinese, Japanese Kampo, Korean medicine and English. It distinguishes established English names, descriptive translations and missing equivalents. The two archived spreadsheets differ in size and the rights statements need clarification.
 ds-tcm-semkg-v2:
   summary_en: This graph links diseases, patterns, symptoms and herbs through node and edge tables. Compare the derived herb–efficacy deposit to trace the source of efficacy labels.
 ds-tcm-term-llm-eval:
@@ -2381,7 +2381,7 @@ wenre-shanghan-net:
 sd-longtail-kg:
   summary_en: Knowledge-graph-enhanced long-tail learning for traditional Chinese medicine syndrome differentiation.
 tcmkd:
-  summary_en: A proofread platform of syndromes, formulas, Chinese patent drugs, medicinal materials, ingredients, targets, and diseases, with mining, enrichment, and network analysis. https://cbcb.cdutcm.edu.cn/TCMKD/
+  summary_en: TCMKD links seven manually checked record types, from syndromes and formulas to compounds, targets and diseases. Its tools support mining, enrichment analysis and comparisons of network locations.
 tcm-bert-cnn-sd:
   summary_en: BERT and a convolutional network that map symptoms to multiple syndromes, using expert knowledge from public guidelines and textbooks and ten-fold cross-validation.
 acu-gnn-bert:
@@ -2706,7 +2706,7 @@ person-xu-haiyu:
   - Institute of Chinese Materia Medica, China Academy of Chinese Medical Sciences
 person-wen-chuanbiao:
   name_en: Chuanbiao Wen
-  summary_en: Doctoral supervisor at Chengdu University of Traditional Chinese Medicine. His group builds high-quality datasets for TCM AI models and TCM AIGC; the dataset was selected for the national AI medical-device challenge.
+  summary_en: Doctoral supervisor at Chengdu University of Traditional Chinese Medicine. The university identifies Wen as executive director of an institute for intelligent TCM devices and describes the team’s decision support platform for evidence-based acupuncture and datasets for TCM AI.
   orgs_en:
   - Chengdu University of Traditional Chinese Medicine
 person-liu-baoyan:
@@ -2790,7 +2790,7 @@ person-wang-yinglong:
   - Qilu University of Technology (Shandong Academy of Sciences)
 person-chen-wei:
   name_en: Wei Chen
-  summary_en: Chengdu University of Traditional Chinese Medicine identifies Wei Chen as the team lead for Bencao Zhiku, which combines graph retrieval and language generation across the herbal supply chain.
+  summary_en: Professor, doctoral supervisor and postdoctoral adviser at Chengdu University of Traditional Chinese Medicine. Chen led technical development of the Bencao Zhiku language model and was a co-corresponding author with Chi Song on the TCMKD knowledge discovery paper.
   orgs_en:
   - Chengdu University of Traditional Chinese Medicine
 person-gu-xiaohong:
@@ -3223,8 +3223,8 @@ person-he-jian:
   orgs_en:
   - Zhongyi Online
 person-ren-yi:
-  name_en: Yi Ren
-  summary_en: A VBData interview identifies Yi Ren as chief technology officer of Zhongyi Online and discusses the team’s model deployment and fine-tuning work.
+  name_en: Yi Ren (Zhongyi Online)
+  summary_en: A June 2016 VBData profile identifies Yi Ren as chief technology officer of Zhongyi Online. A later report describes the team’s work on model deployment and fine-tuning.
   orgs_en:
   - Zhongyi Online
 person-zhang-yangqing:
@@ -3238,8 +3238,8 @@ person-wang-ke:
   orgs_en:
   - iFlytek
 person-li-li:
-  name_en: Li Li
-  summary_en: Dean of iFlytek's higher-education institute. Works with universities on the Xinhuo Zhongguoyao model.
+  name_en: Li Li (iFLYTEK)
+  summary_en: A Beijing University of Chinese Medicine report identifies Li Li as head of iFLYTEK’s higher education research institute during a visit focused on AI in education and language models for Chinese materia medica.
   orgs_en:
   - iFlytek
 person-yan-peng:
@@ -3295,9 +3295,9 @@ person-zhang-ronghua:
   - Jinan University
 person-xing-guoliang:
   name_en: Guoliang Xing
-  summary_en: Professor of information engineering at The Chinese University of Hong Kong. His team built OpenTCM, a graph-retrieval model for TCM knowledge and diagnosis.
+  summary_en: Professor in the Department of Information Engineering at the Chinese University of Hong Kong. Xing coauthored the OpenTCM paper on graph-based retrieval for Chinese medicine, which won the Best Paper Award at BIGCOM 2025.
   orgs_en:
-  - The Chinese University of Hong Kong
+  - Department of Information Engineering, The Chinese University of Hong Kong
 person-shen-jiangang:
   name_en: Jiangang Shen
   summary_en: Professor in the School of Chinese Medicine, The University of Hong Kong. Uses AI to recognize TCM pulse patterns and their links to constitution.
@@ -3349,15 +3349,15 @@ person-ouyang-le:
   orgs_en:
   - Shenzhen University
 person-jiang-tao:
-  name_en: Tao Jiang
-  summary_en: Professor, doctoral supervisor, and dean of the School of Intelligent Medicine, Chengdu University of Traditional Chinese Medicine. Contributed to the Tianhui TCM model and intelligent TCM devices.
+  name_en: Tao Jiang (Chengdu University of TCM)
+  summary_en: Professor at Chengdu University of Traditional Chinese Medicine and supervisor of doctoral and master’s students. Jiang directs the Sichuan engineering research center for AI in Chinese medicine and studies diagnostic and treatment robots that use data from the four examinations.
   orgs_en:
   - School of Intelligent Medicine, Chengdu University of Traditional Chinese Medicine
 person-wang-dexian:
   name_en: Dexian Wang
-  summary_en: Associate professor and master's supervisor at Chengdu University of Traditional Chinese Medicine. Works on intelligent acupuncture prescription recommendation.
+  summary_en: Associate professor and master’s supervisor at Chengdu University of Traditional Chinese Medicine. Wang studies intelligent acupuncture, the documentation of senior practitioners’ expertise and multimodal medical data, with methods including knowledge graphs, federated learning and large models.
   orgs_en:
-  - Chengdu University of Traditional Chinese Medicine
+  - School of Intelligent Medicine, Chengdu University of Traditional Chinese Medicine
 person-li-li-swu:
   name_en: Li Li
   summary_en: Professor and doctoral supervisor at Southwest University. Corresponding author of the TCM model TCM-R1. The profile covers machine learning, the semantic web and social network analysis. It describes assistantships and exchanges, subject to the arrangements for each year.
@@ -3585,8 +3585,8 @@ person-wang-yi-zju:
   orgs_en:
   - College of Pharmaceutical Sciences, Zhejiang University
 person-chen-xinlin-longhua:
-  name_en: Xinlin Chen
-  summary_en: President of Longhua Hospital, Shanghai University of Traditional Chinese Medicine. Leads a multimodal TCM diagnosis agent and the hospital digital program.
+  name_en: Xinlin Chen (Longhua Hospital)
+  summary_en: President of Longhua Hospital, Shanghai University of Traditional Chinese Medicine. A June 2026 university report describes Chen’s remarks on collaboration in AI, health data platforms and clinical translation.
   orgs_en:
   - Longhua Hospital, Shanghai University of Traditional Chinese Medicine
 person-jia-yongzhe:
@@ -3891,8 +3891,8 @@ person-yang-xuezhi:
   orgs_en:
   - Beijing University of Chinese Medicine
 person-wang-qi-bucm:
-  name_en: Qi Wang
-  summary_en: Academician of the Chinese Academy of Engineering and National TCM Master at Beijing University of Chinese Medicine. Built the TCM constitution identification system and its digital monitoring.
+  name_en: Qi Wang (Beijing University of Chinese Medicine)
+  summary_en: Lifetime professor and doctoral supervisor at Beijing University of Chinese Medicine and a member of the Chinese Academy of Engineering. The university lists Wang as director of a key laboratory for TCM constitution identification.
   orgs_en:
   - Beijing University of Chinese Medicine
 person-wang-junwen:
@@ -3967,7 +3967,7 @@ person-wang-zhibin:
   - Beijing Tongrentang Research Institute
 person-chen-shilin:
   name_en: Shilin Chen
-  summary_en: Chief professor at Chengdu University of Traditional Chinese Medicine and chief researcher at the China Academy of Chinese Medical Sciences. Founded herbgenomics and built the Bencao Think Tank industry model.
+  summary_en: Chief professor at Chengdu University of Traditional Chinese Medicine and a doctoral supervisor in Chinese materia medica resources. According to the university, Shilin Chen headed the Bencao Zhiku language model project announced in 2024, with Wei Chen as technical lead.
   orgs_en:
   - Chengdu University of Traditional Chinese Medicine
   - China Academy of Chinese Medical Sciences
@@ -4098,8 +4098,8 @@ person-li-wenlong:
   orgs_en:
   - College of Pharmaceutical Engineering of Traditional Chinese Medicine, Tianjin University of Traditional Chinese Medicine
 person-yu-yang:
-  name_en: Yang Yu
-  summary_en: Assistant researcher at Tianjin University of Traditional Chinese Medicine. Co-supervises machine-vision modeling and digital twins for drying processes.
+  name_en: Yang Yu (Tianjin University of TCM)
+  summary_en: Member of the intelligent manufacturing teaching group at Tianjin University of Traditional Chinese Medicine. The school credits Yu as a co-corresponding author on droplet drying models and describes work on vacuum belt drying of licorice and digital twins.
   orgs_en:
   - College of Pharmaceutical Engineering of Traditional Chinese Medicine, Tianjin University of Traditional Chinese Medicine
 person-shi-xinyuan:
@@ -4919,7 +4919,10 @@ person-ye-huaqun:
 person-wang-qiujie:
   summary_en: Director of the Medical Informatics teaching group at Chongqing College of Traditional Chinese Medicine and a council member of the CACMS Information Society AI branch; teaches foundations of TCM AI and works on healthcare data analysis.
 person-chen-hongkai:
-  summary_en: Research Assistant Professor in Information Engineering at CUHK and a corresponding author of OpenTCM, a GraphRAG-based TCM knowledge retrieval and diagnosis system.
+  summary_en: Research assistant professor in the Department of Information Engineering at the Chinese University of Hong Kong. Chen is the corresponding author of the OpenTCM preprint on graph-based retrieval and large language models for Chinese medicine.
+  name_en: Hongkai Chen
+  orgs_en:
+  - Department of Information Engineering, The Chinese University of Hong Kong
 person-khoo-christopher:
   summary_en: Associate professor at NTU's Wee Kim Wee School of Communication and Information; leads the Polyglot Asian Medicine Knowledge Graph of traditional and herbal medicines in maritime Southeast Asia.
 fu-tcm-27b:
@@ -5857,7 +5860,7 @@ person-li-yuefeng:
   orgs_en: '[''School of Pharmacy, Gansu University of Chinese Medicine'']'
 ds-tcmnp:
   name_en: TCMNP (tcmnetpharma runtime dataset)
-  summary_en: Both TCMNP deposits for tcmnetpharma use the label v1.3.0 and list 19 tables. Mirror file identifiers differ. Cite the specific deposit DOI and check upstream terms.
+  summary_en: All 20 file names, sizes and listed MD5 values agree across the Zenodo deposits. Each Hugging Face mirror lists 19 tables. Their herb–molecule–target tables differ in size and LFS identifier, so cite the exact release used.
   orgs_en: '[''Haihe Laboratory of Modern Chinese Medicine, Tianjin University of Traditional Chinese Medicine'']'
 hf-deeppulse:
   name_en: DeepPulse 80B Instruct and Thinking
@@ -6898,7 +6901,8 @@ paper-mratts-an-mr-based-acupoint-therapy-training-sys-2026-99891cbc:
   name_en: 'MRATTS: An MR-Based Acupoint Therapy Training System with Real-Time Acupoint Detection and Evaluation Standards'
 hf-traditional-chinese-medicine-agent-2025-14dd6cab:
   summary_en: The repository lists retrieval and application code for a Chinese medicine agent. No standalone model weights were identified in the file listing.
-ds-zenodo-ml-tcmnetpharma-tcmnp-traditional-chinese-2026-a3233a2b: TCMNetPharma (TCMNP v1.3.0) multi-source Traditional Chinese Medicine network pharmacology dataset on Hugging Face (Dec 2026).
+ds-zenodo-ml-tcmnetpharma-tcmnp-traditional-chinese-2026-a3233a2b:
+  summary_en: This mirror corresponds to the second TCMNP deposit. Its herb–molecule–target table has 96,753,237 bytes, compared with 119,847,900 in the other mirror. Cite the mirror revision as well as the dataset DOI.
 ds-xsw22-traditional-chinese-medicine-dataset-pretr-2026-67a6c607:
   summary_en: Traditional Chinese Medicine Chinese pretraining corpus hosted on Hugging Face (Jun 2026).
   name_en: xsw22/Traditional-Chinese-Medicine-Dataset-Pretrain
@@ -7186,7 +7190,7 @@ ds-shizhengpt-derived-kb:
   summary_en: A third party indexes text, vectors and images derived from ShizhenGPT source materials. Cite both the original and the derived release.
 ds-tcmindex-hub:
   name_en: TCM Index multilingual topic directory
-  summary_en: The publisher reports 30,324 topics. This catalogue provides separate version and unit checks for 21. Records can overlap across topics.
+  summary_en: The publisher reports 30,324 topics. This catalogue documents versions, counting units and source links for 31 topics. Their records can overlap.
 repo-lingshu-smart-link:
   name_en: LingshuSmartLink
   summary_en: This LangChain project combines classical text processing with a multimodal consultation workflow coordinated by several agents. No license was identified in the repository metadata.
@@ -7431,7 +7435,7 @@ ds-sciencedb-tongue-1194:
   summary_en: The collection pairs 1,194 tongue images with six attributes, questionnaire information and an agreement assessment for three specialist annotators. First registered in 2023 and updated to V4 in 2026 under CC BY-NC-ND 4.0.
 ds-freqyolo-tongue-coating:
   name_en: 'FreqYOLO: Source Code and Tongue Coating Dataset for Frequency-Domain Enhanced Lightweight Object Detection'
-  summary_en: This lightweight YOLO12 study analyzes tongue coating. Compare Figshare v1 with the similarly titled Zenodo record. DataCite lists CC BY 4.0 while Figshare returned an empty license field. Check code and image terms separately.
+  summary_en: The tongue-coating images and YOLO12 code come in two archives. The file names, sizes and reported MD5 values match across Figshare and Zenodo. Zenodo lists CC BY 4.0. The Figshare API returns an empty licence field.
 ds-chiba-igaku-genshi:
   name_en: Igaku genshi — Pulse Diagnosis and Medical Diagrams in Edo Japan (1728)
   summary_en: The two-volume 1728 work includes pulse terminology and medical diagrams. The edition links text to 69 source images and flags uncertain readings and name variants. Human review of the AI-assisted transcription is incomplete. Scans remain with the library. 0.2.1 records 1 correction against scans.
@@ -7805,10 +7809,10 @@ person-jiang-tao-shutcm:
   orgs_en:
   - School of Traditional Chinese Medicine, Shanghai University of Traditional Chinese Medicine
 person-zhang-pengfei-cdutcm:
-  name_en: Zhang Pengfei
-  summary_en: Master’s supervisor. Chengdu Medical College lists Zhang as an associate research fellow at Chengdu University of TCM. Topics include machine learning in Chinese medicine and multimodal data integration.
+  name_en: Pengfei Zhang
+  summary_en: Distinguished professor leading the Multimodal Medical Intelligence and Multigranular Cognitive Computing group (MAGIC Lab) at Chengdu University of Traditional Chinese Medicine. Zhang supervises academic master’s students in TCM AI and professional master’s students in biology and medicine, with an additional master’s supervision appointment at Chengdu Medical College.
   orgs_en:
-  - Chengdu University of Traditional Chinese Medicine
+  - School of Intelligent Medicine, Chengdu University of Traditional Chinese Medicine
 person-tan-chaoqun:
   name_en: Tan Chaoqun
   summary_en: A master’s supervisor studying botanical identification and quality assessment using images and chemical measurements. Publications cover medicinal plant recognition and few-shot learning of additional species.
@@ -7886,7 +7890,7 @@ ds-cwf-validation:
   summary_en: The public deposit is a validation subset with coded symptoms, diseases and herbs. The authors require an academic request for the full dataset and graph. The collection size is not the download size.
 ds-apical-literature-49:
   name_en: Forty-nine prescriptions abstracted from the apical periodontitis literature
-  summary_en: The authors extracted 49 formulas from 47 studies, with standardised herb names and routes of administration. This collection describes published studies rather than longitudinal patient visits.
+  summary_en: Mendeley Data version 4 lists one spreadsheet with 49 literature-derived prescriptions, standardised herb names and routes of administration. The description still mentions version 3. Cite the precise version DOI.
 ds-shanghai-consumption:
   name_en: Shanghai Chinese medicine utilisation data, version 2
   summary_en: Version 2 reports annual consumption, days of use and average daily use for 16 selected medicines and for the broader collection. Preserve the geographic and sampling context.
@@ -12504,7 +12508,7 @@ paper-pmid-21954670:
   summary_en: Instrument-based observations from four diagnostic modalities were combined for pattern classification in 506 patients with heart-system conditions.
 ds-chiba-tenbun-ian:
   name_en: Tenbun ian, 1773 edition, column-aligned transcription
-  summary_en: The transcription aligns 70 views of the 1773 casebook with column readings and corrections for comparison of kana, marginal glosses and editorial changes.
+  summary_en: The transcription aligns 70 views of the 1773 casebook with column readings and corrections for comparison of kana, marginal glosses and editorial changes. Version 0.2.1 incorporates 1 correction based on the scans.
 ds-chiba-chisokusai-iben:
   name_en: Chisokusai iben, transcription of a white-on-black facsimile
   summary_en: The transcription aligns 16 views of a medical essay with inscriptions and variant forms. The catalogue, title leaf and main text use different titles.
@@ -12747,7 +12751,7 @@ ds-chiba-300054888:
   summary_en: Kato arranges passages by six channels and discusses historical measures. Compare heading-based retrieval with text search. The source has 72 images. AI-assisted text has not received complete manual proofreading.
 ds-chiba-300055392:
   name_en: Seishū sensei idan bassui · Chiba transcription
-  summary_en: The manuscript combines excerpts, appended texts and questions. Attribute each exchange to its speaker. The source has 50 images. AI-assisted text has not received complete manual proofreading.
+  summary_en: The manuscript combines excerpts, appended texts and questions. Attribute each exchange to its speaker. The source has 50 images. AI-assisted text has not received complete manual proofreading. Version 0.2.1 incorporates 7 corrections based on the scans.
 ds-chiba-300055444:
   name_en: Seki idan · Chiba transcription
   summary_en: Hata quotes Idan before responding. Layout helps distinguish the cited position from the critic's own argument. The source has 47 images. AI-assisted text has not received complete manual proofreading. 0.2.1 records 1 correction against scans.
@@ -12780,7 +12784,7 @@ ds-chiba-300055495:
   summary_en: This directory includes a handwritten appendix on the Shanghan and Jingui texts. Mark the appendix separately from the roster. The source has 40 images. AI-assisted text has not received complete manual proofreading.
 ds-chiba-300054849:
   name_en: Shōkanron mojikō and Supplement · Chiba transcription
-  summary_en: Ito examines variant wording and earlier notes in a main text and supplement. Distinguish the printed character from proposed readings. The source has 165 images. AI-assisted text has not received complete manual proofreading.
+  summary_en: Ito examines variant wording and earlier notes in a main text and supplement. Distinguish the printed character from proposed readings. The source has 165 images. AI-assisted text has not received complete manual proofreading. Version 0.2.1 incorporates 2 corrections based on the scans.
 ds-chiba-300054994:
   name_en: Kitayama iwa · Chiba transcription
   summary_en: Three volumes of essays retain headings and handwritten numbering. Test whether a title query retrieves the right page. The source has 99 images. AI-assisted text has not received complete manual proofreading. 0.2.1 records 1 correction against scans.
@@ -12792,13 +12796,13 @@ ds-chiba-300055276:
   summary_en: The work compares Chinese and Western medical terminology. Locate translated terms separately in prefaces and main text. The source has 38 images. AI-assisted text has not received complete manual proofreading. 0.2.1 records 2 corrections against scans.
 ds-chiba-300055350:
   name_en: Kotsudo seigo zusetsu · Chiba transcription
-  summary_en: Diagrams, tables and prose present historical body measurements. Slanting and horizontal labels provide layout tests. The source has 40 images. AI-assisted text has not received complete manual proofreading.
+  summary_en: Diagrams, tables and prose present historical body measurements. Slanting and horizontal labels provide layout tests. The source has 40 images. AI-assisted text has not received complete manual proofreading. Version 0.2.1 incorporates 3 corrections based on the scans.
 ds-chiba-300055148:
   name_en: Shokui yōhen (Shokui yōron) · Chiba transcription
   summary_en: Food terms are grouped by category and accompanied by Japanese readings. Match headings, names and glosses for multilingual retrieval. The source has 57 images. AI-assisted text has not received complete manual proofreading.
 ds-chiba-300054556:
   name_en: Benseki idan · Chiba transcription
-  summary_en: Tanaka responds to the debate over Idan. Compare the questions, quotations and replies with Seki idan. The source has 58 images. AI-assisted text has not received complete manual proofreading.
+  summary_en: Tanaka responds to the debate over Idan. Compare the questions, quotations and replies with Seki idan. The source has 58 images. AI-assisted text has not received complete manual proofreading. Version 0.2.1 incorporates 1 correction based on the scans.
 ds-chiba-300055011:
   name_en: Iji kogen · Chiba transcription
   summary_en: Excerpts describe medical duties and illness in Chinese classics. Compare catalogue attribution with introductory notes. The source has 53 images. AI-assisted text has not received complete manual proofreading.
@@ -13886,7 +13890,7 @@ patent-wo2018205739a1:
   orgs_en:
   - BOE Technology Group Co Ltd
 patent-us20230154589a1:
-  name_en: Symptom-based templates for acupuncture records
+  name_en: Acupuncture and Moxibustion Treatment Support Apparatus, Acupuncture and Moxibustion Treatment Support Method, Acupuncture and Moxibustion Treatment Support Program, and Acupuncture and Moxibustion Treatment Support System
   summary_en: The software selects a template by symptoms and organizes site and procedure fields.
   orgs_en:
   - Seirin Corp
@@ -15606,7 +15610,7 @@ person-hkust-tao-chen:
   orgs_en:
   - Hong Kong University of Science and Technology
 person-hkust-yi-wang:
-  name_en: Yi Wang
+  name_en: Yi Wang (HKUST, PhD 2009)
   summary_en: The HKUST directory lists this 2009 doctoral graduate as Deputy Director at the National Supercomputing Centre Singapore. Research includes hierarchical latent classes for Chinese medicine.
   orgs_en:
   - Hong Kong University of Science and Technology
@@ -15930,7 +15934,7 @@ tool-tcmbench-workflow:
   summary_en: The project spans three levels and thirteen subtasks. A dedicated script evaluates explanations separately from answer choices.
 tool-tcmnetpharma-workflow:
   name_en: tcmnetpharma R toolkit
-  summary_en: The R package provides network pharmacology analyses and plots. The data guide documents table origins, processing and version dates.
+  summary_en: Version 0.2.2 publishes the bundled Shiny frontend source and documents the build checks. The R code is GPL-3.0-only. The separate TCMNP data carry a CC BY-NC-SA 4.0 notice.
 tool-tonguebench-workflow:
   name_en: TongueBench single-image evaluation demo
   summary_en: The demo parses model output, normalizes labels and compares them with a reference table. Inspect each stage independently.
@@ -16313,7 +16317,7 @@ person-xu-baojun-bnbu:
   - Beijing Normal-Hong Kong Baptist University
 ds-viet-medi-species-2026:
   name_en: Viet Medi Species 2026
-  summary_en: Version 1 lists 310,647 images covering 4,799 species. These include 4,667 plants plus fungi, chromists and bacteria. Vietnamese names are recorded for 4,031 species.
+  summary_en: ScienceDB v1 reports 310,647 images across 4,799 species, including 4,031 with Vietnamese names. A second record on Kaggle describes the same project. Verify individual image licences and avoid summing examples across deposits.
 ds-herblens-vn:
   name_en: HerbLens-VN
   summary_en: Three nested tiers of 100, 200 and 500 species test incremental learning and rejection of unknown plants. The largest endpoint has 5,000 known and 600 unknown queries.
@@ -20785,3 +20789,669 @@ person-nju-shi-jin:
   orgs_en:
   - School of Information Management, Nanjing University
   summary_en: Professor at Nanjing University studying information science, big data analytics and information security. Nanjing University of Chinese Medicine appointed Shi as an adjunct professor at its February 2025 meeting on TCM AI and information standards.
+ds-kiom-liver-textbook-rx:
+  name_en: KIOM prescriptions from the liver medicine textbook
+  summary_en: KIOM catalogues 425 prescriptions from the 2001 liver medicine textbook. Fields include names in Hangul and Hanja, classical sources, textbook pages, ingredients and doses.
+ds-kiom-spleen-textbook-rx:
+  name_en: KIOM prescriptions from the spleen medicine textbook
+  summary_en: The CSV covers 786 prescriptions from the 2009 spleen medicine textbook. It pairs indications in Hangul and Hanja with ingredient synonyms, medicinal parts and processing methods.
+ds-nikom-library-csv:
+  name_en: NIKOM herbal material library inventory
+  summary_en: The August 2026 inventory lists 2,892 rows with library names, medicinal materials, enzymes, codes and registration dates. Requests for physical samples follow separate procedures.
+ds-kiom-oasis-herb-names:
+  name_en: OASIS materia medica names and sources
+  summary_en: This OASIS file lists 1,039 rows with names in Hangul, Hanja and Latin alongside their sources for cross-script matching.
+ds-kiom-oasis-herb-photo-index:
+  name_en: OASIS index of materia medica cross-section photographs
+  summary_en: The CSV indexes cross-section photographs by title, description and registration date. Availability and permission for the image files require separate checks.
+ds-kiom-oasis-minerals:
+  name_en: OASIS mineral materia medica descriptors
+  summary_en: The 42-row file records mineral names, Latin names, etymologies, formation environments and registration dates. These descriptors complement the botanical naming fields used elsewhere in OASIS.
+ds-kiom-oasis-herb-references:
+  name_en: OASIS bibliography for materia medica
+  summary_en: The 5,158-row index includes reference URLs, digital object identifiers and OASIS article IDs for citation matching. The cited publications have their own access terms.
+ds-kiom-oasis-projects:
+  name_en: OASIS Korean medicine research project abstracts
+  summary_en: This 3,587-row table covers research project titles, Korean and English abstracts, keywords and lead institutions. It indexes project reports separately from journal articles.
+paper-zenodo-25782961:
+  name_en: 'Domain-Specific LoRA Fine-Tuning of Open Multimodal LLMs for Korean Medicine: A Seven-Model Evaluation and Comparison of Two Dataset Versions'
+  summary_en: The preprint evaluates seven models on 517 Korean medicine and herbal pharmacy exam items, 450 control items and held-out generation tasks. Retraining three models on v2 improved prescription and herb answers without a statistically significant exam gain over v1.
+ds-jonpark-korean-medicine-sft:
+  name_en: Korean Medicine SFT v1 and v2
+  summary_en: Version 1 has 32,000 training and 600 held-out examples. The author reports that 12 held-out answers also occurred in training. Version 2 removes duplicates and adds prescription and herb tasks, with 44,244 training and 810 held-out items. Both exclude licensing exam questions.
+ds-kmmlu-pro-korean-medicine:
+  name_en: KMMLU-Pro 2025 and 2026 Korean medicine and herbal pharmacy subsets
+  summary_en: The doctor of Korean medicine and herbal pharmacist categories contain 294 and 240 items in 2025, then 276 and 241 in 2026. The Korean licence names identify the two subsets. The publisher specifies private research use.
+hf-jonpark-km-qwen:
+  name_en: Qwen Korean Medicine LoRA
+  summary_en: Qwen3.8-27B and Qwen4-35B-A3B each have two Korean medicine LoRA releases. Version 2 adds textbook prescriptions and herb questions and excludes variants and combinations of evaluation formulas from training.
+hf-jonpark-km-gemma:
+  name_en: Gemma 4 Korean Medicine LoRA
+  summary_en: These Korean medicine LoRAs cover the 12B, 26B-A4B and 31B Gemma 4 base models. The 31B release includes both training versions. The held-out items changed, limiting direct comparison of generation scores.
+hf-jonpark-km-medgemma:
+  name_en: MedGemma 2 Korean Medicine LoRA
+  summary_en: These adapters pair with MedGemma 2 E4B and 26B-A4B and use the first Korean medicine training corpus. The cards document changes to language layers and exclude image and audio encoder layers.
+ds-chiba-300054466:
+  name_en: Keiketsu kiyō · Chiba transcription
+  summary_en: The 1695 Kyoto edition explains body-based units before listing acupuncture points. Handwritten marginalia can be compared with the printed text. The catalogue lists 19 scans. The AI-assisted transcription still needs a full human review.
+ds-chiba-300054624:
+  name_en: Aoki-ryū ganryōsho · Chiba transcription
+  summary_en: Red and black diagrams distinguish eye signs in this manuscript. Notes on transmission and references to Yinhai Jingwei and other titles document its textual context. The catalogue lists 29 scans. The AI-assisted transcription still needs a full human review.
+ds-chiba-300054627:
+  name_en: Ganka teiyō · Chiba transcription
+  summary_en: Yamada groups eye conditions by structures including eyelashes, lids and tear ducts. Views with the insert raised and lowered help separate the inserted text from the underlying leaf. The catalogue lists 108 scans. The AI-assisted transcription still needs a full human review.
+ds-chiba-300054638:
+  name_en: Ganmoku seiyō · Chiba transcription
+  summary_en: The opening index connects eye conditions and medicines to folio numbers. Its entries can be checked against the mixture of kanji and kana in the text. The catalogue lists 73 scans. The AI-assisted transcription still needs a full human review.
+ds-chiba-300054665:
+  name_en: Ganmoku meiben · Chiba transcription
+  summary_en: This eye manual with an 1810 preface starts with an anatomical diagram, then organises conditions by structures such as eyelids, eyelashes and tear ducts. The catalogue lists 46 scans. The AI-assisted transcription still needs a full human review.
+ds-chiba-300054857:
+  name_en: Ichiryū ganmoku hidenshō · Chiba transcription
+  summary_en: The manuscript combines katakana, red marks and marginal notes. Red and black eye illustrations with labels in the latter half allow image and text alignment. The catalogue lists 58 scans. The AI-assisted transcription still needs a full human review.
+ds-chiba-300054876:
+  name_en: Chikamichi iryō uta haizai, Upper Volume · Chiba transcription
+  summary_en: The upper volume presents medical verse with headings on preparations and two-line notes. The transcription covers this volume only. The catalogue lists 41 scans. The AI-assisted transcription still needs a full human review.
+ds-chiba-300054929:
+  name_en: Shinkyū shishō · Chiba transcription
+  summary_en: The explanations run vertically above rotated body diagrams and point labels. This layout supports comparison of writing direction, labels and point positions. The catalogue lists 36 scans. The AI-assisted transcription still needs a full human review.
+ds-chiba-300054972:
+  name_en: Yōjō me no kozan · Chiba transcription
+  summary_en: Tsuji uses examples involving diet, age and money to discuss health. The title varies across the cover slip, preface, opening leaf and library catalogue. The catalogue lists 23 scans. The AI-assisted transcription still needs a full human review.
+ds-chiba-300054973:
+  name_en: Enju yōjōkun · Chiba transcription
+  summary_en: The author discusses diet and moderation in colloquial Japanese and explains that choice at the end. Dense kana glosses document how the text was read. The catalogue lists 11 scans. The AI-assisted transcription still needs a full human review.
+ds-chiba-300054974:
+  name_en: Yōjō ikka no haru · Chiba transcription
+  summary_en: The 1830 recut edition joins two volumes. Kana annotations alongside passages on diet and daily routines provide evidence for alternative readings. The catalogue lists 26 scans. The AI-assisted transcription still needs a full human review.
+ds-chiba-300055073:
+  name_en: Yōan sensei Gotō-kun boshimei · Chiba transcription
+  summary_en: The material brings together an epitaph for the physician Gotō Konzan, a biographical account and his teachings. Version 0.2.2 incorporates three corrections and retains uncertain readings. The catalogue lists 34 scans. The AI-assisted transcription still needs a full human review.
+ds-chiba-300055097:
+  name_en: Sanka oshiegusa · Chiba transcription
+  summary_en: This 1850 obstetric text combines Chinese characters and cursive kana with a diagram at the end. Small reading glosses accompany the obstetric vocabulary. The catalogue lists 19 scans. The AI-assisted transcription still needs a full human review.
+ds-chiba-300055428:
+  name_en: Onme hoshinagashi · Chiba transcription
+  summary_en: Views of this undated eye medicine advertisement in folded and open form document the product mark and distributors in Kyoto, Edo and Osaka. The catalogue lists 6 scans. The AI-assisted transcription still needs a full human review.
+ds-chiba-300055476:
+  name_en: Myakuyaku kanryaku · Chiba transcription
+  summary_en: Copy 81626 gives katakana explanations of pulse terms. A concordance maps it to copy 77934. Both are dated 1680 and differ in their inserts and handwritten marks. The catalogue lists 23 scans. The AI-assisted transcription still needs a full human review.
+ds-tcmseek-graph:
+  name_en: TCMSeek knowledge graph
+  summary_en: The graph contains 280,975 nodes and 22 relation types linking formulas, herbs, compounds, targets and diseases. The release excludes the team’s mass spectra and system backend.
+ds-fmh-tcm-reproduction:
+  name_en: FMH-TCM reproduction package
+  summary_en: The archive covers both food–medicine homology evaluation and formal modelling of the Shanghan Lun. It documents 78 formula units, fixed-seed scripts, archived results and expert review sheets.
+ds-tcm-trial-safety-trace:
+  name_en: TCM trial safety outcome traceability
+  summary_en: The study uses registration identifiers to trace safety outcomes from trial entries to results reports. The deposit includes classification decisions, search expressions, dictionaries and analysis code. The authors report no participant-level analysis.
+ds-tcm-youtube-english-coding:
+  name_en: English-language TCM video comment coding materials
+  summary_en: The study codes 159 English comments on 20 TCM videos and documents a second review of 32 comments. Its archive describes the codebook, sampling records and resolutions of coding disagreements.
+ds-kampo-glycyrrhiza-ndb:
+  name_en: Licorice content of insured oral Kampo products
+  summary_en: The authors extracted licorice content from package inserts for 576 insured oral Kampo products. They provide a manifest for Japan’s NDB Open Data for fiscal years 2015–2024 and explain product matching.
+ds-km-optn-tbk1-tables:
+  name_en: Korean medicine OPTN–TBK1 computational screening tables
+  summary_en: The archive contains scoring tables for compounds from Korean medicine, pose and contact metrics, deviation summaries and figure data. The authors describe an exploratory computational screen.
+ds-ge-mts-tcm:
+  name_en: GE-MTS processed molecular descriptor tables
+  summary_en: The archive contains processed tables with 2,373 rows and aggregate model results. The release notes identify external references excluded from testing.
+ds-open-set-medicinal-leaves:
+  name_en: Multi-view field leaves for open-set recognition
+  summary_en: The authors photographed 318 leaf groups across 69 species, yielding 1,908 images. Each group links six views. Splitting by group keeps views of the same leaf together.
+tool-open-set-medicinal-leaves:
+  name_en: Open-set medicinal plant recognition benchmark companion
+  summary_en: Version 2 supplies duplicate checks for four image sources, reference evaluation code and operating-point calibration. Its partitions cover 1,972 images across 11 shared species. The original third-party photographs must be sourced separately.
+ds-medicinal-seed-attribution:
+  name_en: Medicinal plant seed images and foreground masks
+  summary_en: Each of 1,124 seed samples across five classes has an original photograph, a centred image and a foreground mask. These linked files support analysis of image regions highlighted by a classifier.
+tool-medicinal-seed-attribution:
+  name_en: Medicinal seed attribution analysis
+  summary_en: The code compares convolutional network attribution maps with predefined image descriptors. Version 1 includes configuration files, documentation and validation routines. The images are archived separately.
+ds-tcm-herb8:
+  name_en: TCM-Herb8
+  summary_en: The MAT file provides five near-infrared spectra each for eight Chinese medicinal materials. The 40 spectra are accompanied by class names, integer labels and 248 wavelength points.
+ds-nmpa-pediatric-injection-notices:
+  name_en: NMPA notices on paediatric use of TCM injections
+  summary_en: The author maps 18 notices from 2006–2025 to 20 product records and grades the sources. One record relies on news coverage. The original notices are needed to check the precise restrictions.
+ds-herbs-ten-images:
+  name_en: Herbal Species Classification Dataset
+  summary_en: The deposit reports 7,298 collected images and 13,000 augmented images across ten classes. Check how the augmentations map to the originals before splitting the data.
+ds-bd-leaves-thirteen:
+  name_en: Medicinal plant leaves from three sites in Bangladesh
+  summary_en: Version 2 documents three collection sites, camera models and lighting conditions. The authors report 4,063 original photographs of 13 species and 13,000 augmented images.
+ds-bd-herbal-leaf-health:
+  name_en: Medicinal plant leaf health images from Bangladesh
+  summary_en: Separate archives contain 1,323 field photographs from 2026 and 14,677 augmented images. The listing also includes a metadata table for examining the class distribution.
+ds-bd-six-species-leaf-annotation:
+  name_en: Medicinal leaf images from Phulpur, Bangladesh
+  summary_en: Version 3 reports 6,419 images of six species, including 1,678 originals and 1,678 annotated images. Distinguish these from augmented copies when counting training examples.
+ds-daizhige-791-txt:
+  name_en: Dai Zhi Ge medical text collection
+  summary_en: The depositor describes a single text archive derived from 791 works in the Dai Zhi Ge medical collection. Editions, source copies and editorial checks need verification for each work.
+ds-common-herb-dictionary-2017:
+  name_en: Dictionary of common herbs used in traditional Chinese medicine
+  summary_en: The deposit lists a single plain-text dictionary of commonly used Chinese medicinal materials. The record gives no entry count or synonym rules, so coverage requires inspection.
+ds-pdtcm-supplements:
+  name_en: PDTCM supplementary tables
+  summary_en: The PDTCM paper describes compound screening and target prediction. Its publisher archives two spreadsheets. Availability of the complete database and online service remains unverified.
+ds-licorice-quality-supplement:
+  name_en: Licorice quality evaluation supplement
+  summary_en: The supplement compares licorice samples by growing period, origin and harvest season. Its figures and tables cover total flavonoids and water- and alcohol-soluble extracts.
+ds-tcm-yin-yang-video-annotation:
+  name_en: Yin and yang deficiency video annotation sheet
+  summary_en: This study examines written signs, images, sound and gestures used to explain yin and yang deficiency. The deposit lists an annotation spreadsheet without the source videos.
+ds-swiss-tcm-bibliometrics:
+  name_en: Swiss TCM research bibliography supplement
+  summary_en: The study searches PubMed and Embase through 2023 for TCM research with a Swiss institutional affiliation. One document contains the reporting checklist and two supplementary tables.
+ds-heat-clearing-blood-activation:
+  name_en: Herbal action classification data and code
+  summary_en: Five related deposits provide a reporting checklist, source tables and figure data, herb properties and classification code. The code listing covers nearest neighbours, support vector machines, deep belief networks and convolutional networks.
+tool-tcmbias:
+  name_en: tcmbias
+  summary_en: The software compares matched control sets and separates shared from herb-specific targets to quantify how database redundancy affects enrichment signals.
+ds-symmap-audit-v2:
+  name_en: SymMap v2.0 audit tables
+  summary_en: The audit covers 703 medicinal material records and 88,864 herb–constituent pairs. For constituents occurring in at least five herbs it reports 24,560 constituent–target pairs. The original database and derived tables carry different terms.
+ds-crc-tcm-proteome:
+  name_en: Colorectal cancer proteomics by TCM pattern
+  summary_en: The record describes tumour tissue proteomics for a cohort of ten patients grouped by qi and blood deficiency or damp-heat patterns. Only metadata were examined. Ethics and data-use conditions require separate checks.
+ds-qibiyin-analysis:
+  name_en: Qibiyin multiscale analysis package
+  summary_en: The record describes nine analysis modules for the Qibiyin formula, including spectral matching, network pharmacology and checks across multiple source datasets. Access to the source databases is governed separately.
+ds-kew-mpns:
+  name_en: Medicinal Plant Names Services (MPNS)
+  summary_en: Version 15 indexes names from 422 medicinal or pharmaceutical publications and covers 41,878 plant records. It connects names used in the Chinese Pharmacopoeia with botanical names and names in other reference works.
+ds-usda-duke:
+  name_en: Dr. Duke's Phytochemical and Ethnobotanical Databases
+  summary_en: The database links scientific names, common names and compounds to phytochemical records and references. The US government catalogue lists a CSV archive of the source tables and a preliminary data dictionary.
+tool-syndiag-vietnam:
+  name_en: 'SYNDIAG: an expert system for disease syndrome diagnosis of traditional Vietnamese medicine'
+  summary_en: The paper describes a rule base, inference engine and explanations for Vietnamese traditional medicine patterns, with an initial practitioner assessment. The Zenodo record is labelled as a dataset but lists only a paper PDF. A public rule base or implementation remains unverified.
+ds-tcmindex-f5-02:
+  name_en: TCM Index · Qi-regulating and interior-warming formulas
+  summary_en: The formula tables describe ingredient roles, herb pairs and disease mappings in a subset combining qi regulation and interior warming. The publisher counts 1,371 formulas. Topics may overlap.
+ds-tcmindex-syn1-14:
+  name_en: TCM Index · Liver-related patterns in warm diseases
+  summary_en: The warm-disease tables compare symptoms, pattern transitions and formula co-occurrence for liver-related entries. The figure of 1,386 refers to pattern entries. It cannot establish a patient count.
+ds-tcmindex-syn1-15:
+  name_en: TCM Index · Heart-related patterns in externally contracted febrile diseases
+  summary_en: This topic indexes symptoms, prescriptions and acupuncture points linked to heart-related febrile disease patterns. The figure of 1,385 refers to pattern entries. It cannot establish a patient count.
+ds-tcmindex-syn1-16:
+  name_en: TCM Index · Kidney-related deficiency patterns
+  summary_en: The report compares descriptions of kidney-related deficiency with herbs, formulas and acupuncture points. The figure of 1,382 refers to pattern entries. It cannot establish a patient count.
+ds-tcmindex-syn1-17:
+  name_en: TCM Index · Spleen-related patterns in deficiency disorders
+  summary_en: This subset groups spleen-related deficiency disorders and tabulates differential patterns and transitions. The figure of 1,381 refers to pattern entries. It cannot establish a patient count.
+ds-tcmindex-syn1-18:
+  name_en: TCM Index · Heart involvement in organ-system patterns
+  summary_en: The tables describe symptoms, mechanisms and potentially confusable patterns for heart-related organ-system entries. The figure of 1,369 refers to pattern entries. It cannot establish a patient count.
+ds-tcmindex-syn1-19:
+  name_en: TCM Index · Paediatric patterns involving the lung
+  summary_en: The paediatric lung subset reports examination findings, pattern transitions and formula co-occurrence separately. The figure of 1,365 refers to pattern entries. It cannot establish a patient count.
+ds-tcmindex-syn1-20:
+  name_en: TCM Index · Lung-related patterns in internal disorders
+  summary_en: This internal-disorder subset links lung-related patterns with symptom and prescription frequency tables. The figure of 1,361 refers to pattern entries. It cannot establish a patient count.
+ds-tcmindex-syn1-21:
+  name_en: TCM Index · Liver involvement in channel disorders
+  summary_en: The channel-disorder topic separates symptoms, transitions and differential patterns associated with liver involvement. The figure of 1,353 refers to pattern entries. It cannot establish a patient count.
+ds-tcmindex-syn1-22:
+  name_en: TCM Index · Paediatric patterns involving the liver
+  summary_en: The paediatric liver subset compares frequencies of symptoms, formulas, individual herbs and acupuncture points. The figure of 1,326 refers to pattern entries. It cannot establish a patient count.
+paper-pmid-28782992:
+  name_en: 'PDTCM: a systems pharmacology platform of traditional Chinese medicine for psoriasis'
+  summary_en: The authors describe PDTCM with 38 formulas, 34,373 compounds from 1,424 medicinal plants and 44 psoriasis-related proteins. The paper explains compound and target queries.
+paper-pmid-37501143:
+  name_en: A quality-comprehensive-evaluation-index-based model for evaluating traditional Chinese medicine quality
+  summary_en: Using licorice as a case study, the authors combine quality indicators associated with growing region, age and harvest season in a weighted index.
+surv-pmid-41746869:
+  name_en: 'Traditional Chinese Medicine Research Activity in Switzerland: A Systematic Review and Bibliometric Analysis'
+  summary_en: The review analyses 223 articles with at least one author affiliated with a Swiss institution. It groups studies by design, institution and modality through the end of 2023.
+pat-cn108185993a:
+  name_en: 一种舌像采集方法
+  summary_en: The method photographs a reference target alongside the tongue to correct colour differences across cameras and lighting conditions.
+  orgs_en:
+  - Pan Yinghan
+pat-cn113488186a:
+  name_en: 一种基于深度学习的中成药推荐系统和方法
+  summary_en: A chief complaint determines the questionnaire. The system uses responses and tongue coating images to train a model that proposes candidate Chinese patent medicines.
+  orgs_en:
+  - Shen Guozhong
+pat-us20210069059a1:
+  name_en: Electroacupuncture Treatment System and Data Optimization Method Thereof
+  summary_en: The system combines assessment records with earlier treatment plans, proposes stimulation parameters for clinician review and uses feedback to update the plan.
+  orgs_en:
+  - Hao Zhou
+pat-cn118570539a:
+  name_en: 基于舌象特征的中医体质辨识方法
+  summary_en: A neural classifier combines textual features with expert-defined features extracted from photographs of the upper and lower surfaces of the tongue.
+  orgs_en:
+  - Beijing University of Chinese Medicine
+pat-cn110085325b:
+  name_en: 关于中医经验数据的知识图谱的构建方法及装置
+  summary_en: A Bayesian network infers relationships among diseases, symptoms, patterns and prescriptions. The method adds these relationships to a graph of clinical knowledge.
+  orgs_en:
+  - Wang Xiaogang
+pat-kr100984771b1:
+  name_en: 안면형태에 따른 형상 자동진단기
+  summary_en: The system compares three-dimensional facial images and questionnaire responses with a reference database to assign facial shape categories used in Korean Hyeongsang medicine.
+  orgs_en:
+  - Dong-Eui Educational Foundation
+pat-cn120977484b:
+  name_en: 基于多模态数据分析的中药自动化煎煮方法、介质和设备
+  summary_en: The system selects initial settings from prescription and patient data, then adjusts the decoction process using temperature curves, images and volatile compound profiles.
+  orgs_en:
+  - Xiamen Jingpei Software Engineering Co ltd
+pat-us7496453b2:
+  name_en: Classification of herbal medicines using wavelet transform
+  summary_en: Wavelet processing reduces noise, baseline drift and data volume in three-dimensional chromatograms. The retained features support classification of herbal samples.
+  orgs_en:
+  - The Hong Kong Polytechnic University
+pat-us20050065732a1:
+  name_en: Matrix methods for quantitatively analyzing and assessing the properties of botanical samples
+  summary_en: The method encodes measurements and ratios between data points in a matrix fingerprint for comparing herbal mixtures.
+  orgs_en:
+  - PhytoCeutica Inc
+pat-us20230021851a1:
+  name_en: Physiological Signal Assisted Acupuncture System and Automatic Electroacupuncture System
+  summary_en: The controller uses respiratory, electrocardiographic and pulse signals to time automatic needle movement, including rotation and lifting.
+  orgs_en:
+  - Wellness Allied Inc
+pat-us20180055410a1:
+  name_en: Stimulation and sensing system for meridian condition evaluation
+  summary_en: Distributed units deliver stimuli and record responses. A central station combines the measurements for analysis of meridian conditions.
+  orgs_en:
+  - AcuMedical Inc
+pat-us20120316457a1:
+  name_en: Acupuncture Meridian Measurement System
+  summary_en: The device measures impedance between a fixed reference and a series of candidate sites, then applies a threshold to locate yuan-source points.
+  orgs_en:
+  - Analog Devices Inc
+pat-us20260051402a1:
+  name_en: Oriental medicine diagnosis and prescription system based on artificial intelligence and operation method thereof
+  summary_en: The neural network learns mappings between symptoms and herbal formulas, and between personality and constitution. It ranks candidate formulas or predicts a constitutional type.
+  orgs_en:
+  - Keyherblab Co Ltd
+pat-jp6481622b2:
+  name_en: 触診支援装置、触診支援方法及び触診支援プログラム
+  summary_en: The device tracks palpation sites and tissue response, then compares elasticity across abdominal regions to score findings such as reduced lower abdominal resistance.
+  orgs_en:
+  - Fujitsu Ltd
+pat-kr20180133091a:
+  name_en: 혀 및 문진을 통한 건강진단 시스템
+  summary_en: A terminal overlays a tongue region diagram on a photograph and collects responses about symptoms for remote review.
+  orgs_en:
+  - Jang Yeong-chan
+  - Jang Jin-u
+pat-kr20080098884a:
+  name_en: 한열 측정 방법 및 그 장치
+  summary_en: The device compares a calculated individual baseline with a measured basal metabolic rate to assess cold and heat patterns.
+  orgs_en:
+  - Kangwon National University Industry-Academic Cooperation Foundation
+pat-kr100869514b1:
+  name_en: 허맥 및 실맥 진단 시스템
+  summary_en: The system records pressure at the cun, guan and chi wrist positions and computes a coefficient to classify pulses as deficient or forceful.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr101125236b1:
+  name_en: 맥파 센서모듈 및 이를 이용한 맥파 측정장치
+  summary_en: The module routes paired pulse signals through symmetrical filters and amplifiers to reduce interference in low-amplitude recordings.
+  orgs_en:
+  - Kim Gwang-tae
+  - Hyeon Seok-san
+pat-cn115148350a:
+  name_en: 一种面向中西医结合的痛风智能辅助诊疗系统
+  summary_en: The system uses a gout knowledge graph and annotated cases to estimate disease stage and select candidate treatments. Evaluation feedback informs model updates.
+  orgs_en:
+  - Zhejiang Chinese Medical University
+pat-cn110376312b:
+  name_en: 中药质量等级检测方法
+  summary_en: The method examines clustering across origins and batches, then fits a logistic regression model to grade samples from marker levels and activity measurements.
+  orgs_en:
+  - Shaanxi University of Chinese Medicine
+pat-kr101152532b1:
+  name_en: 크로마토그래피-질량분석을 이용한 아르테미시아 종 및 애엽 분류 방법
+  summary_en: Chromatography and mass spectrometry data are converted to numerical features for multivariate classification of Artemisia species and mugwort leaf samples.
+  orgs_en:
+  - Korea University Research and Business Foundation
+pat-kr100869515b1:
+  name_en: 대맥 및 세맥 진단 시스템
+  summary_en: The device computes a pulse size coefficient from pressure measurements at the cun, guan and chi wrist positions to distinguish large and fine pulses.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-us8682425b2:
+  name_en: Electroacupuncture system
+  summary_en: A pressure-sensitive probe and a return electrode collect measurements. The system compares readings across sites to compute a meridian balance score.
+  orgs_en:
+  - MIRIDIA Tech Inc
+pat-cn110514611b:
+  name_en: 一种基于药效信息建立评价中药质量的化学模式识别方法
+  summary_en: The method selects chemical markers associated with measured activity, trains a pattern recognition model on those markers and evaluates it on held-out samples.
+  orgs_en:
+  - Shenzhen Institute for Drug Control (Shenzhen Testing Center of Medical Devices)
+pat-us11517605b2:
+  name_en: Mechanism based quality control for botanical medicine
+  summary_en: Using Huang Qin Tang formulations as examples, the method compares multiple measurements from a test batch and a reference batch to assess consistency.
+  orgs_en:
+  - Yale University
+pat-kr100917384b1:
+  name_en: 온라인한방정보시스템
+  summary_en: The online system combines constitutional self-assessment with symptom reports, displays related acupuncture points and stores consultation records.
+  orgs_en:
+  - Tong Yang Moolsan Co Ltd
+  - Lee Yong-ok
+pat-kr102248275b1:
+  name_en: 개인 맞춤형 한방 검진 방법 및 시스템
+  summary_en: A server combines mobile interview responses and measurements from a wearable palpation device in individual profiles for Korean medicine assessments.
+  orgs_en:
+  - Partners and Co Ltd
+pat-kr101683038b1:
+  name_en: 모바일 기반의 한방 의료 시스템
+  summary_en: A mobile device obtains point information from physiological measurements or a remote clinician and relays it to an electronic acupuncture device.
+  orgs_en:
+  - Sangji University Industry-Academic Cooperation Foundation
+pat-kr101180470b1:
+  name_en: 기초 온톨로지 기반 한의학 진단 시스템
+  summary_en: The system uses an ontology to retrieve and rank diagnostic entries from clinical records and medical texts using symptoms, tongue findings and pulse findings.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-twi601527b:
+  name_en: 電容式量測人體穴位頻率之感測頭裝置
+  summary_en: A probe converts capacitance changes at contact points into oscillations. A counter records frequency measurements for each site.
+  orgs_en:
+  - Chin-Hung Lu
+pat-jp5861170b2:
+  name_en: 撮影システム
+  summary_en: The system controls illumination and image capture to reduce glare on the tongue surface before colour analysis.
+  orgs_en:
+  - Chiba University
+  - Advanced Healthcare Co Ltd
+pat-jp2002238863a:
+  name_en: 遠隔医療診断管理システム
+  summary_en: The terminal records meridian readings alongside blood pressure, pulse and electrocardiographic data for remote consultation.
+  orgs_en:
+  - ARTECH COMMUNICATION Inc
+pat-jp2019025244a:
+  name_en: 鍼灸治療用情報装置
+  summary_en: The device records graded findings by examination site, weights the observations and displays scores on a five-axis radar chart.
+  orgs_en:
+  - Care Net21 Kk
+  - Genki Kotobukikai Association
+pat-jp4735539b2:
+  name_en: 多成分系薬剤の評価方法
+  summary_en: The method calculates Mahalanobis distances from three-dimensional liquid chromatograms to compare a Kampo preparation with a reference group of the same type.
+  orgs_en:
+  - Tsumura & Co.
+pat-jp2011174899a:
+  name_en: 芍薬の品質鑑定方法
+  summary_en: The method converts instrumental measurements from peony root into numerical features and applies multivariate regression to assess processing and finished product quality.
+  orgs_en:
+  - Nara Prefecture Small and Medium Enterprise Support Center
+pat-jp5910506b2:
+  name_en: 集合データの類似性評価方法、類似性評価プログラム、及び類似性評価装置
+  summary_en: The method compares sets of chromatographic peaks to assess similarity between multicomponent preparations, including Kampo medicines.
+  orgs_en:
+  - Tsumura & Co.
+pat-cn1209628c:
+  name_en: 中药质量控制与评价方法
+  summary_en: The method combines marker concentrations with chemical fingerprints. It compares Shenmai injection samples from different manufacturers and batches using fingerprint similarity.
+  orgs_en:
+  - Zhejiang University
+pat-cn107449849b:
+  name_en: 一种中药鉴别方法
+  summary_en: The method standardizes peak areas and retention times, then uses heat maps and clustering to compare herbal varieties and processing methods.
+  orgs_en:
+  - Tianjin University of Traditional Chinese Medicine
+pat-wo2024005800a1:
+  name_en: Methods and apparatus for electro-meridian diagnostics
+  summary_en: The device records currents at multiple limb sites and organizes the data for comparison across corresponding points on the left and right sides.
+  orgs_en:
+  - Ninurta Inc.
+pat-kr102095230b1:
+  name_en: 원외탕전 통합 관리 시스템
+  summary_en: The system checks herbs, quantities and instructions in a prescription against records of dispensing, decoction, labelling and delivery.
+  orgs_en:
+  - Gu Tae-hun
+pat-kr20100087092a:
+  name_en: 한약을 평가하기 위한 시스템 및 방법
+  summary_en: The method builds searchable quantitative profiles from authenticated samples and compares measurements from test materials with those references.
+  orgs_en:
+  - Albert Y. Leung
+  - Greg A. Pennyroyal
+pat-kr102153357b1:
+  name_en: 청신경 질환 처방의 지원 장치
+  summary_en: The system collects structured responses and posture images for clinicians reviewing herbal medicine and physical therapy options for symptoms such as tinnitus.
+  orgs_en:
+  - Im Gyu-seong
+pat-kr20160082120a:
+  name_en: 개인별 맞춤 한약 조제 시스템
+  summary_en: The system links primary and secondary symptoms with constitution and organ-pattern records to support individualized Korean herbal dispensing.
+  orgs_en:
+  - Hanui Bio Co Ltd
+  - Okcheondang Co Ltd
+pat-kr101775534b1:
+  name_en: 설진시스템을 동반한 날숨 폐 기능 체크와 맥진 시스템
+  summary_en: One device integrates tongue imaging, exhaled gas sensing and pulse measurement so that the findings can be recorded together.
+  orgs_en:
+  - Daeseung Medical Devices Co Ltd
+pat-kr101785529b1:
+  name_en: 설진용 의료장치 및 그 제어방법
+  summary_en: A face support and light shield control the imaging conditions. The device processes the photographs for display during tongue inspection.
+  orgs_en:
+  - Seoltech Co Ltd
+pat-kr101828660b1:
+  name_en: 체질 진단 방법 및 장치
+  summary_en: The method creates kernels from feature vectors of people with previously assigned constitutional types and averages the kernels to form a classifier.
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+pat-kr20110011890a:
+  name_en: 사상체질 진단기
+  summary_en: The device measures the trunk along reference lines and compares deviations across regions to support Sasang constitution classification.
+  orgs_en:
+  - Heo Man-hoe
+pat-kr102181022b1:
+  name_en: 사상 체질 판단 방법 및 그 방법을 이용한 프로그램
+  summary_en: The program locates landmarks in body images and uses their positions relative to body regions to assign a Sasang constitution type.
+  orgs_en:
+  - Park Sang-sun
+pat-wo2022081889a1:
+  name_en: Method and systems for phytomedicine analytics for research optimization at scale
+  summary_en: The method uses cross-cultural dictionaries to link plants and formulas across medical traditions. Examples include Chinese and Japanese Kampo formulations.
+  orgs_en:
+  - GBS Global Biopharma Inc
+pat-jp7368864b2:
+  name_en: 鍼灸整骨治療支援装置及び鍼灸整骨治療支援システム並びに鍼灸整骨治療支援プログラム
+  summary_en: The system retrieves candidate conditions and relevant examinations from reported symptoms, then updates confidence scores using the examination results.
+  orgs_en:
+  - Yojyonet
+pat-cn103076300b:
+  name_en: 专属性模式识别模型判别分析中药材资源指纹信息的方法
+  summary_en: Near- and mid-infrared fingerprints supply features for discriminant models of herbal species, authenticity and geographical origin.
+  orgs_en:
+  - WUHAN XINFANG BIOLOGICAL TECHNOLOGY Co Ltd
+pat-us7693579b2:
+  name_en: Electronic acupuncture device and system, and method of managing meridian energy balance data of a patient
+  summary_en: A handheld probe records electrical signals at multiple sites and sends readings to software for comparison and management of meridian measurements.
+  orgs_en:
+  - Charter IP LLC
+pat-cn110613605b:
+  name_en: 穴位判别模型的构建方法、穴位判别方法和判别系统
+  summary_en: The model combines features of denoised skin potentials with individual characteristics to distinguish acupuncture points from nearby sites.
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+pat-wo2020190332a1:
+  name_en: Meridian energy analyzing system and analyzing method thereof
+  summary_en: The system collects physiological signals at points on different meridians and aggregates the readings to calculate meridian measures.
+  orgs_en:
+  - Potential Techs LLC
+pat-jp5912880b2:
+  name_en: パターン又はｆｐの特徴量作成方法、作成プログラム、及び作成装置
+  summary_en: The method extracts peak-level and region-level features from chromatograms and combines them for comparison with reference fingerprints of multicomponent medicines.
+  orgs_en:
+  - Tsumura & Co.
+pat-cn102018500b:
+  name_en: 脉象采集装置
+  summary_en: The device moves a sensor incrementally and compares consecutive pressure readings. It stops when the signal no longer increases or a travel limit is reached.
+  orgs_en:
+  - Shanghai Daosheng Medical Technology Co Ltd
+pat-twi622389b:
+  name_en: 可對應中醫人體經絡產生氣血共振的系統
+  summary_en: The controller estimates phase and frequency from the pulse signal and uses both parameters to adjust an electrical stimulation device.
+  orgs_en:
+  - Kuang-Cheng Chao
+person-njucm-chen-gong:
+  name_en: Gong Chen
+  orgs_en:
+  - School of Artificial Intelligence and Information Technology, Nanjing University of Chinese Medicine
+  summary_en: A research professor and master’s supervisor. The university identifies Chen as a discipline lead in TCM medical engineering in Jiangsu, with projects on information standards and hospital informatics.
+person-njucm-hu-chenjun:
+  name_en: Chenjun Hu
+  orgs_en:
+  - School of Artificial Intelligence and Information Technology, Nanjing University of Chinese Medicine
+  summary_en: An associate professor and master’s supervisor working on AI for Chinese medicine, bioinformatics, cloud computing and big data.
+person-njucm-chen-duo:
+  name_en: Duo Chen
+  orgs_en:
+  - School of Artificial Intelligence and Information Technology, Nanjing University of Chinese Medicine
+  summary_en: An associate professor and master’s supervisor researching brain–computer interfaces, deep learning and medical signal processing. The university lists intelligent Chinese medicine among the applications of this work.
+person-hkbu-tang-lei-han:
+  name_en: Lei Han Tang
+  orgs_en:
+  - Department of Physics, Hong Kong Baptist University
+  summary_en: Professor in the Department of Physics at Hong Kong Baptist University. A co-principal investigator on a November 2023 to October 2025 project on AI-assisted syndrome differentiation and prescription recommendations in Chinese medicine for long COVID.
+person-hkbu-zhong-lidan:
+  name_en: Lidan Zhong
+  orgs_en:
+  - School of Chinese Medicine, Hong Kong Baptist University
+  summary_en: The Hong Kong Baptist University expert directory lists Zhong as a visiting associate professor in Chinese medicine. A co-principal investigator on a November 2023 to October 2025 project on AI-assisted syndrome differentiation and prescription recommendations in Chinese medicine for long COVID.
+person-hkbu-lam-pui-yan:
+  name_en: Pui Yan Lam
+  orgs_en:
+  - School of Chinese Medicine, Hong Kong Baptist University
+  summary_en: An assistant professor of practice in Chinese medicine at Hong Kong Baptist University whose work includes interactions between Chinese and Western medicines. A co-principal investigator on a November 2023 to October 2025 project on AI-assisted syndrome differentiation and prescription recommendations in Chinese medicine for long COVID.
+person-asia-chen-hsing-chung:
+  name_en: Hsing-Chung Chen
+  orgs_en:
+  - Asia University, Taiwan
+  summary_en: Distinguished professor at Asia University. Projects include a pulse visualization platform using federated learning on slippery and choppy pulse waveforms, and explainable AI for pulse images on edge devices.
+person-cdutcm-zhang-linshuai:
+  name_en: Linshuai Zhang
+  orgs_en:
+  - School of Intelligent Medicine, Chengdu University of Traditional Chinese Medicine
+  summary_en: Associate professor and master’s supervisor studying medical robots and intelligent diagnostic and treatment devices for Chinese medicine. Zhang manages the medical robotics laboratory at a Sichuan engineering research center for TCM AI.
+person-cdutcm-zhang-yang:
+  name_en: Yang Zhang
+  orgs_en:
+  - School of Intelligent Medicine, Chengdu University of Traditional Chinese Medicine
+  summary_en: Distinguished professor and doctoral supervisor at Chengdu University of Traditional Chinese Medicine. Zhang studies AI-assisted drug design and Chinese medicine, medical language models and agents, and single-cell omics data mining.
+person-cdutcm-xu-qiang:
+  name_en: Qiang Xu
+  orgs_en:
+  - School of Intelligent Medicine, Chengdu University of Traditional Chinese Medicine
+  summary_en: Associate research fellow studying AI for Chinese medicine and teaching deep learning. The school lists Xu as a graduate supervisor without specifying a degree level.
+person-cdutcm-song-haibei:
+  name_en: Haibei Song
+  orgs_en:
+  - School of Intelligent Medicine, Chengdu University of Traditional Chinese Medicine
+  summary_en: Associate professor and master’s supervisor listed in the TCM AI programme at Chengdu University of Traditional Chinese Medicine. Song studies objective measures for visual inspection in Chinese medicine and intelligent medical image analysis.
+person-cdutcm-jia-anqiang:
+  name_en: Anqiang Jia
+  orgs_en:
+  - School of Intelligent Medicine, Chengdu University of Traditional Chinese Medicine
+  summary_en: Distinguished associate professor and master’s supervisor listed in the TCM AI programme at Chengdu University of Traditional Chinese Medicine. Jia joined in March 2026 and works on multi-omics data analysis and computational structural biology.
+person-cdutcm-peng-yong:
+  name_en: Yong Peng
+  orgs_en:
+  - Institute of Herbal Genomics, Chengdu University of Traditional Chinese Medicine
+  summary_en: Distinguished associate professor and master’s supervisor at the Institute of Herbal Genomics, Chengdu University of Traditional Chinese Medicine. The TCM AI programme lists Peng among its faculty. Research background includes epigenomics, epitranscriptomics and bioinformatics.
+person-cdutcm-song-chi:
+  name_en: Chi Song
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+  summary_en: Doctoral supervisor in Chinese materia medica resources at Chengdu University of Traditional Chinese Medicine studying medicinal plant resources and genomics. Song and Wei Chen were co-corresponding authors on the TCMKD knowledge discovery paper.
+person-cdutcm-meng-fanbo:
+  name_en: Fanbo Meng
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+  summary_en: Distinguished associate professor and master’s supervisor at Chengdu University of Traditional Chinese Medicine. Meng undertook postdoctoral research with Shilin Chen and studies AI-assisted screening of active constituents. First author of the MedMeta database paper.
+person-cdutcm-zhang-sanyin:
+  name_en: Sanyin Zhang
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+  summary_en: Professor and doctoral supervisor at Chengdu University of Traditional Chinese Medicine. Zhang studies screening of bioactive constituents and targets in Chinese materia medica and contributed to a paper on AI-assisted ligand discovery.
+person-cdutcm-shen-chongyang:
+  name_en: Chongyang Shen
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+  summary_en: Professor and master’s supervisor at Chengdu University of Traditional Chinese Medicine. The university identifies Shen as a co-corresponding author on GPCRAgent, a herbal genomics team project combining a knowledge graph and multiple agents.
+person-cdutcm-wu-zhixiang:
+  name_en: Zhixiang Wu
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+  summary_en: Member of the TCM AI group at the Institute of Herbal Genomics, Chengdu University of Traditional Chinese Medicine. A 2026 university report credits Wu with data analysis as a postdoctoral researcher on GPCRAgent.
+person-cdutcm-xiao-wenke:
+  name_en: Wenke Xiao
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+  summary_en: A doctoral student in the 2024 cohort at Chengdu University of Traditional Chinese Medicine. Xiao was first author on TCMKD, a knowledge discovery platform for Chinese medicine, and contributed to GPCRAgent.
+person-cdutcm-ye-hua:
+  name_en: Hua Ye
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+  summary_en: Associate professor and master’s supervisor at Chengdu University of Traditional Chinese Medicine studying digital preservation of senior TCM practitioners’ experience and multi-omics profiles of respiratory diseases.
+person-cdutcm-zhao-zhihui:
+  name_en: Zhihui Zhao
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+  summary_en: Assistant research fellow and master’s supervisor in Chinese medicine informatics. University-listed projects include visual pulse analysis using machine vision and signal processing, and an AI service platform for Chinese medicine.
+person-cdutcm-sun-tao:
+  name_en: Tao Sun
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+  summary_en: Professor and master’s supervisor in the Chinese medicine informatics programme at Chengdu University of Traditional Chinese Medicine. The faculty profile lists Sun on the standing council of an AI branch of the national Chinese medicine informatics society.
+person-cdutcm-kang-juanjuan:
+  name_en: Juanjuan Kang
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+  summary_en: Associate research fellow and master’s supervisor listed in the Chinese medicine informatics programme at Chengdu University of Traditional Chinese Medicine. Kang has a doctorate in biomedical engineering and postdoctoral experience in biology.
+person-cdutcm-yang-shu:
+  name_en: Shu Yang
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+  summary_en: Professor and master’s supervisor in the Chinese medicine informatics programme at Chengdu University of Traditional Chinese Medicine, with training in epidemiology and health statistics.
+person-cuhk-jiang-yuanan:
+  name_en: Yuanan Jiang
+  orgs_en:
+  - School of Chinese Medicine, The Chinese University of Hong Kong
+  summary_en: Professor and head of teaching at the School of Chinese Medicine, Chinese University of Hong Kong. Jiang coauthored the OpenTCM paper on knowledge retrieval and diagnostic support in Chinese medicine.
+person-cuhk-leung-wai-kei:
+  name_en: Wai Kei Leung
+  orgs_en:
+  - School of Chinese Medicine, The Chinese University of Hong Kong
+  summary_en: Assistant lecturer in the School of Chinese Medicine at the Chinese University of Hong Kong. Leung studies Chinese medical classics and clinical uses of AI, and appears as Waikei Leung on the OpenTCM paper.
+person-cuhk-wang-chi-chiu:
+  name_en: Chi Chiu Wang
+  orgs_en:
+  - Department of Obstetrics and Gynaecology, The Chinese University of Hong Kong
+  summary_en: Professor in the Department of Obstetrics and Gynaecology at the Chinese University of Hong Kong. Wang coauthored OpenTCM and participated in an April 2026 forum on AI-assisted research into Chinese medicine literature on gynaecological pain.
+person-cuhk-lam-lai-kwan:
+  name_en: Lai Kwan Lam
+  orgs_en:
+  - Department of Obstetrics and Gynaecology, The Chinese University of Hong Kong
+  summary_en: OpenTCM coauthor affiliated with the Department of Obstetrics and Gynaecology at the Chinese University of Hong Kong. Lam participated in an April 2026 forum on AI-assisted research into Chinese medicine literature on gynaecological pain.
+person-cuhk-he-jinglin:
+  name_en: Jinglin He
+  orgs_en:
+  - Department of Information Engineering, The Chinese University of Hong Kong
+  summary_en: First author of OpenTCM in the Department of Information Engineering at the Chinese University of Hong Kong. The AIoT Lab roster lists He among its doctoral students.
+person-cuhk-guo-yunqi:
+  name_en: Yunqi Guo
+  orgs_en:
+  - Department of Information Engineering, The Chinese University of Hong Kong
+  summary_en: OpenTCM coauthor in the Department of Information Engineering at the Chinese University of Hong Kong. The AIoT Lab roster lists Guo as a postdoctoral researcher.
+person-cuhk-he-lixing:
+  name_en: Lixing He
+  orgs_en:
+  - Department of Information Engineering, The Chinese University of Hong Kong
+  summary_en: OpenTCM coauthor in the Department of Information Engineering at the Chinese University of Hong Kong. The AIoT Lab lists He in its doctoral student directory.

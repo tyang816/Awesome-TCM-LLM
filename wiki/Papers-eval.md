@@ -2,19 +2,21 @@
 
 [全部方向](Papers.md) · [English](Papers-eval_EN.md) · [主站案例](https://tcmlm.cn/topics/tcm-assessment/)
 
-187 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
+190 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
 
-[2026 · 116](#year-2026) · [2025 · 37](#year-2025) · [2024 · 24](#year-2024) · [2023 · 10](#year-2023)
+[2026 · 118](#year-2026) · [2025 · 37](#year-2025) · [2024 · 24](#year-2024) · [2023 · 11](#year-2023)
 
 <a name="year-2026"></a>
 
 <details>
-<summary>2026 · 116</summary>
+<summary>2026 · 118</summary>
 
+- [*Zenodo*] **Domain-Specific LoRA Fine-Tuning of Open Multimodal LLMs for Korean Medicine: A Seven-Model Evaluation and Comparison of Two Dataset Versions** 研究者用 517 道韩医师与韩药师考题、450 道对照题和留出问答比较七种模型。三个模型用第二版语料重训后，方药问答的表现改善，考试得分与第一版的差异未达到统计显著。 [[DOI](https://doi.org/10.5281/zenodo.25782961)] [[登记页](https://zenodo.org/records/25782961)] [[数据集](https://huggingface.co/datasets/jonpark0/korean-medicine-sft-ko)] [[模型合集](https://huggingface.co/collections/jonpark0/lora-6b33d9b7a52a093d065fa8db)] [[系列 DOI](https://doi.org/10.5281/zenodo.25782960)]
 - [*Zenodo*] **TCM-SD · group-controlled evaluation** 评估少见证型能否被识别。脚本按组划分样本，分开做置信度校准和拒答策略选择，附合成测试。原数据、编码器和训练后的权重需另行取得。 [[DOI](https://doi.org/10.5281/zenodo.25367336)] [[登记页](https://zenodo.org/doi/10.5281/zenodo.25367336)] [[配套数据](https://arxiv.org/abs/2203.10839)] [[版本目录](https://zenodo.org/records/25367336)]
 - [*Technol Health Care*] **背部穴位定位的视觉投影系统如何验证** 系统先定位背部区域，再通过视觉投影和激光引导显示位置。研究区分模型定位误差和设备整体误差。 [[DOI](https://doi.org/10.1177/09287329261515559)] [[Europe PMC](https://europepmc.org/article/MED/43208884)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43208884/)]
 - [*Curr Pharm Teach Learn*] **聊天模型怎样回答草药和药物能否同用的问题** 研究把 ChatGPT 4.0 和 Bard PaLM 2 的回答按风险分级，用混淆矩阵与参考资料逐项对照。两种模型都常给出不确定的回答。 [[DOI](https://doi.org/10.1016/j.cptl.2026.102842)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43211277/)] [[Europe PMC](https://europepmc.org/article/MED/43211277)]
 - [*Zenodo*] **网络药理学结果核查与对照分析代码** 研究用两组资料检查中药网络药理学结果，代码说明把事先约定的分析与看到结果后补做的分析分开。 [[DOI](https://doi.org/10.5281/zenodo.25316419)] [[登记页](https://zenodo.org/records/25316419)] [[系列 DOI](https://doi.org/10.5281/zenodo.25316418)]
+- [*Zenodo*] **药用植物跨来源识别评测与阈值校准工具** 第 2 版提供四个来源的图像排重报告、评测程序和阈值校准资料。11 种共有植物的 1,972 张图像列有划分清单，外部原图需另行取得。 [[版本 DOI](https://doi.org/10.5281/zenodo.25247299)] [[版本页](https://zenodo.org/records/25247299)] [[系列 DOI](https://doi.org/10.5281/zenodo.22640947)] [[配套实拍图像](https://doi.org/10.5281/zenodo.25247601)]
 - [*arXiv*] **Chen C 等 2026：脉象能预测年龄吗？公开中医脉诊数据集的受试者级协变量控制重分析（arXiv）** Chi-Sheng Chen、Yi-Wei Liao、Kang-Lin Hsieh、Wei-An Hou、Sheng-Chieh Huang 在 arXiv 提交《Does the Pulse Know Your Age? A Subject-Level, Covariate-Controlled Re-analysis of a Public TCM Pu… [Chi-Sheng Chen 等] [[arXiv](https://arxiv.org/abs/2612.27769)] [[PDF](https://arxiv.org/pdf/2612.27769.pdf)]
 - [*JMIR Medical Informatics*] **Wu Q 等 2026：面向中医临床医案相似病例检索的结构感知临床证据检索框架（JMIR Med Inform）** Wu Q、Lu Y、Tong X、Tang Z、Xu S（中国中医科学院中医基础理论研究所等）在 JMIR Medical Informatics 发表《A Structure-Aware Clinical Evidence Retrieval Framework for Similar-Case Search in Traditional Chinese… [中国中医科学院中医基础理论研究所，中国中医科学院中医药信息研究所] [[DOI](https://doi.org/10.2196/99934)] [[PMC](https://europepmc.org/articles/PMC13876305)]
 - **ONANAONA/provenance-tcm-graphrag** 可溯源多源 GraphRAG 中医透明问诊研究的官方代码、评测基准与实验产物仓库。 [ONANAONA] [[代码](https://github.com/ONANAONA/provenance-tcm-graphrag)]
@@ -213,9 +215,10 @@
 <a name="year-2023"></a>
 
 <details>
-<summary>2023 · 10</summary>
+<summary>2023 · 11</summary>
 
 - [*PLOS Digit Health*] **GPT-4 在韩国韩医师资格考试中的表现** 研究比较多种提示方式下的考试成绩。论文于 2025 年更正作者姓名和研究者标识，引用时应采用更正后的署名。考试表现不能代替临床评价。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38100393/)] [[DOI](https://doi.org/10.1371/journal.pdig.0000416)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10723673/)] [[更正](https://doi.org/10.1371/journal.pdig.0001000)] [[Europe PMC](https://europepmc.org/article/MED/38100393)] [[更正题录](https://pubmed.ncbi.nlm.nih.gov/40901813/)] [[预印本 v2](https://arxiv.org/abs/2303.17807v2)] [[版本登记](https://api.datacite.org/dois/10.48550/arxiv.2303.17807)]
+- [*Chinese Medicine*] **A quality-comprehensive-evaluation-index-based model for evaluating traditional Chinese medicine quality** 作者以甘草为例，将产地、生长年限和采收季节相关指标纳入加权质量评价，并与单项指标的评价结果比较。 [[DOI](https://doi.org/10.1186/s13020-023-00782-0)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37501143/)] [[论文附表](https://doi.org/10.6084/m9.figshare.23797295.v1)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10375775/)]
 - [*J Vis Exp*] **舌体分割模型的比较与操作演示** 比较多种图像分割模型。可对照像素准确率、召回率和平均交并比的不同含义，并关注复杂拍摄环境下的限制。PubMed 将这项工作列为视频资料。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37125807/)] [[DOI](https://doi.org/10.3791/65140)] [[Europe PMC](https://europepmc.org/article/MED/37125807)]
 - [*World Journal of Traditional Chinese Medicine*] **中医脉诊重测信度与评分者一致性** 两名印度中医执业者对300名受试者做双侧脉诊，评估重测信度和评分者之间是否一致。 [[DOI](https://doi.org/10.4103/2311-8571.388728)]
 - **中医新冠文献 LLM 命名实体识别** 大语言模型用于中医新冠文献命名实体识别的比较研究（预印本） [[DOI](https://doi.org/10.2196/preprints.54346)]

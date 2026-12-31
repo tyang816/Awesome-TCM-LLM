@@ -2,18 +2,18 @@
 
 [中文](README.md) · English ｜ [TCMLM](https://tcmlm.cn/en/) · [Browse guides](https://tcmlm.cn/en/topics/#guides) · [Start here](wiki/Getting-Started_EN.md) · [Search](https://tcmlm.cn/catalog/?lang=en) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**6,097 entries** · Updated 2026-12-31 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**6,258 entries** · Updated 2026-12-31 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 2824](wiki/Papers_EN.md) · [Surveys 360](wiki/Surveys.md) · [With code 83](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/?lang=en) |
+| **Research** | [Papers and tools 2831](wiki/Papers_EN.md) · [Surveys 361](wiki/Surveys.md) · [With code 83](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/?lang=en) |
 | **Check studies** | [Registrations and papers](wiki/ClinicalStudies_EN.md) | [Compare samples and dates](https://tcmlm.cn/en/topics/study-registrations/) |
-| **Datasets** | [All datasets 691](wiki/Datasets_EN.md) · [Versions and access 691](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/?lang=en) |
-| **Models** | [Models and products 191](wiki/Models.md) · [TCM checkpoints 95](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/?lang=en) |
+| **Datasets** | [All datasets 753](wiki/Datasets_EN.md) · [Versions and access 753](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/?lang=en) |
+| **Models** | [Models and products 194](wiki/Models.md) · [TCM checkpoints 98](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/?lang=en) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/?lang=en) |
-| **People** | [By region and institution 722](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/?lang=en) |
+| **People** | [By region and institution 753](wiki/People.md) · [Experts and standards](wiki/Expert.md) | [Browse](https://tcmlm.cn/people/?lang=en) |
 | **Learn** | [Courses 211](wiki/Courses_EN.md) · [Getting started](wiki/Getting-Started_EN.md) | [Browse](https://tcmlm.cn/materials/?lang=en) |
-| **Updates** | [Patents 631](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
+| **Updates** | [Patents 688](wiki/Patents_EN.md) · [News 161](wiki/News.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
 **Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 308](wiki/Topics.md#catalog-topic-2) · [Pulse signals 93](wiki/Topics.md#catalog-topic-3) · [Acupuncture 306](wiki/Topics.md#catalog-topic-4) · [Safety 102](wiki/Topics.md#catalog-topic-5)
 
@@ -350,11 +350,14 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 </details>
 
 <details>
-<summary>Other Hugging Face sizes and GGUF (84)</summary>
+<summary>Other Hugging Face sizes and GGUF (87)</summary>
 
+- **Qwen Korean Medicine LoRA** · `public adapter` · `APACHE 2.0` — Qwen3.8-27B and Qwen4-35B-A3B each have two Korean medicine LoRA releases. Version 2 adds textbook prescriptions and herb questions and excludes variants and combinations of evalua… [[Qwen3.8-27B v2](https://huggingface.co/jonpark0/Qwen3.8-27B-korean-medicine-lora-v2)] [[Qwen3.8-27B v2](https://huggingface.co/jonpark0/Qwen3.8-27B-korean-medicine-lora-v2/tree/ef4250a3669809963ebdb996ce457e8705315354)] [[Qwen4-35B-A3B v2](https://huggingface.co/jonpark0/Qwen4-35B-A3B-korean-medicine-lora-v2)] [[Qwen4-35B-A3B v2](https://huggingface.co/jonpark0/Qwen4-35B-A3B-korean-medicine-lora-v2/tree/9f27f26bccffd39ea94f649551dff24e7e339a45)] [[Qwen3.8-27B v1](https://huggingface.co/jonpark0/Qwen3.8-27B-korean-medicine-lora)] [[Qwen3.8-27B v1](https://huggingface.co/jonpark0/Qwen3.8-27B-korean-medicine-lora/tree/0e3e9212ba9e8c7690f21a4eb0247a92b0cb7179)] [[Qwen4-35B-A3B v1](https://huggingface.co/jonpark0/Qwen4-35B-A3B-korean-medicine-lora)] [[Qwen4-35B-A3B v1](https://huggingface.co/jonpark0/Qwen4-35B-A3B-korean-medicine-lora/tree/1a2824dfdbbc3260d896dcbf508eafd874ab5800)] [[Link](https://doi.org/10.5281/zenodo.25782961)] [[Link](https://huggingface.co/datasets/jonpark0/korean-medicine-sft-ko)]
+- **MedGemma 2 Korean Medicine LoRA** · `public adapter` — These adapters pair with MedGemma 2 E4B and 26B-A4B and use the first Korean medicine training corpus. [[medgemma-2-26B-A4B-it v1](https://huggingface.co/jonpark0/medgemma-2-26B-A4B-it-korean-medicine-lora)] [[medgemma-2-26B-A4B-it v1](https://huggingface.co/jonpark0/medgemma-2-26B-A4B-it-korean-medicine-lora/tree/101722328d19fc0a613e860bcd791f1409cee497)] [[medgemma-2-E4B-it v1](https://huggingface.co/jonpark0/medgemma-2-E4B-it-korean-medicine-lora)] [[medgemma-2-E4B-it v1](https://huggingface.co/jonpark0/medgemma-2-E4B-it-korean-medicine-lora/tree/8ba710bcf325226acd16234a0ddf776939bfe552)] [[Link](https://doi.org/10.5281/zenodo.25782961)] [[Link](https://huggingface.co/datasets/jonpark0/korean-medicine-sft-ko)] [[Link](https://developers.google.com/health-ai-developer-foundations/terms)]
+- **Gemma 4 Korean Medicine LoRA** · `public adapter` · `APACHE 2.0` — These Korean medicine LoRAs cover the 12B, 26B-A4B and 31B Gemma 4 base models. The 31B release includes both training versions. [[gemma-4-31B-it v2](https://huggingface.co/jonpark0/gemma-4-31B-it-korean-medicine-lora-v2)] [[gemma-4-31B-it v2](https://huggingface.co/jonpark0/gemma-4-31B-it-korean-medicine-lora-v2/tree/ba26dfa303b0d983cf70812573c168db76427dc6)] [[gemma-4-12B-it v1](https://huggingface.co/jonpark0/gemma-4-12B-it-korean-medicine-lora)] [[gemma-4-12B-it v1](https://huggingface.co/jonpark0/gemma-4-12B-it-korean-medicine-lora/tree/6e5b1d35446ac683672f07c63ed6693b92193457)] [[gemma-4-26B-A4B-it v1](https://huggingface.co/jonpark0/gemma-4-26B-A4B-it-korean-medicine-lora)] [[gemma-4-26B-A4B-it v1](https://huggingface.co/jonpark0/gemma-4-26B-A4B-it-korean-medicine-lora/tree/ccf69fcb21dd83c7d781f938ee12671af25bf356)] [[gemma-4-31B-it v1](https://huggingface.co/jonpark0/gemma-4-31B-it-korean-medicine-lora)] [[gemma-4-31B-it v1](https://huggingface.co/jonpark0/gemma-4-31B-it-korean-medicine-lora/tree/46fe94af86cdc11b6810747cbe297e2062ebd0bc)] [[Link](https://doi.org/10.5281/zenodo.25782961)] [[Link](https://huggingface.co/datasets/jonpark0/korean-medicine-sft-ko)]
 - **ZhiWei-TCM 0.8B** · `public weights` — A small Qwen3.5 checkpoint for TCM. The release includes a single weights file and notes on speculative decoding. The model card lists CC BY-NC-SA 4.0. [[Model](https://huggingface.co/JayShen0507/ZhiWei-TCM-0.8B)]
 - **ZhiWei-TCM 27B** · `public weights` — ZhiWei 27B uses Qwen3.5-27B. Choose the original checkpoint, quantized GGUF builds or LoRA updates that need a compatible base. The license restricts commercial use. [[Model](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B)] [[GGUF](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-GGUF)] [[LoRA](https://huggingface.co/JayShen0507/ZhiWei-TCM-27B-LoRA)]
-- **Korean medicine Qwen3.8-27B by cnupo23** · `files listed` — The publisher merged a LoRA fine-tune into Qwen3.8-27B after training on 159,498 Korean medicine text pairs. The card reports validation loss. [[Model](https://huggingface.co/cnupo23/qwen3.8-27b-kiom)] [[Link](https://huggingface.co/Qwen/Qwen3.8-27B)]
+- **Korean medicine Qwen3.8-27B by cnupo23** · `files listed` · `APACHE 2.0` — The publisher merged a LoRA fine-tune into Qwen3.8-27B after training on 159,498 Korean medicine text pairs. The card reports validation loss. [[Model](https://huggingface.co/cnupo23/qwen3.8-27b-kiom)] [[Link](https://huggingface.co/Qwen/Qwen3.8-27B)] [[Link](https://huggingface.co/cnupo23/qwen3.8-27b-kiom/tree/be5bf572c032c24c84da9523902d6d2c4975f8db)]
 - **Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029** · `public weights` — The publisher continued training an instruction model on TCM text and merged the added parameters. Vision weights remained frozen and no new instruction stage was reported. [[Model](https://huggingface.co/Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029)] [[7c660c17](https://huggingface.co/Xxiao2023/TCM-Qwen3.5-9B-Instruct-CPT-1029/tree/7c660c1793e1811a68bb2af4b121c442476af171)]
 - **SHENNONG traditional medicine text models** · `public weights` — The authors report tuning the 1.5B model on 88,082 examples of traditional medicine and describe scoring limitations for a 200-question test. The smaller 0.5B release is separate. [[1.5B](https://huggingface.co/cptlight/shennong-1.5b-sft)] [[0.5B](https://huggingface.co/cptlight/shennong-0.5b-sft)] [[Code](https://github.com/cptlight/shennong)] [[GGUF · mradermacher](https://huggingface.co/mradermacher/shennong-1.5b-sft-GGUF/tree/d1960c43be020499279dab06b7cb674ff66da264)] [[6ace62d7](https://huggingface.co/cptlight/shennong-1.5b-sft/tree/6ace62d7ce633598dbdd49110a9f02daf290cd4e)]
 - **Han–Viet medical translation · Qwen3.6-27B with readings, v2** · `files listed` — The inference configuration adds character readings from hanviet.json. Unlisted characters remain unchanged. Both the source and its readings are supplied to the model. [[Model](https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF-v2)] [[Link](https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF-v2/tree/9c43729001dc8c7cc0953544f3320fb03b7c5a92)] [[Link](https://huggingface.co/thuy99/Qwen3.6-27B-hanviet-yhct-GGUF-v2/blob/9c43729001dc8c7cc0953544f3320fb03b7c5a92/inference.json)]
@@ -449,17 +452,17 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 2824 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 2831 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (30)
 - **Multimodal** (180)
 - **RAG / knowledge graphs** (143)
-- **Prescription** (269)
+- **Prescription** (271)
 - **Extraction / PLM** (34)
-- **Evaluation** (187)
-- **Platforms / tools** (45)
+- **Evaluation** (190)
+- **Platforms / tools** (46)
 - **Other methods** (626)
-- **Before LLMs** (1310)
+- **Before LLMs** (1311)
 
 
 </details>
@@ -469,9 +472,9 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 <summary>Datasets</summary>
 
 
-Full list of 691 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 753 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (181) · Formula / extract databases (65) · Clinical structured / prescription sets (30) · General Chinese medical data (19) · East Asian traditional medicine (220) · Books / pretraining corpora (29) · Benchmarks (60) · Exam datasets (13) · Instruction / dialogue datasets (25) · Knowledge graphs (42) · Other (4) · Retrieval training corpora (3)
+- **By category**: Curated lists (203) · Formula / extract databases (73) · Clinical structured / prescription sets (30) · General Chinese medical data (19) · East Asian traditional medicine (246) · Books / pretraining corpora (30) · Benchmarks (61) · Exam datasets (14) · Instruction / dialogue datasets (25) · Knowledge graphs (45) · Other (4) · Retrieval training corpora (3)
 
 
 </details>
@@ -481,7 +484,7 @@ Full list of 691 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wik
 <summary>Surveys</summary>
 
 
-Full list of 360 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 below.
+Full list of 361 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 below.
 
 - [*Spectrochim Acta A Mol Biomol Spectrosc*] **Machine learning algorithms empower traditional Chinese medicine: Breakthrough approaches from chemical component analysis to pharmacological mechanism research** This review compares machine learning for compound identification, processing analysis and mechanism studies, drawing on work published from 2022 through 2026. [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42830003/)] [[Europe PMC](https://europepmc.org/article/MED/42830003)] [[DOI](https://doi.org/10.1016/j.saa.2026.128859)]
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Natural product research (2026.12.19) TCM review: Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease. [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
@@ -497,13 +500,13 @@ Full list of 360 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 <summary>Supervisors</summary>
 
 
-[Browse 722 faculty and researcher profiles](wiki/People.md) by region and institution. 323 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
+[Browse 753 faculty and researcher profiles](wiki/People.md) by region and institution. 346 entries have separately checked links documenting supervision roles. Check the current admissions notice for openings.
 
 **By organization type**
 
 | Category | Count |
 | --- | ---: |
-| Universities | 597 |
+| Universities | 628 |
 | Research institutes | 22 |
 | Industry | 46 |
 | Hospitals | 57 |
@@ -521,7 +524,7 @@ Full list of 360 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 | Jilin | 4 |
 | Heilongjiang | 4 |
 | Shanghai | 60 |
-| Jiangsu | 31 |
+| Jiangsu | 34 |
 | Zhejiang | 18 |
 | Anhui | 12 |
 | Fujian | 14 |
@@ -534,7 +537,7 @@ Full list of 360 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 | Guangxi | 12 |
 | Hainan | 16 |
 | Chongqing | 9 |
-| Sichuan | 16 |
+| Sichuan | 33 |
 | Guizhou | 14 |
 | Yunnan | 9 |
 | Tibet | 3 |
@@ -543,7 +546,7 @@ Full list of 360 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 | Qinghai | 15 |
 | Ningxia | 6 |
 | Xinjiang | 3 |
-| Hong Kong | 26 |
+| Hong Kong | 36 |
 | Macao | 25 |
 | Taiwan | 20 |
 | Japan | 15 |
@@ -551,7 +554,7 @@ Full list of 360 surveys is on [Wiki · Surveys](wiki/Surveys.md); latest 5 belo
 | Singapore | 3 |
 | United States | 1 |
 | Australia | 2 |
-| Other | 52 |
+| Other | 53 |
 
 
 </details>
@@ -595,7 +598,7 @@ The full list of 315 items (including selected News entries cross-listed here) i
 <summary>Patents</summary>
 
 
-[Browse 631 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
+[Browse 688 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
 
 - [*CN123299704A*] **Traditional Chinese medicine recommendation method and system based on hypergraph and multi-view fusion (CN123299704A)** The proposal combines symptom co-occurrence, herb co-occurrence and links between the two. It was filed on 10 October 2026 and published on 15 December in family 102385543. Family 102385543 [[Publication](https://patents.google.com/patent/CN123299704A/zh)] [[Link](https://eureka.patsnap.com/patent/CN123299704A)]
 - [*CN123277786A*] **Screening formulas with pattern anchors and pharmacological targets** The proposal organizes pattern features and herb attributes to compare candidate combinations and trace their selection. Family 102363531 [[Publication](https://patents.google.com/patent/CN123277786A/zh)] [[Patent family](https://patents.google.com/patent/CN123277786A/en)]

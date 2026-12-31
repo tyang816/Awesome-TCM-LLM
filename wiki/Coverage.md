@@ -13,19 +13,19 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 691 | 获取条件 Access 691 · 许可备注 Licence notes 691 | 缺访问说明 0 · 缺许可备注 0 |
-| [模型与产品 · Models](Models.md) | 191 | HF 目录 84 条，84 条有版本号 | 核实底座、分片和独立评测 |
-| [专利 · Patents](Patents.md) | 631 | 同族号 631 | 族号待查 0 |
-| [人物 · People](People.md) | 722 | 单列校方导师依据 323 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 2824 | 附代码 83 | 补正式版、撤稿与更正 |
-| [综述 · Reviews](Surveys.md) | 360 | 保留来源与年份 | 查更新版本与检索截止日 |
+| [数据 · Data](Datasets.md) | 753 | 获取条件 Access 753 · 许可备注 Licence notes 753 | 缺访问说明 0 · 缺许可备注 0 |
+| [模型与产品 · Models](Models.md) | 194 | HF 目录 87 条，87 条有版本号 | 核实底座、分片和独立评测 |
+| [专利 · Patents](Patents.md) | 688 | 同族号 688 | 族号待查 0 |
+| [人物 · People](People.md) | 753 | 单列校方导师依据 346 | 按年度核招生目录及团队变动 |
+| [论文与工具 · Studies and tools](Papers.md) | 2831 | 附代码 83 | 补正式版、撤稿与更正 |
+| [综述 · Reviews](Surveys.md) | 361 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程](Courses.md) · [Courses](Courses_EN.md) | 211 | 日期含义 196 · 所列学期 173 | [核课程版本与访问条件](../data/research/2026-12-30-course-catalogue.md) |
 | [专业资料 · References](Expert.md) | 306 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
 
 许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。
 Access and licence notes may describe uncertainty or samples. Model sizes can have separate records. Research roles do not imply admissions. Related publications and retained aliases are not added to counts.
 
-Family IDs are recorded for 631 patents. 323 profiles have separate supervision evidence. 84 of 84 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
+Family IDs are recorded for 688 patents. 346 profiles have separate supervision evidence. 87 of 87 Hugging Face entries have a recorded revision. Each dataset is counted once across linked deposits.
 
 <a name="catalog-topic-2"></a>
 
@@ -84,12 +84,12 @@ Each entry has access and rights notes. Some require an application or have only
 </details>
 
 <details>
-<summary>使用前需核对发布页 · Check with the provider · 49</summary>
+<summary>使用前需核对发布页 · Check with the provider · 53</summary>
 
 | 资料 · Resource | 核查日期 · Checked | 来源 · Sources |
 | --- | --- | --- |
 | CMed-Eval 中文医学综合评测 | 2026-12-28 |  [[论文](https://arxiv.org/abs/2612.16947)] [[PDF](https://arxiv.org/pdf/2612.16947.pdf)] [[代码](https://github.com/zhaozhao436/CMed-Eval)] [[仓库许可](https://github.com/zhaozhao436/CMed-Eval/blob/89c6cc421484815749a7d0bf5a9f7c0f569eae2f/LICENSE)] [[预印本登记](https://doi.org/10.48550/arxiv.2612.16947)] [[核对目录](https://github.com/zhaozhao436/CMed-Eval/tree/89c6cc421484815749a7d0bf5a9f7c0f569eae2f)] |
-| FreqYOLO 舌苔目标检测代码与图像资料 | — |  [[DOI](https://doi.org/10.6084/m9.figshare.35236300)] [[Zenodo 同名记录](https://doi.org/10.5281/zenodo.24741444)] [[Figshare v1](https://doi.org/10.6084/m9.figshare.35236300.v1)] |
+| FreqYOLO 舌苔目标检测代码与图像资料 | 2026-12-31 |  [[DOI](https://doi.org/10.6084/m9.figshare.35236300)] [[Zenodo 同名记录](https://doi.org/10.5281/zenodo.24741444)] [[Figshare v1](https://doi.org/10.6084/m9.figshare.35236300.v1)] [[Figshare](https://figshare.com/articles/dataset/_b_FreqYOLO_Source_Code_and_Tongue_Coating_Dataset_for_Frequency-Domain_Enhanced_Lightweight_Object_Detection_b_/35236300)] [[DataCite](https://api.datacite.org/dois/10.6084/m9.figshare.35236300.v1)] [[Zenodo 文件目录](https://zenodo.org/records/24741444)] |
 | 按物种和药用部位查五种传统医学中的药材 | 2026-12-27 |  [[数据库](https://idmm.net/)] [[资料来源](https://idmm.net/about/)] [[下载与使用说明](https://idmm.net/download/)] [[论文](https://doi.org/10.1016/j.jep.2026.121533)] |
 | 韩医古籍原文、韩译与问答接口 | 2026-12-28 |  [[开放数据门户](https://www.data.go.kr/data/15179584/openapi.do)] |
 | 从药材查成分、靶点和疾病的三组接口 | 2026-12-28 |  [[开放数据门户](https://www.data.go.kr/data/15179482/openapi.do)] |
@@ -101,18 +101,20 @@ Each entry has access and rights notes. Some require an application or have only
 | Open-CRC-TCM 结直肠癌中医多模态研究资料 | 2026-12-27 |  [[数据集](https://huggingface.co/datasets/huangrende/Open-CRC-TCM)] |
 | 百类中药材 YOLO 标注资料说明 | 2026-12-28 |  [[项目](https://github.com/popxoq/chinese-herb-dataset)] [[固定版本](https://github.com/popxoq/chinese-herb-dataset/tree/96336b12aa0d3803ed58950b31e24ef8e7b89d63)] |
 | SQRCD 方剂区分与反事实评测资料 | 2026-12-27 |  [[数据集](https://zenodo.org/records/22103254)] [[DOI](https://doi.org/10.5281/zenodo.22103254)] [[各版记录](https://doi.org/10.5281/zenodo.21694012)] |
+| Cross-linguistic TCM Formula Names | 2026-12-31 |  [[数据集](https://zenodo.org/records/18724305)] [[版本 DOI](https://doi.org/10.5281/zenodo.18724305)] [[系列 DOI](https://doi.org/10.5281/zenodo.18115481)] [[前一存档](https://doi.org/10.5281/zenodo.18115482)] [[DataCite](https://api.datacite.org/dois/10.5281/zenodo.18724305)] |
 | TCMDI | 2026-12-28 |  [[数据集](https://github.com/hellowangqian/TCMDI)] [[提交目录](https://github.com/hellowangqian/TCMDI/tree/2658876870d39064e7770c3db819a6284a21fc2a)] |
 | Tongue-FLD 舌照与超声分组研究资料 | 2026-12-26 |  [[HSM-TDF](https://github.com/MLDMXM2017/HSM-TDF)] [[HM-TDF](https://github.com/MLDMXM2017/HM-TDF)] [[MFF-TDF](https://github.com/MLDMXM2017/MFF-TDF)] [[关联论文](https://doi.org/10.1016/j.jare.2025.10.003)] [[开放论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13316548/)] |
 | 富山大学《证类本草》日译数据库 | 2026-12-28 |  [[项目页](https://ethmed.toyama-wakan.net/honzou)] [[资料馆说明](https://www.inm.u-toyama.ac.jp/mmmw/dbs.html)] |
 | 越南语中医药继续预训练文本 · 仓库题录 | 2026-12-26 |  [[数据集](https://huggingface.co/datasets/Maverfrick/Continued-Pretraining-Vietnamese-TCM)] |
 | 赵汉青门诊处方（2025） | 2026-12-28 |  [[数据集](https://doi.org/10.5281/zenodo.21947836)] [[代码](https://github.com/zhhqtt/zhao-hanqing-tcm-dataset-2025)] [[v1.3.1](https://zenodo.org/records/21973162)] [[仓库许可](https://github.com/zhhqtt/zhao-hanqing-tcm-dataset-2025/blob/a76d02a58d65734a6e128c8e2fc0595abfba8632/LICENSE)] |
 | AcuGRL 穴位与疾病表型关系图 | 2026-12-26 |  [[DOI](https://doi.org/10.21227/k31k-0335)] [[发布页](https://ieee-dataport.org/documents/acugrl-knowledge-guided-heterogeneous-graph-representation-learning-exploring-regularity)] |
-| 针刺提插与捻转的三维动作追踪数据 | — |  [[DOI](https://doi.org/10.6084/m9.figshare.28720118.v1)] |
+| 针刺提插与捻转的三维动作追踪数据 | 2026-12-31 |  [[DOI](https://doi.org/10.6084/m9.figshare.28720118.v1)] [[Figshare](https://figshare.com/articles/dataset/Dataset_for_Quantifying_Dose-Effect_Relationships_of_Acupuncture_Manipulations_in_CFA-Induced_Arthritis_Using_Motion_Tracking_and_Machine_Learning/28720118)] [[DataCite](https://api.datacite.org/dois/10.6084/m9.figshare.28720118.v1)] |
 | AcuSim | 2026-12-28 |  [[论文](https://doi.org/10.1038/s41597-025-04934-9)] [[Dryad](https://doi.org/10.5061/dryad.zs7h44jkz)] [[示例与读取代码](https://github.com/ZoeApokalypse/acuSim)] [[版本目录](https://github.com/ZoeApokalypse/acuSim/tree/aa32b7043e22baa89b080b5e15d2834c080c616c)] [[第 6 版清单](https://datadryad.org/api/v2/versions/355967/files)] |
 | HERB 2.0 本草组鉴 | 2026-12-29 |  [[网站](http://herb.ac.cn/v2)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11701625/)] [[DOI](https://doi.org/10.1093/nar/gkae1037)] [[HERB v1](https://doi.org/10.1093/nar/gkaa1063)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39558177/)] [[数据库登记](https://ngdc.cncb.ac.cn/databasecommons/database/id/7435)] |
 | OpenTCM 妇科古籍知识图谱（约 4.8 万实体 / 15.2 万关系） | 2026-12-28 |  [[代码](https://github.com/OpenTCM01/OpenTCM)] [[论文](https://arxiv.org/abs/2504.20118)] [[仓库许可](https://github.com/OpenTCM01/OpenTCM/blob/52cefa4267f7d6ee06d0fefea405894bae015b05/LICENSE)] |
 | 20 味常用中药知识图谱 | 2026-12-27 |  [[DOI](https://doi.org/10.57760/sciencedb.21294)] [[发布页](https://www.scidb.cn/detail?dataSetId=d03a288820ac4b43ae431bfeb7e318a8)] |
 | 标准化舌象病理标注数据集 | 2026-12-28 |  [[论文](https://arxiv.org/abs/2507.18288)] [[数据](https://doi.org/10.5061/dryad.1c59zw48r)] [[代码](https://github.com/btbuIntelliSense/Intelligent-tongue-diagnosis-detection-dataset)] [[期刊论文](https://doi.org/10.62762/bish.2026.303296)] [[期刊配套项目](https://github.com/m28805746-max/Intelligent-tongue-diagnosis-detection-dataset)] [[DataCite](https://api.datacite.org/dois/10.5061/dryad.1c59zw48r)] [[提交目录](https://github.com/btbuIntelliSense/Intelligent-tongue-diagnosis-detection-dataset/tree/cec2d7f9d25db08453a5e1178412bca538de0cec)] [[提交目录 2](https://github.com/m28805746-max/Intelligent-tongue-diagnosis-detection-dataset/tree/80efa13e848095780d3411e1288cbbcfaa930ca5)] |
+| 中医短视频里阴虚与阳虚的多模态标注表 | 2026-12-31 |  [[DOI](https://doi.org/10.6084/m9.figshare.29926961.v1)] [[Figshare](https://figshare.com/articles/dataset/_b_Beyond_b_b_Taiji_Diagram_b_b_How_Multimodal_Metaphor_Deciphers_Yin_Xu_and_Yang_Xu_b_b_in_b_b_TCM_Short_Videos_b_/29926961)] [[DataCite](https://api.datacite.org/dois/10.6084/m9.figshare.29926961.v1)] |
 | tw-tcm | 2026-12-28 |  [[数据集](https://huggingface.co/datasets/minyichen/tw-tcm)] |
 | 中医典籍与教材文本 · 21 份 Markdown | 2026-12-27 |  [[数据集](https://huggingface.co/datasets/wobure/zhongyi-books)] |
 | ACU-IKD 针灸适应证知识库 | 2026-12-27 |  [[论文](https://doi.org/10.1093/database/baae083)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11363959/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39213389/)] |
@@ -121,11 +123,11 @@ Each entry has access and rights notes. Some require an application or have only
 | 中医证候标准化数据库 | 2026-12-28 |  [[网站](http://tcmssd.ratcm.cn/)] [[DOI](https://doi.org/10.1016/j.phymed.2024.155486)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38471316/)] |
 | Tianchi 532222 · ABL-TCM Table 6 | 2026-12-27 |  [[天池](https://tianchi.aliyun.com/competition/entrance/532222)] [[复现说明](https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/README.md)] [[划分索引](https://github.com/Zshiner/ABL-TCM/blob/4e73dd776f5f716c52026aef84520a51ba8b854d/main/new_data/split_indices.json)] [[论文](https://doi.org/10.1109/access.2024.3454278)] |
 | 中医证候本体与疾病–证候–方剂关联平台 | 2026-12-27 |  [[网站](http://www.tcmip.cn/Syndrome/front/)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10989962/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38868426/)] [[研究所说明](https://www.icmm.ac.cn/sndt/content_2060.html)] |
-| TongueImage 复杂背景舌体分割资料 | — |  [[数据集](https://data.mendeley.com/datasets/ch5j8c8vg3/1)] [[DOI](https://doi.org/10.17632/ch5j8c8vg3.1)] |
+| TongueImage 复杂背景舌体分割资料 | 2026-12-31 |  [[数据集](https://data.mendeley.com/datasets/ch5j8c8vg3/1)] [[DOI](https://doi.org/10.17632/ch5j8c8vg3.1)] [[DataCite](https://api.datacite.org/dois/10.17632/ch5j8c8vg3.1)] |
 | TongueSet3 舌像分割标注 | 2026-12-27 |  [[发布说明](https://github.com/cshan-github/TongueSAM)] [[论文](https://arxiv.org/abs/2308.06444v3)] |
 | CBLUE 中文生物医学语言理解评测 | 2026-12-28 |  [[论文](https://aclanthology.org/2022.acl-long.544/)] [[代码](https://github.com/CBLUEbenchmark/CBLUE)] [[版本说明](https://github.com/CBLUEbenchmark/CBLUE/blob/6a2c54f6a69265a33181c752a5350277149b8883/README.md)] |
 | 韩国韩医学研究院临床信息库 KDC | 2026-12-29 |  [[机构服务目录](https://kiom.re.kr/board.es?bid=0002&mid=a10205000000)] [[研究中的申请说明](https://www.mdpi.com/2218-273X/12/11/1604)] [[原入口](https://kdc.kiom.re.kr/)] |
-| 12 类药用花卉图像分类数据 | — |  [[DOI](https://doi.org/10.17632/r3z6vp396m.2)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34926737/)] [[Mendeley Data v2](https://data.mendeley.com/datasets/r3z6vp396m/2)] [[论文](https://doi.org/10.1016/j.dib.2021.107655)] |
+| 12 类药用花卉图像分类数据 | 2026-12-31 |  [[DOI](https://doi.org/10.17632/r3z6vp396m.2)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/34926737/)] [[Mendeley Data v2](https://data.mendeley.com/datasets/r3z6vp396m/2)] [[论文](https://doi.org/10.1016/j.dib.2021.107655)] [[DataCite](https://api.datacite.org/dois/10.17632/r3z6vp396m.2)] |
 | 郄门穴与周围位置的血流灌注记录 | 2026-12-27 |  [[DOI](https://doi.org/10.6084/m9.figshare.16968352.v1)] [[登记页](https://figshare.com/articles/dataset/Dataset_of_Blood_Perfusion_Changes_at_PC4_and_its_Surrounding_Points_Induced_by_Acupuncture_and_moxibustion/16968352/1)] |
 | 中医药中英术语数据集 | 2026-12-28 |  [[论文](https://doi.org/10.11922/csdata.2021.0009.zh)] [[版本 DOI](https://doi.org/10.57760/sciencedb.j00001.00213)] [[来源说明](https://www.scidb.cn/en/detail?dataSetId=798559406290632704)] |
 | MedDialog 中英医疗对话 | 2026-12-28 |  [[正式发表](https://aclanthology.org/2020.emnlp-main.743/)] [[项目说明](https://github.com/sidney1994/Medical-Dialogue-System)] [[论文](https://arxiv.org/abs/2004.03329)] [[旧仓库（本次无法访问）](https://github.com/UCSD-AI4H/Medical-Dialogue-System)] [[提交目录](https://github.com/sidney1994/Medical-Dialogue-System/tree/2f64c82e5e4ae42bccd6d6dc68ea7dfe2e313296)] [[正式版 DOI](https://doi.org/10.18653/v1/2020.emnlp-main.743)] |
@@ -135,6 +137,8 @@ Each entry has access and rights notes. Some require an application or have only
 | 上海老年住院患者舌照的 IEEE 样例登记 | 2026-12-28 |  [[IEEE DataPort](https://ieee-dataport.org/open-access/sample-labeled-dataset-tongue-images)] [[登记 1](https://doi.org/10.21227/6rd3-k325)] [[登记 2](https://doi.org/10.21227/90cb-wy23)] [[登记 3](https://doi.org/10.21227/mtt8-q366)] [[登记 4](https://doi.org/10.21227/t9qt-f241)] |
 | 中医药知识服务平台 | 2026-12-27 |  [[网站](https://www.tcmkb.cn/)] [[分中心介绍](https://www.ckcest.cn/entry/center/tcm)] |
 | TCMID 2.0 中医药整合数据库 | 2026-12-28 |  [[原网站](http://www.megabionet.org/tcmid/)] [[数据](https://zenodo.org/records/8066910)] [[论文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5753259/)] [[DOI](https://doi.org/10.1093/nar/gkx1028)] [[初版论文](https://doi.org/10.1093/nar/gks1100)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29106634/)] [[数据库登记](https://ngdc.cncb.ac.cn/databasecommons/database/id/437)] |
+| 常用中药词典文本 | 2026-12-31 |  [[DOI](https://doi.org/10.6084/m9.figshare.5504935.v1)] [[Figshare](https://figshare.com/articles/dataset/Dictionary_of_common_herbs_used_in_traditional_Chinese_medicine/5504935)] [[DataCite](https://api.datacite.org/dois/10.6084/m9.figshare.5504935.v1)] |
+| 殆知阁医藏 791 种中医书文本汇编 | 2026-12-31 |  [[DOI](https://doi.org/10.6084/m9.figshare.5504851.v1)] [[Figshare](https://figshare.com/articles/dataset/Collection_of_791_Traditional_Chinese_Medicine_books/5504851)] [[DataCite](https://api.datacite.org/dois/10.6084/m9.figshare.5504851.v1)] |
 | KMPEDIA 韩医临床知识与术语检索 | 2026-12-29 |  [[机构服务目录](https://kiom.re.kr/board.es?bid=0002&mid=a10205000000)] [[机构介绍](https://kiom.re.kr/board.es?act=view&bid=0018&list_no=2081&mid=a30303000000&tag=)] [[检索入口](https://www.kmpedia.kr/)] |
 | TM-MC 东北亚传统药物成分库 | 2026-12-29 |  [[网站](https://tm-mc.kr)] [[原网站](http://informatics.kiom.re.kr/compound/)] [[DOI](https://doi.org/10.1186/s12906-015-0758-5)] [[2.0论文](https://doi.org/10.1186/s12906-023-04331-y)] [[下载](https://tm-mc.kr/download.jsp)] [[数据库登记](https://ngdc.cncb.ac.cn/databasecommons/database/id/9081)] |
 

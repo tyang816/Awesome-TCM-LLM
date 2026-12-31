@@ -2,11 +2,11 @@
 
 [全部方向](Papers.md) · [English](Papers-history_EN.md) · [主站案例](https://tcmlm.cn/topics/text-mining/)
 
-1,310 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
+1,311 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
 
 [世界卫生组织与世界中联术语系列](Terminology.md)
 
-[2026 · 1](#year-2026) · [2025 · 4](#year-2025) · [2024 · 4](#year-2024) · [2023 · 6](#year-2023) · [2022 · 196](#year-2022) · [2021 · 136](#year-2021) · [2020 · 119](#year-2020) · [2019 · 94](#year-2019) · [2018 · 70](#year-2018) · [2017 · 70](#year-2017) · [2016 · 65](#year-2016) · [2015 · 66](#year-2015) · [2014 · 64](#year-2014) · [2013 · 65](#year-2013) · [2012 · 78](#year-2012) · [2011 · 47](#year-2011) · [2010 · 48](#year-2010) · [2009 · 42](#year-2009) · [2008 · 42](#year-2008) · [2007 · 33](#year-2007) · [2006 · 11](#year-2006) · [2005 · 15](#year-2005) · [2004 · 12](#year-2004) · [2003 · 3](#year-2003) · [2002 · 1](#year-2002) · [2001 · 4](#year-2001) · [2000 · 4](#year-2000) · [1999 · 1](#year-1999) · [1998 · 1](#year-1998) · [1994 · 2](#year-1994) · [1987 · 2](#year-1987) · [1985 · 1](#year-1985) · [1981 · 1](#year-1981) · [1979 · 1](#year-1979) · [1973 · 1](#year-1973)
+[2026 · 1](#year-2026) · [2025 · 4](#year-2025) · [2024 · 4](#year-2024) · [2023 · 6](#year-2023) · [2022 · 196](#year-2022) · [2021 · 136](#year-2021) · [2020 · 119](#year-2020) · [2019 · 94](#year-2019) · [2018 · 70](#year-2018) · [2017 · 71](#year-2017) · [2016 · 65](#year-2016) · [2015 · 66](#year-2015) · [2014 · 64](#year-2014) · [2013 · 65](#year-2013) · [2012 · 78](#year-2012) · [2011 · 47](#year-2011) · [2010 · 48](#year-2010) · [2009 · 42](#year-2009) · [2008 · 42](#year-2008) · [2007 · 33](#year-2007) · [2006 · 11](#year-2006) · [2005 · 15](#year-2005) · [2004 · 12](#year-2004) · [2003 · 3](#year-2003) · [2002 · 1](#year-2002) · [2001 · 4](#year-2001) · [2000 · 4](#year-2000) · [1999 · 1](#year-1999) · [1998 · 1](#year-1998) · [1994 · 2](#year-1994) · [1987 · 2](#year-1987) · [1985 · 1](#year-1985) · [1981 · 1](#year-1981) · [1979 · 1](#year-1979) · [1973 · 1](#year-1973)
 
 <a name="year-2026"></a>
 
@@ -722,7 +722,7 @@
 <a name="year-2017"></a>
 
 <details>
-<summary>2017 · 70</summary>
+<summary>2017 · 71</summary>
 
 - [*BMC Syst Biol*] **OCMR 如何组织风湿病相关中药研究资料** 以 26 种中药为例，研究如何把药材、相关研究和不良事件信息组织成可关联查询的概念。图谱关系仍需追溯各自的证据来源。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29322929/)] [[DOI](https://doi.org/10.1186/s12918-017-0510-5)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5763303/)] [[Europe PMC](https://europepmc.org/article/MED/29322929)]
 - [*Evid Based Complement Alternat Med*] **韩医师区分寒热时关注哪些日常表现** 作者根据既往用方把参与者分为两组，再比较两组的日常症状和对冷热的主观感受。 [[DOI](https://doi.org/10.1155/2017/7593056)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/29387132/)] [[Europe PMC](https://europepmc.org/article/MED/29387132)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5745660/)]
@@ -738,6 +738,7 @@
 - [*Combinatorial Chemistry & High Throughput Screening*] **Anticancer Properties of Traditional Chinese Medicine** Zhaokun Yan、Zijun Lai、Jiumao Lin 等于 2017.09.07 发表在 Combinatorial Chemistry & High Throughput Screening 的中医药研究论文，围绕“Anticancer Properties of Traditional Chinese Medicine”展开系统研究与分析。 [Fujian University of Traditional Chinese Medicine] [[DOI](https://doi.org/10.2174/1386207320666170116141818)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28093974/)]
 - [*Int J Anal Chem*] **选哪些波长来区分麦冬产地** 研究比较十种波长选择方法，分析减少输入波段后麦冬产地识别的变化。 [[DOI](https://doi.org/10.1155/2017/6018769)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28932243/)] [[Europe PMC](https://europepmc.org/article/MED/28932243)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5592010/)]
 - [*Cooperative Design, Visualization, and Engineering*] **增强 HSV 颜色信息的舌像分割网络** 这篇论文集章节将 HSV 颜色表示与卷积网络结合，用于舌体分割。 [[DOI](https://doi.org/10.1007/978-3-319-66805-5_32)]
+- [*Annals of Medicine*] **PDTCM: a systems pharmacology platform of traditional Chinese medicine for psoriasis** PDTCM 汇集 38 个经验方、1,424 种药用植物的 34,373 个化合物和 44 个银屑病相关蛋白。论文说明了怎样按成分与靶点查找关联。 [[DOI](https://doi.org/10.1080/07853890.2017.1364417)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28782992/)] [[论文附表](https://doi.org/10.6084/m9.figshare.5339962.v1)]
 - [*Molecules*] **把浙贝母两种成分的预测结果画在图上** 研究用近红外高光谱数据分别估计贝母素甲、贝母素乙含量，并把模型预测映射到图像。 [[DOI](https://doi.org/10.3390/molecules22091402)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28832506/)] [[Europe PMC](https://europepmc.org/article/MED/28832506)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6151643/)]
 - [*Evid Based Complement Alternat Med*] **分体质与合并分析，面色结果为何不同？** 研究将韩国 KCMB 的 528 份处方分为寒、热两组，比较相关面色参数。按四象体质分层并校正部分因素后发现组间差异，忽略体质时未观察到相同结果。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/28883886/)] [[Europe PMC](https://europepmc.org/article/MED/28883886)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5573096/)] [[DOI](https://doi.org/10.1155/2017/9701978)]
 - [*Applied Sciences*] **cMedQA 的中文医疗问答匹配基线** 研究把中文问题与候选回答编码为字符序列，用多尺度卷积网络进行匹配。 [[DOI](https://doi.org/10.3390/app7080767)] [[代码](https://github.com/zhangsheng93/cMedQA)]
