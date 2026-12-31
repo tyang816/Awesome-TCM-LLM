@@ -2,9 +2,9 @@
 
 [全部方向](Papers.md) · [English](Papers-rag-kg_EN.md) · [主站案例](https://tcmlm.cn/topics/graph-versions/)
 
-143 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
+144 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
 
-[2026 · 54](#year-2026) · [2025 · 44](#year-2025) · [2024 · 31](#year-2024) · [2023 · 14](#year-2023)
+[2026 · 54](#year-2026) · [2025 · 44](#year-2025) · [2024 · 32](#year-2024) · [2023 · 14](#year-2023)
 
 <a name="year-2026"></a>
 
@@ -125,7 +125,7 @@
 <a name="year-2024"></a>
 
 <details>
-<summary>2024 · 31</summary>
+<summary>2024 · 32</summary>
 
 - [*Methods Inf Med*] **ISPO: An Integrated Ontology of Symptom Phenotypes for Semantic Integration of Traditional Chinese Medical Data** 团队从 21 本中医经典教材和 78,696 份住院病历提取症状用语，再与其他医学术语对齐。收录的是本体研究论文，原始病历访问另核。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40328309/)] [[DOI](https://doi.org/10.1055/a-2576-1847)] [[Europe PMC](https://europepmc.org/article/MED/40328309)]
 - [*Data Brief*] **Comprehensive dataset of heterogeneous network structures in traditional chinese medicine research** 论文逐张解释异构网络。以药材和症状为例，1,254 个药材节点与 1,027 个症状节点之间有 16,739 条关系。不同网络的节点会重复出现，不能简单加总。 [[DOI](https://doi.org/10.1016/j.dib.2024.110962)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39957729/)] [[Europe PMC](https://europepmc.org/article/MED/39957729)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11827087/)] [[数据存档](https://doi.org/10.5061/dryad.wh70rxwx9)]
@@ -137,6 +137,7 @@
 - [*Front Big Data*] **Acupuncture and tuina knowledge graph with prompt learning** 团队用 TemplateFC 在现代文献中找出实体，再按规则提取关系。图谱包含 10,346 个实体、40,919 条关系。可与 AcuKG 比较收录对象和建图方法。 [[DOI](https://doi.org/10.3389/fdata.2024.1346958)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38650693/)] [[Europe PMC](https://europepmc.org/article/MED/38650693)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11033463/)]
 - [*Chin J Integr Med*] **Knowledge Graph Enhanced Transformers for Diagnosis Generation of Chinese Medicine** 作者把诊断标签选择改写为文本生成任务，考察引入图谱知识后模型怎样表达诊断。 [[DOI](https://doi.org/10.1007/s11655-023-3612-5)] [[Europe PMC](https://europepmc.org/article/MED/38221564)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38221564/)]
 - [*计算机科学与探索*] **面向中医药大模型的知识增强方法研究** 吉祥宇等用约十万首经典方剂构建知识图谱，研究怎样在给语言模型补充知识时保留一首方剂内部的结构。 [天津大学，天津中医药大学，天津中医药大学第一附属医院，天大智图（天津）科技有限公司] [[国家科技期刊平台](https://opaj.napstic.cn/periodicalArticle/0120241002466389)] [[原刊](http://fcst.ceaj.org/CN/10.3778/j.issn.1673-9418.2407082)] [[DOI](https://doi.org/10.3778/j.issn.1673-9418.2407082)]
+- [*國立清華大學*] **基於知識圖與元件內嵌表示法來從適應症預測中草藥處方** 研究以适应证为输入，利用知识图谱及实体向量表示来预测中草药处方。 [[学位库](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22113NTHU5394006%22.&searchmode=basic)]
 - [*中国中医药信息杂志*] **基于知识元理论的中风病古籍医案知识表示与古今双模知识图谱构建研究** 研究纳入 86 部古籍中的 517 则医案。保留原文的图有 6,363 个节点，融合图有 1,229 个节点，读者可以对照原始表述和归并后的概念。 [[期刊题录与摘要](https://opaj.napstic.cn/periodicalArticle/0120241103688435)] [[DOI](https://doi.org/10.19879/j.cnki.1005-5304.202404191)] [[期刊目录](https://opaj.napstic.cn/periodical/zgzyyxxzz?activeIssue=011&activeYear=2024&prePage=3&page=3&titleAuthor=)]
 - [*中国中医药信息杂志*] **基于深度强化学习的中医古籍图谱推理研究** 作者结合单步补全和多步路径搜索，在基准图谱与中医古籍图谱上分别评测。摘要给出的古籍任务最高指标为 0.776。 [[期刊题录与摘要](https://opaj.napstic.cn/periodicalArticle/0120240602065536)] [[DOI](https://doi.org/10.19879/j.cnki.1005-5304.202310597)] [[期刊目录](https://opaj.napstic.cn/periodical/zgzyyxxzz?activeIssue=006&activeYear=2024&prePage=1)]
 - [*中国中医药信息杂志*] **基于命名实体识别的《神农本草经》知识图谱构建及可视化分析** 研究团队先在原文标出实体，再用 BERT 识别名称，按规则和语义建立联系。图谱含 14 类实体、16 类关系，共 5,273 个节点和 11,064 条关系。 [[期刊题录与摘要](https://opaj.napstic.cn/periodicalArticle/0120240801103231)] [[DOI](https://doi.org/10.19879/j.cnki.1005-5304.202305234)] [[期刊目录](https://opaj.napstic.cn/periodical/zgzyyxxzz?activeIssue=008&activeYear=2024&prePage=1)]

@@ -453,7 +453,7 @@
 | 2015 | 研究 | Pulse Diagnosis Signals Analysis of Fatty Liver Disease and Cirrhosis Patients by Using Machine Learning | [DOI](<https://doi.org/10.1155/2015/859192>) |
 | 2013 | 研究 | Interobserver reliability of pulse diagnosis using Traditional Korean Medicine for stroke patients | [DOI](<https://doi.org/10.1089/acm.2011.0612>) |
 | 2013 | 研究 | How to standardize the pulse-taking method of traditional Chinese medicine pulse diagnosis | [DOI](<https://doi.org/10.1016/j.compbiomed.2012.12.010>) |
-| 2013 | 研究 | Validation of noninvasive MOEMS-assisted measurement system based on CCD sensor for radial pulse analysis | [DOI](<https://doi.org/10.3390/s130405368>) |
+| 2013 | 研究 | Validation of Noninvasive MOEMS-Assisted Measurement System Based on CCD Sensor for Radial Pulse Analysis | [DOI](<https://doi.org/10.3390/s130405368>) |
 | 2013 | 研究 | A Study of Tongue and Pulse Diagnosis in Traditional Korean Medicine for Stroke Patients Based on Quantification Theory Type II | [DOI](<https://doi.org/10.1155/2013/508918>) |
 | 2013 | 研究 | Three-dimensional motion of the radial artery and the spatiality, rhythmicity, formability and intensity of TCM pulse diagnosis | [DOI](<https://doi.org/10.4314/ajtcam.v10i3.25>) |
 | 2013 | 综述 | Development of pulse diagnostic devices in Korea | [DOI](<https://doi.org/10.1016/j.imr.2013.01.003>) |
@@ -483,7 +483,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（331）
+## 针灸 · Acupuncture（332）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -556,7 +556,7 @@
 | 2026 | 研究 | Electroacupuncture for post-stroke cognitive impairment: study protocol for a multicenter randomized sham-controlled trial | [DOI](<https://doi.org/10.3389/fneur.2026.1949773>) |
 | 2026 | 研究 | Mapping Acupuncture Point Recommendations in Korean Medicine Clinical Practice Guidelines: Insights from Data Mining and Network Analysis | [DOI](<https://doi.org/10.1177/19336586261496162>) |
 | 2026 | 研究 | A vision-based projection and laser guidance system for back acupoint localization: system design and evaluation | [DOI](<https://doi.org/10.1177/09287329261515559>) |
-| 2026 | 研究 | Machine learning-based prediction of individual response to acupuncture in patients with depression of liver stagnation and spleen deficiency pattern: a protocol for a randomized controlled trial | [DOI](<https://doi.org/10.3389/fpsyt.2026.1915840>) |
+| 2026 | 研究 | Machine learning–based prediction of individual response to acupuncture in patients with depression of liver stagnation and spleen deficiency pattern: a protocol for a randomized controlled trial | [DOI](<https://doi.org/10.3389/fpsyt.2026.1915840>) |
 | 2026 | 研究 | Efficient 3D Human Reconstruction and Dynamic Acupoint Mapping for Digital Traditional Chinese Medicine | [DOI](<https://doi.org/10.21203/rs.3.rs-9518260/v1>) |
 | 2026 | 研究 | PHÂN TÍCH ĐẶC ĐIỂM ỨNG DỤNG MỘT SỐ PHƯƠNG PHÁP ĐIỀU TRỊ KHÔNG DÙNG THUỐC Y HỌC CỔ TRUYỀN TRONG ĐIỀU TRỊ HỘI CHỨNG CỔ VAI CÁNH TAY TRÊN LÂM SÀNG | [DOI](<https://doi.org/10.52163/yhc.v67i10.6964>) |
 | 2026 | 研究 | KHÁM PHÁ QUY LUẬT PHỐI HỢP HUYỆT VỊ TRONG ĐIỀU TRỊ ĐAU THẮT LƯNG MẠN TÍNH THEO HỘI CHỨNG Y HỌC CỔ TRUYỀN BẰNG DATA MINING | [DOI](<https://doi.org/10.52163/yhc.v67i12.7608>) |
@@ -777,6 +777,7 @@
 | 2017 | 数据 | 葡语针灸诊断与选穴一致性资料 | [DOI](<https://doi.org/10.17632/kbgsnjtbvy.1>) · [数据](<https://data.mendeley.com/datasets/kbgsnjtbvy/1>) |
 | 2017 | 研究 | 温针灸技术训练考核装置的设计 | [DOI](<https://doi.org/10.13703/j.0255-2930.2017.01.027>) |
 | 2017 | 研究 | 美国NCCAOM针灸及中医师资格再认证与继续教育 | [DOI](<https://doi.org/10.13703/j.0255-2930.2017.05.022>) |
+| 2017 | 研究 | 下背痛患者接受針灸傷科治療前後之脈象研究 | [来源](<https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?extralimit=asc%3D%22%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8%22&extralimitunit=%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8&o=dnclcdr&s=id%3D%22105CMCH5687006%22.&searchmode=basic>) |
 | 2016 | 研究 | Why We Need Minimum Basic Requirements in Science for Acupuncture Education | [DOI](<https://doi.org/10.3390/medicines3030021>) |
 | 2015 | 研究 | Effect of Acupuncture on Functional Connectivity of Anterior Cingulate Cortex for Bell’s Palsy Patients with Different Clinical Duration | [DOI](<https://doi.org/10.1155/2015/646872>) |
 | 2015 | 研究 | Evaluation of phantom-based education system for acupuncture manipulation | [DOI](<https://doi.org/10.1371/journal.pone.0117992>) |

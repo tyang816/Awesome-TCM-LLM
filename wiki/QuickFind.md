@@ -206,7 +206,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（762）
+## 数据版本与访问（763）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -948,6 +948,7 @@
 | 2015 | CEMTDD 中国少数民族传统药物数据库 · 仅核到论文 | [记录](<https://doi.org/10.18632/oncotarget.3789>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC4627337/>) |
 | 2015 | 香港浸会大学中草药化学图像数据库 · 核对发布页 | [记录](<https://library.hkbu.edu.hk/electronic/libdbs/pid/>) |
 | 2015 | 韩国多中心四象体质资料库 · 仅核到论文 | [记录](<https://doi.org/10.1186/s12906-015-0553-3>) |
+| 2015 | 两岸中医术语中英文对照表 · 文件可见 | [记录](<https://data.gov.tw/dataset/15269>) |
 | 2015 | PharmDB-K · 仅核到论文 | [记录](<https://doi.org/10.1371/journal.pone.0142624>) |
 | 2015 | TM-MC 东北亚传统药物成分库 · 2.0 · 核对发布页 | [记录](<https://tm-mc.kr>) · [出处](<https://doi.org/10.1186/s12906-015-0758-5>) |
 | 2014 | 韩国针灸试验 CONSORT 与 STRICTA 核查数据 · 1 · 文件可见 | [记录](<https://doi.org/10.5061/dryad.253q2>) |

@@ -4,7 +4,7 @@
 
 [English](Courses_EN.md) · [中医 AI 课程怎么选](https://tcmlm.cn/topics/ai-courses/) · [入门指南](Getting-Started.md)
 
-共 212 条公开来源。196 条标注了日期的含义，其中 173 条标出了具体学期。课程、培养方案、讲座和考试大纲分别收录，同名同校的不同编号可能对应同一门课。
+共 220 条公开来源。196 条标注了日期的含义，其中 173 条标出了具体学期。课程、培养方案、讲座和考试大纲分别收录，同名同校的不同编号可能对应同一门课。
 
 [来源核对与待查事项](../data/research/2026-12-30-course-catalogue.md) · 姓名按公开来源原文显示。
 
@@ -12,7 +12,7 @@
 
 课程日期、学校、平台、教师名单和课时明细见[公开目录](../data/catalog.json)。查找字段 <code>course_info</code>。
 
-[人工智能与数据科学 (20)](#catalog-topic-1) · [入门与健康教育 (28)](#catalog-topic-2) · [四诊、辨证与研究方法 (13)](#catalog-topic-3) · [经典与医古文 (29)](#catalog-topic-4) · [历史、地域与语言 (25)](#catalog-topic-5) · [临床课程与护理 (27)](#catalog-topic-6) · [药材、方剂与用药安全 (24)](#catalog-topic-7) · [炮制、药剂与化学 (15)](#catalog-topic-8) · [针灸、推拿与导引 (30)](#catalog-topic-9) · [其他教学资料 (1)](#catalog-topic-10)
+[人工智能与数据科学 (20)](#catalog-topic-1) · [入门与健康教育 (28)](#catalog-topic-2) · [四诊、辨证与研究方法 (13)](#catalog-topic-3) · [经典与医古文 (29)](#catalog-topic-4) · [历史、地域与语言 (25)](#catalog-topic-5) · [临床课程与护理 (27)](#catalog-topic-6) · [药材、方剂与用药安全 (24)](#catalog-topic-7) · [炮制、药剂与化学 (15)](#catalog-topic-8) · [针灸、推拿与导引 (31)](#catalog-topic-9) · [其他教学资料 (8)](#catalog-topic-10)
 
 <a name="catalog-topic-1"></a>
 
@@ -255,7 +255,7 @@
 
 <a name="catalog-topic-9"></a>
 
-## 针灸、推拿与导引 (30)
+## 针灸、推拿与导引 (31)
 
 | 课程与来源 | 版本与时间 | 重点 |
 | --- | --- | --- |
@@ -288,14 +288,22 @@
 | [成都中医药大学《经络腧穴学》国家高等教育智慧教育平台与学堂在线课程（曾芳、梁繁荣等）](https://higher.smartedu.cn/course/6a5e9c1ab44e493c768f8e29) | 原索引年份 2026 | 成都中医药大学《经络腧穴学》公开课，在学堂在线开出，由国家高等教育智慧教育平台收录。开课教师包括曾芳、梁繁荣、武平、周海燕、杨洁、诸毅晖、陈姣、李政杰、杨莎、孙睿睿。当前学期为2026/07/23至2027/01/12（25周），状态为开课中。课程简介说明其为针灸推拿专业必修的专业基础课程，由成都中医药大学针灸基础教研室开设，2008年成为四川省精品课程；视频分为经络腧穴总论和各论两部分，介绍十二经脉和奇经八脉的循行以及重点腧穴的定位和主治。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。 |
 | [成都中医药大学《刺法灸法学》国家高等教育智慧教育平台与学堂在线课程（赵凌、李瑛等）](https://higher.smartedu.cn/course/6a5e9ceab44e493c768f8fd4) | 原索引年份 2026 | 成都中医药大学《刺法灸法学》公开课，在学堂在线开出，由国家高等教育智慧教育平台收录。开课教师包括赵凌、李瑛、张虹、郑晖、陈洪沛、周思远、郑倩华、孙铭声、陈颖。当前学期为2026/07/23至2027/01/12（25周），状态为开课中。课程简介说明刺法灸法学是经络腧穴学和针灸治疗学的桥梁课程，分为毫针刺法，灸法、拔罐法、特种针具刺法、特定部位刺法和古代医籍论刺灸法共6个部分。本次打开了 higher.smartedu.cn 课程页。未下载视频。此前目录未收录。 |
 | [成都中医药大学《推拿学》国家高等教育智慧教育平台课程（彭德忠等）](https://www.chinaooc.com.cn/course/66a96cc8711dc30c34d55201) | 原索引年份 2026 | 成都中医药大学在国家高等教育智慧教育平台开设《推拿学》课程，开课平台为学堂在线，开课教师为彭德忠、冯跃、赵征宇、朱俊、苏程果、石云舟。平台课程页显示开课时间为2026-07-23至2027-01-12，周期25周，状态为开课中，页面更新日期为2026-12-08，已有2万人以上选课。课程简介说明推拿手法学以手法操作为主，慕课专门拍摄手法操作视频，并把课程切分为约10分钟的微课程；大纲依次为一指禅推法、㨰法、揉法、扳法、挤压类摩擦类等手法，以及落枕、颈椎病、肩周炎、腰肌劳损、腰椎间盘突出症、膝关节骨性关节炎、小儿推拿，最后为期末考试。这是高校正式建设的在线开放课程，与已收录的湖南中医药大学《手护健康-推拿学精粹》、浙江中医药大学《推拿保健与养生》以及南京、福建中医药大学《小儿推拿学》不是同一门课。本次打开了国家高等教育智慧教育平台第一方课程页。未下载视频。 |
+| [新加坡针灸师注册资格考试大纲（2025 年 4 月更新）](https://www.tcmpb.gov.sg/publications-and-newsroom/announcements/update-on-information-for-candidates-for-singapore-acupuncturists-registration-examination--sare--2025/) | 原索引年份 2025 | 查看 2025 年更新版大纲里的病案分析笔试和穴位定位考核。 |
 | [河南中医药大学《针灸学》中国大学MOOC课程（高希言）](https://www.icourse163.org/course/HACTCM-1456089164) | 原索引年份 2020 | 高希言主讲。课程从针灸发展史讲到经络理论和应用，可先读章节目录，再选练习。 |
 
 <a name="catalog-topic-10"></a>
 
-## 其他教学资料 (1)
+## 其他教学资料 (8)
 
 | 课程与来源 | 版本与时间 | 重点 |
 | --- | --- | --- |
+| [北京中医药大学中医体质学研究生课程大纲（三门课）](https://tizhi.bucm.edu.cn/rcpy/yjsjy/xgxz4/index.htm) | 原索引年份 2023 | 硕士生的《中医体质学概论》和博士生的《中医体质学专论》各 54 学时。另一门 36 学时的博士课程介绍体质辨识在临床、公共卫生和健康管理中的应用。 |
+| [北京中医药大学《中医体质学》本科教学大纲](https://tizhi.bucm.edu.cn/rcpy/bksjy/xgxz3/index.htm) | 原索引年份 2023 | 这门 36 学时的课程面向本科二、三年级。先看四门先修课，再按章节了解体质的形成、分类与辨识。 |
+| [北京中医药大学《中医学导论》本科教学大纲](https://tizhi.bucm.edu.cn/rcpy/bksjy/xgxz3/index.htm) | 原索引年份 2023 | 这门 36 学时的本科一年级课程介绍中医的思维方法、整体观念和辨证论治。可按章节查授课主题和考核方式。 |
 | [安徽中医药大学《方剂学》教学大纲（五份专业大纲）](https://gjjk.ahtcm.edu.cn/fjx/jxsj/jxdg.htm) | 原索引年份 2023 | 中医学与针灸推拿学本科都用 96 学时，前者安排 12 学时自学，后者为 8 学时。另有中西医临床、中药学和针灸推拿专升本大纲，方便对照先修课和各章要求。 |
+| [新加坡中医师临床能力评估大纲（2027 年）](https://www.tcmpb.gov.sg/publications-and-newsroom/announcements/examination-syllabus-and-information-for-candidates-for-the-clinical-competency-assessment-tcm-physicians--cca-tcmp--2027/) | 原索引年份 2026 | 按考站查阅中医诊疗、职业操守、穴位定位和操作技能。改革说明还列出中医师与针灸师两类考试的变化。 |
+| [新加坡中医师注册资格考试大纲（2025、2026 年）](https://www.tcmpb.gov.sg/publications-and-newsroom/announcements/examination-syllabus-and-information-for-candidates-for-modified-stre-2026/) | 原索引年份 2026 | 对照 2025 和 2026 年大纲，了解当时怎样考职业操守、病案分析、临床评估、穴位定位与针刺技术。 |
+| [香港医健通中医药信息互通讲座（2022 年）](https://www.ehealth.gov.hk/tc/healthcare-provider-and-professional/resources/training-and-seminars/eHR-training/electronic-health-record-sharing-system-chinese-medicine-information-sharing.html) | 原索引年份 2022 | 第二讲用诊断、疗法和处方示例介绍哪些资料能互通。第三讲说明临床术语和中药名怎样用于电子记录。 |
+| [香港中医药信息标准化专题讲座（2015 年）](https://www.ehealth.gov.hk/en/healthcare-provider-and-professional/resources/training-and-seminars/eHR-training/archive/chinese-medicine.html) | 原索引年份 2015 | 第三至五讲介绍腧穴编号、中药别名和诊所使用电子健康记录的顾虑。可以从大黄的例子看药名和基原有什么区别。 |
 
 [分类总览](Home.md) · [研究方向](Topics.md) · [资料速查](QuickFind.md) · [分类说明](Taxonomy.md) · [检索方法](Discovery.md)

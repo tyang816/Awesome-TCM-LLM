@@ -2,9 +2,9 @@
 
 [All topics](Papers_EN.md) · [中文](Papers-rag-kg.md) · [Research guide](https://tcmlm.cn/en/topics/graph-versions/)
 
-143 records. Jump to a year and expand it for primary links. Use the publication or release page for the original title and authors.
+144 records. Jump to a year and expand it for primary links. Use the publication or release page for the original title and authors.
 
-[2026 · 54](#year-2026) · [2025 · 44](#year-2025) · [2024 · 31](#year-2024) · [2023 · 14](#year-2023)
+[2026 · 54](#year-2026) · [2025 · 44](#year-2025) · [2024 · 32](#year-2024) · [2023 · 14](#year-2023)
 
 <a name="year-2026"></a>
 
@@ -125,7 +125,7 @@
 <a name="year-2024"></a>
 
 <details>
-<summary>2024 · 31</summary>
+<summary>2024 · 32</summary>
 
 - [*Methods Inf Med*] **ISPO: An Integrated Ontology of Symptom Phenotypes for Semantic Integration of Traditional Chinese Medical Data** The team draws on 21 textbooks and 78,696 inpatient records to align symptom concepts across vocabularies. Access to underlying clinical records is separate. [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40328309/)] [[DOI](https://doi.org/10.1055/a-2576-1847)] [[Europe PMC](https://europepmc.org/article/MED/40328309)]
 - [*Data Brief*] **Comprehensive dataset of heterogeneous network structures in traditional chinese medicine research** The paper describes several networks. One contains 1,254 herbs, 1,027 symptoms and 16,739 links. [[DOI](https://doi.org/10.1016/j.dib.2024.110962)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39957729/)] [[Europe PMC](https://europepmc.org/article/MED/39957729)] [[Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC11827087/)] [[Data archive](https://doi.org/10.5061/dryad.wh70rxwx9)]
@@ -137,6 +137,7 @@
 - [*Front Big Data*] **Acupuncture and tuina knowledge graph with prompt learning** TemplateFC identifies entities in modern publications and rules extract relations. The graph has 10,346 entities and 40,919 relations. [[DOI](https://doi.org/10.3389/fdata.2024.1346958)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38650693/)] [[Europe PMC](https://europepmc.org/article/MED/38650693)] [[Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC11033463/)]
 - [*Chin J Integr Med*] **Knowledge Graph Enhanced Transformers for Diagnosis Generation of Chinese Medicine** The authors formulate Chinese medicine diagnosis as text generation and incorporate graph knowledge into a Transformer. [[DOI](https://doi.org/10.1007/s11655-023-3612-5)] [[Europe PMC](https://europepmc.org/article/MED/38221564)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38221564/)]
 - [*计算机科学与探索*] **面向中医药大模型的知识增强方法研究** Ji Xiangyu and colleagues built a graph from roughly 100,000 classical formulas to study how a language model can retain the structure of each formula when using external knowledge… [Tianjin University, Tianjin University of Traditional Chinese Medicine, First Teaching Hospital of Tianjin University of Traditional Chinese Medicine, Tianda Zhitu (Tianjin) Technology] [[National journal portal](https://opaj.napstic.cn/periodicalArticle/0120241002466389)] [[Journal page](http://fcst.ceaj.org/CN/10.3778/j.issn.1673-9418.2407082)] [[DOI](https://doi.org/10.3778/j.issn.1673-9418.2407082)]
+- [*國立清華大學*] **基於知識圖與元件內嵌表示法來從適應症預測中草藥處方** The thesis investigates how knowledge graphs and entity embeddings can predict herbal prescriptions from recorded indications. [[Link](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22113NTHU5394006%22.&searchmode=basic)]
 - [*中国中医药信息杂志*] **基于知识元理论的中风病古籍医案知识表示与古今双模知识图谱构建研究** The study used 517 cases from 86 classical works. The text-based graph has 6,363 nodes and the integrated graph has 1,229, offering two views of the same material. [[Link](https://opaj.napstic.cn/periodicalArticle/0120241103688435)] [[DOI](https://doi.org/10.19879/j.cnki.1005-5304.202404191)] [[Link](https://opaj.napstic.cn/periodical/zgzyyxxzz?activeIssue=011&activeYear=2024&prePage=3&page=3&titleAuthor=)]
 - [*中国中医药信息杂志*] **基于深度强化学习的中医古籍图谱推理研究** The team combined one-step completion and multi-hop search, then tested on a benchmark and a graph of classical texts. The highest reported value on the latter was 0.776. [[Link](https://opaj.napstic.cn/periodicalArticle/0120240602065536)] [[DOI](https://doi.org/10.19879/j.cnki.1005-5304.202310597)] [[Link](https://opaj.napstic.cn/periodical/zgzyyxxzz?activeIssue=006&activeYear=2024&prePage=1)]
 - [*中国中医药信息杂志*] **基于命名实体识别的《神农本草经》知识图谱构建及可视化分析** The team annotated entities, used BERT for recognition and linked mentions using rules and meaning. [[Link](https://opaj.napstic.cn/periodicalArticle/0120240801103231)] [[DOI](https://doi.org/10.19879/j.cnki.1005-5304.202305234)] [[Link](https://opaj.napstic.cn/periodical/zgzyyxxzz?activeIssue=008&activeYear=2024&prePage=1)]

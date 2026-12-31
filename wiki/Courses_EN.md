@@ -4,7 +4,7 @@
 
 [中文](Courses.md) · [Compare AI courses](https://tcmlm.cn/en/topics/ai-courses/) · [Getting started](Getting-Started_EN.md)
 
-212 source records. The date is qualified for 196 records, including 173 with a listed course run. Entries include programmes, syllabi, lectures and exams. Separate identifiers may refer to the same course.
+220 source records. The date is qualified for 196 records, including 173 with a listed course run. Entries include programmes, syllabi, lectures and exams. Separate identifiers may refer to the same course.
 
 [Source notes and open questions](../data/research/2026-12-30-course-catalogue.md) · Names retain their original spelling.
 
@@ -12,7 +12,7 @@ Select a title to open its source. Publication and verification dates do not est
 
 For dates, providers, named staff and available hour breakdowns, look for <code>course_info</code> in the [public catalogue](../data/catalog.json).
 
-[AI and data science (20)](#catalog-topic-1) · [Introductions and health education (28)](#catalog-topic-2) · [Examination, patterns and research methods (13)](#catalog-topic-3) · [Classics and medical Chinese (29)](#catalog-topic-4) · [History, regions and languages (25)](#catalog-topic-5) · [Clinical subjects and nursing (27)](#catalog-topic-6) · [Materia medica, formulas and safety (24)](#catalog-topic-7) · [Processing, pharmaceutics and chemistry (15)](#catalog-topic-8) · [Acupuncture, tuina and movement (30)](#catalog-topic-9) · [Other teaching materials (1)](#catalog-topic-10)
+[AI and data science (20)](#catalog-topic-1) · [Introductions and health education (28)](#catalog-topic-2) · [Examination, patterns and research methods (13)](#catalog-topic-3) · [Classics and medical Chinese (29)](#catalog-topic-4) · [History, regions and languages (25)](#catalog-topic-5) · [Clinical subjects and nursing (27)](#catalog-topic-6) · [Materia medica, formulas and safety (24)](#catalog-topic-7) · [Processing, pharmaceutics and chemistry (15)](#catalog-topic-8) · [Acupuncture, tuina and movement (31)](#catalog-topic-9) · [Other teaching materials (8)](#catalog-topic-10)
 
 <a name="catalog-topic-1"></a>
 
@@ -255,7 +255,7 @@ For dates, providers, named staff and available hour breakdowns, look for <code>
 
 <a name="catalog-topic-9"></a>
 
-## Acupuncture, tuina and movement (30)
+## Acupuncture, tuina and movement (31)
 
 | Course and source | Edition and date | What to look for |
 | --- | --- | --- |
@@ -288,14 +288,22 @@ For dates, providers, named staff and available hour breakdowns, look for <code>
 | [Meridians and Acupoints at Chengdu University of Traditional Chinese Medicine](https://higher.smartedu.cn/course/6a5e9c1ab44e493c768f8e29) | Index year 2026 | Chengdu University of TCM Meridians and Acupoints course on XuetangX. |
 | [Needling and moxibustion techniques at Chengdu University of Traditional Chinese Medicine](https://higher.smartedu.cn/course/6a5e9ceab44e493c768f8fd4) | Index year 2026 | Chengdu University of TCM Needling and Moxibustion Techniques course on XuetangX. |
 | [Tuina at Chengdu University of Traditional Chinese Medicine](https://www.chinaooc.com.cn/course/66a96cc8711dc30c34d55201) | Index year 2026 | Chengdu University of Traditional Chinese Medicine offers the course Tuina (Chinese therapeutic massage) on the National Smart Education Platform for Higher Education, with XuetangX as the offering platform. The instructors are Peng Dezhong, Feng Yue, Zhao Zhengyu, Zhu Jun, Su Chengguo and Shi Yunzhou. The platform page lists a term from 23 July 2026 to 12 January 2027 (25 weeks, currently in session), a page update date of 8 December 2026, and more than 20,000 learners. The description explains that tuina technique courses are mainly hands-on, so the MOOC filmed demonstrations of the techniques and divides the course into micro-lessons of about ten minutes. The syllabus covers the one-finger meditation pushing technique, rolling, kneading, pulling and pressing/rubbing techniques, then conditions such as stiff neck, cervical spondylosis, frozen shoulder, lumbar muscle strain, lumbar disc herniation and knee osteoarthritis, followed by pediatric tuina and a final examination. This update opened the official platform course page. It is a formal university course, not the already catalogued tuina courses from Hunan University of Chinese Medicine, Zhejiang Chinese Medical University, or the pediatric tuina courses at Nanjing and Fujian, and no video files were downloaded. |
+| [Update on Information for Candidates for Singapore Acupuncturists Registration Examination (SARE) 2025](https://www.tcmpb.gov.sg/publications-and-newsroom/announcements/update-on-information-for-candidates-for-singapore-acupuncturists-registration-examination--sare--2025/) | Index year 2025 | The April 2025 revision describes the written case analysis and practical assessment of acupoint location. |
 | [Acupuncture and moxibustion at Henan University of Chinese Medicine](https://www.icourse163.org/course/HACTCM-1456089164) | Index year 2020 | Gao Xiyan teaches the history of acupuncture, meridian theory and applications. Review the syllabus before choosing exercises. |
 
 <a name="catalog-topic-10"></a>
 
-## Other teaching materials (1)
+## Other teaching materials (8)
 
 | Course and source | Edition and date | What to look for |
 | --- | --- | --- |
+| [Three graduate syllabi on constitution in Chinese medicine at Beijing University of Chinese Medicine](https://tizhi.bucm.edu.cn/rcpy/yjsjy/xgxz4/index.htm) | Index year 2023 | The introductory master’s course and the advanced doctoral course each take 54 hours. A separate 36-hour doctoral course covers clinical practice, public health and health management. |
+| [Traditional Chinese Medicine Constitution, undergraduate syllabus at Beijing University of Chinese Medicine](https://tizhi.bucm.edu.cn/rcpy/bksjy/xgxz3/index.htm) | Index year 2023 | This 36-hour course is for second- and third-year undergraduates. Start with the four prerequisites, then follow the units on how constitutions develop and how they are classified and identified. |
+| [Introduction to Traditional Chinese Medicine, undergraduate syllabus at Beijing University of Chinese Medicine](https://tizhi.bucm.edu.cn/rcpy/bksjy/xgxz3/index.htm) | Index year 2023 | This 36-hour first-year course introduces reasoning in Chinese medicine, holistic thinking and pattern-based treatment. The syllabus lists topics and assessment methods. |
 | [Five syllabi for Prescriptions of Traditional Chinese Medicine at Anhui University of Chinese Medicine](https://gjjk.ahtcm.edu.cn/fjx/jxsj/jxdg.htm) | Index year 2023 | The Chinese medicine and acupuncture and tuina programmes both devote 96 hours to formulas, with 12 and 8 hours of independent study respectively. Three further syllabi cover integrated medicine, Chinese pharmacy and the degree completion route in acupuncture and tuina. |
+| [Examination Syllabus and Information for Candidates for the Clinical Competency Assessment-TCM Physicians (CCA-TCMP) 2027](https://www.tcmpb.gov.sg/publications-and-newsroom/announcements/examination-syllabus-and-information-for-candidates-for-the-clinical-competency-assessment-tcm-physicians--cca-tcmp--2027/) | Index year 2026 | The station guide covers clinical reasoning, ethics, point location and practical skills. The implementation notice explains the changes for physicians and acupuncturists. |
+| [Modified Singapore TCM Physicians Registration Examination syllabi for 2025 and 2026](https://www.tcmpb.gov.sg/publications-and-newsroom/announcements/examination-syllabus-and-information-for-candidates-for-modified-stre-2026/) | Index year 2026 | Compare the 2025 and 2026 syllabi for ethics, written case analysis, clinical appraisal, point location and needling techniques. |
+| [Electronic Health Record Sharing System - Chinese Medicine Information Sharing (2022)](https://www.ehealth.gov.hk/tc/healthcare-provider-and-professional/resources/training-and-seminars/eHR-training/electronic-health-record-sharing-system-chinese-medicine-information-sharing.html) | Index year 2022 | Talk 2 illustrates which parts of a diagnosis, treatment or prescription can be shared. Talk 3 shows how clinical terms and medicine names are used in electronic records. |
+| [Seminar on Terminology Standardisation in Chinese Medicine (2015)](https://www.ehealth.gov.hk/en/healthcare-provider-and-professional/resources/training-and-seminars/eHR-training/archive/chinese-medicine.html) | Index year 2015 | Talks 3–5 cover acupoint codes, alternative names for medicines and concerns about electronic records. The rhubarb example distinguishes a name from a botanical source. |
 
 [Home](../README_EN.md) · [Topics](Topics.md) · [Quick lookup](QuickFind.md) · [Coverage](Coverage.md)

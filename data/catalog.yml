@@ -18171,16 +18171,19 @@ items:
   - corpus
   - east-asian-tm
   links:
-    版本记录: https://www.jsom.or.jp/ebm/er/list.html
-    结构化摘要: https://www.jsom.or.jp/ebm/er/about.html
+    结构化摘要与论文目录: https://www.jsom.or.jp/ebm/er/list.html
+    版本说明: https://www.jsom.or.jp/ebm/er/about.html
     网站: https://www.jsom.or.jp/ebm/ekat/
   orgs:
   - Japan Society for Oriental Medicine
   status: published
-  verified_at: '2026-12-29'
-  access_checked_at: '2026-12-26'
+  verified_at: '2026-12-31'
+  access_checked_at: '2026-12-31'
   access: public-reading
   license_note: The society describes free public access. This does not confirm bulk redistribution rights.
+  related_ids:
+  - expert-jsom-ekat-2025
+  - expert-jsom-ekat-2019-en
 - id: ds-ethmedmmm
   name: ETHMEDmmm
   type: dataset
@@ -71507,6 +71510,7 @@ items:
     KR20110114879A: https://patents.google.com/patent/KR20110114879A/ko
     US20130027368A1: https://patents.google.com/patent/US20130027368A1/en
     WO2011129528A3: https://patents.google.com/patent/WO2011129528A3/en
+    澳大利亚公报文种: https://www.ipaustralia.gov.au/patents/how-to-apply-for-a-standard-patent/~/-/media/Project/IPA/IPAustralia/PDF/Patents/Patent-document-kinds.pdf#page=1
   status: published
   verified_at: '2026-12-31'
   license_note: Public bibliographic information only. No assessment of validity, rights or clinical performance.
@@ -71566,6 +71570,8 @@ items:
     application_number: CA2800325A
     date: '2017-11-07'
     source: https://patents.google.com/patent/CA2800325C/en
+  family_note: AU2011241348B2 是澳大利亚标准专利申请的接纳公告，公布于 2014-02-20。该申请此前已公开。
+  original_language: en
 - id: pat-pl242569b1
   name: Bezprzewodowy aplikator elektrostymulujący oraz sposób określania punktów akupunkturowych
   type: patent
@@ -90801,8 +90807,9 @@ items:
   links:
     期刊: https://journal.kci.go.kr/jksci/archive/articleView?artiId=ART003130952
     DOI: https://doi.org/10.9708/jksci.2024.29.10.105
+    原刊 PDF: https://journal.kci.go.kr/jksci/archive/articlePdf?artiId=ART003130952
   summary_zh: 把方名全称、缩写和不同写法配对，判断是否指向同一首方。作者比较了 BERT 加字形相似度的分类器、GPT-4o mini 和 GPT-4o。后者的精确率与 F1 最高。
-  license_note: Public bibliographic record and original note. Consult the publication and each associated release for reuse conditions.
+  license_note: The journal provides a public PDF. Consult the journal for permissions before redistribution.
   doi: 10.9708/jksci.2024.29.10.105
   original_title_ko: 한의 처방 명칭의 개체명 정규화
   volume: '29'
@@ -90815,6 +90822,10 @@ items:
   original_title: 한의 처방 명칭의 개체명 정규화
   original_language: ko
   indexed_title: Named entity normalization for traditional herbal formula mentions
+  date: '2024.10'
+  access_checked_at: '2026-12-31'
+  publication_kind: journal-article
+  access: public-reading
 - id: paper-yea-evidence-2024
   name: 한약 처방 논문의 증거 수준 예측을 위한 딥러닝 모델 개발
   paper_title: 한약 처방 논문의 증거 수준 예측을 위한 딥러닝 모델 개발
@@ -155368,31 +155379,46 @@ items:
   - baize-tcm
 - id: paper-tcm-prevention-teaching-graph
   type: resource
-  title_zh: 中医院校的预防医学课怎样引入知识图谱？
-  summary_zh: 这篇教学论文把知识图谱约束下的大语言模型用于预防医学课程改革的讨论，提供了一个面向中医院校的案例线索。
+  title_zh: 知识图谱约束下的大语言模型赋能中医院校预防医学课程教学改革研究
+  summary_zh: 广西中医药大学在 74 名研究生的预防医学课程中比较两种教学方式。加入课程知识图谱和大语言模型的班级完成任务的比例更高，研究还讨论了怎样核实模型生成的回答。
   tags:
   - graph
   - research
+  - education
+  - large-language-models
   links:
     DOI: https://doi.org/10.12677/ae.2026.16122731
+    原刊 PDF: https://pdf.hanspub.org/ae_1884895.pdf
+    原刊: https://www.hanspub.org/journal/paperinformation?paperid=156240
   doi: 10.12677/ae.2026.16122731
-  name: A Knowledge Graph-Constrained Large Language Model Approach to Preventive Medicine Course Reform at Universities of Chinese Medicine
-  paper_title: A Knowledge Graph-Constrained Large Language Model Approach to Preventive Medicine Course Reform at Universities of Chinese Medicine
+  name: 知识图谱约束下的大语言模型赋能中医院校预防医学课程教学改革研究
+  paper_title: 知识图谱约束下的大语言模型赋能中医院校预防医学课程教学改革研究
   authors:
   - 叶亦心
+  - 高玉秋
+  - 黄炯丽
+  - 徐子恒
+  - 崔海辰
   first_author: 叶亦心
-  venue: Advances in Education
+  venue: 教育进展
   year: 2026
-  access: bibliographic
-  access_checked_at: '2026-12-28'
-  license_note: Bibliographic record. Check reuse terms with the publisher and with each data provider.
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  license_note: The article is licensed under CC BY 4.0. Check separate credits for images and any third-party material.
   volume: '16'
   issue: '12'
   pages: 506-519
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2026-12-31'
   related_ids:
   - paper-tcm-diagnosis-tutor
+  original_title: 知识图谱约束下的大语言模型赋能中医院校预防医学课程教学改革研究
+  original_language: zh
+  title_source: https://pdf.hanspub.org/ae_1884895.pdf
+  date: 2026.12.11
+  indexed_title: A Knowledge Graph-Constrained Large Language Model Approach to Preventive Medicine Course Reform at Universities of Chinese Medicine
+  publication_kind: journal-article
+  year_basis: 中文原刊首页标注的发布日期。
 - id: preprint-mac-tcm-zbn
   type: resource
   title_zh: MAC-TCM 如何把赵炳南学派知识变成考题？
@@ -158539,12 +158565,13 @@ items:
   related_ids:
   - km-cpx-ankle-raters
 - id: pat-jp6153190b2
-  name: 通过滑动层模拟腹部触感的汉方教具
+  name: 漢方医学用腹部模型
   original_title: 漢方医学用腹部模型
   application_number: JP2012273531A
   patent_family_id: '51174444'
   orgs:
-  - 日本大学
+  - 学校法人日本大学
+  - ノムラテクノ株式会社
   inventors:
   - 矢久保修嗣
   - 中山隆
@@ -158563,6 +158590,8 @@ items:
   links:
     专利: https://patents.google.com/patent/JP6153190B2/ja
     JP2014119548A: https://patents.google.com/patent/JP2014119548A/ja
+    申请公开原文: https://patentimages.storage.googleapis.com/27/1b/62/50b870c362c0a4/JP2014119548A.pdf
+    特许公报原文: https://patentimages.storage.googleapis.com/5a/b9/f2/1aed9b8ee9bf15/JP6153190B2.pdf
   license_note: Bibliographic metadata only. Consult the issuing office for the claims and current status.
   family_checked_at: '2026-12-29'
   family_members:
@@ -158583,12 +158612,18 @@ items:
     - Nihon University
     JP6153190B2:
     - Nihon University
+  original_assignee:
+  - 学校法人日本大学
+  - ノムラテクノ株式会社
+  family_note: 特願2012-273531 公开为 JP2014119548A。两名申请人均见于 JP6153190B2 的专利权人栏。登记日为 2017-06-09，公报发行日为 2017-06-28。
+  original_language: ja
 - id: pat-jp6341562b2
-  name: 用不同硬度材料和压力传感器训练汉方腹诊
+  name: 漢方医学用腹部模型
   original_title: 漢方医学用腹部模型
   application_number: JP2014114004A
   orgs:
-  - 日本大学
+  - 学校法人日本大学
+  - ノムラテクノ株式会社
   inventors:
   - 矢久保修嗣
   - 山中一文
@@ -158607,6 +158642,8 @@ items:
   links:
     专利: https://patents.google.com/patent/JP6341562B2/ja
     JP2015227980A: https://patents.google.com/patent/JP2015227980A/ja
+    申请公开原文: https://patentimages.storage.googleapis.com/fd/40/b2/f995009a68d337/JP2015227980A.pdf
+    特许公报原文: https://patentimages.storage.googleapis.com/67/48/b2/6876bb21dfaace/JP6341562B2.pdf
   license_note: Bibliographic metadata only. Consult the issuing office for the claims and current status.
   status: published
   verified_at: '2026-12-29'
@@ -158629,6 +158666,11 @@ items:
     date: '2015-12-17'
     application_number: JP2014114004A
     source: https://patents.google.com/patent/JP2015227980A/ja
+  original_assignee:
+  - 学校法人日本大学
+  - ノムラテクノ株式会社
+  family_note: 特願2014-114004 公开为 JP2015227980A。两名申请人均见于 JP6341562B2 的专利权人栏。登记日为 2018-05-25，公报发行日为 2018-06-13。
+  original_language: ja
 - id: pat-kr102462821b1
   name: 把多处腹部测量转换为腹诊所见概率的装置
   original_title: 한의 복진 장치
@@ -187565,35 +187607,49 @@ items:
   - tool-stroke-ner-zenodo
 - id: paper-doi-12e7ef4f31c9
   type: resource
-  name: Automatic Recognition of Special Language Phenomena in Shanghan Lun (Treatise on Febrile Diseases)—Part-of-Speech and Syntax Analysis of Inverted Sentences and Omitted Sentences
-  title_zh: 《伤寒论》的倒装、省略与自动分析
-  summary_zh: 论文从倒装、省略等句式出发，讨论分词和句法分析为什么容易出错，并梳理规则方法的适用范围。
+  name: 《伤寒论》特殊语言现象的自动识别——以倒装句、省略句为例的分词与句法分析
+  title_zh: 《伤寒论》特殊语言现象的自动识别——以倒装句、省略句为例的分词与句法分析
+  summary_zh: 作者把《伤寒论》中的倒装和省略分开处理，结合分词、词性标注与句法规则辨认倒装，再根据上下文补出省略成分。文中还分析了多义词和跨段省略造成的误判。
   tags:
   - classical
   - segmentation
   - nlp
+  - classics
+  - syntax
   links:
     DOI: https://doi.org/10.12677/ml.2026.148878
-  paper_title: Automatic Recognition of Special Language Phenomena in Shanghan Lun (Treatise on Febrile Diseases)—Part-of-Speech and Syntax Analysis of Inverted Sentences and Omitted Sentences
+    原刊 PDF: https://pdf.hanspub.org/ml_2917026.pdf
+    原刊: https://www.hanspub.org/journal/paperinformation?paperid=149623
+  paper_title: 《伤寒论》特殊语言现象的自动识别——以倒装句、省略句为例的分词与句法分析
   authors:
   - 徐红
+  - 陈婉纯
+  - 张旭君
+  - 徐杨
+  - 郑佳新
   first_author: 徐红
   year: 2026
-  venue: Modern Linguistics
-  year_basis: 出版题录年份
+  venue: 现代语言学
+  year_basis: 中文原刊首页标注的发布日期。
   publication_type: journal-article
-  license_note: Bibliographic details and original notes. Consult the publisher for access and reuse conditions.
-  access: public-record
-  access_checked_at: '2026-12-29'
+  license_note: The article is licensed under CC BY 4.0. Check separate credits for images and any third-party material.
+  access: public-reading
+  access_checked_at: '2026-12-31'
   doi: 10.12677/ml.2026.148878
   volume: '14'
-  issue: 08
+  issue: '8'
   pages: 1103-1110
   status: published
-  verified_at: '2026-12-29'
+  verified_at: '2026-12-31'
   related_ids:
   - shanghan-eppi
   - paper-doi-7499716fe94e
+  original_title: 《伤寒论》特殊语言现象的自动识别——以倒装句、省略句为例的分词与句法分析
+  original_language: zh
+  title_source: https://pdf.hanspub.org/ml_2917026.pdf
+  date: 2026.08.31
+  indexed_title: Automatic Recognition of Special Language Phenomena in Shanghan Lun (Treatise on Febrile Diseases)—Part-of-Speech and Syntax Analysis of Inverted Sentences and Omitted Sentences
+  publication_kind: journal-article
 - id: paper-doi-5e2678e49c7f
   type: resource
   name: 中医药术语英译规范化研究——基于步长制药术语语料库的实证分析
@@ -198060,6 +198116,7 @@ items:
     期刊题录与摘要: https://www.jkom.org/journal/view.php?doi=10.13048/jkm.24049
     DOI: https://doi.org/10.13048/jkm.24049
     韩文题录: https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003113212
+    原刊 PDF: https://www.jkom.org/upload/jkm-45-3-193.pdf
   venue: Journal of Korean Medicine
   tags:
   - korea
@@ -198078,10 +198135,10 @@ items:
   year: 2024
   year_basis: 期刊卷期年份
   publication_type: journal-article
-  license_note: Original bibliographic notes. Check the issuing institution or journal for access and reuse terms.
-  access: public-record
-  access_checked_at: '2026-12-29'
-  verification_scope: journal-abstract
+  license_note: The journal provides a public PDF. Consult the journal for permissions before redistribution.
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  verification_scope: publisher-pdf
   doi: 10.13048/jkm.24049
   volume: '45'
   issue: '3'
@@ -198094,6 +198151,8 @@ items:
   - paper-doi-3c14316643b0
   original_language: ko
   indexed_title: 'Application of text-mining technique and machine-learning model with clinical text data obtained from case reports for Sasang constitution diagnosis: a feasibility study'
+  date: '2024.09'
+  publication_kind: journal-article
 - id: paper-doi-c2fd52a7aef4
   type: resource
   name: '漢方診断学講座 望診 : 舌診'
@@ -206540,8 +206599,8 @@ items:
   verified_at: '2026-12-31'
 - id: paper-pmid-43249759
   type: resource
-  name: 'Machine learning-based prediction of individual response to acupuncture in patients with depression of liver stagnation and spleen deficiency pattern: a protocol for a randomized controlled trial'
-  paper_title: 'Machine learning-based prediction of individual response to acupuncture in patients with depression of liver stagnation and spleen deficiency pattern: a protocol for a randomized controlled trial'
+  name: 'Machine learning–based prediction of individual response to acupuncture in patients with depression of liver stagnation and spleen deficiency pattern: a protocol for a randomized controlled trial'
+  paper_title: 'Machine learning–based prediction of individual response to acupuncture in patients with depression of liver stagnation and spleen deficiency pattern: a protocol for a randomized controlled trial'
   summary_zh: 这份试验方案计划将 120 人随机分到针刺组和假针刺组，并探索基线资料能否预测个体反应。登记号为 ITMCTR2026001345，文中尚无疗效结果。
   tags:
   - protocol
@@ -206583,6 +206642,10 @@ items:
   license_note: Europe PMC lists CC BY for the article. Check separate terms for figures, data and software.
   status: published
   verified_at: '2026-12-31'
+  indexed_title: 'Machine learning-based prediction of individual response to acupuncture in patients with depression of liver stagnation and spleen deficiency pattern: a protocol for a randomized controlled trial'
+  original_title: 'Machine learning–based prediction of individual response to acupuncture in patients with depression of liver stagnation and spleen deficiency pattern: a protocol for a randomized controlled trial'
+  pmcid: PMC13915754
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC13915754/
 - id: paper-pmid-42984514
   type: resource
   name: Interpretable machine learning for identifying cost drivers of inpatient traditional Chinese medicine services in a tertiary hospital in China
@@ -206622,6 +206685,9 @@ items:
   license_note: Europe PMC lists CC BY for the article. Check separate terms for figures, data and software.
   status: published
   verified_at: '2026-12-31'
+  original_title: Interpretable machine learning for identifying cost drivers of inpatient traditional Chinese medicine services in a tertiary hospital in China
+  pmcid: PMC13730953
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC13730953/
 - id: paper-pmid-42868784
   type: resource
   name: Integrative transcriptomic analysis and explainable machine learning reveal the potential mechanisms of acupuncture in Crohn's disease
@@ -206927,6 +206993,9 @@ items:
     - Dailin Liu
     - Junhua Zhang
     source: https://doi.org/10.21203/rs.3.rs-5301635/v1
+  original_title: Revolutionizing Chinese medicine granule placebo with a machine learning four-color model
+  pmcid: PMC11963323
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11963323/
 - id: paper-pmid-39542380
   type: survey
   name: 'A comprehensive overview of acupuncture therapy over the past 20 years: Machine learning-based bibliometric analysis'
@@ -207181,6 +207250,9 @@ items:
   license_note: Europe PMC lists CC BY for the article. Check separate terms for figures, data and software.
   status: published
   verified_at: '2026-12-31'
+  original_title: 'Predicting 12-month functional outcome in Guillain-Barré syndrome by combining acute-phase clinical data and traditional Chinese medicine syndrome features: a retrospective machine learning study'
+  pmcid: PMC13461497
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC13461497/
 - id: paper-pmid-42054800
   type: survey
   name: Artificial intelligence-assisted design of Chinese herbal medicine based hydrogels
@@ -207564,6 +207636,9 @@ items:
   license_note: Europe PMC lists CC BY for the article. Check separate terms for figures, data and software.
   status: published
   verified_at: '2026-12-31'
+  original_title: 'Synthetic Data-Driven Approaches for Chinese Medical Abstract Sentence Classification: Computational Study'
+  pmcid: PMC11939029
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11939029/
 - id: paper-pmid-42851358
   type: resource
   name: Quantitative mapping of gut microbiota feature importance to TCM syndrome elements in clinical T2DM stages
@@ -207601,6 +207676,9 @@ items:
   license_note: Europe PMC lists CC BY for the article. Check separate terms for figures, data and software.
   status: published
   verified_at: '2026-12-31'
+  original_title: Quantitative mapping of gut microbiota feature importance to TCM syndrome elements in clinical T2DM stages
+  pmcid: PMC13645698
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC13645698/
 - id: paper-pmid-42730653
   type: resource
   name: Exploration and Analysis of Traditional Chinese Medicine Syndrome Differentiation of Insomnia Based on Millimeter-Wave Radar
@@ -207677,6 +207755,9 @@ items:
   license_note: Europe PMC lists CC BY for the article. Check separate terms for figures, data and software.
   status: published
   verified_at: '2026-12-31'
+  original_title: A study on the correlation between TCM syndrome types, TCM symptoms and myocardial injury markers in patients with coronary heart disease
+  pmcid: PMC12833428
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12833428/
 - id: paper-pmid-41328062
   type: resource
   name: 'Syndrome Differentiation and Treatment of Psoriasis by Traditional Chinese Medicines: An Integrating Study of Multi-Omics Analysis and Experimental Validation'
@@ -207799,6 +207880,9 @@ items:
   license_note: Europe PMC lists CC BY for the article. Check separate terms for figures, data and software.
   status: published
   verified_at: '2026-12-31'
+  original_title: 'Tongue image analysis for early warning of neonatal necrotizing enterocolitis: a translational perspective integrating tongue phenotyping and microbiome dynamics'
+  pmcid: PMC13754882
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC13754882/
 - id: paper-pmid-41516654
   type: resource
   name: 'YOLOv13-SwinTongue: Tongue Coating Diagnosis Using an Enhanced YOLOv13 with Swin Transformer'
@@ -207839,6 +207923,9 @@ items:
   license_note: Europe PMC lists CC BY for the article. Check separate terms for figures, data and software.
   status: published
   verified_at: '2026-12-31'
+  original_title: 'YOLOv13-SwinTongue: Tongue Coating Diagnosis Using an Enhanced YOLOv13 with Swin Transformer'
+  pmcid: PMC12788155
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12788155/
 - id: paper-pmid-42609388
   type: resource
   name: Integrating tongue coating microbiome, tongue coating metabolomics, and exhaled breath metabolomics via machine learning to identify chronic atrophic gastritis
@@ -207879,6 +207966,9 @@ items:
   license_note: Europe PMC lists CC BY for the article. Check separate terms for figures, data and software.
   status: published
   verified_at: '2026-12-31'
+  original_title: Integrating tongue coating microbiome, tongue coating metabolomics, and exhaled breath metabolomics via machine learning to identify chronic atrophic gastritis
+  pmcid: PMC13478248
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC13478248/
 - id: paper-pmid-40206097
   type: resource
   name: Tongue coating microbiota-based machine learning for diagnosing digestive system tumours
@@ -207968,6 +208058,9 @@ items:
   license_note: Europe PMC lists CC BY for the article. Check separate terms for figures, data and software.
   status: published
   verified_at: '2026-12-31'
+  original_title: 'In-depth metaproteomics analysis of tongue coating for gastric cancer: a multicenter diagnostic research study'
+  pmcid: PMC10773145
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10773145/
 - id: paper-pmid-35836832
   type: resource
   name: Research of the Distribution of Tongue Features of Diabetic Population Based on Unsupervised Learning Technology
@@ -208013,6 +208106,9 @@ items:
   license_note: Europe PMC lists CC BY for the article. Check separate terms for figures, data and software.
   status: published
   verified_at: '2026-12-31'
+  original_title: Research of the Distribution of Tongue Features of Diabetic Population Based on Unsupervised Learning Technology
+  pmcid: PMC9276481
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9276481/
 - id: paper-pmid-35457806
   type: resource
   name: Automatic Classification Framework of Tongue Feature Based on Convolutional Neural Networks
@@ -208056,6 +208152,9 @@ items:
   license_note: Europe PMC lists CC BY for the article. Check separate terms for figures, data and software.
   status: published
   verified_at: '2026-12-31'
+  original_title: Automatic Classification Framework of Tongue Feature Based on Convolutional Neural Networks
+  pmcid: PMC9025353
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9025353/
 - id: paper-pmid-25532142
   type: resource
   name: Comparison of Three Different Types of Wrist Pulse Signals by Their Physical Meanings and Diagnosis Performance
@@ -208095,8 +208194,8 @@ items:
   verified_at: '2026-12-31'
 - id: paper-pmid-23609803
   type: resource
-  name: Validation of noninvasive MOEMS-assisted measurement system based on CCD sensor for radial pulse analysis
-  paper_title: Validation of noninvasive MOEMS-assisted measurement system based on CCD sensor for radial pulse analysis
+  name: Validation of Noninvasive MOEMS-Assisted Measurement System Based on CCD Sensor for Radial Pulse Analysis
+  paper_title: Validation of Noninvasive MOEMS-Assisted Measurement System Based on CCD Sensor for Radial Pulse Analysis
   summary_zh: 作者在人工动脉系统中改变压力和流体黏度，结合激光位移校准与 CCD 传感器，验证无创测量桡动脉搏动的方案。
   tags:
   - pulse
@@ -208132,6 +208231,10 @@ items:
   license_note: Europe PMC lists CC BY for the article. Check separate terms for figures, data and software.
   status: published
   verified_at: '2026-12-31'
+  indexed_title: Validation of noninvasive MOEMS-assisted measurement system based on CCD sensor for radial pulse analysis
+  original_title: Validation of Noninvasive MOEMS-Assisted Measurement System Based on CCD Sensor for Radial Pulse Analysis
+  pmcid: PMC3673142
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3673142/
 - id: paper-pmid-41384954
   type: resource
   name: Data mining and experimental validation identify a core herb combination as a therapeutic agent for malignant lymphoma
@@ -208886,6 +208989,9 @@ items:
   license_note: Europe PMC lists CC BY for the article. Check separate terms for figures, data and software.
   status: published
   verified_at: '2026-12-31'
+  original_title: Research on the mechanism of core acupoints in electroacupuncture for functional constipation based on data mining and network acupuncture
+  pmcid: PMC11669256
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11669256/
 - id: paper-pmid-37159675
   type: resource
   name: 'Acupuncture for Major Depressive Disorder: A Data Mining-Based Literature Study'
@@ -208966,6 +209072,9 @@ items:
   license_note: Europe PMC lists CC BY for the article. Check separate terms for figures, data and software.
   status: published
   verified_at: '2026-12-31'
+  original_title: Analysis on Acupoint Selection and Combination for Amyotrophic Lateral Sclerosis Treated with Acupuncture Based on Data Mining
+  pmcid: PMC9200494
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9200494/
 - id: paper-pmid-42688615
   type: resource
   name: 针灸治疗干预下脑梗死恢复期患者并发肺部感染的列线图预测模型构建及验证
@@ -209510,6 +209619,9 @@ items:
   license_note: Europe PMC lists CC BY for the article. Check separate terms for figures, data and software.
   status: published
   verified_at: '2026-12-31'
+  original_title: Study protocol for a randomized controlled trial to evaluate the effectiveness of an artificial intelligence-based health education accurately linking system based on traditional Chinese medicine body constitution in patients with chronic disease multimorbidity
+  pmcid: PMC12982435
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12982435/
 - id: paper-pmid-38784100
   type: resource
   name: 'A novel acupuncture technique at the Zusanli point based on virtual reality and EEG: a pilot study'
@@ -209551,6 +209663,9 @@ items:
   license_note: Europe PMC lists CC BY for the article. Check separate terms for figures, data and software.
   status: published
   verified_at: '2026-12-31'
+  original_title: 'A novel acupuncture technique at the Zusanli point based on virtual reality and EEG: a pilot study'
+  pmcid: PMC11114168
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11114168/
 - id: paper-pmid-38125549
   type: resource
   name: Metabolic syndrome prediction model using Bayesian optimization and XGBoost based on traditional Chinese medicine features
@@ -209634,6 +209749,9 @@ items:
   license_note: Europe PMC lists CC BY for the article. Check separate terms for figures, data and software.
   status: published
   verified_at: '2026-12-31'
+  original_title: Correlation between TCM Syndromes and Type 2 Diabetic Comorbidities Based on Fully Connected Neural Network Prediction Model
+  pmcid: PMC8627332
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8627332/
 - id: paper-pmid-41260787
   type: survey
   name: Exploring artificial intelligence approaches for predicting synergistic effects of active compounds in traditional Chinese medicine based on molecular compatibility theory
@@ -209761,8 +209879,8 @@ items:
   verified_at: '2026-12-31'
 - id: paper-pmid-25243143
   type: resource
-  name: System analysis of LWDH related genes based on text mining in biological networks
-  paper_title: System analysis of LWDH related genes based on text mining in biological networks
+  name: System Analysis of LWDH Related Genes Based on Text Mining in Biological Networks
+  paper_title: System Analysis of LWDH Related Genes Based on Text Mining in Biological Networks
   summary_zh: 研究从文献中提取六味地黄相关基因，构建蛋白质相互作用网络，并用中心性等指标分析这些基因在网络中的位置。
   tags:
   - text-mining
@@ -209802,6 +209920,10 @@ items:
   license_note: Europe PMC lists CC BY for the article. Check separate terms for figures, data and software.
   status: published
   verified_at: '2026-12-31'
+  indexed_title: System analysis of LWDH related genes based on text mining in biological networks
+  original_title: System Analysis of LWDH Related Genes Based on Text Mining in Biological Networks
+  pmcid: PMC4163428
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC4163428/
 - id: paper-pmid-28707604
   type: survey
   name: 'Chinese Herbal Medicine for Hyperlipidaemia: A Review Based on Data Mining from 1990 to 2016'
@@ -214855,7 +214977,7 @@ items:
   title_zh: 甘草质量综合评价的附图与统计表
   type: dataset
   year: 2023
-  summary_zh: 附件按生长年限、产地和采收季节比较甘草样品，包含总黄酮和水溶性、醇溶性浸出物的统计表及图示。
+  summary_zh: 第 1 版含 4 幅图和 7 个电子表格。表 S1 收录 12 个采集地的 282 批甘草，可按产地、生长年限和采收季节核对论文的分组。
   tags:
   - herbal
   - research-data
@@ -215764,6 +215886,9 @@ items:
   status: published
   verified_at: '2026-12-31'
   access_checked_at: '2026-12-31'
+  original_title: A quality-comprehensive-evaluation-index-based model for evaluating traditional Chinese medicine quality
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10375775/
 - id: surv-pmid-41746869
   name: 'Traditional Chinese Medicine Research Activity in Switzerland: A Systematic Review and Bibliometric Analysis'
   title_zh: 'Traditional Chinese Medicine Research Activity in Switzerland: A Systematic Review and Bibliometric Analysis'
@@ -216895,6 +217020,7 @@ items:
     RU2019100999A: https://patents.google.com/patent/RU2019100999A/ru
     RU2019100999A3: https://patents.google.com/patent/RU2019100999A3/ru
     SG11201901540UA: https://patents.google.com/patent/SG11201901540UA/en
+    澳大利亚公报文种: https://www.ipaustralia.gov.au/patents/how-to-apply-for-a-standard-patent/~/-/media/Project/IPA/IPAustralia/PDF/Patents/Patent-document-kinds.pdf#page=1
   license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
   family_checked_at: '2026-12-31'
   status: published
@@ -216991,6 +217117,8 @@ items:
     date: '2019-04-29'
     source: https://patents.google.com/patent/SG11201901540UA/en
     listed_applicant: Univ Yale
+  family_note: AU2017281065B2 是澳大利亚标准专利申请的接纳公告，公布于 2022-10-27。该申请此前已公开。
+  original_language: en
 - id: pat-kr100917384b1
   type: patent
   name: 온라인한방정보시스템
@@ -218604,11 +218732,11 @@ items:
   year: 2018
   date: 2018.05.01
   orgs:
-  - Kuang-Cheng Chao
+  - 自天然科技股份有限公司
   original_assignee:
   - Kuang-Cheng Chao
   inventors:
-  - Kuang Cheng Chao
+  - 趙光正
   application_number: TW104130534A
   priority_date: '2015-09-16'
   filing_date: '2015-09-16'
@@ -218628,6 +218756,7 @@ items:
     TW201711668A: https://patents.google.com/patent/TW201711668A/zh
     US10004663B2: https://patents.google.com/patent/US10004663B2/en
     CN106540374B: https://patents.google.com/patent/CN106540374B/zh
+    公告原文: https://patentimages.storage.googleapis.com/a1/68/e6/b0d71c28faacc9/TWI622389B.pdf
   license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
   family_checked_at: '2026-12-31'
   status: published
@@ -218658,6 +218787,8 @@ items:
     application_number: CN201610134764.9A
     date: '2019-08-16'
     source: https://patents.google.com/patent/CN106540374B/zh
+  family_note: 同一申请 104130534 的早期公开本 TW201711668A 记载 Kuang-Cheng Chao。公告本 TWI622389B 第 1 页（71）列自天然科技股份有限公司为申请人，（72）列趙光正为发明人。
+  original_language: zh-Hant
 - id: person-njucm-chen-gong
   type: person
   name: 陈功
@@ -220376,6 +220507,7 @@ items:
     TWI915741B: https://patents.google.com/patent/TWI915741B/zh
     US20240285179A1: https://patents.google.com/patent/US20240285179A1/en
     CN118526157A: https://patents.google.com/patent/CN118526157A/zh
+    澳大利亚公报文种: https://www.ipaustralia.gov.au/patents/how-to-apply-for-a-standard-patent/~/-/media/Project/IPA/IPAustralia/PDF/Patents/Patent-document-kinds.pdf#page=1
   license_note: Bibliographic metadata only. Check claims and legal status with the issuing office. EPO Linked open EP data, CC BY 4.0 (https://www.epo.org/en/searching-for-patents/data/linked-open-data).
   family_checked_at: '2026-12-31'
   status: published
@@ -220405,6 +220537,8 @@ items:
     application_number: TW113106385A
     date: '2026-02-21'
     source: https://patents.google.com/patent/TWI915741B/zh
+  family_note: AU2024201192B2 是澳大利亚标准专利申请的接纳公告，公布于 2025-10-23。该申请此前已公开。
+  original_language: en
 - id: pat-ep3299007b1
   type: patent
   name: APPARATUS, SYSTEM AND METHOD FOR REMOTELY DETERMINING ACUPUNCTURE POINT
@@ -221870,7 +222004,7 @@ items:
   title_zh: 越南药用植物叶片图像
   type: dataset
   year: 2024
-  summary_zh: IC-IP Lab 在 2024 年发布这份按越南语名称整理的叶片图像资料，并列出两篇相关论文。目录首页还含自动保存的副本，复用时需先检查重复图片。尚未确认该版本与两篇论文的样本范围相同。
+  summary_zh: IC-IP Lab 按越南语名称整理药用植物叶片图像。第 1 版有 63,125 个常规图片文件，另有 2 个自动保存文件。文件数不代表叶片或物种的数量。
   tags:
   - herbal
   - vision
@@ -221968,6 +222102,9 @@ items:
   status: published
   verified_at: '2026-12-31'
   access_checked_at: '2026-12-31'
+  original_title: 'Leaf Recognition Based on Joint Learning Multiloss of Multimodel Convolutional Neural Networks: A Testing for Vietnamese Herb'
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC8486519/
 - id: paper-pmid-37666854
   name: 'The fuzzy Kullback–Leibler divergence for estimating parameters of the probability distribution in fuzzy data: an application to classifying Vietnamese Herb Leaves'
   title_zh: 'The fuzzy Kullback–Leibler divergence for estimating parameters of the probability distribution in fuzzy data: an application to classifying Vietnamese Herb Leaves'
@@ -223537,6 +223674,7 @@ items:
     AU779424B2: https://patents.google.com/patent/AU779424B2/en
     JP2003521226A: https://patents.google.com/patent/JP2003521226A/ja
     AU1224900A: https://patents.google.com/patent/AU1224900A/en
+    澳大利亚公报文种: https://www.ipaustralia.gov.au/patents/how-to-apply-for-a-standard-patent/~/-/media/Project/IPA/IPAustralia/PDF/Patents/Patent-document-kinds.pdf#page=1
   license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
   family_checked_at: '2026-12-31'
   status: published
@@ -223587,6 +223725,8 @@ items:
     date: '2000-05-15'
     source: https://patents.google.com/patent/AU1224900A/en
     listed_applicant: Yale University
+  family_note: AU779424B2 是澳大利亚标准专利申请的接纳公告，公布于 2005-01-27。该申请此前已公开。
+  original_language: zh
 - id: pat-cn115762692a
   type: patent
   name: 中医诊断智能管理系统
@@ -224906,6 +225046,9 @@ items:
   related_ids:
   - person-fjtcm-gan-huijuan
   pmid: '31443210'
+  original_title: Exploration in the Mechanism of Action of Licorice by Network Pharmacology
+  pmcid: PMC6720938
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC6720938/
 - id: paper-pmid-37957852
   type: resource
   name: Investigation of Ginseng-Ophiopogon Injection on Enhancing Physical Function by Pharmacogenomics and Metabolomics Evaluation
@@ -242973,11 +243116,13 @@ items:
   type: survey
   name: 'Traditional Chinese and Western medicine-integrated risk prediction models for coronary heart disease: a systematic review and meta-analysis'
   paper_title: 'Traditional Chinese and Western medicine-integrated risk prediction models for coronary heart disease: a systematic review and meta-analysis'
-  summary_zh: 综述纳入 16 项结合中西医信息的冠心病预测研究。作者比较模型评价方法，并指出研究之间的差异和外部验证不足限制了合并结果的解释。
+  summary_zh: 综述纳入 16 项用中医和西医信息预测冠心病的研究。作者比较模型怎样区分不同人群，指出仅有 5 项研究做了外部验证，合并结果很难直接用于判断新场景的表现。
   links:
     DOI: https://doi.org/10.3389/fcvm.2026.1921708
     原刊: https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2026.1921708/full
     PubMed: https://pubmed.ncbi.nlm.nih.gov/42856859/
+    原刊 PDF: https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2026.1921708/pdf
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC13649438/
   doi: 10.3389/fcvm.2026.1921708
   authors:
   - Chenggong Xie
@@ -243002,11 +243147,14 @@ items:
   verified_at: '2026-12-31'
   access: public-reading
   access_checked_at: '2026-12-31'
-  license_note: Bibliographic record only. Consult the publisher for reuse terms.
+  license_note: The article is licensed under CC BY 4.0. Check separate credits for images and any third-party material.
   article_number: '1921708'
   related_ids:
   - person-liang-hao
   pmid: '42856859'
+  original_title: 'Traditional Chinese and Western medicine-integrated risk prediction models for coronary heart disease: a systematic review and meta-analysis'
+  title_source: https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2026.1921708/pdf
+  pmcid: PMC13649438
 - id: person-hnucm-peng-qinghua
   type: person
   name: 彭清华
@@ -247857,3 +248005,3892 @@ items:
   license_note: The publisher’s article metadata and the PDF identify an open Creative Commons Attribution licence. CC BY 4.0. Check individual credits for third-party material.
   article_number: '956854'
   date: 2022.08.05
+- id: pat-cn107945869a
+  type: patent
+  name: 一种基于大数据的经方药智能化辩证论治系统
+  original_title: 一种基于大数据的经方药智能化辩证论治系统
+  venue: CN107945869A
+  year: 2018
+  date: 2018.04.20
+  orgs:
+  - 李玉东
+  inventors:
+  - 李玉东
+  application_number: CN201711290402.XA
+  filing_date: '2017-12-08'
+  publication_date: '2018-04-20'
+  summary_zh: 系统用深度学习整理望、闻、问、切四诊资料，再结合《伤寒论》的六经辨证规则和经方医案分析病证。
+  tags:
+  - patent
+  - four-diagnosis
+  - deep-learning
+  - reasoning
+  - formula
+  links:
+    专利: https://patents.google.com/patent/CN107945869A/zh
+    公报原文: https://patentimages.storage.googleapis.com/f5/33/bb/09fbd8c0ba7fe3/CN107945869A.pdf
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2026-12-31'
+  priority_date: '2017-12-08'
+  original_assignee:
+  - 李玉东
+  patent_family_id: '61945203'
+  family_checked_at: '2026-12-31'
+  original_language: zh
+- id: pat-cn108852302b
+  type: patent
+  name: 一种中医数字可视化系统和方法
+  original_title: 一种中医数字可视化系统和方法
+  venue: CN108852302B
+  year: 2021
+  date: 2021.03.09
+  orgs:
+  - 王燕申
+  inventors:
+  - 王燕申
+  - 蔡睿
+  application_number: CN201810797797.0A
+  filing_date: '2018-07-19'
+  publication_date: '2021-03-09'
+  summary_zh: 系统把红外热图与经络穴位图对齐，根据不同区域的温度差异计算证型参考值，再与中医辨证数学模型比较。
+  tags:
+  - patent
+  - imaging
+  - image-analysis
+  - syndrome-differentiation
+  links:
+    专利: https://patents.google.com/patent/CN108852302B/zh
+    公报原文: https://patentimages.storage.googleapis.com/e3/f2/06/701b7d9cb2893b/CN108852302B.pdf
+    CN108852302A: https://patents.google.com/patent/CN108852302A/zh
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2026-12-31'
+  family_note: 申请 201810797797.0 于 2018 年 11 月 23 日公开为 CN108852302A。2021 年 3 月 9 日的授权公告 CN108852302B 列王燕申为当时的专利权人。
+  priority_date: '2018-07-19'
+  patent_family_id: '64303384'
+  family_checked_at: '2026-12-31'
+  family_members:
+  - application_number: CN201810797797.0A
+    publication: CN108852302A
+    date: '2018-11-23'
+    source: https://patents.google.com/patent/CN108852302A/zh
+  original_language: zh
+- id: pat-cn119949761a
+  type: patent
+  name: 一种便携式脉诊仪及其诊脉方法
+  original_title: 一种便携式脉诊仪及其诊脉方法
+  venue: CN119949761A
+  year: 2025
+  date: 2025.05.09
+  orgs:
+  - 北京小阳科技有限公司
+  inventors:
+  - 褚瑜光
+  - 胡元会
+  - 黄成
+  application_number: CN202510073871.4A
+  filing_date: '2025-01-17'
+  publication_date: '2025-05-09'
+  summary_zh: 便携式脉诊仪同步记录气囊压力和柔性传感器阵列测得的脉搏波形，利用机器学习或深度学习模型识别脉象。
+  tags:
+  - patent
+  - pulse-diagnosis
+  - sensors
+  - machine-learning
+  links:
+    专利: https://patents.google.com/patent/CN119949761A/zh
+    公报原文: https://patentimages.storage.googleapis.com/6b/b3/2c/7ffa4b6b8a7585/CN119949761A.pdf
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2026-12-31'
+  priority_date: '2025-01-17'
+  original_assignee:
+  - 北京小阳科技有限公司
+  patent_family_id: '95593984'
+  family_checked_at: '2026-12-31'
+  original_language: zh
+- id: pat-au2019204074b2
+  type: patent
+  name: Device and method for pulse diagnosis measurement
+  original_title: Device and method for pulse diagnosis measurement
+  venue: AU2019204074B2
+  year: 2021
+  date: 2021.03.25
+  orgs:
+  - Contemporary Han Cloud Co., Ltd
+  inventors:
+  - Yu-Cheng Kuo
+  application_number: AU2019204074A
+  filing_date: '2019-06-11'
+  publication_date: '2021-03-25'
+  summary_zh: 装置逐步调整按脉压力，比较不同压力下的脉搏信号和谐波幅度，选定测量压力后再次采集脉波。
+  tags:
+  - patent
+  - pulse
+  - sensors
+  - signal-processing
+  links:
+    专利: https://patentimages.storage.googleapis.com/c7/f0/f1/1d0bdff27f3297/AU2019204074B2.pdf
+    接纳公告: https://pericles.ipaustralia.gov.au/ols/epublish/content/olsPatentsPdfDownload?id=1025#page=125
+    分案公报: https://pericles.ipaustralia.gov.au/ols/epublish/content/olsPatentsPdfDownload?id=1134#page=114
+    欧洲公开文本: https://patentimages.storage.googleapis.com/1e/df/04/cbeb698f24dc16/EP3581101A2.pdf
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2026-12-31'
+  family_note: 澳大利亚申请 2019204074 于 2020 年 6 月 11 日公开，2021 年 3 月 25 日刊登接纳公告。分案 2021202795 于 2021 年 5 月 4 日提交。欧洲公开件 EP3581101A2 主张同一美国优先权 62/683,626。
+  priority_date: '2018-06-11'
+  original_language: en
+- id: pat-us20230028454a1
+  type: patent
+  name: PULSE DIAGNOSIS APPARATUS
+  original_title: PULSE DIAGNOSIS APPARATUS
+  venue: US20230028454A1
+  year: 2023
+  date: 2023.01.26
+  orgs:
+  - AU Optronics Corporation
+  inventors:
+  - Min-Qian Jiang
+  - Chung-Chin Huang
+  - Yi-Han Chang
+  - Hao-Lun Hsieh
+  application_number: US17/510,893
+  filing_date: '2021-10-26'
+  publication_date: '2023-01-26'
+  summary_zh: 装置通过驱动元件和柔性结构调节传感器高度，使传感器对准手腕上不同的切脉位置，记录各处的脉搏信号。
+  tags:
+  - patent
+  - pulse
+  - sensors
+  links:
+    专利: https://patentimages.storage.googleapis.com/71/55/e1/9640d45bdd1e84/US20230028454A1.pdf
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2026-12-31'
+  family_note: 本申请主张 2021 年 7 月 20 日提交的台湾申请 110126530 的优先权。
+  priority_date: '2021-07-20'
+  original_language: en
+- id: pat-us20240120069a1
+  type: patent
+  name: METHODS, APPARATUSES AND SYSTEMS FOR DETERMINING PROPERTY OF MEDICINE AND DEVICES AND STORAGE MEDIA
+  original_title: METHODS, APPARATUSES AND SYSTEMS FOR DETERMINING PROPERTY OF MEDICINE AND DEVICES AND STORAGE MEDIA
+  venue: US20240120069A1
+  year: 2024
+  date: 2024.04.11
+  orgs:
+  - BOE Technology Group Co., Ltd.
+  inventors:
+  - Zhenzhong Zhang
+  application_number: US17/765,381
+  filing_date: '2021-04-29'
+  publication_date: '2024-04-11'
+  summary_zh: 方法从医学知识图谱学习药物节点的向量表示，再用训练好的判别网络预测中药药性。
+  tags:
+  - patent
+  - herbal
+  - kg
+  - machine-learning
+  links:
+    专利: https://patentimages.storage.googleapis.com/34/c2/38/fb271dd5590b19/US20240120069A1.pdf
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2026-12-31'
+  family_note: 国际申请 PCT/CN2021/090934 于 2021 年 4 月 29 日提交，2022 年 3 月 30 日进入美国国家阶段。
+  original_language: en
+- id: pat-us12551128b2
+  type: patent
+  name: Methods and apparatus for electro-meridian diagnostics
+  original_title: Methods and apparatus for electro-meridian diagnostics
+  venue: US12551128B2
+  year: 2026
+  date: 2026.02.17
+  orgs:
+  - Ninurta Inc.
+  inventors:
+  - Issam Nemeh
+  - Todd Quinn
+  - Deborah Nemeh
+  - Wadi Nemeh
+  - Andreas Mershin
+  - Fadia Nemeh
+  application_number: US18/054,192
+  filing_date: '2022-11-10'
+  publication_date: '2026-02-17'
+  summary_zh: 这项专利涉及经络点电信号分析。母案公开文本举例说明如何用多个经络点的测量值训练随机森林分类器。
+  tags:
+  - patent
+  - meridian
+  - sensors
+  - machine-learning
+  links:
+    专利: https://patentsgazette.uspto.gov/week07/OG/html/1543-3/US12551128-20260217.html
+    母案公开文本: https://patentimages.storage.googleapis.com/5e/a5/ad/ce86b506ce84d9/US20220354379A1.pdf
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2026-12-31'
+  family_note: 美国申请 18/054,192 是 16/836,806 的部分继续申请，2023 年 5 月 11 日以 US20230145911A1 公开。同日公开的 US20230145174A1 对应另一件部分继续申请 18/054,386。
+  priority_date: '2019-04-02'
+  original_language: en
+- id: pat-us12648706b2
+  type: patent
+  name: Steerable and adjustable recorder pulse pillow for traditional Chinese medicine pulse diagnosis
+  original_title: Steerable and adjustable recorder pulse pillow for traditional Chinese medicine pulse diagnosis
+  venue: US12648706B2
+  year: 2026
+  date: 2026.06.09
+  orgs:
+  - 中国中医科学院中医药信息研究所
+  inventors:
+  - Jie Yang
+  - Baoyan Liu
+  - Tiancai Wen
+  - Bin Wang
+  - Lei Zhang
+  application_number: US18/124,616
+  filing_date: '2023-03-22'
+  publication_date: '2026-06-09'
+  summary_zh: 这款脉枕用支架和可转动的记录装置调整采集位置，便于记录中医切脉过程。
+  tags:
+  - patent
+  - pulse
+  - device
+  links:
+    专利: https://patentsgazette.uspto.gov/week23/OG/html/1547-2/US12648706-20260609.html
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2026-12-31'
+  family_note: 本申请主张中国申请 202210287179.8 的优先权，2023 年 9 月 28 日以 US20230301534A1 公开。
+  priority_date: '2022-03-22'
+  original_language: en
+- id: pat-wo2022200985a1
+  type: patent
+  name: SMART WEARABLE DEVICE AND METHOD FOR ESTIMATING TRADITIONAL MEDICINE SYSTEM PARAMETERS
+  original_title: SMART WEARABLE DEVICE AND METHOD FOR ESTIMATING TRADITIONAL MEDICINE SYSTEM PARAMETERS
+  venue: WO2022200985A1
+  year: 2022
+  date: 2022.09.29
+  orgs:
+  - AYUR.AI (OPC) PRIVATE LIMITED
+  inventors:
+  - Balasubrahmanyam Pesala
+  application_number: PCT/IB2022/052544
+  filing_date: '2022-03-21'
+  publication_date: '2022-09-29'
+  summary_zh: 可穿戴装置把脉搏和其他生理信号输入训练好的模型，估计传统医学参数。说明书提到中医和印度阿育吠陀医学。
+  tags:
+  - patent
+  - pulse
+  - sensors
+  - machine-learning
+  links:
+    专利: https://patentimages.storage.googleapis.com/e5/0c/5c/c1ce6b932aecd0/WO2022200985A1.pdf
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2026-12-31'
+  family_note: 国际申请 PCT/IB2022/052544 主张印度申请 202141012087 的优先权，国际公布文本附有检索报告。
+  priority_date: '2021-03-22'
+  original_language: en
+- id: pat-us20160353992a1
+  type: patent
+  name: PULSE-PALPATING APPARATUS FOR PROXIMAL AND REMOTE PULSE PALPATION
+  original_title: PULSE-PALPATING APPARATUS FOR PROXIMAL AND REMOTE PULSE PALPATION
+  venue: US20160353992A1
+  year: 2016
+  date: 2016.12.08
+  orgs:
+  - Chien-Hsing Ho
+  inventors:
+  - Chien-Hsing Ho
+  application_number: US14/834,382
+  filing_date: '2015-08-24'
+  publication_date: '2016-12-08'
+  summary_zh: 装置将按脉力度的控制信号传给采集端，把检测到的脉搏信息送回控制端，供本地或远程切脉时使用。
+  tags:
+  - patent
+  - pulse
+  - sensors
+  - telemedicine
+  links:
+    专利: https://patentimages.storage.googleapis.com/49/0d/40/a9a6aeaa2f7e79/US20160353992A1.pdf
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2026-12-31'
+  family_note: 申请人和发明人均为 Chien-Hsing Ho。美国申请主张 2015 年 6 月 3 日提交的台湾申请 104117895 的优先权。
+  priority_date: '2015-06-03'
+  original_language: en
+- id: pat-cn115223732a
+  type: patent
+  name: 利用非接触式生理信号量测技术实现远距中医诊脉的系统与方法
+  original_title: 利用非接触式生理信号量测技术实现远距中医诊脉的系统与方法
+  venue: CN115223732A
+  year: 2022
+  date: 2022.10.21
+  orgs:
+  - 钜怡智慧股份有限公司
+  inventors:
+  - 薛翠惠
+  - 张绍尧
+  - 吴宜樵
+  application_number: CN202110430307.5A
+  filing_date: '2021-04-21'
+  publication_date: '2022-10-21'
+  summary_zh: 系统在手腕受到不同压力时分次采集影像，从中提取生理信号，再将处理后的脉象数据发送到医生端。
+  tags:
+  - patent
+  - pulse
+  - signal-processing
+  - telemedicine
+  links:
+    专利: https://patentimages.storage.googleapis.com/e0/2f/bf/72b9eaa8f4835b/CN115223732A.pdf
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2026-12-31'
+  family_note: 中国发明专利申请 202110430307.5 于 2021 年 4 月 21 日提交，2022 年 10 月 21 日公布。
+  original_language: zh
+- id: pat-ep2916130a1
+  type: patent
+  name: METHOD FOR ESTABLISHING SHENQI FUZHENG INJECTION FINGERPRINT SPECTRUM
+  original_title: METHOD FOR ESTABLISHING SHENQI FUZHENG INJECTION FINGERPRINT SPECTRUM
+  venue: EP2916130A1
+  year: 2015
+  date: 2015.09.09
+  orgs:
+  - Li Min Pharmaceutical Factory of Livzon Pharmaceutical Group
+  inventors:
+  - Yangang Song
+  - Xuehua Liu
+  - Wenhua Huang
+  - Donglai Liu
+  application_number: EP13851081.3A
+  filing_date: '2013-11-01'
+  publication_date: '2015-09-09'
+  summary_zh: 这份欧洲专利申请介绍参芪扶正注射液指纹图谱的建立方法，用于复方中药质量分析。
+  tags:
+  - patent
+  - herbal
+  - quality-control
+  - fingerprint
+  links:
+    专利: https://patentimages.storage.googleapis.com/57/2a/be/e89cda34689bee/EP2916130A1.pdf
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2026-12-31'
+  family_note: 欧洲申请 13851081.3 对应国际申请 PCT/CN2013/086405。国际公报 WO 2014/067478 于 2014 年 5 月 8 日公布，欧洲申请于 2015 年 9 月 9 日公开。
+  priority_date: '2012-11-02'
+  original_language: en
+- id: pat-kr20200022113a
+  type: patent
+  name: 한방 진단 처방 및 건강 코디네이터 서비스 시스템 및 방법
+  original_title: 한방 진단 처방 및 건강 코디네이터 서비스 시스템 및 방법
+  venue: KR20200022113A
+  year: 2020
+  date: 2020.03.03
+  orgs:
+  - 주식회사 위담바이오
+  inventors:
+  - 최서형
+  - 최종원
+  - 서원균
+  - 박한수
+  - 권익진
+  - 정현규
+  application_number: KR1020180097828A
+  filing_date: '2018-08-22'
+  publication_date: '2020-03-03'
+  summary_zh: 韩医诊疗系统结合知识本体推理和深度学习，利用问卷、检查和临床记录辅助诊断与处方分析。
+  tags:
+  - patent
+  - korean-medicine
+  - ontology
+  - deep-learning
+  - prescription
+  links:
+    专利: https://patentimages.storage.googleapis.com/bb/2b/ea/f9ce61eed56da8/KR20200022113A.pdf
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2026-12-31'
+  original_language: ko
+- id: pat-twi678185b
+  type: patent
+  name: 基於超音波的脈診儀及其脈診方法
+  original_title: 基於超音波的脈診儀及其脈診方法
+  venue: TWI678185B
+  year: 2019
+  date: 2019.12.01
+  orgs:
+  - 宏碁股份有限公司
+  inventors:
+  - 王峻國
+  - 許銀雄
+  application_number: TW107135144A
+  filing_date: '2018-10-04'
+  publication_date: '2019-12-01'
+  summary_zh: 脉诊仪从多普勒超声提取血流波形。说明书介绍了用历史数据训练神经网络，判断脉搏节律、血管位置和深度的一种实现方式。
+  tags:
+  - patent
+  - pulse-diagnosis
+  - imaging
+  - machine-learning
+  links:
+    专利: https://patentimages.storage.googleapis.com/25/e7/cd/558b0b5b820102/TWI678185B.pdf
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2026-12-31'
+  original_language: zh-Hant
+- id: pat-tw202520290a
+  type: patent
+  name: 下背痛整合評估方法與系統
+  original_title: 下背痛整合評估方法與系統
+  venue: TW202520290A
+  year: 2025
+  date: 2025.05.16
+  orgs:
+  - 國立臺北護理健康大學
+  inventors:
+  - 廖珮宏
+  - 高嘉敏
+  - 李鴻福
+  application_number: TW112142523A
+  filing_date: '2023-11-03'
+  publication_date: '2025-05-16'
+  summary_zh: 该系统根据自主神经相关生理记录评估下背痛和中医体质。申请列举了贝叶斯网络、神经网络等可用模型。
+  tags:
+  - patent
+  - constitution
+  - decision-support
+  - machine-learning
+  links:
+    专利: https://patentimages.storage.googleapis.com/26/80/6a/ef1d750338aeb4/TW202520290A.pdf
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2026-12-31'
+  original_language: zh-Hant
+- id: pat-wo2022019114a1
+  type: patent
+  name: 情報処理装置、情報処理方法、及び、プログラム
+  original_title: 情報処理装置、情報処理方法、及び、プログラム
+  venue: WO2022019114A1
+  year: 2022
+  date: 2022.01.27
+  orgs:
+  - ソニーグループ株式会社
+  inventors:
+  - 船橋 真俊
+  application_number: PCT/JP2021/025617
+  filing_date: '2021-07-07'
+  publication_date: '2022-01-27'
+  summary_zh: 这件日本汉方药相关申请以生药和栽培条件之间的关系建立模型，并把药材数据与古典方剂的成分标准关联。
+  tags:
+  - patent
+  - kampo
+  - herbal-medicine
+  - modelling
+  links:
+    专利: https://patentimages.storage.googleapis.com/ad/d9/ab/99716a01dab753/WO2022019114A1.pdf
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2026-12-31'
+  family_note: 国际申请 PCT/JP2021/025617 主张日本申请特願2020-123762 的优先权，日文公布本附国际检索报告。
+  priority_date: '2020-07-20'
+  original_language: ja
+- id: expert-who-wpro-medicinal-plants-china-1989
+  type: expert
+  name: 中国药用植物（150 种常用植物）
+  section: 药典与质量规范
+  venue: 世界卫生组织西太平洋区域办事处
+  orgs:
+  - 世界卫生组织西太平洋区域办事处
+  year: 1989
+  year_basis: 原书出版年。世界卫生组织在 2013 年发布网上版本。
+  original_language: en
+  original_title: 'Medicinal plants in China : a selection of 150 commonly used species'
+  links:
+    出版页: https://www.who.int/publications/i/item/9290611022
+  license_note: Read through WHO. Reproduction or translation requires permission.
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  summary_zh: 可按植物学名、英文名、中文名和汉字笔画找药材。查到中文名旁的编号后，回到正文同号条目看植物图和药用部位。
+  tags:
+  - herbal
+  - monographs
+  - botany
+  status: published
+  verified_at: '2026-12-31'
+  isbn: '9290611022'
+  pages: '327'
+  publication_page_date: '2013-12-11'
+  official_reference: WHO Regional Publications, Western Pacific Series No. 2
+  related_ids:
+  - expert-who-wpro-medicinal-plants-vietnam-1990
+  - expert-who-wpro-medicinal-plants-korea-1998
+  - expert-who-monographs-vol1-1999
+- id: expert-who-wpro-medicinal-plants-vietnam-1990
+  type: expert
+  name: 越南药用植物
+  section: 药典与质量规范
+  venue: 世界卫生组织西太平洋区域办事处
+  orgs:
+  - 世界卫生组织西太平洋区域办事处
+  - 河内药材研究所
+  year: 1990
+  year_basis: 题名页署 1990 年，版权页署 1989 年，网上版本发布于 2013 年。
+  original_language: en
+  original_title: Medicinal plants in Viet Nam
+  links:
+    出版页: https://www.who.int/publications/i/item/9290611014
+  license_note: Read through WHO. Reproduction or translation requires permission.
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  summary_zh: 可按学名、越南名和英文名查植物图。目录列 200 项，网上扫描本从第 3 项跳到第 5 项，未见第 4 项 Achyranthes aspera L.。
+  tags:
+  - herbal
+  - monographs
+  - botany
+  status: published
+  verified_at: '2026-12-31'
+  isbn: '9290611014'
+  publication_page_date: '2013-12-12'
+  official_reference: WHO Regional Publications, Western Pacific Series No. 3
+  related_ids:
+  - expert-who-wpro-medicinal-plants-china-1989
+  - expert-who-wpro-medicinal-plants-korea-1998
+  - expert-who-monographs-vol1-1999
+- id: expert-who-wpro-medicinal-plants-korea-1998
+  type: expert
+  name: 韩国药用植物（150 种常用植物）
+  section: 药典与质量规范
+  venue: 世界卫生组织西太平洋区域办事处
+  orgs:
+  - 世界卫生组织西太平洋区域办事处
+  year: 1998
+  year_basis: 原书出版年。世界卫生组织在 2013 年发布网上版本。
+  original_language: en
+  original_title: 'Medicinal plants in the Republic of Korea : information on 150 commonly used medicinal plants'
+  links:
+    出版页: https://www.who.int/publications/i/item/9290611200
+  license_note: Read through WHO. Reproduction or translation requires permission.
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  summary_zh: 书末的韩文植物名索引从印刷页 313 开始，韩文与拉丁字母拼写并列。已知学名时可从第 303 页的学名索引反查。
+  tags:
+  - herbal
+  - monographs
+  - botany
+  status: published
+  verified_at: '2026-12-31'
+  isbn: '9290611200'
+  pages: '316'
+  publication_page_date: '2013-12-12'
+  official_reference: WHO Regional Publications, Western Pacific Series No. 21
+  related_ids:
+  - expert-who-wpro-medicinal-plants-china-1989
+  - expert-who-wpro-medicinal-plants-vietnam-1990
+  - expert-who-monographs-vol1-1999
+- id: expert-keio-f-hi-34
+  type: expert
+  section: 古籍与医案
+  name: 冯氏锦囊诸血秘录（富士川文库藏本）
+  orgs:
+  - 庆应义塾大学图书馆
+  venue: 庆应义塾大学富士川文库
+  year: 2026
+  year_basis: 馆藏查阅年。原书年代按各册刊记或馆藏说明。
+  original_title: 馮氏錦囊諸血秘錄
+  original_language: zh
+  links:
+    馆藏: https://dcollections.lib.keio.ac.jp/en/koisho/f-hi-34
+    使用说明: https://dcollections.lib.keio.ac.jp/ja/about
+  holding_ids:
+  - f-hi-34
+  holdings:
+  - library_record_id: f-hi-34
+    source_title: 馮氏錦囊諸血秘録
+    source: https://dcollections.lib.keio.ac.jp/en/koisho/f-hi-34
+    contents: 一册
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  license_note: Keio University Libraries allow downloads for reading. Reproduction and redistribution are restricted.
+  tags:
+  - classic
+  - history
+  summary_zh: 外签写“下”，卷首另题“诸血秘录全”。从第 3 幅可查正文，另两册《劳瘵秘录》有单独的上、下卷。
+  status: published
+  verified_at: '2026-12-31'
+  related_ids:
+  - ds-keio-fujikawa-medical-books
+  - expert-keio-f-hi-35
+- id: expert-keio-f-mi-2
+  type: expert
+  section: 古籍与医案
+  name: 重刊脉学奇经八脉（两种传本）
+  orgs:
+  - 庆应义塾大学图书馆
+  venue: 庆应义塾大学富士川文库
+  year: 2026
+  year_basis: 馆藏查阅年。原书年代按各册刊记或馆藏说明。
+  original_title: 重刊脉學奇經八脉
+  original_language: zh
+  links:
+    F-mi-2: https://dcollections.lib.keio.ac.jp/en/koisho/f-mi-2
+    F-mi-3: https://dcollections.lib.keio.ac.jp/en/koisho/f-mi-3
+    使用说明: https://dcollections.lib.keio.ac.jp/ja/about
+  holding_ids:
+  - f-mi-2
+  - f-mi-3
+  holdings:
+  - library_record_id: f-mi-2
+    source_title: 重刊　脈学奇経八脈
+    source: https://dcollections.lib.keio.ac.jp/en/koisho/f-mi-2
+    contents: F-mi-2
+  - library_record_id: f-mi-3
+    source_title: 重刊　脈学奇経八脈
+    source: https://dcollections.lib.keio.ac.jp/en/koisho/f-mi-3
+    contents: F-mi-3
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  license_note: Keio University Libraries allow downloads for reading. Reproduction and redistribution are restricted.
+  tags:
+  - classic
+  - history
+  summary_zh: 从“题奇经八脉”对读两本。馆藏号 F-mi-2 见第 43 幅，F-mi-3 见第 45 幅，可比较同一段文字的字形、行距和批注。
+  status: published
+  verified_at: '2026-12-31'
+  related_ids:
+  - ds-keio-fujikawa-medical-books
+  - expert-keio-f-mi-4
+- id: expert-keio-f-mi-4
+  type: expert
+  section: 古籍与医案
+  name: 脉诀评林（乾坤两册）
+  orgs:
+  - 庆应义塾大学图书馆
+  venue: 庆应义塾大学富士川文库
+  year: 2026
+  year_basis: 馆藏查阅年。原书年代按各册刊记或馆藏说明。
+  original_title: 脉訣評林
+  original_language: zh
+  links:
+    乾册，卷一至四: https://dcollections.lib.keio.ac.jp/en/koisho/f-mi-4-1
+    坤册，卷五至八: https://dcollections.lib.keio.ac.jp/en/koisho/f-mi-4-2
+    使用说明: https://dcollections.lib.keio.ac.jp/ja/about
+  holding_ids:
+  - f-mi-4-1
+  - f-mi-4-2
+  holdings:
+  - library_record_id: f-mi-4-1
+    source_title: 脈訣評林　巻之一-四
+    source: https://dcollections.lib.keio.ac.jp/en/koisho/f-mi-4-1
+    contents: 乾册，卷一至四
+  - library_record_id: f-mi-4-2
+    source_title: 脈訣評林　巻之五-八
+    source: https://dcollections.lib.keio.ac.jp/en/koisho/f-mi-4-2
+    contents: 坤册，卷五至八
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  license_note: Keio University Libraries allow downloads for reading. Reproduction and redistribution are restricted.
+  tags:
+  - classic
+  - history
+  summary_zh: 乾册收卷一至四，坤册收卷五至八。乾册第 7 幅有圆图，第 10 幅有手部图。坤册第 3 幅可从“九道脉法论”读起。
+  status: published
+  verified_at: '2026-12-31'
+  related_ids:
+  - ds-keio-fujikawa-medical-books
+  - expert-keio-f-mi-2
+- id: expert-keio-f-ki-57
+  type: expert
+  section: 古籍与医案
+  name: 金匮玉函要略私讲（四册写本）
+  orgs:
+  - 庆应义塾大学图书馆
+  venue: 庆应义塾大学富士川文库
+  year: 2026
+  year_basis: 馆藏查阅年。原书年代按各册刊记或馆藏说明。
+  original_title: 金匱玉函要略私講
+  original_language: zh
+  links:
+    第一册: https://dcollections.lib.keio.ac.jp/en/koisho/f-ki-57-1
+    第二册: https://dcollections.lib.keio.ac.jp/en/koisho/f-ki-57-2
+    第三册: https://dcollections.lib.keio.ac.jp/en/koisho/f-ki-57-3
+    第四册: https://dcollections.lib.keio.ac.jp/en/koisho/f-ki-57-4
+    使用说明: https://dcollections.lib.keio.ac.jp/ja/about
+  holding_ids:
+  - f-ki-57-1
+  - f-ki-57-2
+  - f-ki-57-3
+  - f-ki-57-4
+  holdings:
+  - library_record_id: f-ki-57-1
+    source_title: 金匱玉函要略私講
+    source: https://dcollections.lib.keio.ac.jp/en/koisho/f-ki-57-1
+    contents: 第一册
+  - library_record_id: f-ki-57-2
+    source_title: 金匱玉函要略私講
+    source: https://dcollections.lib.keio.ac.jp/en/koisho/f-ki-57-2
+    contents: 第二册
+  - library_record_id: f-ki-57-3
+    source_title: 金匱玉函要略私講
+    source: https://dcollections.lib.keio.ac.jp/en/koisho/f-ki-57-3
+    contents: 第三册
+  - library_record_id: f-ki-57-4
+    source_title: 金匱玉函要略私講
+    source: https://dcollections.lib.keio.ac.jp/en/koisho/f-ki-57-4
+    contents: 第四册
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  license_note: Keio University Libraries allow downloads for reading. Reproduction and redistribution are restricted.
+  tags:
+  - classic
+  - history
+  summary_zh: 第一册从讲记开篇读起。第二、三、四册第 2 幅分别从血痹虚劳、五脏风寒积聚和黄疸篇起，正文、小字注和朱笔圈点可以对照阅读。
+  status: published
+  verified_at: '2026-12-31'
+  related_ids:
+  - ds-keio-fujikawa-medical-books
+  - expert-kyoto-rb00000539
+  - expert-kyoto-rb00013378
+- id: expert-keio-f-ko-35
+  type: expert
+  section: 古籍与医案
+  name: 重广补注黄帝内经素问（单册写本）
+  orgs:
+  - 庆应义塾大学图书馆
+  venue: 庆应义塾大学富士川文库
+  year: 2026
+  year_basis: 馆藏查阅年。原书年代按各册刊记或馆藏说明。
+  original_title: 重廣補注黃帝內經素問
+  original_language: zh
+  links:
+    馆藏: https://dcollections.lib.keio.ac.jp/en/koisho/f-ko-35
+    使用说明: https://dcollections.lib.keio.ac.jp/ja/about
+  holding_ids:
+  - f-ko-35
+  holdings:
+  - library_record_id: f-ko-35
+    source_title: 重広補註　黄帝内経素問　巻之一-二十四
+    source: https://dcollections.lib.keio.ac.jp/en/koisho/f-ko-35
+    contents: 一册，馆目列卷一至二十四
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  license_note: Keio University Libraries allow downloads for reading. Reproduction and redistribution are restricted.
+  tags:
+  - classic
+  - history
+  summary_zh: 第 3 幅从序文开始，正文旁可见小字和眉批。馆藏目录将卷一至二十四合列为一册，可与富士川文库另一套《素问》对读。
+  status: published
+  verified_at: '2026-12-31'
+  related_ids:
+  - ds-keio-fujikawa-medical-books
+  - expert-keio-f-ko-31
+  - expert-kyoto-rb00002953
+- id: expert-ws-445-11-2014
+  type: expert
+  name: WS 445.11—2014 电子病历基本数据集 第11部分：中医住院病案首页
+  year: 2014
+  date: 2014.05.30
+  original_title: 电子病历基本数据集 第11部分：中医住院病案首页
+  original_language: zh-Hans
+  standard_number: WS 445.11—2014
+  publication_date: '2014-05-30'
+  effective_date: '2014-10-01'
+  venue: 中华人民共和国国家卫生和计划生育委员会
+  orgs:
+  - 中华人民共和国国家卫生和计划生育委员会
+  section: 标准
+  links:
+    吉林省卫生健康委: https://wsjkw.jl.gov.cn/zfxxgk/fdzdgknr/qtxx/wsbz/201702/t20170221_7854393.html
+    国家标准馆: https://www.ndls.org.cn/standard/detail/aa96518a671476697658be3d0b78a72d
+  summary_zh: 中医住院病案首页需要记录哪些字段？印刷页 3 起列出各字段的专用属性，第 19 页起给出相应代码表。
+  tags:
+  - standard
+  - informatics
+  - electronic-medical-records
+  related_ids:
+  - expert-wst-500-33-2016
+  - expert-ws-445-3-2014
+  - expert-ciatcm-127-2025
+  status: published
+  verified_at: '2026-12-31'
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  license_note: Official source for reading. Check reuse rights with the issuer.
+- id: expert-wst-500-33-2016
+  type: expert
+  name: WS/T 500.33—2016 电子病历共享文档规范 第33部分：中医住院病案首页
+  year: 2016
+  date: 2016.08.23
+  original_title: 电子病历共享文档规范 第33部分：中医住院病案首页
+  original_language: zh-Hans
+  standard_number: WS/T 500.33—2016
+  publication_date: '2016-08-23'
+  effective_date: '2017-02-01'
+  venue: 中华人民共和国国家卫生和计划生育委员会
+  orgs:
+  - 中华人民共和国国家卫生和计划生育委员会
+  section: 标准
+  links:
+    吉林省卫生健康委: https://wsjkw.jl.gov.cn/zfxxgk/fdzdgknr/qtxx/wsbz/201702/t20170220_7854356.html
+    标准登记: https://std.samr.gov.cn/hb/search/stdHBDetailed?id=8B1827F20863BB19E05397BE0A0AB44A
+  summary_zh: 交换中医住院病案首页时，可按印刷页 10 起的章节核对诊断、出院信息和费用。附录 A 从第 55 页给出文档示例。
+  tags:
+  - standard
+  - informatics
+  - electronic-medical-records
+  related_ids:
+  - expert-ws-445-11-2014
+  - expert-wst-500-5-2016
+  - expert-ciatcm-127-2025
+  status: published
+  verified_at: '2026-12-31'
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  license_note: Official source for reading. Check reuse rights with the issuer.
+- id: expert-ws-445-3-2014
+  type: expert
+  name: WS 445.3—2014 电子病历基本数据集 第3部分：门（急）诊处方
+  year: 2014
+  date: 2014.05.30
+  original_title: 电子病历基本数据集 第3部分：门（急）诊处方
+  original_language: zh-Hans
+  standard_number: WS 445.3—2014
+  publication_date: '2014-05-30'
+  effective_date: '2014-10-01'
+  venue: 中华人民共和国国家卫生和计划生育委员会
+  orgs:
+  - 中华人民共和国国家卫生和计划生育委员会
+  section: 标准
+  links:
+    吉林省卫生健康委: https://wsjkw.jl.gov.cn/zfxxgk/fdzdgknr/qtxx/wsbz/201702/t20170221_7854385.html
+  summary_zh: 第 5.2.2 节单列中药处方字段，从印刷页 5 开始。可与第 3 页的西药处方字段对照，第 9 页另有代码表。
+  tags:
+  - standard
+  - informatics
+  - electronic-medical-records
+  related_ids:
+  - expert-wst-500-5-2016
+  - expert-ws-445-11-2014
+  - expert-ciatcm-126-2025
+  status: published
+  verified_at: '2026-12-31'
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  license_note: Official source for reading. Check reuse rights with the issuer.
+- id: expert-wst-500-5-2016
+  type: expert
+  name: WS/T 500.5—2016 电子病历共享文档规范 第5部分：中药处方
+  year: 2016
+  date: 2016.08.23
+  original_title: 电子病历共享文档规范 第5部分：中药处方
+  original_language: zh-Hans
+  standard_number: WS/T 500.5—2016
+  publication_date: '2016-08-23'
+  effective_date: '2017-02-01'
+  venue: 中华人民共和国国家卫生和计划生育委员会
+  orgs:
+  - 中华人民共和国国家卫生和计划生育委员会
+  section: 标准
+  links:
+    国家卫生健康委: https://www.nhc.gov.cn/wjw/s9497/201611/87742453c224467dabedde66a5a8915e.shtml
+    标准登记: https://std.samr.gov.cn/hb/search/stdHBDetailed?id=8B1827F207F7BB19E05397BE0A0AB44A
+  summary_zh: 中药处方的诊断、用药和费用信息怎样组织成可交换的文档？印刷页 8 起讲用药章节，附录 A 从第 15 页给出例子。
+  tags:
+  - standard
+  - informatics
+  - electronic-medical-records
+  related_ids:
+  - expert-ws-445-3-2014
+  - expert-wst-500-33-2016
+  - expert-ciatcm-126-2025
+  status: published
+  verified_at: '2026-12-31'
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  license_note: Official source for reading. Check reuse rights with the issuer.
+- id: expert-who-wpro-medicinal-plants-png-2009
+  type: expert
+  name: 巴布亚新几内亚药用植物
+  section: 药典与质量规范
+  venue: 世界卫生组织西太平洋区域办事处
+  orgs:
+  - 世界卫生组织西太平洋区域办事处
+  year: 2009
+  year_basis: 按图书馆书目与原件版权年。网上版本发布于 2013 年。
+  original_language: en
+  original_title: 'Medicinal Plants in Papua New Guinea: Information on 126 commonly used medicinal plants in Papua New Guinea'
+  links:
+    出版页: https://www.who.int/publications/i/item/9789290612490
+  license_note: Public reading through WHO. Consult WHO for reuse rights.
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  summary_zh: 书中并列植物照片、学名和地方名。公开本从印刷页 161 跳到 312，查后半部时请留意缺页。
+  tags:
+  - herbal
+  - monographs
+  - botany
+  status: published
+  verified_at: '2026-12-31'
+  isbn: '9789290612490'
+  publication_page_date: '2013-12-12'
+  related_ids:
+  - expert-who-wpro-medicinal-plants-mongolia-2013
+  - expert-who-monographs-vol1-1999
+- id: expert-who-wpro-medicinal-plants-mongolia-2013
+  type: expert
+  name: 蒙古国药用植物
+  section: 药典与质量规范
+  venue: 世界卫生组织西太平洋区域办事处
+  orgs:
+  - 世界卫生组织西太平洋区域办事处
+  year: 2013
+  year_basis: 按原版出版年。
+  original_language: en
+  original_title: Medicinal Plants in Mongolia
+  links:
+    出版页: https://www.who.int/publications/i/item/9789290616320
+  license_note: Public reading through WHO. Consult WHO for reuse rights.
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  summary_zh: 可用植物彩照和显微特征对照药材名称。书末的英文植物名索引从印刷页 233 开始。
+  tags:
+  - herbal
+  - monographs
+  - botany
+  status: published
+  verified_at: '2026-12-31'
+  isbn: '9789290616320'
+  publication_page_date: '2013-12-23'
+  related_ids:
+  - expert-who-wpro-medicinal-plants-png-2009
+  - expert-who-monographs-vol1-1999
+- id: expert-who-thailand-pharmacovigilance
+  type: expert
+  name: 泰国传统药物警戒体系
+  section: 药典与质量规范
+  venue: 世界卫生组织东南亚区域办事处
+  orgs:
+  - 世界卫生组织东南亚区域办事处
+  year: 2017
+  year_basis: 按原版出版年。
+  original_language: en
+  original_title: The Pharmacovigilance System for Traditional Medicine in Thailand
+  links:
+    出版页: https://www.who.int/publications/i/item/sea-hsd-393
+  license_note: CC BY-NC-SA 3.0 IGO. Third-party content may have separate terms.
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  summary_zh: 从印刷页 5 的泰国不良事件数据库读起，再看第 10 页的个案评估和处置，了解报告如何进入监测流程。
+  tags:
+  - pharmacovigilance
+  - traditional-medicine
+  status: published
+  verified_at: '2026-12-31'
+  publication_page_date: '2017-09-04'
+  official_reference: SEA-HSD-393
+  related_ids:
+  - expert-who-traditional-pharmacovigilance-brief
+  - expert-who-sea-traditional-pharmacovigilance
+  - expert-who-herbal-monitoring
+- id: expert-who-sea-herbal-primary-care
+  type: expert
+  name: 基层卫生保健中的传统草药
+  section: 民族医药与国际化
+  venue: 世界卫生组织东南亚区域办事处
+  orgs:
+  - 世界卫生组织东南亚区域办事处
+  year: 2010
+  year_basis: 按原版出版年。
+  original_language: en
+  original_title: Traditional Herbal Remedies for Primary Health Care
+  links:
+    出版页: https://www.who.int/publications/i/item/9789290223825
+  license_note: Public reading through WHO. Consult WHO for reuse rights.
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  summary_zh: 目录按健康问题编排 28 个条目。可用于对照英文病名、传统制剂名和材料名称，了解 2010 年手册的分类方式。
+  tags:
+  - herbal
+  - primary-care
+  status: published
+  verified_at: '2026-12-31'
+  isbn: '9789290223825'
+  publication_page_date: '2010-06-05'
+  related_ids:
+  - expert-who-monographs-vol1-1999
+- id: expert-who-traditional-pharmacovigilance-brief
+  type: expert
+  name: 传统药物为什么需要安全监测
+  section: 药典与质量规范
+  venue: 世界卫生组织东南亚区域办事处
+  orgs:
+  - 世界卫生组织东南亚区域办事处
+  year: 2017
+  year_basis: 简报署 2017 年，出版页发布于 2018 年。
+  original_language: en
+  original_title: 'Pharmacovigilance for traditional medicine products: Why and how?'
+  links:
+    出版页: https://www.who.int/publications/i/item/10665-259854
+  license_note: Public reading through WHO. Consult WHO for reuse rights.
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  summary_zh: 四页简报用问答说明怎样报告和跟踪药物安全问题。末页讨论同一植物名称不一致时如何记录和编码。
+  tags:
+  - pharmacovigilance
+  - traditional-medicine
+  status: published
+  verified_at: '2026-12-31'
+  publication_page_date: '2018-01-11'
+  related_ids:
+  - expert-who-thailand-pharmacovigilance
+  - expert-who-sea-traditional-pharmacovigilance
+  - expert-who-herbal-monitoring
+- id: expert-who-sea-traditional-pharmacovigilance
+  type: expert
+  name: 东南亚传统与补充医药安全监测概况
+  section: 药典与质量规范
+  venue: 世界卫生组织东南亚区域办事处
+  orgs:
+  - 世界卫生组织东南亚区域办事处
+  year: 2019
+  year_basis: 按原版出版年。
+  original_language: en
+  original_title: 'Pharmacovigilance and Traditional and Complementary Medicine in South-East Asia: A Situation Review'
+  links:
+    出版页: https://www.who.int/publications/i/item/9789290227250
+  license_note: CC BY-NC-SA 3.0 IGO. Third-party content may have separate terms.
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  summary_zh: 比较不同国家如何监测传统药物安全。印刷页 9 起报告监测现状，第 13 页讨论信息共享和法规，第 15 页列出研究局限。
+  tags:
+  - pharmacovigilance
+  - traditional-medicine
+  status: published
+  verified_at: '2026-12-31'
+  isbn: '9789290227250'
+  publication_page_date: '2019-12-30'
+  related_ids:
+  - expert-who-thailand-pharmacovigilance
+  - expert-who-traditional-pharmacovigilance-brief
+  - expert-who-herbal-monitoring
+- id: expert-hkctt-g112-2025
+  type: expert
+  name: 香港临床医疗术语表编撰指南（中药，G112 第 1.3 版）
+  year: 2025
+  year_basis: 按指南封面的版本年月。
+  original_title: 香港臨床醫療術語表編撰指南 – 中藥
+  original_language: zh-Hant
+  official_reference: G112
+  version: '1.3'
+  venue: 医健通
+  orgs:
+  - 香港特别行政区政府
+  section: 标准
+  links:
+    医健通中文目录: https://www.ehealth.gov.hk/tc/healthcare-provider-and-professional/resources/information-standards/hkctt.html
+    医健通英文目录: https://www.ehealth.gov.hk/en/healthcare-provider-and-professional/resources/information-standards/hkctt.html
+    第三方术语: https://www.ehealth.gov.hk/en/healthcare-provider-and-professional/resources/information-standards/list-3rd-party-terminologies.html
+  summary_zh: 印刷页 13 区分原药材、原药材炮制品、饮片、配方颗粒和中成药。下一页解释同一产品的正名与其他名称怎样对应。
+  tags:
+  - standard
+  - informatics
+  - terminology
+  - mapping
+  related_ids:
+  - expert-hkctt-g113-2025
+  - expert-hkctt-g50-2025
+  - expert-hkctt-g54-2025
+  status: published
+  verified_at: '2026-12-31'
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  license_note: These guides do not license the underlying terminology data. Consult the government and third-party notices before reuse.
+- id: expert-hkctt-g113-2025
+  type: expert
+  name: 香港临床医疗术语表编撰指南（中医诊疗，G113 第 1.3 版）
+  year: 2025
+  year_basis: 按指南封面的版本年月。
+  original_title: 香港臨床醫療術語表編撰指南 – 中醫診療
+  original_language: zh-Hant
+  official_reference: G113
+  version: '1.3'
+  venue: 医健通
+  orgs:
+  - 香港特别行政区政府
+  section: 标准
+  links:
+    医健通中文目录: https://www.ehealth.gov.hk/tc/healthcare-provider-and-professional/resources/information-standards/hkctt.html
+    医健通英文目录: https://www.ehealth.gov.hk/en/healthcare-provider-and-professional/resources/information-standards/hkctt.html
+    第三方术语: https://www.ehealth.gov.hk/en/healthcare-provider-and-professional/resources/information-standards/list-3rd-party-terminologies.html
+  summary_zh: 第 19 页讲怎样检查中医诊疗术语。第 21、24 和 25 页分别介绍病证代码、治法术语和国际临床术语的对应方式。
+  tags:
+  - standard
+  - informatics
+  - terminology
+  - mapping
+  related_ids:
+  - expert-hkctt-g112-2025
+  - expert-hkctt-g50-2025
+  - expert-hkctt-g54-2025
+  - expert-iso-19465-2017
+  - expert-gb-t-46940-2025
+  status: published
+  verified_at: '2026-12-31'
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  license_note: These guides do not license the underlying terminology data. Consult the government and third-party notices before reuse.
+- id: expert-hkctt-g50-2025
+  type: expert
+  name: 香港临床医疗术语表编撰指南概览（G50 第 1.5 版）
+  year: 2025
+  year_basis: 按指南封面的版本年月。
+  original_title: Editorial Guide on Hong Kong Clinical Terminology Table - Overview
+  original_language: en
+  official_reference: G50
+  version: '1.5'
+  venue: 医健通
+  orgs:
+  - 香港特别行政区政府
+  section: 标准
+  links:
+    医健通中文目录: https://www.ehealth.gov.hk/tc/healthcare-provider-and-professional/resources/information-standards/hkctt.html
+    医健通英文目录: https://www.ehealth.gov.hk/en/healthcare-provider-and-professional/resources/information-standards/hkctt.html
+    第三方术语: https://www.ehealth.gov.hk/en/healthcare-provider-and-professional/resources/information-standards/list-3rd-party-terminologies.html
+  summary_zh: 英语概览说明不同临床术语体系怎样衔接。印刷页 15 列有中医病证分类与代码、治法术语所采用的标准版本。
+  tags:
+  - standard
+  - informatics
+  - terminology
+  - mapping
+  related_ids:
+  - expert-hkctt-g112-2025
+  - expert-hkctt-g113-2025
+  - expert-hkctt-g54-2025
+  status: published
+  verified_at: '2026-12-31'
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  license_note: Read on the official site. The guide restricts copying to registered users in the stated circumstances. Separate terms govern the terminology data.
+- id: expert-hkctt-g54-2025
+  type: expert
+  name: 香港临床医疗术语表实施与维护指南（G54 第 2.3 版）
+  year: 2025
+  year_basis: 按指南封面的版本年月。
+  original_title: Guide on Implementation & Maintenance of the Hong Kong Clinical Terminology Table
+  original_language: en
+  official_reference: G54
+  version: '2.3'
+  venue: 医健通
+  orgs:
+  - 香港特别行政区政府
+  section: 标准
+  links:
+    医健通中文目录: https://www.ehealth.gov.hk/tc/healthcare-provider-and-professional/resources/information-standards/hkctt.html
+    医健通英文目录: https://www.ehealth.gov.hk/en/healthcare-provider-and-professional/resources/information-standards/hkctt.html
+    第三方术语: https://www.ehealth.gov.hk/en/healthcare-provider-and-professional/resources/information-standards/list-3rd-party-terminologies.html
+  summary_zh: 英语指南分开讲中医诊疗和中药术语对应。第 10.8 节从印刷页 55 开始，第 10.9 节从第 57 页开始。
+  tags:
+  - standard
+  - informatics
+  - terminology
+  - mapping
+  related_ids:
+  - expert-hkctt-g112-2025
+  - expert-hkctt-g113-2025
+  - expert-hkctt-g50-2025
+  status: published
+  verified_at: '2026-12-31'
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  license_note: Read on the official site. The guide restricts copying to registered users in the stated circumstances. Separate terms govern the terminology data.
+- id: ds-naer-tcm-terms-15269
+  name: 两岸中医术语中英文对照表
+  type: dataset
+  year: 2015
+  date: 2015.07.07
+  year_basis: 政府资料开放平台首次上架日期。行数取自另列的乐词网表格。
+  section: 公开资料整理
+  original_title: 國家教育研究院-兩岸對照名詞-中醫學術名詞
+  original_language: zh-Hant
+  venue: 国家教育研究院
+  orgs:
+  - 国家教育研究院
+  links:
+    政府开放资料: https://data.gov.tw/dataset/15269
+    乐词网中医术语: https://terms.naer.edu.tw/download/10/?refine=1&query_term=%E4%B8%AD%E9%86%AB
+    乐词网下载目录: https://terms.naer.edu.tw/download/10/
+    AI 训练语料目录: https://taic.moda.gov.tw/datasets/6b28746a-a2d7-451e-8790-0726fc6feeb8
+    开放资料授权: https://data.gov.tw/license
+  summary_zh: 乐词网表格有 1,120 行，可按英文名比较两岸的中文用词。三列名称相同的行合并后有 1,093 种组合，同一名称可能对应多种译法。
+  tags:
+  - corpus
+  - terminology
+  - bilingual
+  - translation
+  status: published
+  access: public-files
+  license_note: The data.gov.tw record lists Open Government Data License v1.0 and requires attribution. Check the terms for the NAER ODS separately.
+  verified_at: '2026-12-31'
+  access_checked_at: '2026-12-31'
+  related_ids:
+  - ds-tcm-term-enzh
+  - ds-tcm-term-llm-eval
+  - who-wpro-tm-2007
+  - wfcms-cn-en-terms
+- id: course-hk-ehealth-cm-terminology-2015
+  type: resource
+  name: 香港中医药信息标准化专题讲座（2015 年）
+  year: 2015
+  year_basis: 医健通培训目录所列讲座日期为 2015-08-02。
+  original_title: 中醫藥信息標準化專題講座
+  original_language: zh-Hant
+  venue: 医健通
+  orgs:
+  - 香港医健通
+  links:
+    讲座目录: https://www.ehealth.gov.hk/en/healthcare-provider-and-professional/resources/training-and-seminars/eHR-training/archive/chinese-medicine.html
+    历年讲座: https://www.ehealth.gov.hk/tc/healthcare-provider-and-professional/resources/training-and-seminars/eHR-training/archive/index.html
+  materials:
+  - title: 香港中醫臨床詞彙標準化工作
+    language: zh-Hant
+    number: 3
+  - title: 淺談臨床中藥詞彙標準化的發展狀況
+    language: zh-Hant
+    number: 4
+  - title: 中醫藥電子健康紀錄概況
+    language: zh-Hant
+    number: 5
+  summary_zh: 第三至五讲介绍腧穴编号、中药别名和诊所使用电子健康记录的顾虑。可以从大黄的例子看药名和基原有什么区别。
+  tags:
+  - course
+  - terminology
+  - informatics
+  related_ids:
+  - course-hk-ehealth-cm-sharing-2022
+  - expert-hkctt-g112-2025
+  - expert-hkctt-g113-2025
+  status: published
+  verified_at: '2026-12-31'
+  access: public-reading
+  license_note: Read the slides on the eHealth site. Check with the rights holders before reproducing them.
+- id: course-hk-ehealth-cm-sharing-2022
+  type: resource
+  name: 香港医健通中医药信息互通讲座（2022 年）
+  year: 2022
+  year_basis: 医健通培训目录所列讲座日期为 2022-05-19。
+  original_title: 電子健康紀錄互通系統 - 中醫藥互通新里程
+  original_language: zh-Hant
+  venue: 医健通
+  orgs:
+  - 香港医健通
+  links:
+    中文讲座目录: https://www.ehealth.gov.hk/tc/healthcare-provider-and-professional/resources/training-and-seminars/eHR-training/electronic-health-record-sharing-system-chinese-medicine-information-sharing.html
+    英文讲座目录: https://www.ehealth.gov.hk/en/healthcare-provider-and-professional/resources/training-and-seminars/eHR-training/electronic-health-record-sharing-system-chinese-medicine-information-sharing.html
+    历年讲座: https://www.ehealth.gov.hk/tc/healthcare-provider-and-professional/resources/training-and-seminars/eHR-training/archive/index.html
+  materials:
+  - title: 中醫電子健康紀錄概覽
+    language: zh-Hant
+    number: 2
+  - title: 簡介詞彙標準化工作及中醫藥術語表
+    language: zh-Hant
+    number: 3
+  summary_zh: 第二讲用诊断、疗法和处方示例介绍哪些资料能互通。第三讲说明临床术语和中药名怎样用于电子记录。
+  tags:
+  - course
+  - terminology
+  - informatics
+  related_ids:
+  - course-hk-ehealth-cm-terminology-2015
+  - expert-hkctt-g112-2025
+  - expert-hkctt-g113-2025
+  status: published
+  verified_at: '2026-12-31'
+  access: public-reading
+  license_note: Read the slides on the eHealth site. Check with the rights holders before reproducing them.
+- id: course-tcmpb-stre-2026
+  type: resource
+  name: 新加坡中医师注册资格考试大纲（2025、2026 年）
+  year: 2026
+  year_basis: 按管理委员会大纲公告日 2026-02-25。
+  original_title: Examination Syllabus and Information for Candidates for Modified STRE 2026
+  original_language: en
+  orgs:
+  - 新加坡中医管理委员会
+  venue: 新加坡中医管理委员会
+  links:
+    大纲公告: https://www.tcmpb.gov.sg/publications-and-newsroom/announcements/examination-syllabus-and-information-for-candidates-for-modified-stre-2026/
+    考核项目: https://www.tcmpb.gov.sg/for-professionals/apply-for-registration/registration-requirements/
+    制度变动: https://www.tcmpb.gov.sg/publications-and-newsroom/announcements/implementation-of-the-clinical-competency-assessment--cca--for-the-tcmpb-qualifying-examinations-for-registration/
+    2025 年公告: https://www.tcmpb.gov.sg/publications-and-newsroom/announcements/examination-syllabus-and-information-for-candidates-for-modified-stre-2025/
+  summary_zh: 对照 2025 和 2026 年大纲，了解当时怎样考职业操守、病案分析、临床评估、穴位定位与针刺技术。
+  tags:
+  - course
+  - syllabus
+  - assessment
+  related_ids:
+  - course-tcmpb-sare-2025
+  - course-tcmpb-cca-tcmp-2027
+  status: published
+  verified_at: '2026-12-31'
+  access: public-reading
+  license_note: Refer to the official notices and the terms of the Traditional Chinese Medicine Practitioners Board before reuse.
+- id: course-tcmpb-sare-2025
+  type: resource
+  name: 新加坡针灸师注册资格考试大纲（2025 年 4 月更新）
+  year: 2025
+  year_basis: 按管理委员会大纲公告日 2025-04-16。
+  original_title: Update on Information for Candidates for Singapore Acupuncturists Registration Examination (SARE) 2025
+  original_language: en
+  orgs:
+  - 新加坡中医管理委员会
+  venue: 新加坡中医管理委员会
+  links:
+    大纲公告: https://www.tcmpb.gov.sg/publications-and-newsroom/announcements/update-on-information-for-candidates-for-singapore-acupuncturists-registration-examination--sare--2025/
+    考核项目: https://www.tcmpb.gov.sg/for-professionals/apply-for-registration/registration-requirements/
+    制度变动: https://www.tcmpb.gov.sg/publications-and-newsroom/announcements/implementation-of-the-clinical-competency-assessment--cca--for-the-tcmpb-qualifying-examinations-for-registration/
+  summary_zh: 查看 2025 年更新版大纲里的病案分析笔试和穴位定位考核。
+  tags:
+  - course
+  - syllabus
+  - assessment
+  related_ids:
+  - course-tcmpb-stre-2026
+  - course-tcmpb-cca-tcmp-2027
+  status: published
+  verified_at: '2026-12-31'
+  access: public-reading
+  license_note: Refer to the official notices and the terms of the Traditional Chinese Medicine Practitioners Board before reuse.
+- id: course-tcmpb-cca-tcmp-2027
+  type: resource
+  name: 新加坡中医师临床能力评估大纲（2027 年）
+  year: 2026
+  year_basis: 按管理委员会大纲公告日 2026-12-24。对应 2027 年考试。
+  original_title: Examination Syllabus and Information for Candidates for the Clinical Competency Assessment-TCM Physicians (CCA-TCMP) 2027
+  original_language: en
+  orgs:
+  - 新加坡中医管理委员会
+  venue: 新加坡中医管理委员会
+  links:
+    大纲公告: https://www.tcmpb.gov.sg/publications-and-newsroom/announcements/examination-syllabus-and-information-for-candidates-for-the-clinical-competency-assessment-tcm-physicians--cca-tcmp--2027/
+    考核项目: https://www.tcmpb.gov.sg/for-professionals/apply-for-registration/registration-requirements/
+    制度变动: https://www.tcmpb.gov.sg/publications-and-newsroom/announcements/implementation-of-the-clinical-competency-assessment--cca--for-the-tcmpb-qualifying-examinations-for-registration/
+  summary_zh: 按考站查阅中医诊疗、职业操守、穴位定位和操作技能。改革说明还列出中医师与针灸师两类考试的变化。
+  tags:
+  - course
+  - syllabus
+  - assessment
+  related_ids:
+  - course-tcmpb-stre-2026
+  - course-tcmpb-sare-2025
+  status: published
+  verified_at: '2026-12-31'
+  access: public-reading
+  license_note: Refer to the official notices and the terms of the Traditional Chinese Medicine Practitioners Board before reuse.
+- id: course-bucm-tcm-introduction-2023
+  type: resource
+  name: 北京中医药大学《中医学导论》本科教学大纲
+  year: 2023
+  year_basis: 校方下载目录标注 2023 年 7 月 12 日。
+  original_language: zh-Hans
+  venue: 北京中医药大学
+  orgs:
+  - 北京中医药大学
+  links:
+    大纲目录: https://tizhi.bucm.edu.cn/rcpy/bksjy/xgxz3/index.htm
+  summary_zh: 这门 36 学时的本科一年级课程介绍中医的思维方法、整体观念和辨证论治。可按章节查授课主题和考核方式。
+  tags:
+  - course
+  - syllabus
+  related_ids:
+  - course-bucm-constitution-undergraduate-2023
+  - course-bucm-tcm-intro
+  - course-bucm-tcm-basics
+  status: published
+  verified_at: '2026-12-31'
+  access: public-reading
+  license_note: The institute reserves all rights. Consult Beijing University of Chinese Medicine before reproducing these materials.
+  original_title: 中医学导论课程教学大纲
+  materials:
+  - title: 中医学导论课程教学大纲
+    language: zh-Hans
+    hours: 36
+    credits: 2
+    level: 本科一年级
+- id: course-bucm-constitution-undergraduate-2023
+  type: resource
+  name: 北京中医药大学《中医体质学》本科教学大纲
+  year: 2023
+  year_basis: 校方下载目录标注 2023 年 7 月 12 日。
+  original_language: zh-Hans
+  venue: 北京中医药大学
+  orgs:
+  - 北京中医药大学
+  links:
+    大纲目录: https://tizhi.bucm.edu.cn/rcpy/bksjy/xgxz3/index.htm
+  summary_zh: 这门 36 学时的课程面向本科二、三年级。先看四门先修课，再按章节了解体质的形成、分类与辨识。
+  tags:
+  - course
+  - syllabus
+  - constitution
+  related_ids:
+  - course-bucm-tcm-introduction-2023
+  - course-bucm-constitution-graduate-2023
+  - course-bucm-tcm-basics
+  - constitution-tap
+  status: published
+  verified_at: '2026-12-31'
+  access: public-reading
+  license_note: The institute reserves all rights. Consult Beijing University of Chinese Medicine before reproducing these materials.
+  original_title: 中医体质学教学大纲
+  materials:
+  - title: 中医体质学教学大纲
+    language: zh-Hans
+    hours: 36
+    credits: 2
+    level: 本科二年级或三年级
+- id: course-bucm-constitution-graduate-2023
+  type: resource
+  name: 北京中医药大学中医体质学研究生课程大纲（三门课）
+  year: 2023
+  year_basis: 校方下载目录标注 2023 年 7 月 12 日。
+  original_language: zh-Hans
+  venue: 北京中医药大学
+  orgs:
+  - 北京中医药大学
+  links:
+    大纲目录: https://tizhi.bucm.edu.cn/rcpy/yjsjy/xgxz4/index.htm
+    课程介绍: https://tizhi.bucm.edu.cn/rcpy/yjsjy/kcjs/index.htm
+  summary_zh: 硕士生的《中医体质学概论》和博士生的《中医体质学专论》各 54 学时。另一门 36 学时的博士课程介绍体质辨识在临床、公共卫生和健康管理中的应用。
+  tags:
+  - course
+  - syllabus
+  - constitution
+  related_ids:
+  - course-bucm-constitution-undergraduate-2023
+  - liu2025-constitution-tongue
+  - jiang2026-constitution-cluster
+  status: published
+  verified_at: '2026-12-31'
+  access: public-reading
+  license_note: The institute reserves all rights. Consult Beijing University of Chinese Medicine before reproducing these materials.
+  original_title: 《中医体质学概论》课程教学大纲
+  original_title_scope: 第一份大纲，三份各有原题。
+  materials:
+  - title: 《中医体质学概论》课程教学大纲
+    language: zh-Hans
+    hours: 54
+    credits: 2
+    level: 硕士生专业课
+  - title: 《中医体质学专论》课程教学大纲
+    language: zh-Hans
+    hours: 54
+    credits: 2
+    level: 博士生专业课
+  - title: 《中医体质学的临床与健康管理应用》课程教学大纲
+    language: zh-Hans
+    hours: 36
+    credits: 2
+    level: 博士生专业基础课
+- id: expert-ciatcm-002-2019
+  type: expert
+  name: T/CIATCM 002—2019 中医药信息数据元目录
+  original_title: 中医药信息数据元目录
+  original_language: zh-Hans
+  year: 2019
+  date: 2019.03.20
+  standard_number: T/CIATCM 002—2019
+  publication_date: '2019-03-20'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    国家标准馆: https://www.ndls.org.cn/standard/detail/4469da7c9b30468a68e3bdd8b6e76e8b
+  summary_zh: 先给每个字段写清名称、含义和数据类型，再对照记录格式和标识符，方便不同系统交换数据。
+  tags:
+  - standard
+  - informatics
+  - data
+  - terminology
+  related_ids:
+  - expert-ciatcm-003-2019
+  - expert-ciatcm-102-2023
+  - expert-ciatcm-101-2023
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2019-05-01'
+- id: expert-ciatcm-003-2019
+  type: expert
+  name: T/CIATCM 003—2019 中医药信息数据元值域代码
+  original_title: 中医药信息数据元值域代码
+  original_language: zh-Hans
+  year: 2019
+  date: 2019.03.20
+  standard_number: T/CIATCM 003—2019
+  publication_date: '2019-03-20'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    国家标准馆: https://www.ndls.org.cn/standard/detail/4abee299109819163dd177fb574e534b
+  summary_zh: 字段名称相同，取值方式也可能不同。整理数据时可据此核对代码表的名称、编号和写法。
+  tags:
+  - standard
+  - informatics
+  - data
+  - terminology
+  related_ids:
+  - expert-ciatcm-002-2019
+  - expert-ciatcm-109-2024
+  - expert-ciatcm-098-2023
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2019-05-01'
+- id: expert-ciatcm-006-2019
+  type: expert
+  name: T/CIATCM 006—2019 中医药综合统计信息基本数据集
+  original_title: 中医药综合统计信息基本数据集
+  original_language: zh-Hans
+  year: 2019
+  date: 2019.03.20
+  standard_number: T/CIATCM 006—2019
+  publication_date: '2019-03-20'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    国家标准馆: https://www.ndls.org.cn/standard/detail/62b422885debd4546c6c7bf7e2c85f36
+  summary_zh: 整理医院年报、医疗服务月报或诊所统计时，可按报表类别查看要收集哪些数据。
+  tags:
+  - standard
+  - informatics
+  - data
+  related_ids:
+  - expert-ciatcm-002-2019
+  - expert-ciatcm-063-2020
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2019-05-01'
+- id: expert-ciatcm-017-2019
+  type: expert
+  name: T/CIATCM 017—2019 治未病管理信息系统基本功能规范
+  original_title: 治未病管理信息系统基本功能规范
+  original_language: zh-Hans
+  year: 2019
+  date: 2019.03.20
+  standard_number: T/CIATCM 017—2019
+  publication_date: '2019-03-20'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    国家标准馆: https://www.ndls.org.cn/standard/detail/6528b7765f99aa15f198d49dcc6443f0
+  summary_zh: 从体质测评、四诊信息到效果评估，可以用这份功能清单规划治未病管理系统。
+  tags:
+  - standard
+  - informatics
+  - data
+  - constitution
+  related_ids:
+  - expert-ciatcm-110-2024
+  - expert-ciatcm-111-2024
+  - course-bucm-constitution-undergraduate-2023
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2019-05-01'
+- id: expert-ciatcm-063-2020
+  type: expert
+  name: T/CIATCM 063—2020 中医医院综合统计网络直报接口技术规范
+  original_title: 中医医院综合统计网络直报接口技术规范
+  original_language: zh-Hans
+  year: 2020
+  date: 2020.10.15
+  standard_number: T/CIATCM 063—2020
+  publication_date: '2020-10-15'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    国家标准馆: https://www.ndls.org.cn/standard/detail/679498c700453ec2d4e5a30f28e0ece3
+  summary_zh: 医院把统计数据报送给直报系统时，可对照接口要求，看院内系统和报送平台怎样传递信息。
+  tags:
+  - standard
+  - informatics
+  - data
+  related_ids:
+  - expert-ciatcm-006-2019
+  - expert-ciatcm-101-2023
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2020-10-31'
+- id: expert-ciatcm-064-2020
+  type: expert
+  name: T/CIATCM 064—2020 中医皮肤科电子病历基本数据集
+  original_title: 中医皮肤科电子病历基本数据集
+  original_language: zh-Hans
+  year: 2020
+  date: 2020.10.15
+  standard_number: T/CIATCM 064—2020
+  publication_date: '2020-10-15'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    国家标准馆: https://www.ndls.org.cn/standard/detail/be09750999072e7207dced4f30c68f0e
+  summary_zh: 设计中医皮肤科电子病历时，先看病历数据集怎样描述，再逐项核对要采集的字段。
+  tags:
+  - standard
+  - informatics
+  - data
+  - clinical
+  related_ids:
+  - expert-ciatcm-065-2020
+  - expert-ciatcm-066-2020
+  - expert-ciatcm-102-2023
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2020-10-31'
+- id: expert-ciatcm-065-2020
+  type: expert
+  name: T/CIATCM 065—2020 中医心血管科电子病历基本数据集
+  original_title: 中医心血管科电子病历基本数据集
+  original_language: zh-Hans
+  year: 2020
+  date: 2020.10.15
+  standard_number: T/CIATCM 065—2020
+  publication_date: '2020-10-15'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    国家标准馆: https://www.ndls.org.cn/standard/detail/4e485d95ce72ca396eca51bb75666a95
+  summary_zh: 整理中医心血管科病历时，可对照数据集的说明和字段属性，检查跨系统交换所需的信息。
+  tags:
+  - standard
+  - informatics
+  - data
+  - clinical
+  related_ids:
+  - expert-ciatcm-064-2020
+  - expert-ciatcm-066-2020
+  - expert-ciatcm-102-2023
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2020-10-31'
+- id: expert-ciatcm-066-2020
+  type: expert
+  name: T/CIATCM 066—2020 中医急诊科电子病历基本数据集
+  original_title: 中医急诊科电子病历基本数据集
+  original_language: zh-Hans
+  year: 2020
+  date: 2020.10.15
+  standard_number: T/CIATCM 066—2020
+  publication_date: '2020-10-15'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    标准封面: https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMzkzNDI%28eq%29#page=1
+    相关条文: https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMzkzNDI%28eq%29#page=6
+  summary_zh: 用急诊科的例子看病历数据集怎样命名、列关键词，并说明每次就诊产生的信息。
+  tags:
+  - standard
+  - informatics
+  - data
+  - clinical
+  related_ids:
+  - expert-ciatcm-064-2020
+  - expert-ciatcm-065-2020
+  - expert-ciatcm-126-2025
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2020-10-31'
+- id: expert-ciatcm-080-2020
+  type: expert
+  name: T/CIATCM 080—2020 临床中药合理应用信息系统建设指南
+  original_title: 临床中药合理应用信息系统建设指南
+  original_language: zh-Hans
+  year: 2020
+  date: 2020.10.15
+  standard_number: T/CIATCM 080—2020
+  publication_date: '2020-10-15'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    国家标准馆: https://www.ndls.org.cn/standard/detail/a60f17b1da7b991fa9148f5e56918abe
+  summary_zh: 建设中药合理应用系统时，先看系统要提供哪些功能，再看它们怎样组织在一起。
+  tags:
+  - standard
+  - informatics
+  - herbal
+  - clinical
+  related_ids:
+  - expert-ciatcm-121-2024
+  - expert-ciatcm-128-2025
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2020-10-31'
+- id: expert-ciatcm-095-2023
+  type: expert
+  name: T/CIATCM 095—2023 中医药科学数据汇交技术与管理规范
+  original_title: 中医药科学数据汇交技术与管理规范
+  original_language: zh-Hans
+  year: 2023
+  date: 2023.07.15
+  standard_number: T/CIATCM 095—2023
+  publication_date: '2023-07-15'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    标准封面: https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsOTAxNzg%28eq%29#page=1
+    相关条文: https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsOTAxNzg%28eq%29#page=4
+  summary_zh: 了解科研项目汇交数据时的原则，以及组织方和提交方怎样分工。
+  tags:
+  - standard
+  - informatics
+  - data
+  related_ids:
+  - expert-ciatcm-096-2023
+  - expert-ciatcm-097-2023
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2023-08-01'
+- id: expert-ciatcm-096-2023
+  type: expert
+  name: T/CIATCM 096—2023 中医药科学数据汇交系统基本功能规范
+  original_title: 中医药科学数据汇交系统基本功能规范
+  original_language: zh-Hans
+  year: 2023
+  date: 2023.07.15
+  standard_number: T/CIATCM 096—2023
+  publication_date: '2023-07-15'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    国家标准馆: https://www.ndls.org.cn/standard/detail/5550db3dc849e8db999580e788faebd7
+  summary_zh: 按功能模块检查数据汇交系统的建设要求。配套的 097 号标准列出汇交时要记录的信息。
+  tags:
+  - standard
+  - informatics
+  - data
+  related_ids:
+  - expert-ciatcm-095-2023
+  - expert-ciatcm-097-2023
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2023-08-01'
+- id: expert-ciatcm-101-2023
+  type: expert
+  name: T/CIATCM 101—2023 中医医院主（基准）数据目录
+  original_title: 中医医院主（基准）数据目录
+  original_language: zh-Hans
+  year: 2023
+  date: 2023.07.15
+  standard_number: T/CIATCM 101—2023
+  publication_date: '2023-07-15'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    标准封面: https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsOTAxOTQ%28eq%29#page=1
+    相关条文: https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsOTAxOTQ%28eq%29#page=4
+  summary_zh: 统一院内不同系统的基础字段时，可逐项比对标识符、名称、定义和数据类型。
+  tags:
+  - standard
+  - informatics
+  - data
+  - terminology
+  related_ids:
+  - expert-ciatcm-002-2019
+  - expert-ciatcm-003-2019
+  - expert-ciatcm-124-2025
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2023-08-01'
+- id: expert-ciatcm-107-2024
+  type: expert
+  name: T/CIATCM 107—2024 张仲景经方传承基本名词术语
+  original_title: 张仲景经方传承基本名词术语
+  original_language: zh-Hans
+  year: 2024
+  date: 2024.07.01
+  standard_number: T/CIATCM 107—2024
+  publication_date: '2024-07-01'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    国家标准馆: https://www.ndls.org.cn/standard/detail/0275f07ae4072f760b8ca0ae05d1b10c
+  summary_zh: 面向张仲景经方的教学和研究。整理资料时可先统一术语，再区分原文用词和后来的表述。
+  tags:
+  - standard
+  - informatics
+  - terminology
+  - formula
+  related_ids:
+  - expert-ciatcm-109-2024
+  - course-njutcm-shanghan
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2024-08-01'
+- id: expert-ciatcm-109-2024
+  type: expert
+  name: T/CIATCM 109—2024 张仲景经方传承信息数据元值域代码
+  original_title: 张仲景经方传承信息数据元值域代码
+  original_language: zh-Hans
+  year: 2024
+  date: 2024.07.01
+  standard_number: T/CIATCM 109—2024
+  publication_date: '2024-07-01'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    国家标准馆: https://www.ndls.org.cn/standard/detail/dddd17a785dfde9a27e0952e57a7f69e
+    标准封面: https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTI2#page=1
+  summary_zh: 整理经方资料时，可核对字段的取值编码、代码表格式和标识，方便不同数据库交换记录。
+  tags:
+  - standard
+  - informatics
+  - data
+  - terminology
+  - formula
+  related_ids:
+  - expert-ciatcm-107-2024
+  - expert-ciatcm-003-2019
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2024-08-01'
+- id: expert-ciatcm-114-2024
+  type: expert
+  name: T/CIATCM 114—2024 中医药多媒体资源标注规范
+  original_title: 中医药多媒体资源标注规范
+  original_language: zh-Hans
+  year: 2024
+  date: 2024.07.01
+  standard_number: T/CIATCM 114—2024
+  publication_date: '2024-07-01'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    学会标准明细: https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3RuLDEyNTkzOQ%28eq%29%28eq%29#page=2
+  summary_zh: 标注中医药多媒体资料时，可搭配 113 号标准，分别查资源分类和标注规范。
+  tags:
+  - standard
+  - informatics
+  - multimodal
+  - annotation
+  related_ids:
+  - expert-ciatcm-113-2024
+  - expert-ciatcm-110-2024
+  - expert-ciatcm-100-2023
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+- id: expert-ciatcm-117-2024
+  type: expert
+  name: T/CIATCM 117—2024 中医药古籍修复管理流程规范
+  original_title: 中医药古籍修复管理流程规范
+  original_language: zh-Hans
+  year: 2024
+  date: 2024.07.01
+  standard_number: T/CIATCM 117—2024
+  publication_date: '2024-07-01'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    标准封面: https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTM5#page=1
+    相关条文: https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTM5#page=6
+  summary_zh: 古籍送修时要核对版本、馆藏编号和破损情况。第 4.1 节可帮助整理交接清单。
+  tags:
+  - standard
+  - classics
+  - conservation
+  related_ids:
+  - expert-ciatcm-115-2024
+  - expert-ciatcm-116-2024
+  - expert-ciatcm-118-2024
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2024-08-01'
+- id: expert-ciatcm-119-2024
+  type: expert
+  name: T/CIATCM 119—2024 数字中医药古籍标引规则
+  original_title: 数字中医药古籍标引规则
+  original_language: zh-Hans
+  year: 2024
+  date: 2024.07.01
+  standard_number: T/CIATCM 119—2024
+  publication_date: '2024-07-01'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    学会标准明细: https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3RuLDEyNTkzOQ%28eq%29%28eq%29#page=2
+  summary_zh: 给数字古籍编检索项时，配合 115 号著录规则使用，区分描述整部书和查找书中内容这两项工作。
+  tags:
+  - standard
+  - informatics
+  - classics
+  - indexing
+  related_ids:
+  - expert-ciatcm-115-2024
+  - expert-ciatcm-118-2024
+  - expert-ciatcm-120-2024
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+- id: expert-ciatcm-120-2024
+  type: expert
+  name: T/CIATCM 120—2024 地方志医药知识辑录与整理规范
+  original_title: 地方志医药知识辑录与整理规范
+  original_language: zh-Hans
+  year: 2024
+  date: 2024.07.01
+  standard_number: T/CIATCM 120—2024
+  publication_date: '2024-07-01'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    标准封面: https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTYy#page=1
+    相关条文: https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTYy#page=5
+  summary_zh: 适用于 1949 年及以前的地方志。可按分类辑录和知识整理两个步骤，把分散的医药记载整理成可查的资料。
+  tags:
+  - standard
+  - informatics
+  - classics
+  - data
+  related_ids:
+  - expert-ciatcm-115-2024
+  - expert-ciatcm-119-2024
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2024-08-01'
+- id: expert-ciatcm-121-2024
+  type: expert
+  name: T/CIATCM 121—2024 共享中药房中药调剂信息系统建设指南
+  original_title: 共享中药房中药调剂信息系统建设指南
+  original_language: zh-Hans
+  year: 2024
+  date: 2024.07.01
+  standard_number: T/CIATCM 121—2024
+  publication_date: '2024-07-01'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    标准封面: https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTY0#page=1
+    相关条文: https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTI1OTY0#page=5
+  summary_zh: 规划共享中药房时，可分别查看调剂业务、系统运行和日常管理需要哪些功能。
+  tags:
+  - standard
+  - informatics
+  - herbal
+  - pharmacy
+  related_ids:
+  - expert-ciatcm-080-2020
+  - expert-ciatcm-128-2025
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2024-08-01'
+- id: expert-ciatcm-123-2025
+  type: expert
+  name: T/CIATCM 123—2025 中医医院数据安全管理技术规范
+  original_title: 中医医院数据安全管理技术规范
+  original_language: zh-Hans
+  year: 2025
+  date: 2025.12.26
+  standard_number: T/CIATCM 123—2025
+  publication_date: '2025-12-26'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    国家标准馆: https://www.ndls.org.cn/standard/detail/809ea3e72b0674dc78d6a882fb892e93
+  summary_zh: 把院内数据的日常管理与处理环节分开梳理，便于准备医院的数据安全评估。
+  tags:
+  - standard
+  - informatics
+  - data
+  - security
+  related_ids:
+  - expert-ciatcm-124-2025
+  - expert-ciatcm-125-2025
+  - expert-ciatcm-126-2025
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2026-01-26'
+- id: expert-ciatcm-124-2025
+  type: expert
+  name: T/CIATCM 124—2025 国家区域医疗中心（中医）信息平台基本功能规范
+  original_title: 国家区域医疗中心（中医）信息平台基本功能规范
+  original_language: zh-Hans
+  year: 2025
+  date: 2025.12.26
+  standard_number: T/CIATCM 124—2025
+  publication_date: '2025-12-26'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    标准封面: https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4Nzk1#page=1
+    相关条文: https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4Nzk1#page=7
+  summary_zh: 先看平台怎样统一基础数据，再对照 125 号标准里的数据集，了解区域医疗中心之间怎样共享信息。
+  tags:
+  - standard
+  - informatics
+  - data
+  related_ids:
+  - expert-ciatcm-101-2023
+  - expert-ciatcm-125-2025
+  - expert-ciatcm-123-2025
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2026-01-26'
+- id: expert-ciatcm-137-2025
+  type: expert
+  name: T/CIATCM 137—2025 中医医院药物临床试验项目管理信息系统基本功能规范
+  original_title: 中医医院药物临床试验项目管理信息系统基本功能规范
+  original_language: zh-Hans
+  year: 2025
+  date: 2025.12.26
+  standard_number: T/CIATCM 137—2025
+  publication_date: '2025-12-26'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    国家标准馆: https://ndls.cnis.ac.cn/standard/detail/0facc5980354e89b0f887b36ab37d38d
+  summary_zh: 规划药物临床试验项目管理系统时，分别看项目管理功能和对接其他系统的接口要求。
+  tags:
+  - standard
+  - informatics
+  - clinical
+  - trial
+  related_ids:
+  - expert-itmctr-registry
+  - expert-ciatcm-123-2025
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2026-01-26'
+- id: expert-ciatcm-143-2025
+  type: expert
+  name: T/CIATCM 143—2025 中医药科技成果转化评价技术规范
+  original_title: 中医药科技成果转化评价技术规范
+  original_language: zh-Hans
+  year: 2025
+  date: 2025.12.26
+  standard_number: T/CIATCM 143—2025
+  publication_date: '2025-12-26'
+  venue: 中国中医药信息学会
+  orgs:
+  - 中国中医药信息学会
+  section: 标准
+  links:
+    国家标准馆: https://ndls.cnis.ac.cn/standard/detail/37925d568e85c39139ea2a92156c4b7d
+  summary_zh: 中医药研究成果准备转化时，可按评价目标、方法和流程整理需要说明的材料。
+  tags:
+  - standard
+  - research
+  - technology-transfer
+  related_ids:
+  - expert-tcm-standardization-action-plan-2024
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2026-01-26'
+- id: expert-gb-t-46946-2025
+  type: expert
+  name: GB/T 46946-2025 藏医疾病分类与代码
+  original_title: 藏医疾病分类与代码
+  original_language: zh-Hans
+  year: 2025
+  date: 2025.12.31
+  standard_number: GB/T 46946-2025
+  publication_date: '2025-12-31'
+  venue: 全国中医标准化技术委员会
+  orgs:
+  - 全国中医标准化技术委员会
+  section: 标准
+  links:
+    标准详情: https://std.samr.gov.cn/gb/search/gbDetailed?id=qSfDjIMXgnw%3D&mode=p
+    国家标准: https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=041DB33E009F6134437E4006D6CB67D0&refer=outter
+  summary_zh: 用于核对藏医疾病的分类和代码。中文标准于 2025 年发布，2026 年另有外文版发布报道。
+  tags:
+  - standard
+  - ethnic-medicine
+  - tibetan-medicine
+  - terminology
+  related_ids:
+  - expert-gbt-46946-2025-tibetan-disease-en-2026
+  - course-qhu-tibetan-overview
+  status: published
+  verified_at: '2026-12-31'
+  access: catalog-public-fulltext-unverified
+  access_checked_at: '2026-12-31'
+  license_note: Bibliographic information only. Check the issuing body’s conditions for access to the standard and for reuse.
+  effective_date: '2026-04-01'
+- id: expert-jsom-ekat-2025
+  type: expert
+  name: 日本汉方治疗循证报告（EKAT 2025 日文版）
+  year: 2026
+  year_basis: 按该版封面和学会所列公开日期。
+  date: 2026.02.13
+  publication_date: '2026-02-13'
+  version: EKAT 2025
+  original_title: 漢方治療エビデンスレポート 2025 ー 594 の RCT ー (EKAT 2025)
+  original_language: ja
+  section: 临床规范
+  orgs:
+  - 日本东洋医学会
+  venue: 日本东洋医学会
+  links:
+    版本说明: https://www.jsom.or.jp/ebm/er/about.html
+    日文全文目录: https://www.jsom.or.jp/ebm/er/pdf.html
+    病种索引: https://www.jsom.or.jp/ebm/er/list.html
+  summary_zh: 按疾病查找日本汉方制剂研究。第 6 页说明，594 份结构化摘要涵盖 577 项随机对照试验和 17 项荟萃分析，来自 706 篇论文。
+  tags:
+  - kampo
+  - evidence
+  - clinical
+  - systematic-review
+  related_ids:
+  - ds-ekat
+  - expert-jsom-ekat-2019-en
+  - expert-jsom-kcpg-2025-h2
+  - expert-iso-tr-23022-2018
+  status: published
+  verified_at: '2026-12-31'
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  license_note: Read the report on the society’s site. Consult the society and the holders of rights in quoted material before reuse.
+- id: expert-jsom-ekat-2019-en
+  type: expert
+  name: 日本汉方治疗循证报告（EKAT 2019 英文版）
+  year: 2021
+  year_basis: 按该版封面和学会所列公开日期。
+  date: 2021.09.01
+  publication_date: '2021-09-01'
+  version: EKAT 2019 English version 1.0
+  original_title: 'Evidence Reports of Kampo Treatment 2019: 512 Randomized Controlled Trials (EKAT 2019)'
+  original_language: en
+  section: 临床规范
+  orgs:
+  - 日本东洋医学会
+  venue: 日本东洋医学会
+  links:
+    英文全文目录: https://www.jsom.or.jp/ebm/ere/pdf.html
+    报告目录: https://www.jsom.or.jp/ebm/ere/
+  summary_zh: 从英文结构化摘要查汉方试验和原论文。2021 年发布的这个版本包含 502 项随机对照试验和 10 项荟萃分析。
+  tags:
+  - kampo
+  - evidence
+  - clinical
+  - systematic-review
+  related_ids:
+  - ds-ekat
+  - expert-jsom-ekat-2025
+  - expert-jsom-kcpg-2025-h2
+  - expert-iso-tr-23022-2018
+  status: published
+  verified_at: '2026-12-31'
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  license_note: Read the report on the society’s site. Consult the society and the holders of rights in quoted material before reuse.
+- id: expert-jsom-kcpg-2025-h2
+  type: expert
+  name: 日本临床指南中的汉方制剂（KCPG 2025 H2）
+  year: 2026
+  year_basis: 按该版封面和学会所列公开日期。
+  date: 2026.07.21
+  publication_date: '2026-07-21'
+  version: KCPG 2025 H2
+  original_title: 漢方製剤の記載を含む診療ガイドライン (KCPG2025 H2)
+  original_language: ja
+  section: 临床规范
+  orgs:
+  - 日本东洋医学会
+  venue: 日本东洋医学会
+  links:
+    报告与附表: https://www.jsom.or.jp/ebm/cpg/pdf.html
+    指南索引: https://www.jsom.or.jp/ebm/cpg/list.html
+    调查说明: https://www.jsom.or.jp/ebm/cpg/
+  summary_zh: 截至 2026 年 3 月，调查的 1,987 份日本指南中有 172 份提到汉方制剂。索引表列出原文位置，理解具体建议时可回到各份完整指南。
+  tags:
+  - kampo
+  - evidence
+  - clinical
+  - guideline
+  related_ids:
+  - expert-jsom-ekat-2025
+  - expert-jsom-ekat-2019-en
+  - expert-iso-tr-23022-2018
+  status: published
+  verified_at: '2026-12-31'
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  license_note: Read the report on the society’s site. Consult the society and the holders of rights in quoted material before reuse.
+  materials:
+  - title: 漢方製剤の記載を含む診療ガイドライン (KCPG2025 H2)
+    pages: 30
+    language: ja
+  - title: 漢方CPG Table
+    pages: 90
+    language: ja
+- id: thesis-ndltd-114cgu05442071
+  type: resource
+  name: 舌診影像於憂鬱、睡眠、及體質判斷之研究
+  original_title: 舌診影像於憂鬱、睡眠、及體質判斷之研究
+  original_language: zh
+  title_zh: 舌診影像於憂鬱、睡眠、及體質判斷之研究
+  indexed_title: A Study on Tongue Image–Based Assessment of Depression, Sleep Disorders, and Body Constitution
+  paper_title: 舌診影像於憂鬱、睡眠、及體質判斷之研究
+  authors:
+  - 林品妤
+  first_author: 林品妤
+  document_type: Master's thesis
+  venue: 長庚大學
+  year: 2026
+  pages: '68'
+  summary_zh: 论文以舌像为输入，分别研究抑郁、睡眠问题和体质类型的判别任务。
+  tags:
+  - thesis
+  - tongue-diagnosis
+  - deep-learning
+  - constitution-classification
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22114CGU05442071%22.&searchmode=basic
+  title_source: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22114CGU05442071%22.&searchmode=basic
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The national thesis catalogue supplies bibliographic metadata. Check the holding institution for full-text access and reuse terms.
+- id: thesis-ndltd-109nsys5392028
+  type: resource
+  name: 基於深度學習之舌面影像分割
+  original_title: 基於深度學習之舌面影像分割
+  original_language: zh
+  title_zh: 基於深度學習之舌面影像分割
+  indexed_title: Tongue Image Segmentation by Deep Learning
+  paper_title: 基於深度學習之舌面影像分割
+  authors:
+  - 廖邦勛
+  first_author: 廖邦勛
+  document_type: Master's thesis
+  venue: 國立中山大學
+  year: 2020
+  pages: '78'
+  summary_zh: 论文聚焦自动舌诊系统的图像分割环节，研究如何用深度学习从照片中分离舌面区域。
+  tags:
+  - thesis
+  - tongue-diagnosis
+  - image-segmentation
+  - deep-learning
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22109NSYS5392028%22.&searchmode=basic
+  title_source: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22109NSYS5392028%22.&searchmode=basic
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The national thesis catalogue supplies bibliographic metadata. Check the holding institution for full-text access and reuse terms.
+- id: thesis-ndltd-106chpi0442007
+  type: resource
+  name: 脈診測量之深度學習分析
+  original_title: 脈診測量之深度學習分析
+  original_language: zh
+  title_zh: 脈診測量之深度學習分析
+  indexed_title: Deep learning analysis of pulse diagnosis
+  paper_title: 脈診測量之深度學習分析
+  authors:
+  - 鄧暐達
+  first_author: 鄧暐達
+  document_type: Master's thesis
+  venue: 中華大學
+  year: 2018
+  pages: '109'
+  summary_zh: 论文将压力传感器记录的脉搏信号用于深度学习分析，讨论中医脉诊的量测与分类。
+  tags:
+  - thesis
+  - pulse-diagnosis
+  - deep-learning
+  - signal-processing
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22106CHPI0442007%22.&searchmode=basic
+  title_source: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22106CHPI0442007%22.&searchmode=basic
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The national thesis catalogue supplies bibliographic metadata. Check the holding institution for full-text access and reuse terms.
+- id: thesis-ndltd-111ncu05479019
+  type: resource
+  name: 機器與深度學習於中醫舌診辨證輔助判別系統-以氣虛證為例
+  original_title: 機器與深度學習於中醫舌診辨證輔助判別系統-以氣虛證為例
+  original_language: zh
+  title_zh: 機器與深度學習於中醫舌診辨證輔助判別系統-以氣虛證為例
+  indexed_title: Classification System of Traditional Chinese Medicine Tongue Diagnosis Qi-Deficiency Syndrome with Machine and Deep Learning
+  paper_title: 機器與深度學習於中醫舌診辨證輔助判別系統-以氣虛證為例
+  authors:
+  - 徐孟凡
+  first_author: 徐孟凡
+  document_type: Master's thesis
+  venue: 國立中央大學
+  year: 2023
+  pages: '42'
+  summary_zh: 研究将气虚证识别拆分为舌象特征分类和原始舌像分类两条路线，比较机器学习与迁移学习方法。
+  tags:
+  - thesis
+  - tongue-diagnosis
+  - syndrome-differentiation
+  - transfer-learning
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22111NCU05479019%22.&searchmode=basic
+  title_source: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22111NCU05479019%22.&searchmode=basic
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The national thesis catalogue supplies bibliographic metadata. Check the holding institution for full-text access and reuse terms.
+- id: thesis-ndltd-083cycu0530008
+  type: resource
+  name: 中醫診脈輔助系統
+  original_title: 中醫診脈輔助系統
+  original_language: zh
+  title_zh: 中醫診脈輔助系統
+  indexed_title: Computer-Aided System for Chinese Medicine Pulse Diagnosis
+  paper_title: 中醫診脈輔助系統
+  authors:
+  - 錢嘉宏
+  first_author: 錢嘉宏
+  document_type: Master's thesis
+  venue: 中原大學
+  year: 1995
+  pages: '93'
+  summary_zh: 这篇 1995 年的硕士论文介绍利用图形识别辅助中医脉诊的计算机系统。
+  tags:
+  - thesis
+  - pulse-diagnosis
+  - pattern-recognition
+  - signal-processing
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22083CYCU0530008%22.&searchmode=basic
+  title_source: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22083CYCU0530008%22.&searchmode=basic
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The national thesis catalogue supplies bibliographic metadata. Check the holding institution for full-text access and reuse terms.
+- id: thesis-ndltd-103ncku5442166
+  type: resource
+  name: Automation and Measurement Protocol Design of Second Generation Bi-Sensing Pulse Diagnosis Instrument for Chinese and Western Medicine
+  original_title: Automation and Measurement Protocol Design of Second Generation Bi-Sensing Pulse Diagnosis Instrument for Chinese and Western Medicine
+  original_language: en
+  title_zh: Automation and Measurement Protocol Design of Second Generation Bi-Sensing Pulse Diagnosis Instrument for Chinese and Western Medicine
+  indexed_title: 中西醫第二代雙感測脈診儀之自動控制與量測流程設計
+  paper_title: Automation and Measurement Protocol Design of Second Generation Bi-Sensing Pulse Diagnosis Instrument for Chinese and Western Medicine
+  authors:
+  - 陳偉業
+  first_author: 陳偉業
+  document_type: Master's thesis
+  venue: 國立成功大學
+  year: 2015
+  pages: '79'
+  summary_zh: 论文介绍第二代双传感脉诊仪的自动控制设计，梳理从仪器调节到脉搏量测的流程。
+  tags:
+  - thesis
+  - pulse-diagnosis
+  - instrumentation
+  - automation
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22103NCKU5442166%22.&searchmode=basic
+  title_source: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22103NCKU5442166%22.&searchmode=basic
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The national thesis catalogue supplies bibliographic metadata. Check the holding institution for full-text access and reuse terms.
+- id: thesis-ndltd-096tku05447010
+  type: resource
+  name: 資訊檢索結合文字探勘之應用－以中醫婦科專題文獻資料庫為例
+  original_title: 資訊檢索結合文字探勘之應用－以中醫婦科專題文獻資料庫為例
+  original_language: zh
+  title_zh: 資訊檢索結合文字探勘之應用－以中醫婦科專題文獻資料庫為例
+  indexed_title: Information Retrieval and Text Mining:A Case Study of the Chinese Medicine Gynecology Monographic Database
+  paper_title: 資訊檢索結合文字探勘之應用－以中醫婦科專題文獻資料庫為例
+  authors:
+  - 童瓊慧
+  first_author: 童瓊慧
+  document_type: Master's thesis
+  venue: 淡江大學
+  year: 2008
+  pages: '173'
+  summary_zh: 研究以中医妇科专题文献数据库为例，讨论如何把概念检索和文字挖掘结合起来查找相关资料。
+  tags:
+  - thesis
+  - information-retrieval
+  - text-mining
+  - medical-literature
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22096TKU05447010%22.&searchmode=basic
+  title_source: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22096TKU05447010%22.&searchmode=basic
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The national thesis catalogue supplies bibliographic metadata. Check the holding institution for full-text access and reuse terms.
+- id: thesis-ndltd-101nctu5429016
+  type: resource
+  name: 簡易式中醫把脈儀之設計製作及其訊號分析
+  original_title: 簡易式中醫把脈儀之設計製作及其訊號分析
+  original_language: zh
+  title_zh: 簡易式中醫把脈儀之設計製作及其訊號分析
+  indexed_title: The Design and Fabrication of a Simple Chinese-Medicine-based Pulse Sensor and Its Signal Analysis
+  paper_title: 簡易式中醫把脈儀之設計製作及其訊號分析
+  authors:
+  - 蕭志穎
+  first_author: 蕭志穎
+  document_type: Master's thesis
+  venue: 國立交通大學
+  year: 2013
+  pages: '50'
+  summary_zh: 论文介绍简易把脉仪的设计制作，并分析寸、关、尺位置记录的信号及其频谱。
+  tags:
+  - thesis
+  - pulse-diagnosis
+  - signal-processing
+  - instrumentation
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22101NCTU5429016%22.&searchmode=basic
+  title_source: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22101NCTU5429016%22.&searchmode=basic
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The national thesis catalogue supplies bibliographic metadata. Check the holding institution for full-text access and reuse terms.
+- id: thesis-ndltd-113nthu5394006
+  type: resource
+  name: 基於知識圖與元件內嵌表示法來從適應症預測中草藥處方
+  original_title: 基於知識圖與元件內嵌表示法來從適應症預測中草藥處方
+  original_language: zh
+  title_zh: 基於知識圖與元件內嵌表示法來從適應症預測中草藥處方
+  indexed_title: Predict Chinese Herb Prescriptions from Indications Based on Knowledge Graph and Entity Embeddings
+  paper_title: 基於知識圖與元件內嵌表示法來從適應症預測中草藥處方
+  authors:
+  - 李易勳
+  first_author: 李易勳
+  document_type: Master's thesis
+  venue: 國立清華大學
+  year: 2024
+  pages: '67'
+  summary_zh: 研究以适应证为输入，利用知识图谱及实体向量表示来预测中草药处方。
+  tags:
+  - thesis
+  - knowledge-graph
+  - herbal-prescriptions
+  - graph-learning
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22113NTHU5394006%22.&searchmode=basic
+  title_source: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22113NTHU5394006%22.&searchmode=basic
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The national thesis catalogue supplies bibliographic metadata. Check the holding institution for full-text access and reuse terms.
+- id: thesis-ndltd-096thmu8652021
+  type: resource
+  name: 臨床脈診儀之研製
+  original_title: 臨床脈診儀之研製
+  original_language: zh
+  title_zh: 臨床脈診儀之研製
+  indexed_title: The Development of Clinical Pulse Diagnosis System
+  paper_title: 臨床脈診儀之研製
+  authors:
+  - 張玉樹
+  first_author: 張玉樹
+  document_type: Master's thesis
+  venue: 亞洲大學
+  year: 2008
+  pages: '61'
+  summary_zh: 论文介绍临床脉诊仪的研制，涉及脉搏波和心电信号的采集。
+  tags:
+  - thesis
+  - pulse-diagnosis
+  - instrumentation
+  - signal-acquisition
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22096THMU8652021%22.&searchmode=basic
+  title_source: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22096THMU8652021%22.&searchmode=basic
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The national thesis catalogue supplies bibliographic metadata. Check the holding institution for full-text access and reuse terms.
+- id: thesis-ndltd-109cmch5687002
+  type: resource
+  name: 中醫脈位模型之探討–以胃癌患者手術前後脈象變化為例
+  original_title: 中醫脈位模型之探討–以胃癌患者手術前後脈象變化為例
+  original_language: zh
+  title_zh: 中醫脈位模型之探討–以胃癌患者手術前後脈象變化為例
+  indexed_title: 'An exploration on model of radial pressure pulse positon in Traditional Chinese Medicine: From the viewpoints of Gastrectomy influences the radial pressure pulse parameters of Traditional Chinese Medicine pulse diagnosis in patients with gastric cancer'
+  paper_title: 中醫脈位模型之探討–以胃癌患者手術前後脈象變化為例
+  authors:
+  - 馮紀新
+  first_author: 馮紀新
+  document_type: Master's thesis
+  venue: 中國醫藥大學
+  year: 2021
+  pages: '68'
+  summary_zh: 作者以胃癌患者手术前后的脉波测量为例，讨论中医不同取脉位置与脉波参数的关系。
+  tags:
+  - thesis
+  - pulse-diagnosis
+  - clinical-data
+  - instrumentation
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22109CMCH5687002%22.&searchmode=basic
+  title_source: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22109CMCH5687002%22.&searchmode=basic
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The national thesis catalogue supplies bibliographic metadata. Check the holding institution for full-text access and reuse terms.
+- id: thesis-ndltd-105ncku5442291
+  type: resource
+  name: Automated Pulse-taking Study in PII and Pulse Image Analysis of People with High Risk in Cardiovascular Disease
+  original_title: Automated Pulse-taking Study in PII and Pulse Image Analysis of People with High Risk in Cardiovascular Disease
+  original_language: en
+  title_zh: Automated Pulse-taking Study in PII and Pulse Image Analysis of People with High Risk in Cardiovascular Disease
+  indexed_title: 脈波影像儀之自動取脈研究與心血管高危險族群的脈波影像分析
+  paper_title: Automated Pulse-taking Study in PII and Pulse Image Analysis of People with High Risk in Cardiovascular Disease
+  authors:
+  - 黃信穎
+  first_author: 黃信穎
+  document_type: Master's thesis
+  venue: 國立成功大學
+  year: 2017
+  pages: '62'
+  summary_zh: 论文研究脉波影像仪的自动取脉流程，并分析心血管高风险人群的脉波影像。
+  tags:
+  - thesis
+  - pulse-diagnosis
+  - image-analysis
+  - automation
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22105NCKU5442291%22.&searchmode=basic
+  title_source: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22105NCKU5442291%22.&searchmode=basic
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The national thesis catalogue supplies bibliographic metadata. Check the holding institution for full-text access and reuse terms.
+- id: thesis-ndltd-108ntus5123003
+  type: resource
+  name: 中醫舌診系統中舌外貌影像分析之研究
+  original_title: 中醫舌診系統中舌外貌影像分析之研究
+  original_language: zh
+  title_zh: 中醫舌診系統中舌外貌影像分析之研究
+  indexed_title: Analyzing Tongue Appearance Images in Tongue Diagnosis of Traditional Chinese Medicine
+  paper_title: 中醫舌診系統中舌外貌影像分析之研究
+  authors:
+  - 蔣晨鈺
+  first_author: 蔣晨鈺
+  document_type: Master's thesis
+  venue: 國立臺灣科技大學
+  year: 2020
+  pages: '121'
+  summary_zh: 研究围绕舌诊系统中的舌体外观分析，考察如何从图像判别舌色与舌形。
+  tags:
+  - thesis
+  - tongue-diagnosis
+  - image-analysis
+  - computer-vision
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22108NTUS5123003%22.&searchmode=basic
+  title_source: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22108NTUS5123003%22.&searchmode=basic
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The national thesis catalogue supplies bibliographic metadata. Check the holding institution for full-text access and reuse terms.
+- id: thesis-ndltd-101ncku5442112
+  type: resource
+  name: 中醫脈診之三部九候的浮中沉研究：雙感測脈診與超音波影像的相關性
+  original_title: 中醫脈診之三部九候的浮中沉研究：雙感測脈診與超音波影像的相關性
+  original_language: zh
+  title_zh: 中醫脈診之三部九候的浮中沉研究：雙感測脈診與超音波影像的相關性
+  indexed_title: The Fu-Zhong-Chen Study of Three-Positions-Nine-Indicators Pulse Diagnosis in Traditional Chinese Medicine：Correlation of Bi-Sensing Pulse Diagnosis with Ultrasonic Image
+  paper_title: 中醫脈診之三部九候的浮中沉研究：雙感測脈診與超音波影像的相關性
+  authors:
+  - 鄭友為
+  first_author: 鄭友為
+  document_type: Master's thesis
+  venue: 國立成功大學
+  year: 2013
+  pages: '69'
+  summary_zh: 作者将双传感脉诊记录与超声图像对应，研究寸、关、尺三个位置的浮、中、沉取脉层次。
+  tags:
+  - thesis
+  - pulse-diagnosis
+  - instrumentation
+  - ultrasound
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22101NCKU5442112%22.&searchmode=basic
+  title_source: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22101NCKU5442112%22.&searchmode=basic
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The national thesis catalogue supplies bibliographic metadata. Check the holding institution for full-text access and reuse terms.
+- id: thesis-ndltd-100ncku5442037
+  type: resource
+  name: Pulse Diagnosis Health Rule of Thumb and String-like Pulse Researches based on Bi-Sensing Pulse Diagnosis Instrument
+  original_title: Pulse Diagnosis Health Rule of Thumb and String-like Pulse Researches based on Bi-Sensing Pulse Diagnosis Instrument
+  original_language: en
+  title_zh: Pulse Diagnosis Health Rule of Thumb and String-like Pulse Researches based on Bi-Sensing Pulse Diagnosis Instrument
+  indexed_title: 以雙感測脈診儀為基礎的脈診健康準則和弦脈之研究
+  paper_title: Pulse Diagnosis Health Rule of Thumb and String-like Pulse Researches based on Bi-Sensing Pulse Diagnosis Instrument
+  authors:
+  - 鍾裕峯
+  first_author: 鍾裕峯
+  document_type: Doctoral thesis
+  venue: 國立成功大學
+  year: 2012
+  pages: '93'
+  summary_zh: 这篇博士论文利用双传感脉诊仪，研究脉波量测指标及弦脉的判别依据。
+  tags:
+  - thesis
+  - pulse-diagnosis
+  - instrumentation
+  - signal-analysis
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22100NCKU5442037%22.&searchmode=basic
+  title_source: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22100NCKU5442037%22.&searchmode=basic
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The national thesis catalogue supplies bibliographic metadata. Check the holding institution for full-text access and reuse terms.
+- id: thesis-ndltd-111nhu00396004
+  type: resource
+  name: 基於深度學習的中醫虛證辨證
+  original_title: 基於深度學習的中醫虛證辨證
+  original_language: zh
+  title_zh: 基於深度學習的中醫虛證辨證
+  indexed_title: Deep Learning Based Deficiency Syndrome Differentiation in Traditional Chinese Medicine
+  paper_title: 基於深度學習的中醫虛證辨證
+  authors:
+  - 劉家佑
+  first_author: 劉家佑
+  document_type: Master's thesis
+  venue: 南華大學
+  year: 2023
+  pages: '82'
+  summary_zh: 作者把中医症状和证候用语转成词向量，探索利用深度学习区分不同虚证。
+  tags:
+  - thesis
+  - syndrome-differentiation
+  - natural-language-processing
+  - deep-learning
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?extralimit=asc%3D%22%E5%8D%97%E8%8F%AF%E5%A4%A7%E5%AD%B8%22&extralimitunit=%E5%8D%97%E8%8F%AF%E5%A4%A7%E5%AD%B8&o=dnclcdr&s=id%3D%22111NHU00396004%22.&searchmode=basic
+  title_source: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?extralimit=asc%3D%22%E5%8D%97%E8%8F%AF%E5%A4%A7%E5%AD%B8%22&extralimitunit=%E5%8D%97%E8%8F%AF%E5%A4%A7%E5%AD%B8&o=dnclcdr&s=id%3D%22111NHU00396004%22.&searchmode=basic
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The national thesis catalogue supplies bibliographic metadata. Check the holding institution for full-text access and reuse terms.
+- id: thesis-ndltd-113ncku5392150
+  type: resource
+  name: 'Evaluate the composition of concentrated Chinese medicines (CCMs) using small HPLC data: an AI-based approach (I)'
+  original_title: 'Evaluate the composition of concentrated Chinese medicines (CCMs) using small HPLC data: an AI-based approach (I)'
+  original_language: en
+  title_zh: 'Evaluate the composition of concentrated Chinese medicines (CCMs) using small HPLC data: an AI-based approach (I)'
+  indexed_title: 使用少量HPLC數據評估中藥濃縮液（CCM）的組成：基於AI的方法（I）
+  paper_title: 'Evaluate the composition of concentrated Chinese medicines (CCMs) using small HPLC data: an AI-based approach (I)'
+  authors:
+  - 陳冠瑋
+  first_author: 陳冠瑋
+  document_type: Master's thesis
+  venue: 國立成功大學
+  year: 2025
+  pages: '105'
+  summary_zh: 研究在高效液相色谱数据有限的情况下，探索用点云学习方法辨认中药浓缩制剂的成分。
+  tags:
+  - thesis
+  - herbal-medicine
+  - machine-learning
+  - quality-control
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22113NCKU5392150%22.&searchmode=basic
+  title_source: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22113NCKU5392150%22.&searchmode=basic
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The national thesis catalogue supplies bibliographic metadata. Check the holding institution for full-text access and reuse terms.
+- id: thesis-ndltd-104nsys5392029
+  type: resource
+  name: 中醫舌診分析結合智慧型手機之研究
+  original_title: 中醫舌診分析結合智慧型手機之研究
+  original_language: zh
+  title_zh: 中醫舌診分析結合智慧型手機之研究
+  indexed_title: Traditional Chinese Medicine Tongue Diagnosis by Smartphone
+  paper_title: 中醫舌診分析結合智慧型手機之研究
+  authors:
+  - 曾家興
+  first_author: 曾家興
+  document_type: Master's thesis
+  venue: 國立中山大學
+  year: 2016
+  pages: '71'
+  summary_zh: 论文研究如何用智能手机采集舌像，并结合云端分析完成舌诊系统的图像处理。
+  tags:
+  - thesis
+  - tongue-diagnosis
+  - mobile-health
+  - image-analysis
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22104NSYS5392029%22.&searchmode=basic
+  title_source: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&s=id%3D%22104NSYS5392029%22.&searchmode=basic
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The national thesis catalogue supplies bibliographic metadata. Check the holding institution for full-text access and reuse terms.
+- id: thesis-ndltd-105cmch5687006
+  type: resource
+  name: 下背痛患者接受針灸傷科治療前後之脈象研究
+  original_title: 下背痛患者接受針灸傷科治療前後之脈象研究
+  original_language: zh
+  title_zh: 下背痛患者接受針灸傷科治療前後之脈象研究
+  indexed_title: Human Anatomy and Pulse Diagnosis - Cunkou Pulse research in acute/subacute low back pain patients treated with acupuncture and traumatology treatment
+  paper_title: 下背痛患者接受針灸傷科治療前後之脈象研究
+  authors:
+  - 陳相如
+  first_author: 陳相如
+  document_type: Master's thesis
+  venue: 中國醫藥大學
+  year: 2017
+  pages: '39'
+  summary_zh: 研究配对比较下背痛患者接受针灸伤科治疗前后的脉诊仪记录和疼痛评分。
+  tags:
+  - thesis
+  - pulse-diagnosis
+  - clinical-data
+  - acupuncture
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?extralimit=asc%3D%22%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8%22&extralimitunit=%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8&o=dnclcdr&s=id%3D%22105CMCH5687006%22.&searchmode=basic
+  title_source: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?extralimit=asc%3D%22%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8%22&extralimitunit=%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8&o=dnclcdr&s=id%3D%22105CMCH5687006%22.&searchmode=basic
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The national thesis catalogue supplies bibliographic metadata. Check the holding institution for full-text access and reuse terms.
+- id: thesis-ndltd-107ncku5392007
+  type: resource
+  name: Toward Traditional Chinese Medicine Pulse Diagnosis Using PPG and GSR of Acupoints
+  original_title: Toward Traditional Chinese Medicine Pulse Diagnosis Using PPG and GSR of Acupoints
+  original_language: en
+  title_zh: Toward Traditional Chinese Medicine Pulse Diagnosis Using PPG and GSR of Acupoints
+  indexed_title: 基於PPG訊號與穴道皮膚電阻偵測中醫脈象之可行性研究
+  paper_title: Toward Traditional Chinese Medicine Pulse Diagnosis Using PPG and GSR of Acupoints
+  authors:
+  - 洪得軒
+  first_author: 洪得軒
+  document_type: Master's thesis
+  venue: 國立成功大學
+  year: 2019
+  pages: '66'
+  summary_zh: 研究结合光电容积脉搏波和穴位皮肤电阻，考察支持向量机用于中医脉象识别的可行性。
+  tags:
+  - thesis
+  - pulse-diagnosis
+  - signal-processing
+  - machine-learning
+  links:
+    学位库: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22107NCKU5392007%22.&searchmode=basic
+  title_source: https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22107NCKU5392007%22.&searchmode=basic
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The national thesis catalogue supplies bibliographic metadata. Check the holding institution for full-text access and reuse terms.
+- id: paper-kci-002769685
+  type: resource
+  name: 한의 학파별 처방 추천을 위한 기계 학습 데이터 구축 프로세스 설계 및 시스템 개발
+  paper_title: 한의 학파별 처방 추천을 위한 기계 학습 데이터 구축 프로세스 설계 및 시스템 개발
+  original_title: 한의 학파별 처방 추천을 위한 기계 학습 데이터 구축 프로세스 설계 및 시스템 개발
+  original_language: ko
+  summary_zh: 同一病例交给伤寒金匮、形象医学和四象体质医学三派专家，各自记录看重的症状和推荐方。研究开发了电子病历表和症状、方剂录入工具，供日后比较各派的标注。
+  authors:
+  - 예상준
+  - 이상훈
+  - 장호
+  first_author: 예상준
+  year: 2021
+  date: '2021.10'
+  volume: '16'
+  pages: 1091-1102
+  tags:
+  - korea
+  - machine-learning
+  - prescription
+  links:
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002769685
+    DOI: https://doi.org/10.34163/jkits.2021.16.5.020
+  license_note: The Korean Citation Index lists the bibliographic record and abstract. Check the journal for full-text access and reuse terms.
+  venue: 한국지식정보기술학회 논문지
+  publication_kind: journal-article
+  status: published
+  verified_at: '2026-12-31'
+  title_source: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002769685
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  issue: '5'
+  indexed_title: Process Design and System Implementation for Building Machine Learning Data to Suggest Prescriptions by Korean Medicine School
+  doi: 10.34163/jkits.2021.16.5.020
+- id: paper-kci-002960371
+  type: resource
+  name: 기계 학습을 이용한 한의학 처방 분석 방안
+  paper_title: 기계 학습을 이용한 한의학 처방 분석 방안
+  original_title: 기계 학습을 이용한 한의학 처방 분석 방안
+  original_language: ko
+  summary_zh: 作者用字节对编码和 G 分数把复杂方剂拆成较小的配伍组合，再请专家解释。多数拆分与专家的分析相近，有些组合给出了另一种理解。
+  authors:
+  - 오준호
+  first_author: 오준호
+  year: 2023
+  date: '2023.05'
+  volume: '36'
+  pages: 23-34
+  tags:
+  - korea
+  - machine-learning
+  - herbal
+  - prescription
+  links:
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002960371
+    DOI: https://doi.org/10.14369/jkmc.2023.36.2.023
+  license_note: The Korean Citation Index lists the bibliographic record and abstract. Check the journal for full-text access and reuse terms.
+  venue: 대한한의학원전학회지
+  publication_kind: journal-article
+  status: published
+  verified_at: '2026-12-31'
+  title_source: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002960371
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  issue: '2'
+  indexed_title: A Strategy for Disassembling the Traditional East Asian Medicine Herbal Formulas With Machine Learning
+  doi: 10.14369/jkmc.2023.36.2.023
+- id: paper-kci-002623485
+  type: resource
+  name: 자연어 처리 및 기계학습을 통한 동의보감 기반 한의변증진단기술 개발
+  paper_title: 자연어 처리 및 기계학습을 통한 동의보감 기반 한의변증진단기술 개발
+  original_title: 자연어 처리 및 기계학습을 통한 동의보감 기반 한의변증진단기술 개발
+  original_language: ko
+  summary_zh: 研究把《东医宝鉴》的症状组合转换成词向量，用逻辑回归区分六气证型。作者还展示了输入症状、查看分类结果的程序。
+  authors:
+  - 이승현
+  - 장동표
+  - 성강경
+  first_author: 이승현
+  year: 2020
+  date: '2020.09'
+  volume: '41'
+  pages: 1-8
+  tags:
+  - korea
+  - natural-language-processing
+  - pattern-identification
+  - classics
+  links:
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002623485
+    DOI: https://doi.org/10.13048/jkm.20021
+    原刊 PDF: https://www.jkom.org/upload/jkm-41-3-1.pdf
+  license_note: The journal provides a public PDF. Consult the journal for permissions before redistribution.
+  venue: 대한한의학회지
+  publication_kind: journal-article
+  status: published
+  verified_at: '2026-12-31'
+  title_source: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002623485
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  issue: '3'
+  indexed_title: Donguibogam-Based Pattern Diagnosis Using Natural Language Processing and Machine Learning
+  doi: 10.13048/jkm.20021
+- id: paper-kci-002640819
+  type: resource
+  name: 자연어 기술 기반 한의 증상명 추천 시스템 (소화기계 질환 버전)
+  paper_title: 자연어 기술 기반 한의 증상명 추천 시스템 (소화기계 질환 버전)
+  original_title: 자연어 기술 기반 한의 증상명 추천 시스템 (소화기계 질환 버전)
+  original_language: ko
+  summary_zh: 韩国医师从消化系统病患的韩文描述中标出症状依据。系统分析词形后，用多层支持向量机为不同学派推荐候选症状名。
+  authors:
+  - 장호
+  - 이상훈
+  - 예상준
+  first_author: 장호
+  year: 2020
+  date: '2020.10'
+  volume: '15'
+  pages: 831-843
+  tags:
+  - korea
+  - natural-language-processing
+  - classification
+  - symptoms
+  links:
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002640819
+    DOI: https://doi.org/10.34163/jkits.2020.15.5.025
+  license_note: The Korean Citation Index lists the bibliographic record and abstract. Check the journal for full-text access and reuse terms.
+  venue: 한국지식정보기술학회 논문지
+  publication_kind: journal-article
+  status: published
+  verified_at: '2026-12-31'
+  title_source: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002640819
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  issue: '5'
+  indexed_title: Korean Medicine Symptom Recommendation Based on Textual Description of the Patient’s Condition. (Digestive disorder version)
+  doi: 10.34163/jkits.2020.15.5.025
+- id: paper-kci-003144974
+  type: resource
+  name: LLM 기반 임베딩 벡터를 활용한 질병과 관련된 전통 한약 처방 문서의 자동 분류
+  paper_title: LLM 기반 임베딩 벡터를 활용한 질병과 관련된 전통 한약 처방 문서의 자동 분류
+  original_title: LLM 기반 임베딩 벡터를 활용한 질병과 관련된 전통 한약 처방 문서의 자동 분류
+  original_language: ko
+  summary_zh: 用 740 篇与疾病有关的方剂摘要作正例，从 PubMed 抽取反例。研究比较两种文本向量和两种分类方法，考察能否自动筛出相关论文。
+  authors:
+  - 장호
+  first_author: 장호
+  year: 2024
+  date: '2024.11'
+  volume: '32'
+  pages: 377-388
+  tags:
+  - korea
+  - literature-retrieval
+  - embeddings
+  - herbal
+  links:
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003144974
+    DOI: https://doi.org/10.14374/hfs.2024.32.4.377
+  license_note: The Korean Citation Index lists the bibliographic record and abstract. Check the journal for full-text access and reuse terms.
+  venue: 대한한의학 방제학회지
+  publication_kind: journal-article
+  status: published
+  verified_at: '2026-12-31'
+  title_source: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003144974
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  issue: '4'
+  indexed_title: Automatic classification of herbal formula documents related to diseases using LLM-based embedding vectors
+  doi: 10.14374/hfs.2024.32.4.377
+- id: paper-kci-003382866
+  type: survey
+  name: 'Large Language Models in Traditional Korean Medicine: Current applications and linguistic implications'
+  paper_title: 'Large Language Models in Traditional Korean Medicine: Current applications and linguistic implications'
+  original_title: 'Large Language Models in Traditional Korean Medicine: Current applications and linguistic implications'
+  original_language: en
+  summary_zh: 这篇范围综述从语言学角度梳理 2023 至 2025 年的 23 项韩国韩医学大语言模型研究。应用集中在教学与临床训练，直接用于临床的研究较少。
+  authors:
+  - 이수지
+  - 김세진
+  - 김종인
+  - 박슬기
+  - 김종복
+  first_author: 이수지
+  year: 2026
+  date: '2026.09'
+  volume: '43'
+  pages: 341-371
+  tags:
+  - korea
+  - large-language-models
+  - clinical-education
+  - scoping-review
+  links:
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003382866
+    DOI: https://doi.org/10.17250/khisli.43..202609.013
+  license_note: The Korean Citation Index displays CC BY 3.0 for this entry. Check the terms on the edition you use.
+  venue: 언어연구
+  publication_kind: journal-article
+  status: published
+  verified_at: '2026-12-31'
+  title_source: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003382866
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  doi: 10.17250/khisli.43..202609.013
+- id: paper-kci-002970108
+  type: resource
+  name: '텍스트마이닝을 활용한 한약처방 부작용에 관한 논문 분석 : PubMed 수록 논문 대상'
+  paper_title: '텍스트마이닝을 활용한 한약처방 부작용에 관한 논문 분석 : PubMed 수록 논문 대상'
+  original_title: '텍스트마이닝을 활용한 한약처방 부작용에 관한 논문 분석 : PubMed 수록 논문 대상'
+  original_language: ko
+  summary_zh: 作者用文本挖掘筛出 24 篇 PubMed 收录的方剂不良反应论文，涉及 13 首方。文中梳理了报告时间和反复出现的症状，报告最多的是小柴胡汤。
+  authors:
+  - 예상준
+  first_author: 예상준
+  year: 2023
+  date: '2023.06'
+  volume: '18'
+  pages: 501-511
+  tags:
+  - korea
+  - text-mining
+  - herbal
+  - literature-retrieval
+  links:
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002970108
+    DOI: https://doi.org/10.34163/jkits.2023.18.3.001
+  license_note: The Korean Citation Index lists the bibliographic record and abstract. Check the journal for full-text access and reuse terms.
+  venue: 한국지식정보기술학회 논문지
+  publication_kind: journal-article
+  status: published
+  verified_at: '2026-12-31'
+  title_source: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002970108
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  issue: '3'
+  indexed_title: 'Analysis of Papers on Side-Effects Caused by Herbal Medicine Prescription Using Text Mining: Leveraging PubMed Articles'
+  doi: 10.34163/jkits.2023.18.3.001
+- id: paper-kci-003125588
+  type: resource
+  name: 불안, 우울, 분노 및 불면 증상에 대한 한의학파 처방 추천 임상 데이터 구축을 위한 기초 연구
+  paper_title: 불안, 우울, 분노 및 불면 증상에 대한 한의학파 처방 추천 임상 데이터 구축을 위한 기초 연구
+  original_title: 불안, 우울, 분노 및 불면 증상에 대한 한의학파 처방 추천 임상 데이터 구축을 위한 기초 연구
+  original_language: ko
+  summary_zh: 研究收集焦虑、抑郁、愤怒或失眠相关病例资料，让三个韩医学派的专家各自指出关键症状并提出方剂，保留同一病例的多种判断。
+  authors:
+  - 강동훈
+  - 김주연
+  - 이지윤
+  - 김제현
+  - 예상준
+  - 장호
+  - 이상훈
+  - 정인철
+  first_author: 강동훈
+  year: 2024
+  date: '2024.09'
+  volume: '35'
+  pages: 231-246
+  tags:
+  - korea
+  - clinical-data
+  - prescription
+  - annotation
+  links:
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003125588
+    DOI: https://doi.org/10.7231/jon.2024.35.3.231
+  license_note: The Korean Citation Index displays CC BY-NC 3.0 for this entry. Check the terms on the edition you use.
+  venue: 동의신경정신과학회지
+  publication_kind: journal-article
+  status: published
+  verified_at: '2026-12-31'
+  title_source: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003125588
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  issue: '3'
+  indexed_title: A Preliminary Study on the Construction of Clinical Data for Korean Herbal Prescription Recommendations for Anxiety, Depression, Anger, and Insomnia
+  doi: 10.7231/jon.2024.35.3.231
+- id: paper-kci-002812122
+  type: resource
+  name: 기계 학습을 이용한 한의학 용어 유의어 사전 구축 방안
+  paper_title: 기계 학습을 이용한 한의학 용어 유의어 사전 구축 방안
+  original_title: 기계 학습을 이용한 한의학 용어 유의어 사전 구축 방안
+  original_language: ko
+  summary_zh: 作者从 17,874 条例子中整理出 749 个韩医术语。算法先提出 200 组可能的近义词，人工复核后留下 79 组。
+  authors:
+  - 오준호
+  first_author: 오준호
+  year: 2022
+  date: '2022.02'
+  volume: '35'
+  pages: 93-102
+  tags:
+  - korea
+  - terminology
+  - machine-learning
+  - lexicon
+  links:
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002812122
+    DOI: https://doi.org/10.14369/jkmc.2022.35.1.093
+  license_note: The Korean Citation Index lists the bibliographic record and abstract. Check the journal for full-text access and reuse terms.
+  venue: 대한한의학원전학회지
+  publication_kind: journal-article
+  status: published
+  verified_at: '2026-12-31'
+  title_source: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002812122
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  issue: '1'
+  indexed_title: A Strategy for Constructing the Thesaurus of Traditional East Asian Medicine (TEAM) Terms With Machine Learning
+  doi: 10.14369/jkmc.2022.35.1.093
+- id: paper-kci-002902471
+  type: resource
+  name: 한의 온톨로지 처방의 용량 단위 가공과 데이터베이스 스키마 설계
+  paper_title: 한의 온톨로지 처방의 용량 단위 가공과 데이터베이스 스키마 설계
+  original_title: 한의 온톨로지 처방의 용량 단위 가공과 데이터베이스 스키마 설계
+  original_language: ko
+  summary_zh: 研究归纳七本韩医教材的方剂用量写法，把数值转换成阿拉伯数字，并设计字段以便按药味、剂量和单位检索。
+  authors:
+  - 김상균
+  - 오용택
+  - 이명구
+  first_author: 김상균
+  year: 2022
+  date: '2022.11'
+  volume: '30'
+  pages: 233-240
+  tags:
+  - korea
+  - ontology
+  - database
+  - prescription
+  links:
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002902471
+    DOI: https://doi.org/10.14374/hfs.2022.30.4.233
+  license_note: The Korean Citation Index lists the bibliographic record and abstract. Check the journal for full-text access and reuse terms.
+  venue: 대한한의학 방제학회지
+  publication_kind: journal-article
+  status: published
+  verified_at: '2026-12-31'
+  title_source: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002902471
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  issue: '4'
+  indexed_title: Processing of dosage units and design of database schema for formulas in Korean medicine ontology
+  doi: 10.14374/hfs.2022.30.4.233
+- id: paper-kci-001596546
+  type: survey
+  name: 한의 정보의 계산적 방법 조사
+  paper_title: 한의 정보의 계산적 방법 조사
+  original_title: 한의 정보의 계산적 방법 조사
+  original_language: ko
+  summary_zh: 综述检索韩国 OASIS 数据库，梳理四象体质、八体质、舌诊等研究怎样使用决策树、支持向量机、神经网络和知识推理。
+  authors:
+  - 김상균
+  - 장현철
+  - 김진현
+  - 김철
+  - 예상준
+  - 송미영
+  first_author: 김상균
+  year: 2011
+  date: '2011.10'
+  volume: '25'
+  pages: 894-899
+  tags:
+  - korea
+  - machine-learning
+  - diagnostic-methods
+  - ontology
+  links:
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001596546
+  license_note: The Korean Citation Index lists the bibliographic record and abstract. Check the journal for full-text access and reuse terms.
+  venue: 동의생리병리학회지
+  publication_kind: journal-article
+  status: published
+  verified_at: '2026-12-31'
+  title_source: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001596546
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  issue: '5'
+  indexed_title: 'Computational Methods for Traditional Korean Medicine : A survey'
+- id: paper-kci-001417379
+  type: resource
+  name: 맞춤형 진단 서비스를 위한 한의학 온톨로지
+  paper_title: 맞춤형 진단 서비스를 위한 한의학 온톨로지
+  original_title: 맞춤형 진단 서비스를 위한 한의학 온톨로지
+  original_language: ko
+  summary_zh: 研究把韩医基础知识、临床资料和个人病史等整理为概念及关系，再用规则推理演示诊断辅助系统如何查询同一套知识。
+  authors:
+  - 문경실
+  - 박수현
+  first_author: 문경실
+  year: 2010
+  date: '2010.01'
+  volume: '15'
+  pages: 23-30
+  tags:
+  - korea
+  - ontology
+  - knowledge-representation
+  - decision-support
+  links:
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001417379
+    DOI: https://doi.org/10.9708/jksci.2010.15.1.023
+    期刊: https://journal.kci.go.kr/jksci/archive/articleView?artiId=ART001417379
+    原刊 PDF: https://journal.kci.go.kr/jksci/archive/articlePdf?artiId=ART001417379
+  license_note: The journal provides a public PDF. Consult the journal for permissions before redistribution.
+  venue: 한국컴퓨터정보학회논문지
+  publication_kind: journal-article
+  status: published
+  verified_at: '2026-12-31'
+  title_source: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001417379
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  issue: '1'
+  indexed_title: Oriental Medical Ontology for Personalized Diagnostic Services
+  doi: 10.9708/jksci.2010.15.1.023
+- id: paper-kci-001374894
+  type: resource
+  name: 한의학 용어 관리 시스템 구축 연구
+  paper_title: 한의학 용어 관리 시스템 구축 연구
+  original_title: 한의학 용어 관리 시스템 구축 연구
+  original_language: ko
+  summary_zh: 这套多人协作工具让研究者共同收集和校订韩医术语，记录近义词、韩文、汉字及简体字写法，并按概念层级组织词条。
+  authors:
+  - 이병욱
+  - 엄동명
+  first_author: 이병욱
+  year: 2009
+  date: '2009.08'
+  volume: '13'
+  pages: 115-128
+  tags:
+  - korea
+  - terminology
+  - ontology
+  - database
+  links:
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001374894
+  license_note: The Korean Citation Index lists the bibliographic record and abstract. Check the journal for full-text access and reuse terms.
+  venue: 대한예방한의학회지
+  publication_kind: journal-article
+  status: published
+  verified_at: '2026-12-31'
+  title_source: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001374894
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  issue: '2'
+  indexed_title: The Study on the Establishment of Management System for Traditional Korean Medicine Terms
+- id: paper-kci-002437840
+  type: resource
+  name: '한의학 고문헌 데이터 분석을 위한 단어 임베딩 기법 비교: 자연어처리 방법을 적용하여'
+  paper_title: '한의학 고문헌 데이터 분석을 위한 단어 임베딩 기법 비교: 자연어처리 방법을 적용하여'
+  original_title: '한의학 고문헌 데이터 분석을 위한 단어 임베딩 기법 비교: 자연어처리 방법을 적용하여'
+  original_language: ko
+  summary_zh: 比较四种按词频、共现统计的表示方法和两种按上下文预测的词向量。作者分别考察哪些药味常合用、哪些药味在古籍里出现的语境相似。
+  authors:
+  - 오준호
+  first_author: 오준호
+  year: 2019
+  date: '2019.02'
+  volume: '32'
+  pages: 61-74
+  tags:
+  - korea
+  - classics
+  - embeddings
+  - herbal
+  links:
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002437840
+    DOI: https://doi.org/10.14369/jkmc.2019.32.1.061
+  license_note: The Korean Citation Index lists the bibliographic record and abstract. Check the journal for full-text access and reuse terms.
+  venue: 대한한의학원전학회지
+  publication_kind: journal-article
+  status: published
+  verified_at: '2026-12-31'
+  title_source: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002437840
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  issue: '1'
+  indexed_title: 'Comparison between Word Embedding Techniques in Traditional Korean Medicine for Data Analysis: Implementation of a Natural Language Processing Method'
+  doi: 10.14369/jkmc.2019.32.1.061
+- id: paper-kci-002903560
+  type: resource
+  name: 비정형 한의약텍스트 조제복용사항 정형화알고리즘연구 - 동의보감 처방정보를 중심으로
+  paper_title: 비정형 한의약텍스트 조제복용사항 정형화알고리즘연구 - 동의보감 처방정보를 중심으로
+  original_title: 비정형 한의약텍스트 조제복용사항 정형화알고리즘연구 - 동의보감 처방정보를 중심으로
+  original_language: ko
+  summary_zh: 《东医宝鉴》不少方剂用自然语言交代怎样制备和服用。作者分析这些句子的结构，提出把相关信息分成可单独查询字段的办法。
+  authors:
+  - 차웅석
+  - 허요섭
+  - 김남일
+  first_author: 차웅석
+  year: 2022
+  date: '2022.11'
+  volume: '35'
+  pages: 45-67
+  tags:
+  - korea
+  - classics
+  - information-extraction
+  - prescription
+  links:
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002903560
+    DOI: https://doi.org/10.15521/JKMH.2022.35.2.045
+  license_note: The Korean Citation Index lists the bibliographic record and abstract. Check the journal for full-text access and reuse terms.
+  venue: 한국의사학회지
+  publication_kind: journal-article
+  status: published
+  verified_at: '2026-12-31'
+  title_source: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002903560
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  issue: '2'
+  indexed_title: A Study of the Algorithm That Standardizes processing information and taking indication of East Asian Medicine Formula
+  doi: 10.15521/JKMH.2022.35.2.045
+- id: paper-kci-003174311
+  type: resource
+  name: Flipped Learning 기반 LLM을 활용한 동의보감 교과목 설계 및 수업 전략
+  paper_title: Flipped Learning 기반 LLM을 활용한 동의보감 교과목 설계 및 수업 전략
+  original_title: Flipped Learning 기반 LLM을 활용한 동의보감 교과목 설계 및 수업 전략
+  original_language: ko
+  summary_zh: 20 名本科生在《东医宝鉴》翻转课堂中使用大语言模型。作者结合量表和开放式回答，考察学生怎样理解概念、安排自主学习并判断回答是否可信。
+  authors:
+  - 최정빈
+  - 김용진
+  first_author: 최정빈
+  year: 2025
+  date: '2025.02'
+  volume: '38'
+  pages: 37-50
+  tags:
+  - korea
+  - large-language-models
+  - education
+  - classics
+  links:
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003174311
+    DOI: https://doi.org/10.14369/jkmc.2025.38.1.037
+  license_note: The Korean Citation Index lists the bibliographic record and abstract. Check the journal for full-text access and reuse terms.
+  venue: 대한한의학원전학회지
+  publication_kind: journal-article
+  status: published
+  verified_at: '2026-12-31'
+  title_source: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003174311
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  issue: '1'
+  indexed_title: Course Design and Instructional Strategies for Donguibogam Using Flipped Learning-Based LLM
+  doi: 10.14369/jkmc.2025.38.1.037
+- id: paper-kci-003062234
+  type: resource
+  name: 한의학 임상실습교육을 위한 인공지능 기반 환자 챗봇의 사용성과 교육적 효과성
+  paper_title: 한의학 임상실습교육을 위한 인공지능 기반 환자 챗봇의 사용성과 교육적 효과성
+  original_title: 한의학 임상실습교육을 위한 인공지능 기반 환자 챗봇의 사용성과 교육적 효과성
+  original_language: ko
+  summary_zh: 这项研究用聊天程序扮演患者，让韩医学生有机会反复练习问诊。五名专家试用后，评价了操作难度和教学用途，并提出改进建议。
+  authors:
+  - 한예진
+  first_author: 한예진
+  year: 2024
+  date: '2024.03'
+  volume: '41'
+  pages: 27-32
+  tags:
+  - korea
+  - education
+  - chatbot
+  - simulation
+  links:
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003062234
+    DOI: https://doi.org/10.14406/acu.2024.001
+    期刊: https://www.kjacupuncture.org/journal/view.html?doi=10.14406/acu.2024.001
+    原刊 PDF: https://www.kjacupuncture.org/journal/download_pdf.php?doi=10.14406%2Facu.2024.001
+  license_note: The article is published under CC BY-NC 4.0. Check individual credits for third-party material.
+  venue: Korean Journal of Acupuncture
+  publication_kind: journal-article
+  status: published
+  verified_at: '2026-12-31'
+  title_source: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003062234
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  issue: '1'
+  indexed_title: Usability and Educational Effectiveness of AI-based Patient Chatbot for Clinical Skills Training in Korean Medicine
+  doi: 10.14406/acu.2024.001
+- id: paper-kci-003016468
+  type: resource
+  name: 한의 빅데이터 공유 활용을 위한 데이터 비식별화 파이프라인 및 심의지원 기능 개발
+  paper_title: 한의 빅데이터 공유 활용을 위한 데이터 비식별화 파이프라인 및 심의지원 기능 개발
+  original_title: 한의 빅데이터 공유 활용을 위한 데이터 비식별화 파이프라인 및 심의지원 기능 개발
+  original_language: ko
+  summary_zh: 论文介绍韩国韩医大数据平台 KMBIG 如何按资料特点调整去标识化处理，并向审核人员同时展示识别风险和处理后的数据用途。
+  authors:
+  - 김익태
+  - 장현철
+  - 손윤희
+  - 김태홍
+  first_author: 김익태
+  year: 2023
+  date: '2023.12'
+  volume: '11'
+  pages: 111-122
+  tags:
+  - korea
+  - data-governance
+  - database
+  - privacy
+  links:
+    KCI: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003016468
+    DOI: https://doi.org/10.22674/KHMI-11-2-6
+  license_note: The Korean Citation Index lists the bibliographic record and abstract. Check the journal for full-text access and reuse terms.
+  venue: 한약정보연구회지(韓藥情報硏究會誌)
+  publication_kind: journal-article
+  status: published
+  verified_at: '2026-12-31'
+  title_source: https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003016468
+  access: bibliographic
+  access_checked_at: '2026-12-31'
+  issue: '2'
+  indexed_title: Development of a Data De-identification Pipeline and Review Support Functions for Utilizing Korean Medicine BigData
+  doi: 10.22674/KHMI-11-2-6
+- id: paper-pmid-24772189
+  type: resource
+  name: 'BioTCM-SE: A Semantic Search Engine for the Information Retrieval of Modern Biology and Traditional Chinese Medicine'
+  paper_title: 'BioTCM-SE: A Semantic Search Engine for the Information Retrieval of Modern Biology and Traditional Chinese Medicine'
+  original_title: 'BioTCM-SE: A Semantic Search Engine for the Information Retrieval of Modern Biology and Traditional Chinese Medicine'
+  original_language: en
+  summary_zh: BioTCM-SE 把中药、疾病和现代生物学数据库中的概念对应起来，让读者沿关联检索。论文介绍系统如何整合异名，展示查询结果，并说明怎样抽样核对检索到的关系。
+  tags:
+  - semantic-search
+  - ontology
+  - knowledge-graph
+  doi: 10.1155/2014/957231
+  pmid: '24772189'
+  pmcid: PMC3989774
+  links:
+    DOI: https://doi.org/10.1155/2014/957231
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/24772189/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC3989774/
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3989774/
+  authors:
+  - Xi Chen
+  - Huajun Chen
+  - Xuan Bi
+  - Peiqin Gu
+  - Jiaoyan Chen
+  - Zhaohui Wu
+  first_author: Xi Chen
+  venue: Computational and Mathematical Methods in Medicine
+  year: 2014
+  date: 2014.03.12
+  volume: '2014'
+  publication_kind: journal-article
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The publisher’s article metadata and the PDF identify an open Creative Commons Attribution licence. CC BY 3.0. Check individual credits for third-party material.
+  article_number: '957231'
+- id: paper-pmid-36158878
+  type: resource
+  name: Pulse Signal Analysis Based on Deep Learning Network
+  paper_title: Pulse Signal Analysis Based on Deep Learning Network
+  original_title: Pulse Signal Analysis Based on Deep Learning Network
+  original_language: en
+  summary_zh: 作者用中医脉诊训练仪产生十种脉搏波，比较怎样去除信号噪声、定位波形特征并进行分类。研究把时域和频域的分析与一维卷积神经网络结合使用。
+  tags:
+  - pulse-diagnosis
+  - signal-processing
+  - deep-learning
+  doi: 10.1155/2022/6256126
+  pmid: '36158878'
+  pmcid: PMC9499787
+  links:
+    DOI: https://doi.org/10.1155/2022/6256126
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/36158878/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC9499787/
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC9499787/
+  authors:
+  - Quanyu E
+  first_author: Quanyu E
+  venue: BioMed Research International
+  year: 2022
+  date: 2022.09.15
+  volume: '2022'
+  publication_kind: journal-article
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The publisher’s article metadata and the PDF identify an open Creative Commons Attribution licence. CC BY 4.0. Check individual credits for third-party material.
+  article_number: '6256126'
+- id: paper-pmid-40421208
+  type: resource
+  name: Understanding the ancient classic and famous prescriptions via the property of Chinese materia medica
+  paper_title: Understanding the ancient classic and famous prescriptions via the property of Chinese materia medica
+  original_title: Understanding the ancient classic and famous prescriptions via the property of Chinese materia medica
+  original_language: en
+  summary_zh: 如果只保留药性组合，还能还原出方中有哪些药味吗？作者根据《中国药典》组织药味与药性的对应关系，用两批目录中的 178 首经典名方做重建实验。
+  tags:
+  - classical-formulas
+  - herbal
+  - knowledge-representation
+  doi: 10.3389/fphar.2025.1551531
+  pmid: '40421208'
+  pmcid: PMC12104179
+  links:
+    DOI: https://doi.org/10.3389/fphar.2025.1551531
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/40421208/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC12104179/
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12104179/
+  authors:
+  - Dan Qin
+  - He Zhang
+  - Bin Du
+  - Hui Wang
+  - Ligang Liu
+  - Yun Wang
+  first_author: Dan Qin
+  venue: Frontiers in Pharmacology
+  year: 2025
+  date: 2025.05.12
+  volume: '16'
+  publication_kind: journal-article
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The publisher’s article metadata and the PDF identify an open Creative Commons Attribution licence. CC BY 4.0. Check individual credits for third-party material.
+  article_number: '1551531'
+- id: paper-pmid-42760709
+  type: resource
+  name: 'Symptom-based classification of Parkinson’s disease using retrospective electronic medical records: A STROBE-compliant cross-sectional study'
+  paper_title: 'Symptom-based classification of Parkinson’s disease using retrospective electronic medical records: A STROBE-compliant cross-sectional study'
+  original_title: 'Symptom-based classification of Parkinson’s disease using retrospective electronic medical records: A STROBE-compliant cross-sectional study'
+  original_language: en
+  summary_zh: 韩国一家医院的病历研究把帕金森病相关表现与舌苔、脉象等东亚传统医学记录一起分析。作者按症状聚类，比较各组的病程和严重程度。
+  tags:
+  - korea
+  - medical-records
+  - clustering
+  - tongue-diagnosis
+  doi: 10.1097/md.0000000000050608
+  pmid: '42760709'
+  pmcid: PMC13593295
+  links:
+    DOI: https://doi.org/10.1097/md.0000000000050608
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42760709/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC13593295/
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC13593295/
+  authors:
+  - HuiYan Zhao
+  - Ojin Kwon
+  - Jae Young Jang
+  - Gyu Ri Jeon
+  - Ye-Chae Hwang
+  - Eunbyul Cho
+  - Jiyun Cha
+  - Eun Kyoung Ahn
+  - Seong-Uk Park
+  - Jung-Hee Jang
+  first_author: HuiYan Zhao
+  venue: Medicine
+  year: 2026
+  date: 2026.09.18
+  volume: '105'
+  publication_kind: journal-article
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The publisher’s article metadata and the PDF identify an open Creative Commons Attribution licence. CC BY 4.0. Check individual credits for third-party material.
+  issue: '38'
+  article_number: e50608
+- id: paper-pmid-39170704
+  type: resource
+  name: 'Treating chronic atrophic gastritis: identifying sub-population based on real-world TCM electronic medical records'
+  paper_title: 'Treating chronic atrophic gastritis: identifying sub-population based on real-world TCM electronic medical records'
+  original_title: 'Treating chronic atrophic gastritis: identifying sub-population based on real-world TCM electronic medical records'
+  original_language: en
+  summary_zh: 研究从慢性萎缩性胃炎住院记录中整理症状，用相似度网络寻找症状组合相近的人群。作者比较了几个较大分组的舌脉记录和中医诊断。
+  tags:
+  - medical-records
+  - network-analysis
+  - pattern-identification
+  doi: 10.3389/fphar.2024.1444733
+  pmid: '39170704'
+  pmcid: PMC11335612
+  links:
+    DOI: https://doi.org/10.3389/fphar.2024.1444733
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39170704/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC11335612/
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11335612/
+  authors:
+  - Yu-man Wang
+  - Jian-hui Sun
+  - Run-xue Sun
+  - Xiao-yu Liu
+  - Jing-fan Li
+  - Run-ze Li
+  - Yan-ru Du
+  - Xue-zhong Zhou
+  first_author: Yu-man Wang
+  venue: Frontiers in Pharmacology
+  year: 2024
+  date: 2024.08.07
+  volume: '15'
+  publication_kind: journal-article
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The publisher’s article metadata and the PDF identify an open Creative Commons Attribution licence. CC BY 4.0. Check individual credits for third-party material.
+  article_number: '1444733'
+- id: paper-pmid-37456755
+  type: resource
+  name: Identifying subgroups of patients with type 2 diabetes based on real-world traditional chinese medicine electronic medical records
+  paper_title: Identifying subgroups of patients with type 2 diabetes based on real-world traditional chinese medicine electronic medical records
+  original_title: Identifying subgroups of patients with type 2 diabetes based on real-world traditional chinese medicine electronic medical records
+  original_language: en
+  summary_zh: 研究整理 2,137 名 2 型糖尿病住院患者的中医电子病历，建立不同类型资料之间的联系，再按症状特征把患者分成八组，比较各组的中医证候和合并症。
+  tags:
+  - medical-records
+  - clustering
+  - network-analysis
+  doi: 10.3389/fphar.2023.1210667
+  pmid: '37456755'
+  pmcid: PMC10339739
+  links:
+    DOI: https://doi.org/10.3389/fphar.2023.1210667
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/37456755/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC10339739/
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC10339739/
+  authors:
+  - Shuai Zhao
+  - Hengfei Li
+  - Xuan Jing
+  - Xuebin Zhang
+  - Ronghua Li
+  - Yinghao Li
+  - Chenguang Liu
+  - Jie Chen
+  - Guoxia Li
+  - Wenfei Zheng
+  - Qian Li
+  - Xue Wang
+  - Letian Wang
+  - Yuanyuan Sun
+  - Yunsheng Xu
+  - Shihua Wang
+  first_author: Shuai Zhao
+  venue: Frontiers in Pharmacology
+  year: 2023
+  date: 2023.06.29
+  volume: '14'
+  publication_kind: journal-article
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The publisher’s article metadata and the PDF identify an open Creative Commons Attribution licence. CC BY 4.0. Check individual credits for third-party material.
+  article_number: '1210667'
+- id: paper-pmid-39902390
+  type: resource
+  name: 'Chinese medicine for headaches in emergency department: a retrospective analysis of real-world electronic medical records'
+  paper_title: 'Chinese medicine for headaches in emergency department: a retrospective analysis of real-world electronic medical records'
+  original_title: 'Chinese medicine for headaches in emergency department: a retrospective analysis of real-world electronic medical records'
+  original_language: en
+  summary_zh: 作者整理广东省中医院四个院区的急诊头痛病历，从结构化记录中提取常见用药组合。研究同时说明了诊断记录不够具体时，哪些问题无法从病历中回答。
+  tags:
+  - medical-records
+  - association-rules
+  - herbal
+  doi: 10.3389/fneur.2024.1529874
+  pmid: '39902390'
+  pmcid: PMC11788132
+  links:
+    DOI: https://doi.org/10.3389/fneur.2024.1529874
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/39902390/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC11788132/
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11788132/
+  authors:
+  - Zhenhui Mao
+  - Shirong Wu
+  - Yuzhen Fan
+  - Jingbo Sun
+  - Shaohua Lyu
+  - Qiaozhen Su
+  first_author: Zhenhui Mao
+  venue: Frontiers in Neurology
+  year: 2025
+  date: 2025.01.20
+  volume: '15'
+  publication_kind: journal-article
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The publisher’s article metadata and the PDF identify an open Creative Commons Attribution licence. CC BY 4.0. Check individual credits for third-party material.
+  article_number: '1529874'
+  year_basis: 原刊首页及电子出版记录为 2025 年 1 月 20 日，第 15 卷的卷年为 2024 年。
+- id: paper-pmid-28458713
+  type: resource
+  name: 'Syndrome Differentiation of IgA Nephropathy Based on Clinicopathological Parameters: A Decision Tree Model'
+  paper_title: 'Syndrome Differentiation of IgA Nephropathy Based on Clinicopathological Parameters: A Decision Tree Model'
+  original_title: 'Syndrome Differentiation of IgA Nephropathy Based on Clinicopathological Parameters: A Decision Tree Model'
+  original_language: en
+  summary_zh: 这项研究比较两棵决策树如何复现 IgA 肾病住院病历中的中医证候标签。加入肾脏病理评分后，总体准确率提高，但两类证候的识别表现相差很大。
+  tags:
+  - pattern-identification
+  - decision-tree
+  - classification
+  doi: 10.1155/2017/2697560
+  pmid: '28458713'
+  pmcid: PMC5385230
+  links:
+    DOI: https://doi.org/10.1155/2017/2697560
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/28458713/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC5385230/
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC5385230/
+  authors:
+  - Yanghui Gu
+  - Yu Wang
+  - Chunlan Ji
+  - Ping Fan
+  - Zhiren He
+  - Tao Wang
+  - Xusheng Liu
+  - Chuan Zou
+  first_author: Yanghui Gu
+  venue: Evidence-based Complementary and Alternative Medicine
+  year: 2017
+  date: 2017.03.26
+  volume: '2017'
+  publication_kind: journal-article
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The publisher’s article metadata and the PDF identify an open Creative Commons Attribution licence. CC BY 4.0. Check individual credits for third-party material.
+  article_number: '2697560'
+- id: paper-pmid-41767387
+  type: resource
+  name: Development and validation of a nomogram model integrating noninvasive detection of radial pulse wave for predicting diabetic foot risk in type 2 diabetes mellitus
+  paper_title: Development and validation of a nomogram model integrating noninvasive detection of radial pulse wave for predicting diabetic foot risk in type 2 diabetes mellitus
+  original_title: Development and validation of a nomogram model integrating noninvasive detection of radial pulse wave for predicting diabetic foot risk in type 2 diabetes mellitus
+  original_language: en
+  summary_zh: 作者把桡动脉脉搏波指标和临床资料合在一起，用列线图分析 2 型糖尿病住院记录中是否已有糖尿病足。文章报告了内部测试结果及脉搏测量的局限。
+  tags:
+  - pulse-diagnosis
+  - prediction
+  - model-evaluation
+  doi: 10.3389/fendo.2026.1758234
+  pmid: '41767387'
+  pmcid: PMC12935602
+  links:
+    DOI: https://doi.org/10.3389/fendo.2026.1758234
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41767387/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC12935602/
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12935602/
+  authors:
+  - Yuting Huo
+  - Wen Li
+  - Ai Xu
+  - Siman Wang
+  - Yuqing Wang
+  - Jin Xu
+  - Rui Guo
+  - Cheng Zhao
+  - Haixia Yan
+  first_author: Yuting Huo
+  venue: Frontiers in Endocrinology
+  year: 2026
+  date: 2026.02.12
+  volume: '17'
+  publication_kind: journal-article
+  access: public-reading
+  access_checked_at: '2026-12-31'
+  verified_at: '2026-12-31'
+  status: published
+  license_note: The publisher’s article metadata and the PDF identify an open Creative Commons Attribution licence. CC BY 4.0. Check individual credits for third-party material.
+  article_number: '1758234'
