@@ -4,7 +4,7 @@
 
 [中文](Datasets.md) · English
 
-Browse 795 datasets and catalogues by topic. For task-specific test sets, see [Benchmarks](Benchmarks_EN.md).
+Browse 796 datasets and catalogues by topic. For task-specific test sets, see [Benchmarks](Benchmarks_EN.md).
 
 File counts include documentation, code and archives. A public listing may have restricted files. Check the terms for each component at the source.
 
@@ -349,6 +349,7 @@ File counts include documentation, code and archives. A public listing may have 
 - **Chengdu fine-grained TCM clinical record fragments** · `request from author` — The 10,197 records are fragments of clinical notes. The paper reports 13 entity types, 1,104 entities and 67,799 tokens. Contact the corresponding author with a reasonable request. [[Paper](https://doi.org/10.1186/s12911-020-1079-2)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7132896/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32252745/)]
 - **Tongue, voice and pulse indices for constitution classification** · `check provider` — Companion data for the 2019 study of combined indices. The landing page offers downloads while registry metadata retains an embargo flag. [[Dataset](https://data.mendeley.com/datasets/cxtph3tjsg/1)] [[DOI](https://doi.org/10.17632/cxtph3tjsg.1)] [[Paper](https://doi.org/10.1016/j.eujim.2019.04.001)]
 - **TCM-PD** · `files listed` — The prescription topic model uses symptom and herb identifiers. The source distinguishes 98,334 original formulas from 33,765 processed entries and specifies research-only use. [[Code](https://github.com/yao8839836/PTM)] [[DOI](https://doi.org/10.1109/TKDE.2017.2787158)] [[Link](https://github.com/yao8839836/PTM/tree/597cf09fece58c787093212c4063c3ca9aeea633)]
+- **Database of respiratory medicine in the published writings of senior Chinese medicine practitioners** · `public record` — The authors used 123 fields to organise 34,414 entries from books spanning 1911 to 2011. These include cases, observations and accounts of experience. [[Paper](https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=2015101186&flag=1)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26677668/)]
 
 <a name="catalog-topic-4"></a>
 

@@ -13,12 +13,12 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 795 | 获取条件 Access 795 · 许可备注 Licence notes 795 | 缺访问说明 0 · 缺许可备注 0 |
+| [数据 · Data](Datasets.md) | 796 | 获取条件 Access 796 · 许可备注 Licence notes 796 | 缺访问说明 0 · 缺许可备注 0 |
 | [模型与产品 · Models](Models.md) | 196 | HF 目录 87 条，87 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 1174 | 同族号 1033 | 族号待查 141 |
 | [人物 · People](People.md) | 808 | 单列校方导师依据 388 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 3109 | 附代码 85 | 补正式版、撤稿与更正 |
-| [综述 · Reviews](Surveys.md) | 400 | 保留来源与年份 | 查更新版本与检索截止日 |
+| [论文与工具 · Studies and tools](Papers.md) | 3222 | 附代码 85 | 补正式版、撤稿与更正 |
+| [综述 · Reviews](Surveys.md) | 402 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程](Courses.md) · [Courses](Courses_EN.md) | 227 | 日期含义 197 · 所列学期 173 | [核课程版本与访问条件](../data/research/2026-12-30-course-catalogue.md) |
 | [专业资料 · References](Expert.md) | 714 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
 

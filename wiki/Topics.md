@@ -65,7 +65,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 舌像 · Tongue imaging（330）
+## 舌像 · Tongue imaging（353）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -294,20 +294,26 @@
 | 2019 | 研究 | Tongue image color correction method based on root polynomial regression | [DOI](<https://doi.org/10.1109/itaic.2019.8785453>) |
 | 2019 | 研究 | 딥러닝을 이용한 WTCI 설태량 평가를 위한 유효성 검증 | [DOI](<https://doi.org/10.23087/jkicsp.2019.20.4.008>) |
 | 2019 | 研究 | Automated tongue diagnosis on the smartphone and its applications | [DOI](<https://doi.org/10.1016/j.cmpb.2017.12.029>) |
+| 2019 | 研究 | The tongue features associated with type 2 diabetes mellitus | [DOI](<https://doi.org/10.1097/MD.0000000000015567>) |
 | 2019 | 研究 | Association between tongue coating thickness and ultraviolet fluorescence in patients with functional dyspepsia: A prospective observational study | [DOI](<https://doi.org/10.1097/md.0000000000016106>) |
 | 2019 | 研究 | Metabolomic Markers in Tongue-Coating Samples from Damp Phlegm Pattern Patients of Coronary Heart Disease and Chronic Renal Failure | [DOI](<https://doi.org/10.1155/2019/4106293>) |
+| 2019 | 研究 | Gender- and age-dependent tongue features in a community-based population | [DOI](<https://doi.org/10.1097/MD.0000000000018350>) |
 | 2019 | 研究 | Automatic Tongue Image Segmentation For Real-Time Remote Diagnosis | [DOI](<https://doi.org/10.1109/bibm47256.2019.8982947>) |
 | 2019 | 研究 | Pyramid Predictive Attention Network for Medical Image Segmentation | [DOI](<https://doi.org/10.1587/transfun.e102.a.1225>) |
 | 2019 | 研究 | Synergistic attention U-Net for sublingual vein segmentation | [DOI](<https://doi.org/10.1007/s10015-019-00547-9>) |
 | 2019 | 综述 | Advances in automated tongue diagnosis techniques | [DOI](<https://doi.org/10.1016/j.imr.2018.03.001>) |
 | 2018 | 研究 | Tongue diagnosis indices for upper gastrointestinal disorders: Protocol for a cross-sectional, case-controlled observational study | [DOI](<https://doi.org/10.1097/md.0000000000009607>) |
+| 2018 | 研究 | Relationship between Tongue Temperature Estimated by Infrared Thermography, Tongue Color, and Cold-Heat Pathological Patterns: A Retrospective Chart Review Study | [DOI](<https://doi.org/10.1155/2018/6841460>) |
 | 2018 | 研究 | Tongue Image Database Construction Based on the Expert Opinions: Assessment for Individual Agreement and Methods for Expert Selection | [DOI](<https://doi.org/10.1155/2018/8491057>) |
 | 2018 | 研究 | Association of Cold-Heat Patterns with Tongue Features, Body Composition, Anthropometric Indices, and Blood Parameters in Tae-Eum Type | [DOI](<https://doi.org/10.1155/2018/2754195>) |
 | 2018 | 研究 | Computer Identification and Quantification of Fissured Tongue Diagnosis | [DOI](<https://doi.org/10.1109/bibm.2018.8621114>) |
 | 2017 | 研究 | Development of a mobile phone based tongue image acquisition system | [DOI](<https://doi.org/10.1109/cisp-bmei.2017.8302299>) |
 | 2017 | 研究 | Joint similar and specific learning for diabetes mellitus and impaired glucose regulation detection | [DOI](<https://doi.org/10.1016/j.ins.2016.09.031>) |
+| 2017 | 研究 | The Relationship between Ischemic Stroke Patients with and without Retroflex Tongue: A Retrospective Study | [DOI](<https://doi.org/10.1155/2017/3195749>) |
 | 2017 | 研究 | Tongue Images Classification Based on Constrained High Dispersal Network | [DOI](<https://doi.org/10.1155/2017/7452427>) |
 | 2017 | 研究 | Research on Techniques of Multifeatures Extraction for Tongue Image and Its Application in Retrieval | [DOI](<https://doi.org/10.1155/2017/8064743>) |
+| 2017 | 研究 | Comparative Analysis of Tongue Indices between Patients with and without a Self-Reported Yin Deficiency: A Cross-Sectional Study | [DOI](<https://doi.org/10.1155/2017/1279052>) |
+| 2017 | 研究 | Differences in the Tongue Features of Primary Dysmenorrhea Patients and Controls over a Normal Menstrual Cycle | [DOI](<https://doi.org/10.1155/2017/6435702>) |
 | 2017 | 研究 | A Fast SVM-Based Tongue's Colour Classification Aided by k -Means Clustering Identifiers and Colour Attributes as Computer-Assisted Tool for Tongue Diagnosis | [DOI](<https://doi.org/10.1155/2017/7460168>) |
 | 2017 | 研究 | Tongue Coat Information Extraction of the Traditional Chinese Medicine with Hyperspectral Image | [来源](<https://pubmed.ncbi.nlm.nih.gov/30195286/>) |
 | 2017 | 研究 | A Tongue Image Segmentation Method Based on Enhanced HSV Convolutional Neural Network | [DOI](<https://doi.org/10.1007/978-3-319-66805-5_32>) |
@@ -320,13 +326,17 @@
 | 2016 | 研究 | Classification of tongue images based on doublet and color space dictionary | [DOI](<https://doi.org/10.1109/bibm.2016.7822686>) |
 | 2016 | 研究 | 영역 특징 학습을 이용한 혀의 자동 영역 분리 및 한의학적 설진 시스템 | [DOI](<https://doi.org/10.6109/jkiice.2016.20.4.826>) |
 | 2016 | 研究 | Color Correction Parameter Estimation on the Smartphone and Its Application to Automatic Tongue Diagnosis | [DOI](<https://doi.org/10.1007/s10916-015-0387-z>) |
+| 2016 | 研究 | Potential screening and early diagnosis method for cancer: Tongue diagnosis | [DOI](<https://doi.org/10.3892/ijo.2016.3466>) |
 | 2016 | 研究 | Traditional Chinese Medicine for Metabolic Syndrome via TCM Pattern Differentiation: Tongue Diagnosis for Predictor | [DOI](<https://doi.org/10.1155/2016/1971295>) |
+| 2016 | 研究 | Tongue color changes within a menstrual cycle in eumenorrheic women | [DOI](<https://doi.org/10.1016/j.jtcme.2015.07.004>) |
+| 2016 | 研究 | The association between arterial stiffness and tongue manifestations of blood stasis in patients with type 2 diabetes | [DOI](<https://doi.org/10.1186/s12906-016-1308-5>) |
 | 2016 | 研究 | The Classification of Tongue Colors with Standardized Acquisition and ICC Profile Correction in Traditional Chinese Medicine | [DOI](<https://doi.org/10.1155/2016/3510807>) |
 | 2016 | 研究 | Adaptive active contour model based automatic tongue image segmentation | [DOI](<https://doi.org/10.1109/cisp-bmei.2016.7852933>) |
 | 2016 | 研究 | Quantification of tongue colour using machine learning in Kampo medicine | [DOI](<https://doi.org/10.1016/j.eujim.2016.04.002>) |
 | 2015 | 研究 | A novel automatic tongue image segmentation algorithm: Color enhancement method based on L*a*b* color space | [DOI](<https://doi.org/10.1109/bibm.2015.7359818>) |
 | 2015 | 研究 | Extraction of tongue feature related to TCM physique based on image processing | [DOI](<https://doi.org/10.1109/iccwamtip.2015.7493986>) |
 | 2015 | 研究 | Proposal for a new noncontact method for measuring tongue moisture to assist in tongue diagnosis and development of the tongue image analyzing system, which can separately record the gloss components of the tongue | [DOI](<https://doi.org/10.1155/2015/249609>) |
+| 2015 | 研究 | Relationship between Hyperuricemia and Haar-Like Features on Tongue Images | [DOI](<https://doi.org/10.1155/2015/363216>) |
 | 2015 | 研究 | Education of Chinese medicine tongue diagnosis by automatic tongue diagnosis system | [DOI](<https://doi.org/10.1007/s11655-015-2135-0>) |
 | 2015 | 研究 | Significant Geometry Features in Tongue Image Analysis | [DOI](<https://doi.org/10.1155/2015/897580>) |
 | 2015 | 研究 | The association between objective tongue color and endoscopic findings: results from the Kyushu and Okinawa population study (KOPS) | [DOI](<https://doi.org/10.1186/s12906-015-0904-0>) |
@@ -346,6 +356,7 @@
 | 2013 | 研究 | Statistical analysis of tongue images for feature extraction and diagnostics | [DOI](<https://doi.org/10.1109/tip.2013.2284070>) |
 | 2013 | 研究 | Availability of tongue diagnosis system for assessing tongue coating thickness in patients with functional dyspepsia | [DOI](<https://doi.org/10.1155/2013/348272>) |
 | 2013 | 研究 | Tongue diagnosis of traditional Chinese medicine for rheumatoid arthritis | [DOI](<https://doi.org/10.4314/ajtcam.v10i5.24>) |
+| 2013 | 研究 | Breast Cancer Index: A Perspective on Tongue Diagnosis in Traditional Chinese Medicine | [DOI](<https://doi.org/10.4103/2225-4110.114901>) |
 | 2013 | 研究 | C2G2FSnake: automatic tongue image segmentation utilizing prior knowledge | [DOI](<https://doi.org/10.1007/s11432-011-4428-z>) |
 | 2013 | 研究 | A high quality color imaging system for computerized tongue image analysis | [DOI](<https://doi.org/10.1016/j.eswa.2013.04.031>) |
 | 2012 | 研究 | Features for automated tongue image shape classification | [DOI](<https://doi.org/10.1109/bibmw.2012.6470316>) |
@@ -357,10 +368,12 @@
 | 2012 | 研究 | Temporal changes in tongue color as criterion for tongue diagnosis in Kampo medicine | [DOI](<https://doi.org/10.1159/000338516>) |
 | 2012 | 研究 | [Metabolite changes in the greasy tongue coating of patients with chronic gastritis] | [DOI](<https://doi.org/10.3736/jcim20120706>) |
 | 2012 | 研究 | Development of differential criteria on tongue coating thickness in tongue diagnosis | [DOI](<https://doi.org/10.1016/j.ctim.2012.03.004>) |
+| 2012 | 研究 | Analysis of using the tongue deviation angle as a warning sign of a stroke | [DOI](<https://doi.org/10.1186/1475-925X-11-53>) |
 | 2012 | 研究 | The Study on the Agreement between Automatic Tongue Diagnosis System and Traditional Chinese Medicine Practitioners | [DOI](<https://doi.org/10.1155/2012/505063>) |
 | 2012 | 研究 | Visual Agreement Analyses of Traditional Chinese Medicine: A Multiple-Dimensional Scaling Approach | [DOI](<https://doi.org/10.1155/2012/516473>) |
 | 2012 | 研究 | Integrating next-generation sequencing and traditional tongue diagnosis to determine tongue coating microbiome | [DOI](<https://doi.org/10.1038/srep00936>) · [更正](<https://doi.org/10.1038/srep01019>) |
 | 2012 | 综述 | Review on the current trends in tongue diagnosis systems | [DOI](<https://doi.org/10.1016/j.imr.2012.09.001>) |
+| 2011 | 研究 | A multi-feature fusion method for tongue image matching in traditional chinese medicine | [DOI](<https://doi.org/10.1109/socpar.2011.6089095>) |
 | 2011 | 研究 | Regional image analysis of the tongue color spectrum | [DOI](<https://doi.org/10.1007/s11548-010-0492-x>) |
 | 2011 | 研究 | Principal component vector rotation of the tongue color spectrum to predict "Mibyou" (disease-oriented state) | [DOI](<https://doi.org/10.1007/s11548-010-0506-8>) |
 | 2011 | 研究 | Objectified study on tongue images of patients with lung cancer of different syndromes | [DOI](<https://doi.org/10.1007/s11655-011-0702-6>) |
@@ -372,12 +385,14 @@
 | 2010 | 研究 | [Rapid diagnosis of fatty liver by glossoscopy based on spectrometry] | [来源](<https://pubmed.ncbi.nlm.nih.gov/21137413/>) |
 | 2010 | 研究 | The Segmentation of the Body of Tongue Based on the Improved Level Set in TCM | [DOI](<https://doi.org/10.1007/978-3-642-15615-1_27>) |
 | 2009 | 研究 | A Novel Approach for Tongue Image Extraction Based on Combination of Color and Space Information | [DOI](<https://doi.org/10.1109/icbbe.2009.5162213>) |
+| 2009 | 研究 | The separation framework of tongue coating and proper in Traditional Chinese Medicine | [DOI](<https://doi.org/10.1109/icics.2009.5397473>) |
 | 2009 | 研究 | Tongue Image Classification Based on the TSVM | [DOI](<https://doi.org/10.1109/cisp.2009.5304129>) |
+| 2009 | 研究 | Computerized feature quantification of sublingual veins from color sublingual images | [DOI](<https://doi.org/10.1016/j.cmpb.2008.09.006>) |
 | 2009 | 研究 | Tongue color analysis and discrimination based on hyperspectral images | [DOI](<https://doi.org/10.1016/j.compmedimag.2008.12.004>) |
 | 2009 | 研究 | [Changes of tongue and pulse parameters in 50 lung cancer patients treated with integrated traditional Chinese and Western medicine] | [DOI](<https://doi.org/10.3736/jcim20090304>) |
 | 2009 | 研究 | Zur Reliabilität der Beschreibung morphologischer Merkmale in der traditionellen chinesischen Zungendiagnostik | [DOI](<https://doi.org/10.1159/000209858>) |
 | 2009 | 研究 | [Analysis of tongue color under natural daylight based on chromatic aberration correction] | [DOI](<https://doi.org/10.3736/jcim20090505>) |
-| 2009 | 研究 | [Study on the objectivity of traditional Chinese medicinal tongue inspection] | [来源](<https://pubmed.ncbi.nlm.nih.gov/19852301/>) |
+| 2009 | 研究 | 中医舌诊的客观化研究 | [来源](<https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20090726&flag=1>) |
 | 2009 | 研究 | Automatic extraction of tongue coatings from digital images: A traditional Chinese medicine diagnostic tool | [DOI](<https://doi.org/10.1016/s1007-0214(09)70026-4>) |
 | 2009 | 研究 | Automatic Tongue Diagnosis System | [DOI](<https://doi.org/10.1109/bmei.2009.5304910>) |
 | 2008 | 研究 | Tongue diagnosis method for extraction of effective region and classification of tongue coating | [DOI](<https://doi.org/10.1109/ipta.2008.4743772>) |
@@ -385,24 +400,32 @@
 | 2008 | 研究 | Traditional Chinese medicine tongue inspection: an examination of the inter- and intrapractitioner reliability for specific tongue characteristics | [DOI](<https://doi.org/10.1089/acm.2007.0079>) |
 | 2008 | 研究 | A Novel Computerized System for Tongue Diagnosis | [DOI](<https://doi.org/10.1109/fitme.2008.136>) |
 | 2007 | 研究 | 漢方診断学講座 望診 : 舌診 | [DOI](<https://doi.org/10.3937/kampomed.58.673>) |
+| 2007 | 研究 | Color Active Contour Models Based Tongue Segmentation in Traditional Chinese Medicine | [DOI](<https://doi.org/10.1109/icbbe.2007.275>) |
 | 2007 | 研究 | Machine learning for tongue diagnosis | [DOI](<https://doi.org/10.1109/icics.2007.4449631>) |
 | 2007 | 研究 | Classification of hyperspectral medical tongue images for tongue diagnosis | [DOI](<https://doi.org/10.1016/j.compmedimag.2007.07.008>) |
 | 2007 | 研究 | Automated tongue segmentation in hyperspectral images for medicine | [DOI](<https://doi.org/10.1364/ao.46.008328>) |
+| 2006 | 研究 | A Multi-feature CBIR Method Using in the Traditional Chinese Medicine Tongue Diagnosis | [DOI](<https://doi.org/10.1109/spca.2006.297540>) |
 | 2006 | 研究 | 혀 영상 분석을 이용한 건강 모니터링의 선행 연구 | [来源](<https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART001042092>) |
 | 2005 | 研究 | SVR based color calibration for tongue image | [DOI](<https://doi.org/10.1109/icmlc.2005.1527836>) |
+| 2005 | 研究 | Tracking of dynamic tongue in traditional Chinese medicine | [DOI](<https://doi.org/10.1109/icmlc.2005.1527886>) |
 | 2005 | 研究 | Computerized diagnosis from tongue appearance using quantitative feature classification | [DOI](<https://doi.org/10.1142/s0192415x05003466>) |
 | 2005 | 研究 | Tongue area extraction in tongue diagnosis of traditional chinese medicine | [DOI](<https://doi.org/10.1109/iembs.2005.1615586>) |
 | 2005 | 研究 | Computer aided tongue diagnosis system | [DOI](<https://doi.org/10.1109/iembs.2005.1616055>) |
+| 2004 | 研究 | Visualization techniques for tongue analysis in traditional Chinese medicine | [DOI](<https://doi.org/10.1117/12.533392>) |
 | 2004 | 研究 | The segmentation of the body of tongue based on the improved snake algorithm in traditional chinese medicine | [DOI](<https://doi.org/10.1109/wcica.2004.1343785>) |
 | 2004 | 研究 | [Analysis of studies on pattern recognition of tongue image in traditional Chinese medicine by computer technology] | [DOI](<https://doi.org/10.3736/jcim20040503>) |
 | 2003 | 综述 | [Researches into the modernization of tongue diagnosis: in retrospect and prospect] | [DOI](<https://doi.org/10.3736/jcim20030128>) |
+| 2002 | 研究 | Objective assessment of blood stasis using computerized inspection of sublingual veins | [DOI](<https://doi.org/10.1016/s0169-2607(01)00181-x>) |
+| 2001 | 研究 | 中风病舌诊定量研究 | [来源](<https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20010914&flag=1>) |
 | 2000 | 研究 | Color tongue image segmentation using fuzzy Kohonen networks and genetic algorithm | [DOI](<https://doi.org/10.1117/12.382912>) |
 | 2000 | 研究 | A novel approach based on computerized image analysis for traditional Chinese medical diagnosis of the tongue | [DOI](<https://doi.org/10.1016/s0169-2607(99)00031-0>) |
 | 1999 | 研究 | Medical application of fuzzy theory to the diagnostic system of tongue inspection in traditional Chinese medicine | [DOI](<https://doi.org/10.1109/fuzzy.1999.793222>) |
+| 1997 | 研究 | Computerized Color Analysis of "Xue Yu" (Blood Stasis) in the Sublingual Vein Using a New Technology | [DOI](<https://doi.org/10.1142/S0192415X97000251>) |
+| 1984 | 研究 | 60例急性心肌梗塞舌象分析 | [来源](<https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=19840411&flag=1>) |
 
 <a name="catalog-topic-3"></a>
 
-## 脉象 · Pulse signals（99）
+## 脉象 · Pulse signals（114）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -456,16 +479,19 @@
 | 2019 | 数据 | 舌象、声音与脉象联合体质辨识配套数据 | [论文](<https://doi.org/10.1016/j.eujim.2019.04.001>) · [DOI](<https://doi.org/10.17632/cxtph3tjsg.1>) · [数据](<https://data.mendeley.com/datasets/cxtph3tjsg/1>) |
 | 2019 | 研究 | Classification of TCM Pulse Diagnoses Based on Pulse and Periodic Features from Personal Health Data | [DOI](<https://doi.org/10.1109/globecom38437.2019.9014237>) |
 | 2019 | 研究 | Radial artery pulse waveform analysis based on curve fitting using discrete Fourier series | [DOI](<https://doi.org/10.1016/j.cmpb.2018.04.019>) |
+| 2019 | 研究 | A compact pulsatile simulator based on cam-follower mechanism for generating radial pulse waveforms | [DOI](<https://doi.org/10.1186/s12938-018-0620-3>) |
 | 2019 | 研究 | A Wearable Combined Wrist Pulse Measurement System Using Airbags for Pressurization | [DOI](<https://doi.org/10.3390/s19020386>) |
 | 2019 | 研究 | The use of time-domain analysis on the choice of measurement location for pulse diagnosis research: A pilot study | [DOI](<https://doi.org/10.1016/j.jcma.2018.07.002>) |
 | 2019 | 研究 | An investigation into the effects of acupuncture on radial pressure pulse waves in patients with low back pain: A protocol for a quasi-experimental study | [DOI](<https://doi.org/10.1016/j.conctc.2019.100384>) |
 | 2019 | 研究 | Acupuncture Differentially Affects the High-Frequency Spectral Energy in Radial Pulse Positions Depending on Type of Lower Back Pain | [DOI](<https://doi.org/10.1155/2019/4024501>) |
+| 2019 | 研究 | Fourier Series Analysis for Novel Spatiotemporal Pulse Waves: Normal, Taut, and Slippery Pulse Images | [DOI](<https://doi.org/10.1155/2019/5734018>) |
 | 2018 | 研究 | Human Pulse Diagnosis for Medical Assessments Using a Wearable Piezoelectret Sensing System | [DOI](<https://doi.org/10.1002/adfm.201803413>) |
 | 2018 | 研究 | Pulse Wave Cycle Features Analysis of Different Blood Pressure Grades in the Elderly | [DOI](<https://doi.org/10.1155/2018/1976041>) |
 | 2018 | 研究 | Precise Detection of Wrist Pulse Using Digital Speckle Pattern Interferometry | [DOI](<https://doi.org/10.1155/2018/4187349>) |
 | 2018 | 研究 | Different Harmonic Characteristics Were Found at Each Location on TCM Radial Pulse Diagnosis by Spectrum Analysis | [DOI](<https://doi.org/10.1155/2018/9018271>) |
 | 2017 | 研究 | Generalized Feature Extraction for Wrist Pulse Analysis: From 1-D Time Series to 2-D Matrix | [DOI](<https://doi.org/10.1109/jbhi.2016.2628238>) |
 | 2017 | 研究 | The correlation between pulse diagnosis and constitution identification in traditional Chinese medicine | [DOI](<https://doi.org/10.1016/j.ctim.2016.12.005>) · [更正](<https://doi.org/10.1016/j.ctim.2017.09.004>) |
+| 2017 | 研究 | Study on the Depth, Rate, Shape, and Strength of Pulse with Cardiovascular Simulator | [DOI](<https://doi.org/10.1155/2017/2867191>) |
 | 2016 | 研究 | Non-invasive holistic health measurements using pulse diagnosis: I. Validation by three-dimensional pulse mapping | [DOI](<https://doi.org/10.1016/j.eujim.2016.06.017>) |
 | 2016 | 研究 | Comparison of Three Different Types of Wrist Pulse Signals by Their Physical Meanings and Diagnosis Performance | [DOI](<https://doi.org/10.1109/jbhi.2014.2369821>) |
 | 2016 | 研究 | An Optimal Pulse System Design by Multichannel Sensors Fusion | [DOI](<https://doi.org/10.1109/jbhi.2015.2392132>) |
@@ -479,6 +505,7 @@
 | 2013 | 研究 | How to standardize the pulse-taking method of traditional Chinese medicine pulse diagnosis | [DOI](<https://doi.org/10.1016/j.compbiomed.2012.12.010>) |
 | 2013 | 研究 | Validation of Noninvasive MOEMS-Assisted Measurement System Based on CCD Sensor for Radial Pulse Analysis | [DOI](<https://doi.org/10.3390/s130405368>) |
 | 2013 | 研究 | A Study of Tongue and Pulse Diagnosis in Traditional Korean Medicine for Stroke Patients Based on Quantification Theory Type II | [DOI](<https://doi.org/10.1155/2013/508918>) |
+| 2013 | 研究 | New pulse wave measurement method using different hold-down wrist pressures according to individual patient characteristics | [DOI](<https://doi.org/10.1186/2193-1801-2-406>) |
 | 2013 | 研究 | Three-dimensional motion of the radial artery and the spatiality, rhythmicity, formability and intensity of TCM pulse diagnosis | [DOI](<https://doi.org/10.4314/ajtcam.v10i3.25>) |
 | 2013 | 综述 | Development of pulse diagnostic devices in Korea | [DOI](<https://doi.org/10.1016/j.imr.2013.01.003>) |
 | 2013 | 综述 | Contemporary Chinese pulse diagnosis: a modern interpretation of an ancient and traditional method | [DOI](<https://doi.org/10.1016/j.jams.2013.04.002>) |
@@ -491,10 +518,15 @@
 | 2012 | 研究 | Recurrence quantification analysis on pulse morphological changes in patients with coronary heart disease | [DOI](<https://doi.org/10.1016/s0254-6272(13)60073-4>) |
 | 2011 | 研究 | The Wrist Fixer System of Three Position and Nine Indicators Pulse Diagnosis Instrument | [DOI](<https://doi.org/10.1109/bmei.2011.6098633>) |
 | 2011 | 研究 | Exploring the conventional pulse conditions using bi-sensing pulse diagnosis instrument | [DOI](<https://doi.org/10.1109/bmei.2011.6098473>) |
+| 2011 | 研究 | A Clinical Study of the Pulse Wave Characteristics at the Three Pulse Diagnosis Positions of Chon, Gwan and Cheok | [DOI](<https://doi.org/10.1093/ecam/nep150>) |
+| 2011 | 研究 | Developing the Effective Method of Spectral Harmonic Energy Ratio to Analyze the Arterial Pulse Spectrum | [DOI](<https://doi.org/10.1093/ecam/neq054>) |
 | 2011 | 研究 | A pulse wave simulator for palpation in the oriental medicine | [DOI](<https://doi.org/10.1109/iembs.2011.6091033>) |
+| 2010 | 研究 | Procedure recording and telediagnosis of pulse diagnosis in Traditional Chinese Medicine | [DOI](<https://doi.org/10.1109/bibmw.2010.5703890>) |
 | 2010 | 研究 | Wrist blood flow signal-based computerized pulse diagnosis using spatial and spectrum features | [DOI](<https://doi.org/10.4236/jbise.2010.34050>) |
 | 2010 | 研究 | Feature extraction and recognition for pulse waveform in Traditional Chinese Medicine based on hemodynamics principle | [DOI](<https://doi.org/10.1109/icca.2010.5524147>) |
+| 2010 | 研究 | Low-cost and wearable healthcare monitoring system for pulse analysis in Traditional Chinese Medicine | [DOI](<https://doi.org/10.1109/mass.2010.5663822>) |
 | 2009 | 研究 | Comparisons of the Accuracy of Classification Methods in Sasang Constitution Diagnosis with Pulse Waves | [DOI](<https://doi.org/10.5392/jkca.2009.9.10.249>) |
+| 2009 | 研究 | Wrist pulse signal diagnosis using modified Gaussian models and Fuzzy C-Means classification | [DOI](<https://doi.org/10.1016/j.medengphy.2009.08.008>) |
 | 2008 | 研究 | Variations in non-invasive radial artery pulse waveform at different measuring positions | [DOI](<https://doi.org/10.1109/iembs.2008.4649431>) |
 | 2007 | 研究 | Comparative Study on the Pulse Wave Variables and Sasang Constitution in Cerebral Infarction Patients and Healthy Subjects | [DOI](<https://doi.org/10.3831/kpi.2007.10.2.119>) |
 | 2007 | 研究 | TCM Pulse-Condition Classification Method Based on BP Neural Network | [DOI](<https://doi.org/10.1109/icbbe.2007.164>) |
@@ -504,11 +536,17 @@
 | 2006 | 研究 | The testing of classical pulse concepts in Chinese medicine: left- and right-hand pulse strength discrepancy between males and females and its clinical implications | [DOI](<https://doi.org/10.1089/acm.2006.12.445>) |
 | 2005 | 研究 | Lempel-ziv decomposition based arrhythmic pulses recognition | [DOI](<https://doi.org/10.1109/iembs.2005.1615496>) |
 | 2005 | 研究 | A quantitative system for pulse diagnosis in Traditional Chinese Medicine | [DOI](<https://doi.org/10.1109/iembs.2005.1615774>) |
+| 2002 | 研究 | The Reliable Measurement of Radial Pulse Characteristics | [DOI](<https://doi.org/10.1136/aim.20.4.150>) |
+| 2002 | 研究 | The Reliable Measurement of Radial Pulse: Gender Differences in Pulse Profiles | [DOI](<https://doi.org/10.1136/aim.20.4.160>) |
+| 1990 | 研究 | 脉诊浮、沉、虚、实的客观指标探讨 | [来源](<https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=19901011&flag=1>) |
+| 1989 | 研究 | The Arterial Pulse Analyzer as A Potential Replacement for Manual Pulse Palpation in Oriental Medicine | [DOI](<https://doi.org/10.3727/036012989816358380>) |
 | 1987 | 研究 | An objective method of pulse diagnosis | [DOI](<https://doi.org/10.1142/s0192415x87000199>) |
+| 1984 | 研究 | 中医辨证分型高血压病人的血流动力学状态及寸口关部脉搏图 | [来源](<https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=19841019&flag=1>) |
+| 1982 | 研究 | On analysis of sphygmogram | [来源](<https://pubmed.ncbi.nlm.nih.gov/7167805/>) |
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（339）
+## 针灸 · Acupuncture（346）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -809,6 +847,7 @@
 | 2017 | 研究 | 温针灸技术训练考核装置的设计 | [DOI](<https://doi.org/10.13703/j.0255-2930.2017.01.027>) |
 | 2017 | 研究 | 美国NCCAOM针灸及中医师资格再认证与继续教育 | [DOI](<https://doi.org/10.13703/j.0255-2930.2017.05.022>) |
 | 2017 | 研究 | 下背痛患者接受針灸傷科治療前後之脈象研究 | [来源](<https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?extralimit=asc%3D%22%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8%22&extralimitunit=%E4%B8%AD%E5%9C%8B%E9%86%AB%E8%97%A5%E5%A4%A7%E5%AD%B8&o=dnclcdr&s=id%3D%22105CMCH5687006%22.&searchmode=basic>) |
+| 2016 | 研究 | 基于数据挖掘探析小儿厌食症推拿选穴规律 | [来源](<https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=2016060753&flag=1>) |
 | 2016 | 研究 | Why We Need Minimum Basic Requirements in Science for Acupuncture Education | [DOI](<https://doi.org/10.3390/medicines3030021>) |
 | 2015 | 研究 | Effect of Acupuncture on Functional Connectivity of Anterior Cingulate Cortex for Bell’s Palsy Patients with Different Clinical Duration | [DOI](<https://doi.org/10.1155/2015/646872>) |
 | 2015 | 研究 | Evaluation of phantom-based education system for acupuncture manipulation | [DOI](<https://doi.org/10.1371/journal.pone.0117992>) |
@@ -850,6 +889,12 @@
 | 2004 | 研究 | Segmentation of muscles for 3D representation of acupoints | [DOI](<https://doi.org/10.1109/iembs.2004.1403520>) |
 | 2003 | 研究 | A haptic needle manipulation simulator for Chinese acupuncture | [DOI](<https://doi.org/10.3233/978-1-60750-938-7-187>) |
 | 2001 | 研究 | Variation in diagnosis and treatment of chronic low back pain by traditional Chinese medicine acupuncturists | [DOI](<https://doi.org/10.1054/ctim.2001.0457>) |
+| 1999 | 研究 | Computerkontrollierte Akupunktur®: Eine neue Konstruktion zur simultanen und kontinuierlichen Erfassung der Blutflußgeschwindigkeit in der A. supratrochlearis und der A. cerebri media | [DOI](<https://doi.org/10.1515/bmte.1999.44.3.58>) |
+| 1998 | 研究 | Robotic Transcranial Doppler Sonography Probes and Acupuncture | [DOI](<https://doi.org/10.3109/00207459809000645>) |
+| 1997 | 研究 | Transkranielle Doppler-Sonographie - Robotergesteuerte Sonden zur Quantifizierung des Einflusses der Akupunktur | [DOI](<https://doi.org/10.1515/bmte.1997.42.5.116>) |
+| 1995 | 研究 | The design and application of microcomputer human body information balance diagnosis and treatment instrument | [来源](<https://pubmed.ncbi.nlm.nih.gov/8591585/>) |
+| 1995 | 研究 | CHROMASSI: a therapy advice system based on chrono-massage and acupression using the method of ZiWuLiuZhu | [来源](<https://pubmed.ncbi.nlm.nih.gov/8591609/>) |
+| 1993 | 研究 | Computerized acupuncture medical system | [DOI](<https://doi.org/10.3727/036012993816357539>) |
 | 1984 | 研究 | 脈波の分析と東洋医学との対応 (その2) | [DOI](<https://doi.org/10.3777/jjsam.33.266>) |
 
 <a name="catalog-topic-5"></a>

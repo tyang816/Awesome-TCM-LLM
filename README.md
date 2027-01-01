@@ -2,20 +2,20 @@
 
 中文 · [English](README_EN.md) ｜ [主站阅读](https://tcmlm.cn/) · [按任务查找](https://tcmlm.cn/topics/#guides) · [新手指南](wiki/Getting-Started.md) · [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**7,585 条资料** · 更新于 2027-01-01 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**7,701 条资料** · 更新于 2027-01-01 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
-| **查论文** | [论文与工具 3109](wiki/Papers.md) · [综述 400](wiki/Surveys.md) · [附代码 85](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
+| **查论文** | [论文与工具 3222](wiki/Papers.md) · [综述 402](wiki/Surveys.md) · [附代码 85](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
 | **核查临床研究** | [登记号、方案与论文](wiki/ClinicalStudies.md) | [对读样本与时间](https://tcmlm.cn/topics/study-registrations/) |
-| **找数据** | [完整目录 795](wiki/Datasets.md) · [版本与访问 795](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
+| **找数据** | [完整目录 796](wiki/Datasets.md) · [版本与访问 796](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
 | **选模型** | [模型与产品 196](wiki/Models.md) · [中医权重入口 97](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
 | **找导师** | [按地区与机构 808](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
 | **学中医** | [课程与大纲 227](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
 | **追踪进展** | [专利 1174](wiki/Patents.md) · [新闻 162](wiki/News.md) · [期刊更正 16](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
 
-**按研究方向** · [智能体 50](wiki/Topics.md#catalog-topic-1) · [舌像 330](wiki/Topics.md#catalog-topic-2) · [脉象 99](wiki/Topics.md#catalog-topic-3) · [针灸 339](wiki/Topics.md#catalog-topic-4) · [安全评价 103](wiki/Topics.md#catalog-topic-5)
+**按研究方向** · [智能体 50](wiki/Topics.md#catalog-topic-1) · [舌像 353](wiki/Topics.md#catalog-topic-2) · [脉象 114](wiki/Topics.md#catalog-topic-3) · [针灸 346](wiki/Topics.md#catalog-topic-4) · [安全评价 103](wiki/Topics.md#catalog-topic-5)
 
 在这里核对题录和原始出处。在 [TCMLM](https://tcmlm.cn/) 读中英文解读、追踪论文与模型的关系、比较数据版本。两端分批更新，部分详情需登录。
 
@@ -454,7 +454,7 @@ MedChatZH 以 Baichuan-7B 为基础，先继续学习中医书籍，再用通用
 <summary>论文</summary>
 
 
-收方法、评测、系统与重要中医药论文（领域大模型在「中医模型与权重」）。完整列表共 3109 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
+收方法、评测、系统与重要中医药论文（领域大模型在「中医模型与权重」）。完整列表共 3222 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
 
 - **Agent**（30）：问诊流程、多智能体
 - **多模态 / 四诊**（185）：舌、面、脉
@@ -464,7 +464,7 @@ MedChatZH 以 Baichuan-7B 为基础，先继续学习中医书籍，再用通用
 - **评测论文**（215）：基准和考试；要下载评测集走「数据集」
 - **平台 / 工具**（55）：编目、门户、可运行工具
 - **其他方法**（706）：对齐、提示、专科任务
-- **更早的工作**（1440）：专家系统、舌脉、本体、早期编码器
+- **更早的工作**（1553）：专家系统、舌脉、本体、早期编码器
 
 
 </details>
@@ -474,9 +474,9 @@ MedChatZH 以 Baichuan-7B 为基础，先继续学习中医书籍，再用通用
 <summary>数据集</summary>
 
 
-完整列表共 795 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
+完整列表共 796 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
 
-- **分类统计**：公开资料整理（218） · 中药组方 / 提取物（77） · 临床结构化 / 处方（30） · 通用中文医疗（19） · 东亚传统医学（263） · 原始书籍 / 预训练语料（31） · 评测基准（62） · 考试数据集（14） · 指令/对话数据集（25） · 知识图谱（49） · 其他（4） · 语料/指令（3）
+- **分类统计**：公开资料整理（218） · 中药组方 / 提取物（77） · 临床结构化 / 处方（31） · 通用中文医疗（19） · 东亚传统医学（263） · 原始书籍 / 预训练语料（31） · 评测基准（62） · 考试数据集（14） · 指令/对话数据集（25） · 知识图谱（49） · 其他（4） · 语料/指令（3）
 
 
 </details>
@@ -486,7 +486,7 @@ MedChatZH 以 Baichuan-7B 为基础，先继续学习中医书籍，再用通用
 <summary>综述</summary>
 
 
-完整列表共 400 篇，写在 [Wiki · 综述](wiki/Surveys.md)，按年份收着；这里列最近 5 篇。
+完整列表共 402 篇，写在 [Wiki · 综述](wiki/Surveys.md)，按年份收着；这里列最近 5 篇。
 
 - [*Spectrochim Acta A Mol Biomol Spectrosc*] **Machine learning algorithms empower traditional Chinese medicine: Breakthrough approaches from chemical component analysis to pharmacological mechanism research** 作者回顾 2022 至 2026 年的研究，按成分鉴定、加工过程分析和药理机制研究三类用途比较机器学习方法，讨论各环节的数据限制。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42830003/)] [[Europe PMC](https://europepmc.org/article/MED/42830003)] [[DOI](https://doi.org/10.1016/j.saa.2026.128859)]
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Muhammad F、Ren H、Chen Z、Li H 等于 2026.12.19 发表在 Natural product research 的中医药综述论文，围绕“Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease”展开系统研究… [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]

@@ -2,20 +2,20 @@
 
 [中文](README.md) · English ｜ [TCMLM](https://tcmlm.cn/en/) · [Browse guides](https://tcmlm.cn/en/topics/#guides) · [Start here](wiki/Getting-Started_EN.md) · [Search](https://tcmlm.cn/catalog/?lang=en) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**7,585 entries** · Updated 2027-01-01 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**7,701 entries** · Updated 2027-01-01 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 3109](wiki/Papers_EN.md) · [Surveys 400](wiki/Surveys_EN.md) · [With code 85](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/?lang=en) |
+| **Research** | [Papers and tools 3222](wiki/Papers_EN.md) · [Surveys 402](wiki/Surveys_EN.md) · [With code 85](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/?lang=en) |
 | **Check studies** | [Registrations and papers](wiki/ClinicalStudies_EN.md) | [Compare samples and dates](https://tcmlm.cn/en/topics/study-registrations/) |
-| **Datasets** | [All datasets 795](wiki/Datasets_EN.md) · [Versions and access 795](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/?lang=en) |
+| **Datasets** | [All datasets 796](wiki/Datasets_EN.md) · [Versions and access 796](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/?lang=en) |
 | **Models** | [Models and products 196](wiki/Models_EN.md) · [TCM checkpoints 97](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/?lang=en) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks_EN.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks_EN.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/?lang=en) |
 | **People** | [By region and institution 808](wiki/People_EN.md) · [Experts and standards](wiki/Expert_EN.md) | [Browse](https://tcmlm.cn/people/?lang=en) |
 | **Learn** | [Courses 227](wiki/Courses_EN.md) · [Getting started](wiki/Getting-Started_EN.md) | [Browse](https://tcmlm.cn/materials/?lang=en) |
 | **Updates** | [Patents 1174](wiki/Patents_EN.md) · [News 162](wiki/News_EN.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
-**Topics** · [Agents 50](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 330](wiki/Topics.md#catalog-topic-2) · [Pulse signals 99](wiki/Topics.md#catalog-topic-3) · [Acupuncture 339](wiki/Topics.md#catalog-topic-4) · [Safety 103](wiki/Topics.md#catalog-topic-5)
+**Topics** · [Agents 50](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 353](wiki/Topics.md#catalog-topic-2) · [Pulse signals 114](wiki/Topics.md#catalog-topic-3) · [Acupuncture 346](wiki/Topics.md#catalog-topic-4) · [Safety 103](wiki/Topics.md#catalog-topic-5)
 
 Check citations and primary links here. [TCMLM](https://tcmlm.cn/en/) adds bilingual guides, links papers to models and compares dataset versions. The two collections update separately. Some details require sign-in.
 
@@ -454,7 +454,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 3109 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 3222 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (30)
 - **Multimodal** (185)
@@ -464,7 +464,7 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 - **Evaluation** (215)
 - **Platforms / tools** (55)
 - **Other methods** (706)
-- **Before LLMs** (1440)
+- **Before LLMs** (1553)
 
 
 </details>
@@ -474,9 +474,9 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 <summary>Datasets</summary>
 
 
-Full list of 795 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks_EN.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 796 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks_EN.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (218) · Formula / extract databases (77) · Clinical structured / prescription sets (30) · General Chinese medical data (19) · East Asian traditional medicine (263) · Books / pretraining corpora (31) · Benchmarks (62) · Exam datasets (14) · Instruction / dialogue datasets (25) · Knowledge graphs (49) · Other (4) · Retrieval training corpora (3)
+- **By category**: Curated lists (218) · Formula / extract databases (77) · Clinical structured / prescription sets (31) · General Chinese medical data (19) · East Asian traditional medicine (263) · Books / pretraining corpora (31) · Benchmarks (62) · Exam datasets (14) · Instruction / dialogue datasets (25) · Knowledge graphs (49) · Other (4) · Retrieval training corpora (3)
 
 
 </details>
@@ -486,7 +486,7 @@ Full list of 795 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wik
 <summary>Surveys</summary>
 
 
-Full list of 400 surveys is on [Wiki · Surveys](wiki/Surveys_EN.md). The five latest entries follow.
+Full list of 402 surveys is on [Wiki · Surveys](wiki/Surveys_EN.md). The five latest entries follow.
 
 - [*Spectrochim Acta A Mol Biomol Spectrosc*] **Machine learning algorithms empower traditional Chinese medicine: Breakthrough approaches from chemical component analysis to pharmacological mechanism research** This review compares machine learning for compound identification, processing analysis and mechanism studies, drawing on work published from 2022 through 2026. [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42830003/)] [[Europe PMC](https://europepmc.org/article/MED/42830003)] [[DOI](https://doi.org/10.1016/j.saa.2026.128859)]
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Natural product research (2026.12.19) TCM review: Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease. [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]

@@ -4,7 +4,7 @@
 
 [中文](Surveys.md) · English
 
-400 reviews by year. Both editions preserve source titles and provide their own reading notes.
+402 reviews by year. Both editions preserve source titles and provide their own reading notes.
 
 [2027](#catalog-year-2027) · [2026](#catalog-year-2026) · [2025](#catalog-year-2025) · [2024](#catalog-year-2024) · [2023](#catalog-year-2023) · [2022](#catalog-year-2022) · [2021](#catalog-year-2021) · [2020](#catalog-year-2020) · [2019](#catalog-year-2019) · [2018](#catalog-year-2018) · [2017](#catalog-year-2017) · [2016](#catalog-year-2016) · [2015](#catalog-year-2015) · [2014](#catalog-year-2014) · [2013](#catalog-year-2013) · [2012](#catalog-year-2012) · [2011](#catalog-year-2011) · [2010](#catalog-year-2010) · [2009](#catalog-year-2009) · [2008](#catalog-year-2008) · [2007](#catalog-year-2007) · [2006](#catalog-year-2006) · [2005](#catalog-year-2005) · [2004](#catalog-year-2004) · [2003](#catalog-year-2003) · [2002](#catalog-year-2002) · [1999](#catalog-year-1999) · [1995](#catalog-year-1995)
 
@@ -486,9 +486,10 @@
 <a name="catalog-year-2013"></a>
 
 <details>
-<summary>2013 · 8</summary>
+<summary>2013 · 9</summary>
 
 - [*J Tradit Chin Med*] **Case-based learning in education of Traditional Chinese Medicine: a systematic review** The review included 22 studies, with one rated high quality, two low and the remainder moderate. [[DOI](https://doi.org/10.1016/s0254-6272(14)60044-3)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24660598/)] [[Europe PMC](https://europepmc.org/article/MED/24660598)]
+- [*Evidence-based Complementary and Alternative Medicine : eCAM*] **Navigating Traditional Chinese Medicine Network Pharmacology and Computational Tools** This review maps databases and computational tools for network pharmacology to two aims, interpreting known links and proposing new hypotheses. [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3747450/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23983798/)] [[DOI](https://doi.org/10.1155/2013/731969)] [[Licence](https://creativecommons.org/licenses/by/3.0/)]
 - [*BMC Complementary and Alternative Medicine*] **The quest for modernisation of traditional Chinese medicine** Drawing on a European research collaboration, this narrative review traces changes in the methods, institutions and international networks involved in the modernization of Chinese… [King's College London, University of Graz, University of Cambridge, Hong Kong Baptist University, Université libre de Bruxelles] [[DOI](https://doi.org/10.1186/1472-6882-13-132)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23763836/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3689083/)] [[PDF](https://bmccomplementmedtherapies.biomedcentral.com/counter/pdf/10.1186/1472-6882-13-132)]
 - [*PLoS One*] **A review of potential harmful interactions between anticoagulant/antiplatelet agents and Chinese herbal medicines** Textbooks, websites and bilingual literature yielded 306 interaction records involving 90 individual Chinese herbs. For 194 records the authors examined mechanisms and severity. [[DOI](https://doi.org/10.1371/journal.pone.0064255)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/23671711/)] [[Europe PMC](https://europepmc.org/article/MED/23671711)] [[Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC3650066/)]
 - [*J Acupunct Meridian Stud*] **Contemporary Chinese pulse diagnosis: a modern interpretation of an ancient and traditional method** Reviews the origins and terminology of a contemporary Chinese pulse diagnosis system. The article provides conceptual background without a classifier evaluation. [[PubMed](https://pubmed.ncbi.nlm.nih.gov/24139459/)] [[DOI](https://doi.org/10.1016/j.jams.2013.04.002)] [[Europe PMC](https://europepmc.org/article/MED/24139459)]
@@ -549,8 +550,9 @@
 <a name="catalog-year-2008"></a>
 
 <details>
-<summary>2008 · 3</summary>
+<summary>2008 · 4</summary>
 
+- [*中国中西医结合杂志*] **数据挖掘技术在中医证治研究中的应用与展望** This review surveys early uses and limitations of mining pattern and treatment records, including combinations of algorithms. [[Journal page](https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20080923&flag=1)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/19065904/)]
 - [*Journal of Separation Science*] **Traditional Chinese medicine and separation science** Journal of Separation Science (2008.06.01) TCM review: Traditional Chinese medicine and separation science. [Central South University, Xiangya Hospital Central South University] [[DOI](https://doi.org/10.1002/jssc.200800134)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18615809/)]
 - [*Current Opinion in Obstetrics & Gynecology*] **Traditional Chinese medicine and infertility** Current Opinion in Obstetrics & Gynecology (2008.05.06) TCM review: Traditional Chinese medicine and infertility. [Kaohsiung Chang Gung Memorial Hospital, Yale University] [[DOI](https://doi.org/10.1097/gco.0b013e3282f88e22)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/18460933/)]
 - [*2008 International Conference on Audio, Language and Image Processing*] **Digital technology for objective auscultation in traditional Chinese medical diagnosis** This conference review compares conventional and nonlinear signal processing by parameter, algorithm and target. It also distinguishes speech recordings from stethoscope signals. [[DOI](https://doi.org/10.1109/icalip.2008.4590202)]

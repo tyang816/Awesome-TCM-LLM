@@ -208,7 +208,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（795）
+## 数据版本与访问（796）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -975,6 +975,7 @@
 | 2016 | 韩医药素材银行药材目录 (KMMB) · 公开入口 | [记录](<https://kminfra.nikom.or.kr/kmmb/module/herbs/index.do?menu_idx=11>) |
 | 2016 | 美国农业部杜克植物化学与民族植物学数据库 · 核对发布页 | [记录](<https://doi.org/10.15482/usda.adc/1239279>) |
 | 2015 | CEMTDD 中国少数民族传统药物数据库 · 仅核到论文 | [记录](<https://doi.org/10.18632/oncotarget.3789>) · [出处](<https://pmc.ncbi.nlm.nih.gov/articles/PMC4627337/>) |
+| 2015 | 现代名老中医临床著作肺病数据库 · 核对发布页 | [记录](<https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=2015101186&flag=1>) |
 | 2015 | 香港浸会大学中草药化学图像数据库 · 核对发布页 | [记录](<https://library.hkbu.edu.hk/electronic/libdbs/pid/>) |
 | 2015 | 韩国多中心四象体质资料库 · 仅核到论文 | [记录](<https://doi.org/10.1186/s12906-015-0553-3>) |
 | 2015 | 两岸中医术语中英文对照表 · 文件可见 | [记录](<https://data.gov.tw/dataset/15269>) |

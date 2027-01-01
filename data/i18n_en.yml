@@ -16179,7 +16179,7 @@ paper-pmid-19435555:
   name_en: '[Analysis of tongue color under natural daylight based on chromatic aberration correction]'
   summary_en: The study compared colour correction on 413 tongue photographs collected indoors under natural light.
 paper-pmid-19852301:
-  name_en: '[Study on the objectivity of traditional Chinese medicinal tongue inspection]'
+  name_en: 中医舌诊的客观化研究
   summary_en: The paper examines how acquisition, image resolution and feature analysis affect objective recording of tongue characteristics.
 paper-pmid-22088589:
   name_en: '[Study of traditional Chinese medicine pulse signals in patients with coronary heart disease based on recurrence quantification analysis]'
@@ -18805,7 +18805,7 @@ paper-pmid-26571908:
   name_en: 基于数据挖掘技术探讨古代针灸治疗消渴病的腧穴配伍规律
   summary_en: The authors compile historical acupuncture material on Xiaoke and apply association analysis across grouped subsets.
 paper-pmid-19213353:
-  name_en: English translation of the title of ancient Chinese medical books and documents
+  name_en: 试论中医古籍名称的英译
   summary_en: The paper discusses how English titles of classical Chinese medical works can convey subject matter, key terms and cultural meaning for cross-language discovery.
 paper-pmid-41508219:
   name_en: 基于古籍医案的痫病证治规律及有效方药发现研究
@@ -27660,3 +27660,236 @@ paper-yang2019-ppan-tongue:
 tool-chiba-tias:
   name_en: Tongue Image Acquisition and Analysis System (TIAS)
   summary_en: Chiba University’s Nakaguchi Laboratory describes an instrument that uses integrating-sphere illumination, a camera and a chin rest to record tongue colour, shape and moisture.
+paper-josai-kampo-01:
+  summary_en: The authors organised symptom and formula records into 608 patterns and diagrammed how the program used them.
+paper-josai-kampo-02:
+  summary_en: Medicine codes connect formulas with symptom patterns in a collection of roughly 50,000 combinations.
+paper-josai-kampo-03:
+  summary_en: The study represents 55 medicines on three numerical axes derived from traditional categories.
+paper-josai-kampo-04:
+  summary_en: The study compares the profile of a single medicine with those of pairs, triples and groups of four.
+paper-josai-kampo-05:
+  summary_en: The authors compare pairs and triples from 608 formulas and count how often each score reaches a scale endpoint.
+paper-josai-kampo-06:
+  summary_en: The graphs place medicines closer together when a pair occurs more often in the formula collection.
+paper-josai-kampo-07:
+  summary_en: This article identifies close groups within a formula diagram and compares the positions of surrounding medicines.
+paper-josai-kampo-08:
+  summary_en: The authors compare diagrams of related formulas with the symptom descriptions in historical texts.
+paper-josai-kampo-10:
+  summary_en: The authors selected 64 of 608 formulas to examine how ingredient use differed between two traditional categories.
+paper-josai-kampo-09:
+  summary_en: The paper turns numerical profiles into distances and uses a tree diagram to group medicines into 12 clusters.
+paper-pmid-7304496:
+  summary_en: The authors examined ten groups of formulas to identify plants that recur within each group.
+paper-pmid-7345918:
+  summary_en: The authors used four indices to select 92 plants from 663 species recorded in 558 prescriptions.
+paper-pmid-7053019:
+  summary_en: The study compared combinations in 158 Chinese, 204 Korean and 196 Japanese prescriptions.
+paper-josai-kampo-11:
+  summary_en: The article codes 44 symptoms and compares the profiles of formulas within each historical indication.
+paper-pmid-7167805:
+  summary_en: A mathematical model relates radial pressure waveforms to arterial elasticity, blood viscosity and resistance.
+paper-pmid-6235962:
+  summary_en: A series of 60 cases illustrates how clinicians described changes in tongue coating before digital imaging.
+paper-pmid-6240330:
+  summary_en: The authors compared circulation measurements and wrist pulse recordings. The pulse parameters showed little variation across pattern groups.
+paper-pmid-21869296:
+  summary_en: The paper groups expert rules by similarity and uses a Chinese medicine example to examine whether fewer intermediate concepts can organise the rules.
+paper-pmid-3903355:
+  summary_en: The first paper describes a herbal medicine database. The next issue carries a second paper on prescription analysis.
+paper-pmid-3910967:
+  summary_en: This 1985 paper describes a prescription consultation system. Its title identifies it as part II, following a paper on a herbal database.
+paper-doi-fe77033d96bf:
+  summary_en: This conference paper describes a Chinese medicine expert system in development and how it chooses among hypotheses and rules.
+paper-pmid-2945664:
+  summary_en: More than 30,000 record cards provided the background collection for a computer analysis of traditional uses in Magnoliidae.
+paper-pmid-3255534:
+  summary_en: The investigators used stepwise regression on 202 cases to propose a score using clinical signs and blood rheology measurements.
+paper-pmid-2576343:
+  summary_en: The authors propose using timing and amplitude ratios in cardiac and arterial traces to describe eight traditional pulse qualities.
+paper-pmid-2791165:
+  summary_en: Part II applies the earlier statistical approach to medicinal plant records in Hamamelidae and Caryophyllidae.
+paper-pmid-2268919:
+  summary_en: The study varies pressure at a wrist sensor and compares how the main wave amplitude changes across four pulse categories.
+paper-pmid-1498541:
+  summary_en: Regression and clinical grading agreed for 59 of the 63 cases compared in this study.
+paper-pmid-7902644:
+  summary_en: Experience from nine centres and analysis of more than 30,000 cases informed an early acupuncture program.
+paper-pmid-8591359:
+  summary_en: This 1995 conference record describes a postpartum nursing expert system and lists the computers and software it ran on.
+paper-pmid-8591585:
+  summary_en: The paper describes a microcomputer that reads surface sensors, compares signals from the two sides and measures them again after an output.
+paper-pmid-8591609:
+  summary_en: CHROMASSI draws on Vietnamese traditional medicine and includes point diagrams, time-based calculations and explanations of its choices.
+paper-pmid-9772589:
+  summary_en: The authors compared computer grouping with clinical labels for 163 cases and reported a chance-adjusted agreement coefficient of 0.77.
+paper-pmid-10179555:
+  summary_en: An early consultation program brings pattern identification, herbal information, acupuncture and acupressure into one teaching and reference system.
+paper-pmid-9288369:
+  summary_en: The authors digitised colour slides from 95 medical students and compared sublingual vein colour measurements with visual inspection.
+paper-pmid-9272992:
+  summary_en: The study uses robotic Doppler probes to track blood flow velocity before, during and after acupuncture in 12 healthy volunteers.
+paper-pmid-9845012:
+  summary_en: This English report of robotic transcranial Doppler monitoring in 12 healthy volunteers can be compared with the team’s German report from the previous year.
+paper-pmid-10384579:
+  summary_en: This 1998 paper introduces Chinese medicine informatics through the kinds of information the field organised and its prospects at the time.
+paper-pmid-10321052:
+  summary_en: The study illustrates continuous monitoring by recording blood flow velocity in two arteries simultaneously in two participants.
+paper-pmid-11317777:
+  summary_en: CompAc proposes an interpretation of an entered clinical presentation and lets a practitioner confirm or change it. The paper also covers training.
+paper-pmid-12575554:
+  summary_en: Colour processing and pattern recognition were used to document tongue body and coating features in 378 patients with stroke.
+paper-pmid-12086505:
+  summary_en: This database connects three-dimensional compound structures to source herbs, Latin names and medicinal parts through a query interface.
+paper-pmid-12585159:
+  summary_en: This methodological article asks how to represent loosely bounded categories in traditional Chinese medicine.
+paper-pmid-12088588:
+  summary_en: The authors used colour and shape features in three groups of eight people and report 87.5% recognition under leave-one-out evaluation.
+paper-pmid-12512788:
+  summary_en: Two assessors used the same palpation procedure in groups of 66 and 30 people. Average agreement was 80% in each round.
+paper-pmid-12512789:
+  summary_en: The study compared palpation records from 83 women and 65 men across wrist positions, pulse force and other features.
+paper-pmid-12851056:
+  summary_en: A Hong Kong postal survey received 1,036 responses. Of those respondents, 279 reported computer use in Chinese medicine practice.
+paper-pmid-12764921:
+  summary_en: This guide discusses incomplete requests and poorly defined questions encountered in searches for prior research.
+paper-doi-d12dedcf6994:
+  summary_en: TCM-SIRD was proposed to record observations from the four examinations and support an initial pattern assessment.
+paper-doi-0717c323bae1:
+  summary_en: The study explores interactive comparison of tongue colour, texture and surface features with groupings supplied by clinical experts.
+paper-doi-fc6eeca471b6:
+  summary_en: The method carries a tongue outline from one video frame to the next and uses edge information to refine it as the tongue moves.
+paper-doi-635a7c881b94:
+  summary_en: The paper organises pattern information in stages and uses a hypergraph, where one link can join multiple objects, to cluster records.
+paper-pmid-16613262:
+  summary_en: Two evaluation schemes on 1,731 cases gave test sensitivities of 72.7% and 74.2%, both below their training values.
+paper-pmid-16983926:
+  summary_en: The authors discuss subject headings alongside seven free-text approaches to finding English-language literature on Chinese medicine.
+paper-doi-49cf401fbecc:
+  summary_en: The authors use 20 colour and texture measurements to retrieve tongue images similar to a query image.
+paper-pmid-17121034:
+  summary_en: Decision trees examined which baseline observations tracked later outcomes in 397 patients across nine centres.
+paper-pmid-17186727:
+  summary_en: The study grouped 85 clinical features into five classes to compare how two literature collections describe rheumatoid arthritis.
+paper-doi-d2e365532480:
+  summary_en: The authors use colour to locate an approximate outline and then move a curve towards the boundary between tongue and surrounding regions.
+paper-pmid-17879546:
+  summary_en: This article outlines topic extraction, screening, classification and analysis for large collections of Chinese medicine literature.
+paper-pmid-17969892:
+  summary_en: The authors used 302 of 403 cases to derive pattern thresholds and set aside 101 cases for evaluation.
+paper-pmid-17990471:
+  summary_en: The paper discusses variable definition and data mining methods for selecting outcome measures in paediatric records.
+paper-doi-9320c8cba9bc:
+  summary_en: The authors select a subset of symptoms before applying a naive Bayes classifier. The conference abstract reports 96.7% accuracy.
+surv-pmid-19065904:
+  summary_en: This review surveys early uses and limitations of mining pattern and treatment records, including combinations of algorithms.
+paper-doi-cccb5e60bf83:
+  summary_en: The project reported over 10,000 classes and about 80,000 instances in a Chinese medicine ontology, along with a shared web editor.
+paper-pmid-19208167:
+  summary_en: The study searched for recurring combinations of 72 symptoms and compared the patterns with diagnoses recorded by clinicians.
+paper-pmid-18992958:
+  summary_en: The authors use different segmentation methods for high- and low-contrast sublingual images, then measure vein width and colour.
+paper-pmid-19386299:
+  summary_en: A random forest is used to assess candidate classifications in chronic gastritis records and communicate uncertainty for individual predictions.
+paper-pmid-20329609:
+  summary_en: From a survey of 1,004 cases, the researchers selected two common patterns for analysis by regression, decision trees and Bayesian networks.
+paper-doi-26b03dfa5ff1:
+  summary_en: The work separates the coating from the tongue body, starting with colour information and adjusting the boundary inside the tongue.
+paper-pmid-19747872:
+  summary_en: The study derives waveform parameters from 100 healthy participants and 88 patients and reduces redundant features before fuzzy classification.
+paper-pmid-21179744:
+  summary_en: The study used 103 visits by 88 patients to examine how Wei Zixiao documented care for diabetic peripheral neuropathy.
+paper-doi-c075b7c2b959:
+  summary_en: The TCM-PCA demonstration covers pressure control, feature extraction and the combination of measurements in a wearable pulse system.
+paper-doi-38aefe16c5d1:
+  summary_en: The proposed system records how pressure is applied and how the wrist responds, preserving both sides of a remote pulse examination.
+paper-pmid-21845200:
+  summary_en: The authors compared how pulse energy was distributed across harmonics in 30 participants with palpitations and 30 controls.
+paper-pmid-19789213:
+  summary_en: Young men had repeated recordings at three wrist locations. The authors compared signal strength and waveform measures within participants.
+paper-doi-e47ed7c483bd:
+  summary_en: The authors learn how to combine features such as colour, texture and shape for tongue image matching.
+paper-pmid-22908956:
+  summary_en: The authors measured tongue deviation in images from three groups of 25 people and examined repeatability and group discrimination.
+paper-pmid-22931752:
+  summary_en: The study built a relational database of 200 prescriptions and 402 medicinal ingredients from two Dai medicine textbooks.
+paper-pmid-23071826:
+  summary_en: A search of Korean databases and journals identified 16 trials eligible for existing reviews. The authors then recomputed the relevant analyses.
+paper-pmid-23555003:
+  summary_en: The study used 521 prescriptions and 305 herbal materials in the Korean text Bangyakhappyeon to examine links between symptoms and ingredients.
+paper-pmid-23980353:
+  summary_en: The authors compared pattern descriptions in 116 published cases of irritable bowel syndrome attributed to 46 practitioners.
+paper-pmid-24716178:
+  summary_en: The reported test accuracy of 80% came from 12 correct classifications in a test set of 15 people.
+paper-pmid-24063206:
+  summary_en: The study mapped diseases, symptoms, patterns and medicines mentioned across 3,159 publications about Shenmai injection.
+paper-pmid-24063210:
+  summary_en: The researchers extracted 677 formulas from 311 publications and examined ingredient variety, occurrence counts and combinations.
+surv-pmid-23983798:
+  summary_en: This review maps databases and computational tools for network pharmacology to two aims, interpreting known links and proposing new hypotheses.
+paper-pmid-23947955:
+  summary_en: The study examined 95,765 prescriptions for 37,386 people in Taiwan’s 2009 insurance records for urticaria.
+paper-pmid-24024094:
+  summary_en: Two pressure protocols were compared in 20 people. Four received different floating or sinking pulse classifications across protocols.
+paper-pmid-24517074:
+  summary_en: The authors examined links between symptoms, traditional interpretations and prescriptions in 153 records from Zhou Zhongying’s practice.
+paper-pmid-24280950:
+  summary_en: Eleven databases and seven Korean journals yielded 143 acupuncture trial reports, including 131 in Korean.
+paper-pmid-24877076:
+  summary_en: The authors use the Web Ontology Language to integrate several sources and distinguish explicitly recorded links from inferred ones.
+paper-pmid-25610858:
+  summary_en: The team compared 107 examination features with concepts in the Human Phenotype Ontology and examined how the observations occurred together.
+paper-pmid-25961013:
+  summary_en: The researchers compared contrast features in symmetrical tongue regions from 46 cases of hyperuricaemia and 46 controls.
+paper-pmid-25923413:
+  summary_en: After deduplication the analysis covered 366 people and 4,867 visits. The 2015 correction addresses sampling and frequencies. A 2017 notice corrects an affiliation.
+paper-pmid-26677668:
+  summary_en: The team used 123 fields to organise 34,414 entries from published writings on respiratory disorders.
+paper-pmid-26775492:
+  summary_en: The team compared sponsors, study status and missing information across 348 traditional Chinese medicine trial registrations.
+paper-pmid-26821026:
+  summary_en: The study compared electronic taste measurements with human bitterness ratings for 35 herbs and examined the influence of six outliers.
+paper-pmid-27035407:
+  summary_en: The researchers compared tongue colour, coating and moisture in 286 people with established diagnoses and 100 healthy controls.
+paper-pmid-27491238:
+  summary_en: The authors analysed the frequency and combinations of 76 points across 286 published tuina prescriptions.
+paper-pmid-27419092:
+  summary_en: The researchers photographed 32 volunteers at two stages of a menstrual cycle and compared colour in five tongue regions.
+paper-pmid-27567605:
+  summary_en: This study compared tongue findings with measurements of arterial stiffness in 140 people with type 2 diabetes.
+paper-pmid-28246538:
+  summary_en: A cardiovascular simulator was used to vary pressure, rate and the timing of reflected waves and compare the resulting pulse shapes.
+paper-pmid-28219357:
+  summary_en: The study examined herbal prescriptions before and after liver cancer diagnosis in Taiwan, counting people, individual herbs and formulas separately.
+paper-pmid-28367222:
+  summary_en: The study reviewed 308 ischaemic stroke cases and compared admission scores according to the ability to curl the tongue backwards.
+paper-pmid-28596793:
+  summary_en: After screening 189 people, the study compared two groups of 33. Redness differed according to whether the whole tongue or the body alone was measured.
+paper-pmid-28642801:
+  summary_en: The study enrolled 48 people and analysed 43, comparing tongue coating features across phases of the menstrual cycle.
+paper-pmid-28894472:
+  summary_en: The study compared regions and classifiers in a facial image collection with 581 samples in each of two groups.
+paper-pmid-29629294:
+  summary_en: A group of 247 Korean university students completed the Sasang Personality Questionnaire twice, three months apart. The authors compared scores and classifications.
+paper-pmid-29977315:
+  summary_en: The study reviewed records from 134 women to compare temperatures in seven tongue regions with tongue colour, body temperature and questionnaire scores.
+paper-pmid-30065781:
+  summary_en: The study represented 500 records as a table of present and absent features and explored dependencies between traditional pattern elements.
+paper-pmid-30602383:
+  summary_en: A radial pulse recording from one volunteer informed a compact simulator. The team then compared the output with the recorded waveform.
+paper-pmid-31083226:
+  summary_en: An automated tongue imaging system supplied nine features for comparison between 199 people with type 2 diabetes and 372 controls.
+paper-pmid-31052476:
+  summary_en: The researchers compared spectra, image texture and their combination in 224 slices of Baizhu from 28 batches across three provinces.
+paper-pmid-31192922:
+  summary_en: The study identified 12,351 people with polycystic ovary syndrome and grouped them by use of Chinese medicine services and reason for the visit.
+paper-pmid-31885653:
+  summary_en: The study used three-dimensional pulse images from 24 people to compare normal, taut and slippery pulses across time and position.
+paper-pmid-31860990:
+  summary_en: Nine tongue features were studied in 1,487 people. Age groupings differ between the abstract and the tables, so each table needs its own denominators.
+paper-pmid-31856802:
+  summary_en: TCM-Clus connects formulas, medicines and symptoms in a graph. The authors compare clustering results on pharmacopoeia entries and clinical cases.
+ds-cjim-pulmonary-2015:
+  name_en: Database of respiratory medicine in the published writings of senior Chinese medicine practitioners
+  summary_en: The authors used 123 fields to organise 34,414 entries from books spanning 1911 to 2011. These include cases, observations and accounts of experience. No complete public export was found.

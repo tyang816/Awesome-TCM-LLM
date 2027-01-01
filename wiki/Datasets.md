@@ -349,6 +349,7 @@
 - **成都中医病历片段细粒度标注语料** · `向作者申请` — 10,197 条记录是病历片段。团队标出 13 种实体，论文列出 1,104 个实体、67,799 个词元。可向通讯作者提出合理申请。 [[论文](https://doi.org/10.1186/s12911-020-1079-2)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7132896/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/32252745/)]
 - **舌象、声音与脉象联合体质辨识配套数据** · `核对发布页` — 与 2019 年同名体质研究直接关联。数据页列有下载入口，注册元数据仍保留曾经的限期开放标记。未核实是否包含原始音频、图像或波形。 [[数据集](https://data.mendeley.com/datasets/cxtph3tjsg/1)] [[DOI](https://doi.org/10.17632/cxtph3tjsg.1)] [[论文](https://doi.org/10.1016/j.eujim.2019.04.001)]
 - **TCM-PD / PTM 方剂–症状推荐集** · `文件可见` — 处方主题模型使用的症状和中药编号数据。项目说明区分原始的 98,334 首和预处理后的 33,765 首，并限定研究用途，禁止商业使用。 [[代码](https://github.com/yao8839836/PTM)] [[DOI](https://doi.org/10.1109/TKDE.2017.2787158)] [[提交目录](https://github.com/yao8839836/PTM/tree/597cf09fece58c787093212c4063c3ca9aeea633)]
+- **现代名老中医临床著作肺病数据库** · `核对发布页` — 研究团队从 1911 至 2011 年的著作中整理出 34,414 条医案、医话和经验记录，设计了 123 个字段。原刊介绍建库方法，未查到可下载的整库。 [[论文](https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=2015101186&flag=1)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/26677668/)]
 
 <a name="catalog-topic-4"></a>
 

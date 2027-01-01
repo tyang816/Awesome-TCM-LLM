@@ -163413,36 +163413,43 @@ items:
   - patent-jp5454791b2
 - id: paper-pmid-19852301
   type: resource
-  name: '[Study on the objectivity of traditional Chinese medicinal tongue inspection]'
-  title_zh: 舌象采集与特征分析怎样衔接
+  name: 中医舌诊的客观化研究
   summary_zh: 文章讨论舌象观察中采集、图像分辨和特征分析各环节怎样影响客观记录。
   tags:
   - tongue
   - research
   links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20090726&flag=1
     PubMed: https://pubmed.ncbi.nlm.nih.gov/19852301/
     Europe PMC: https://europepmc.org/article/MED/19852301
   pmid: '19852301'
-  paper_title: '[Study on the objectivity of traditional Chinese medicinal tongue inspection]'
+  paper_title: 中医舌诊的客观化研究
   authors:
-  - Rui Guo
-  - Yi-Qin Wang
-  - Jian-Jun Yan
-  first_author: Rui Guo
+  - 郭睿
+  - 王忆勤
+  - 颜建军
+  - 李福凤
+  - 燕海霞
+  - 许朝霞
+  first_author: 郭睿
   year: 2009
-  venue: Zhongguo Zhong Xi Yi Jie He Za Zhi
+  venue: 中国中西医结合杂志
   year_basis: 期刊题录年。首发时间另查出版方。
-  verified_at: '2026-12-28'
+  verified_at: '2027-01-01'
   volume: '29'
   issue: '7'
   pages: 642-645
   access: bibliographic
-  access_checked_at: '2026-12-28'
+  access_checked_at: '2027-01-01'
   license_note: Article reuse licence not verified. Check data and software terms separately.
   status: published
   related_ids:
   - person-guo-rui
   - person-wang-yiqin
+  original_title: 中医舌诊的客观化研究
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20090726&flag=1
+  indexed_title: '[Study on the objectivity of traditional Chinese medicinal tongue inspection]'
 - id: paper-pmid-22088589
   type: resource
   name: '[Study of traditional Chinese medicine pulse signals in patients with coronary heart disease based on recurrence quantification analysis]'
@@ -190460,37 +190467,41 @@ items:
   doi: 10.13703/j.0255-2930.2015.08.025
 - id: paper-pmid-19213353
   type: resource
-  name: English translation of the title of ancient Chinese medical books and documents
-  title_zh: 中医古籍书名怎样译成英文
+  name: 试论中医古籍名称的英译
   summary_zh: 文章讨论如何在英文书名中兼顾原书主题、关键术语与文化含义，适合为跨语种检索整理别名。
   tags:
   - translation
   - classical
   links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20081128&flag=1
     PubMed: https://pubmed.ncbi.nlm.nih.gov/19213353/
     Europe PMC: https://europepmc.org/article/MED/19213353
-  paper_title: English translation of the title of ancient Chinese medical books and documents
+  paper_title: 试论中医古籍名称的英译
   authors:
-  - Fang Zeng
-  - Xin Shao
-  - Pei-Hai Zhang
-  first_author: Fang Zeng
+  - 曾芳
+  - 邵欣
+  - 张培海
+  first_author: 曾芳
   year: 2008
-  venue: Zhongguo Zhong Xi Yi Jie He Za Zhi
+  venue: 中国中西医结合杂志
   year_basis: 期刊卷期年份
   publication_type: journal-article
   license_note: Bibliographic details and original notes. Consult the publisher for access and reuse conditions.
   access: public-record
-  access_checked_at: '2026-12-29'
+  access_checked_at: '2027-01-01'
   pmid: '19213353'
   volume: '28'
   issue: '11'
   pages: 1038-1039
   status: published
-  verified_at: '2026-12-29'
+  verified_at: '2027-01-01'
   related_ids:
   - paper-pmid-37235489
   - paper-doi-d75eff4d823b
+  original_title: 试论中医古籍名称的英译
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20081128&flag=1
+  indexed_title: English translation of the title of ancient Chinese medical books and documents
 - id: paper-pmid-41508219
   type: resource
   name: 基于古籍医案的痫病证治规律及有效方药发现研究
@@ -269926,3 +269937,4201 @@ items:
   - paper-pmid-35308037
   - paper-pmid-38560511
   - paper-pmid-42835142
+- id: paper-josai-kampo-01
+  type: resource
+  name: 症候パターンとそれに応じた薬剤パターンの研究
+  paper_title: 症候パターンとそれに応じた薬剤パターンの研究
+  original_title: 症候パターンとそれに応じた薬剤パターンの研究
+  original_language: ja
+  title_source: https://www.dent.meikai.ac.jp/media/library/journals/3.pdf#page=250
+  summary_zh: 研究者把症候与用药资料整理成 608 种模式，并画出了从资料表到输出结果的程序流程。
+  tags:
+  - kampo
+  - formula-analysis
+  links:
+    原刊: https://www.dent.meikai.ac.jp/media/library/journals/3.pdf#page=250
+  authors:
+  - 升水達郎
+  - 坂本守正
+  first_author: 升水達郎
+  year: 1974
+  venue: 城西歯科大学紀要
+  publication_kind: journal-article
+  volume: '3'
+  pages: 241-245
+  series_part: 1
+  related_ids:
+  - paper-josai-kampo-02
+  year_basis: 保留原刊卷期和连载编号。链接从本篇在整期 PDF 中的首页打开。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-josai-kampo-02
+  type: resource
+  name: 症候パターンとそれに応じた薬剤パターンの研究（2）
+  paper_title: 症候パターンとそれに応じた薬剤パターンの研究（2）
+  original_title: 症候パターンとそれに応じた薬剤パターンの研究（2）
+  original_language: ja
+  title_source: https://www.dent.meikai.ac.jp/media/library/journals/4-2.pdf#page=112
+  summary_zh: 作者用药物编号连接方剂与症候，整理约五万条对应组合。
+  tags:
+  - kampo
+  - formula-analysis
+  links:
+    原刊: https://www.dent.meikai.ac.jp/media/library/journals/4-2.pdf#page=112
+  authors:
+  - 升水達郎
+  - 坂本守正
+  first_author: 升水達郎
+  year: 1975
+  venue: 城西歯科大学紀要
+  publication_kind: journal-article
+  volume: '4'
+  issue: '2'
+  pages: 345-350
+  series_part: 2
+  related_ids:
+  - paper-josai-kampo-01
+  - paper-josai-kampo-03
+  year_basis: 保留原刊卷期和连载编号。链接从本篇在整期 PDF 中的首页打开。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-josai-kampo-03
+  type: resource
+  name: 症候パターンとそれに応じた薬剤パターンの研究（3）
+  paper_title: 症候パターンとそれに応じた薬剤パターンの研究（3）
+  original_title: 症候パターンとそれに応じた薬剤パターンの研究（3）
+  original_language: ja
+  title_source: https://www.dent.meikai.ac.jp/media/library/journals/5-2.pdf#page=66
+  summary_zh: 作者用寒热、虚实、燥湿三组数值描述 55 味药，展示怎样把文献分类转换成可比较的特征。
+  tags:
+  - kampo
+  - formula-analysis
+  links:
+    原刊: https://www.dent.meikai.ac.jp/media/library/journals/5-2.pdf#page=66
+  authors:
+  - 升水達郎
+  - 坂本守正
+  first_author: 升水達郎
+  year: 1976
+  venue: 城西歯科大学紀要
+  publication_kind: journal-article
+  volume: '5'
+  issue: '2'
+  pages: 247-251
+  series_part: 3
+  related_ids:
+  - paper-josai-kampo-02
+  - paper-josai-kampo-04
+  year_basis: 保留原刊卷期和连载编号。链接从本篇在整期 PDF 中的首页打开。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-josai-kampo-04
+  type: resource
+  name: 症候パターンとそれに応じた薬剤パターンの研究（4）
+  paper_title: 症候パターンとそれに応じた薬剤パターンの研究（4）
+  original_title: 症候パターンとそれに応じた薬剤パターンの研究（4）
+  original_language: ja
+  title_source: https://www.dent.meikai.ac.jp/media/library/journals/5-2.pdf#page=72
+  summary_zh: 研究把单味药的分值与两味、三味、四味组合的分值并排比较。
+  tags:
+  - kampo
+  - formula-analysis
+  links:
+    原刊: https://www.dent.meikai.ac.jp/media/library/journals/5-2.pdf#page=72
+  authors:
+  - 升水達郎
+  - 坂本守正
+  - 広瀬洋二
+  - 服部千秋
+  first_author: 升水達郎
+  year: 1976
+  venue: 城西歯科大学紀要
+  publication_kind: journal-article
+  volume: '5'
+  issue: '2'
+  pages: 253-257
+  series_part: 4
+  related_ids:
+  - paper-josai-kampo-03
+  - paper-josai-kampo-05
+  year_basis: 保留原刊卷期和连载编号。链接从本篇在整期 PDF 中的首页打开。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-josai-kampo-05
+  type: resource
+  name: 症候パターンとそれに応じた薬剤パターンの研究（5）
+  paper_title: 症候パターンとそれに応じた薬剤パターンの研究（5）
+  original_title: 症候パターンとそれに応じた薬剤パターンの研究（5）
+  original_language: ja
+  title_source: https://www.dent.meikai.ac.jp/media/library/journals/6-2.pdf#page=108
+  summary_zh: 作者从 608 个方剂中比较药对与三味组合，并为每个指标单独统计达到端点的比例。
+  tags:
+  - kampo
+  - formula-analysis
+  links:
+    原刊: https://www.dent.meikai.ac.jp/media/library/journals/6-2.pdf#page=108
+  authors:
+  - 升水達郎
+  - 坂本守正
+  first_author: 升水達郎
+  year: 1977
+  venue: 城西歯科大学紀要
+  publication_kind: journal-article
+  volume: '6'
+  issue: '2'
+  pages: 343-348
+  series_part: 5
+  related_ids:
+  - paper-josai-kampo-04
+  - paper-josai-kampo-06
+  year_basis: 保留原刊卷期和连载编号。链接从本篇在整期 PDF 中的首页打开。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-josai-kampo-06
+  type: resource
+  name: 症候パターンとそれに応じた漢方薬パターンの研究（6）―漢方方剤構成の作図への試み―
+  paper_title: 症候パターンとそれに応じた漢方薬パターンの研究（6）―漢方方剤構成の作図への試み―
+  original_title: 症候パターンとそれに応じた漢方薬パターンの研究（6）―漢方方剤構成の作図への試み―
+  original_language: ja
+  title_source: https://www.dent.meikai.ac.jp/media/library/journals/7-1.pdf#page=164
+  summary_zh: 研究者按药物共同出现的次数画出结构图，常见的药对彼此更近。
+  tags:
+  - kampo
+  - formula-analysis
+  links:
+    原刊: https://www.dent.meikai.ac.jp/media/library/journals/7-1.pdf#page=164
+  authors:
+  - 升水達郎
+  - 坂本守正
+  first_author: 升水達郎
+  year: 1978
+  venue: 城西歯科大学紀要
+  publication_kind: journal-article
+  volume: '7'
+  issue: '1'
+  pages: 157-161
+  series_part: 6
+  related_ids:
+  - paper-josai-kampo-05
+  - paper-josai-kampo-07
+  year_basis: 保留原刊卷期和连载编号。链接从本篇在整期 PDF 中的首页打开。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-josai-kampo-07
+  type: resource
+  name: 症候パターンとそれに応じた漢方薬パターンの研究（7）―漢方方剤構成の作図への試み（その2）―
+  paper_title: 症候パターンとそれに応じた漢方薬パターンの研究（7）―漢方方剤構成の作図への試み（その2）―
+  original_title: 症候パターンとそれに応じた漢方薬パターンの研究（7）―漢方方剤構成の作図への試み（その2）―
+  original_language: ja
+  title_source: https://www.dent.meikai.ac.jp/media/library/journals/8-3.pdf#page=90
+  summary_zh: 这一篇把方剂图中距离最近的组合标为核心，再比较外围药物的位置。
+  tags:
+  - kampo
+  - formula-analysis
+  links:
+    原刊: https://www.dent.meikai.ac.jp/media/library/journals/8-3.pdf#page=90
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/297504/
+  pmid: '297504'
+  authors:
+  - 升水達郎
+  - 坂本守正
+  - 松本京子
+  first_author: 升水達郎
+  year: 1979
+  venue: 城西歯科大学紀要
+  publication_kind: journal-article
+  volume: '8'
+  issue: '3'
+  pages: 343-347
+  indexed_title: 'A study of symptom patterns and of the corresponding patterns of medicine in traditional Chinese medicine: application to EDP (7) (author''s transl)'
+  series_part: 7
+  related_ids:
+  - paper-josai-kampo-06
+  - paper-josai-kampo-08
+  year_basis: 保留原刊卷期和连载编号。链接从本篇在整期 PDF 中的首页打开。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-josai-kampo-08
+  type: resource
+  name: 症候パターンとそれに応じた漢方薬パターンの研究（8）―漢方方剤構成の作図への試み（その3）―
+  paper_title: 症候パターンとそれに応じた漢方薬パターンの研究（8）―漢方方剤構成の作図への試み（その3）―
+  original_title: 症候パターンとそれに応じた漢方薬パターンの研究（8）―漢方方剤構成の作図への試み（その3）―
+  original_language: ja
+  title_source: https://www.dent.meikai.ac.jp/media/library/journals/8-3.pdf#page=96
+  summary_zh: 作者把相似方剂的结构图放在一起，比较药物位置变化与古籍症候描述之间的联系。
+  tags:
+  - kampo
+  - formula-analysis
+  links:
+    原刊: https://www.dent.meikai.ac.jp/media/library/journals/8-3.pdf#page=96
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/297505/
+  pmid: '297505'
+  authors:
+  - 升水達郎
+  - 坂本守正
+  - 松本京子
+  first_author: 升水達郎
+  year: 1979
+  venue: 城西歯科大学紀要
+  publication_kind: journal-article
+  volume: '8'
+  issue: '3'
+  pages: 349-352
+  indexed_title: 'A study of symptom patterns and of the corresponding patterns of medicine in traditional Chinese medicine: application to EDP (8) (author''s transl)'
+  series_part: 8
+  related_ids:
+  - paper-josai-kampo-07
+  - paper-josai-kampo-09
+  year_basis: 保留原刊卷期和连载编号。链接从本篇在整期 PDF 中的首页打开。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-josai-kampo-10
+  type: resource
+  name: 症候パターンとそれに応じた漢方薬パターンの研究（10）―血傷用薬と血分用薬の区分―
+  paper_title: 症候パターンとそれに応じた漢方薬パターンの研究（10）―血傷用薬と血分用薬の区分―
+  original_title: 症候パターンとそれに応じた漢方薬パターンの研究（10）―血傷用薬と血分用薬の区分―
+  original_language: ja
+  title_source: https://www.dent.meikai.ac.jp/media/library/journals/9-1.pdf#page=94
+  summary_zh: 作者从 608 个方剂里取出 64 个，比较两套传统分类中药物的使用分布。
+  tags:
+  - kampo
+  - formula-analysis
+  links:
+    原刊: https://www.dent.meikai.ac.jp/media/library/journals/9-1.pdf#page=94
+  authors:
+  - 升水達郎
+  - 坂本守正
+  - 四方英夫
+  first_author: 升水達郎
+  year: 1980
+  venue: 城西歯科大学紀要
+  publication_kind: journal-article
+  volume: '9'
+  issue: '1'
+  pages: 91-94
+  series_part: 10
+  related_ids:
+  - paper-josai-kampo-09
+  - paper-josai-kampo-11
+  year_basis: 保留原刊卷期和连载编号。链接从本篇在整期 PDF 中的首页打开。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-josai-kampo-09
+  type: resource
+  name: 症候パターンとそれに応じた漢方薬パターンの研究（9）―S.V. のグラフ化の試み―
+  paper_title: 症候パターンとそれに応じた漢方薬パターンの研究（9）―S.V. のグラフ化の試み―
+  original_title: 症候パターンとそれに応じた漢方薬パターンの研究（9）―S.V. のグラフ化の試み―
+  original_language: ja
+  title_source: https://www.dent.meikai.ac.jp/media/library/journals/9-2.pdf#page=114
+  summary_zh: 作者把特性值转换为距离，再用树状图把药物分成 12 组。
+  tags:
+  - kampo
+  - formula-analysis
+  links:
+    原刊: https://www.dent.meikai.ac.jp/media/library/journals/9-2.pdf#page=114
+  authors:
+  - 升水達郎
+  - 坂本守正
+  - 四方英夫
+  first_author: 升水達郎
+  year: 1980
+  venue: 城西歯科大学紀要
+  publication_kind: journal-article
+  volume: '9'
+  issue: '2'
+  pages: 251-255
+  series_part: 9
+  related_ids:
+  - paper-josai-kampo-08
+  - paper-josai-kampo-10
+  year_basis: 保留原刊卷期和连载编号。链接从本篇在整期 PDF 中的首页打开。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-7304496
+  type: resource
+  name: 'Oriental Medicine: "A Computerized Study of Complex Recipes and Their Components: Analysis of Recipes Intended to Cure Certain Diseases"'
+  paper_title: 'Oriental Medicine: "A Computerized Study of Complex Recipes and Their Components: Analysis of Recipes Intended to Cure Certain Diseases"'
+  original_title: 'Oriental Medicine: "A Computerized Study of Complex Recipes and Their Components: Analysis of Recipes Intended to Cure Certain Diseases"'
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/7304496/
+  summary_zh: 作者把方剂按所针对的疾病分成十组，分别查找在组内反复出现的植物。
+  tags:
+  - herbal-medicine
+  - data-mining
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/7304496/
+    DOI: https://doi.org/10.1142/s0192415x81000056
+  doi: 10.1142/s0192415x81000056
+  pmid: '7304496'
+  authors:
+  - I I Brekhman
+  - M A Grinevitch
+  first_author: I I Brekhman
+  year: 1981
+  venue: The American Journal of Chinese Medicine
+  publication_kind: journal-article
+  volume: '9'
+  issue: '1'
+  pages: 34-38
+  related_ids:
+  - paper-pmid-7345918
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-7345918
+  type: resource
+  name: 'Oriental Medicine: "A Computerized Study of Complex Recipes and Their Components: Herbs Most Frequently Used in Traditional Japanese and Korean Medicine"'
+  paper_title: 'Oriental Medicine: "A Computerized Study of Complex Recipes and Their Components: Herbs Most Frequently Used in Traditional Japanese and Korean Medicine"'
+  original_title: 'Oriental Medicine: "A Computerized Study of Complex Recipes and Their Components: Herbs Most Frequently Used in Traditional Japanese and Korean Medicine"'
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/7345918/
+  summary_zh: 研究从 558 张处方中整理出 663 种植物，用四类指标选出 92 种重点比较。
+  tags:
+  - herbal-medicine
+  - data-mining
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/7345918/
+    DOI: https://doi.org/10.1142/s0192415x81000172
+  doi: 10.1142/s0192415x81000172
+  pmid: '7345918'
+  authors:
+  - I I Brekhman
+  - M A Grinevitch
+  - K B Kyu
+  first_author: I I Brekhman
+  year: 1981
+  venue: The American Journal of Chinese Medicine
+  publication_kind: journal-article
+  volume: '9'
+  issue: '2'
+  pages: 134-143
+  related_ids:
+  - paper-pmid-7053019
+  - paper-pmid-7304496
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-7053019
+  type: resource
+  name: 'Oriental medicine: a computerized study of complex recipes and their components: analysis of prescriptions used in the traditional medicine of Japan and Korea'
+  paper_title: 'Oriental medicine: a computerized study of complex recipes and their components: analysis of prescriptions used in the traditional medicine of Japan and Korea'
+  original_title: 'Oriental medicine: a computerized study of complex recipes and their components: analysis of prescriptions used in the traditional medicine of Japan and Korea'
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/7053019/
+  summary_zh: 研究分别整理中国 158 张、韩国 204 张和日本 196 张处方，比较复方中不同成分怎样组合。
+  tags:
+  - herbal-medicine
+  - data-mining
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/7053019/
+    DOI: https://doi.org/10.1142/s0192415x81000263
+  doi: 10.1142/s0192415x81000263
+  pmid: '7053019'
+  authors:
+  - I I Brekhman
+  - M A Grinevitch
+  first_author: I I Brekhman
+  year: 1981
+  venue: The American Journal of Chinese Medicine
+  publication_kind: journal-article
+  volume: '9'
+  issue: '3'
+  pages: 197-204
+  related_ids:
+  - paper-pmid-7345918
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-josai-kampo-11
+  type: resource
+  name: 症候パターンとそれに応じた漢方薬パターンの研究（電算機による）（11）―系統的鑑別へのアプローチ―
+  paper_title: 症候パターンとそれに応じた漢方薬パターンの研究（電算機による）（11）―系統的鑑別へのアプローチ―
+  original_title: 症候パターンとそれに応じた漢方薬パターンの研究（電算機による）（11）―系統的鑑別へのアプローチ―
+  original_language: ja
+  title_source: https://www.dent.meikai.ac.jp/media/library/journals/10-2.pdf#page=72
+  summary_zh: 作者给 44 个症候编号，再用矩阵比较同一情境下不同方剂的描述。
+  tags:
+  - kampo
+  - formula-analysis
+  links:
+    原刊: https://www.dent.meikai.ac.jp/media/library/journals/10-2.pdf#page=72
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/6756516/
+  pmid: '6756516'
+  authors:
+  - 升水達郎
+  - 野口允
+  - 坂本守正
+  first_author: 升水達郎
+  year: 1981
+  venue: 城西歯科大学紀要
+  publication_kind: journal-article
+  volume: '10'
+  issue: '2'
+  pages: 281-286
+  indexed_title: 'Symptom patterns and their corresponding patterns in kanpo (traditional Chinese) medicine: application to electronic data processing (II). Approach to systematic diagnosis'
+  series_part: 11
+  related_ids:
+  - paper-josai-kampo-10
+  year_basis: 保留原刊卷期和连载编号。链接从本篇在整期 PDF 中的首页打开。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-7167805
+  type: resource
+  name: On analysis of sphygmogram
+  paper_title: On analysis of sphygmogram
+  original_title: On analysis of sphygmogram
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/7167805/
+  summary_zh: 研究用数学模型分析动脉弹性、血液黏度和阻力变化怎样影响桡动脉压力波形。
+  tags:
+  - pulse
+  - signal-processing
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/7167805/
+  pmid: '7167805'
+  authors:
+  - Z R Liu
+  - X X Li
+  first_author: Z R Liu
+  year: 1982
+  venue: Scientia Sinica. Series B
+  publication_kind: journal-article
+  volume: '25'
+  issue: '12'
+  pages: 1286-1295
+  date: '1982.12'
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-6235962
+  type: resource
+  name: 60例急性心肌梗塞舌象分析
+  paper_title: 60例急性心肌梗塞舌象分析
+  original_title: 60例急性心肌梗塞舌象分析
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=19840411&flag=1
+  summary_zh: 研究记录 60 例急性心肌梗塞患者不同时期的舌苔外观，可用于了解数字舌诊以前怎样描述变化。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=19840411&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/6235962/
+  pmid: '6235962'
+  authors:
+  - 陈可冀
+  - 钱振淮
+  - 张问渠
+  - 赵孟华
+  first_author: 陈可冀
+  year: 1984
+  venue: 中西医结合杂志
+  publication_kind: journal-article
+  volume: '4'
+  issue: '4'
+  pages: 212-213,196
+  date: '1984.04'
+  indexed_title: Analysis of tongue features in 60 cases of acute myocardial infarction
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-6240330
+  type: resource
+  name: 中医辨证分型高血压病人的血流动力学状态及寸口关部脉搏图
+  paper_title: 中医辨证分型高血压病人的血流动力学状态及寸口关部脉搏图
+  original_title: 中医辨证分型高血压病人的血流动力学状态及寸口关部脉搏图
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=19841019&flag=1
+  summary_zh: 这项早期研究同步记录循环指标和腕部脉搏图，发现不同证型间的脉图参数差别较小。
+  tags:
+  - pulse
+  - signal-processing
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=19841019&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/6240330/
+  pmid: '6240330'
+  authors:
+  - 王强
+  - 傅骢远
+  first_author: 王强
+  year: 1984
+  venue: 中西医结合杂志
+  publication_kind: journal-article
+  volume: '4'
+  issue: '10'
+  pages: 610-614,580
+  date: '1984.10'
+  indexed_title: Hemodynamics and radial sphygmogram in hypertensive patients with different pathological conditions based on the differentiation of symptoms according to traditional Chinese medicine
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-21869296
+  type: resource
+  name: Conceptual Clustering in Knowledge Organization
+  paper_title: Conceptual Clustering in Knowledge Organization
+  original_title: Conceptual Clustering in Knowledge Organization
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/21869296/
+  summary_zh: 作者把专家规则按相似程度归类，在中医实例中检验能否用少量中间概念重整复杂的规则。
+  tags:
+  - knowledge-representation
+  - clustering
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/21869296/
+    DOI: https://doi.org/10.1109/tpami.1985.4767706
+  doi: 10.1109/tpami.1985.4767706
+  pmid: '21869296'
+  authors:
+  - Y Cheng
+  - K S Fu
+  first_author: Y Cheng
+  year: 1985
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  publication_kind: journal-article
+  volume: '7'
+  issue: '5'
+  pages: 592-598
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-3903355
+  type: resource
+  name: An approach to advanced computer-based information retrieval in the field of traditional Chinese medicine. I. Making a data base in the field of Chinese herbal medicine
+  paper_title: An approach to advanced computer-based information retrieval in the field of traditional Chinese medicine. I. Making a data base in the field of Chinese herbal medicine
+  original_title: An approach to advanced computer-based information retrieval in the field of traditional Chinese medicine. I. Making a data base in the field of Chinese herbal medicine
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/3903355/
+  summary_zh: 1985 年刊出的第一篇介绍中药数据库建设。同年下一期刊出以处方分析为主题的第二篇。
+  tags:
+  - herbal-medicine
+  - database
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/3903355/
+  pmid: '3903355'
+  authors:
+  - S Tani
+  - Y Akahori
+  first_author: S Tani
+  year: 1985
+  venue: Journal of Traditional Chinese Medicine
+  publication_kind: journal-article
+  volume: '5'
+  issue: '2'
+  pages: 107-114
+  date: '1985.06'
+  related_ids:
+  - paper-pmid-3910967
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-3910967
+  type: resource
+  name: A consultation system for the analysis of a prescription. II. Building an expert system in the field of traditional Chinese medicine
+  paper_title: A consultation system for the analysis of a prescription. II. Building an expert system in the field of traditional Chinese medicine
+  original_title: A consultation system for the analysis of a prescription. II. Building an expert system in the field of traditional Chinese medicine
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/3910967/
+  summary_zh: 作者在 1985 年介绍处方分析咨询系统。原题标为第二篇，之前一期讨论中药数据库。
+  tags:
+  - expert-system
+  - reasoning
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/3910967/
+  pmid: '3910967'
+  authors:
+  - S Tani
+  - Y W Wang
+  - Y Akahori
+  first_author: S Tani
+  year: 1985
+  venue: Journal of Traditional Chinese Medicine
+  publication_kind: journal-article
+  volume: '5'
+  issue: '3'
+  pages: 201-210
+  date: '1985.09'
+  related_ids:
+  - paper-pmid-3903355
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-doi-fe77033d96bf
+  type: resource
+  name: An Expert System For Diagnosis In Traditional Chinese Medicine
+  paper_title: An Expert System For Diagnosis In Traditional Chinese Medicine
+  original_title: An Expert System For Diagnosis In Traditional Chinese Medicine
+  original_language: en
+  title_source: https://doi.org/10.1117/12.964162
+  summary_zh: 这份会议论文介绍一个研发中的中医专家系统，讨论如何在多个假设和推理规则之间作选择。
+  tags:
+  - expert-system
+  - reasoning
+  links:
+    DOI: https://doi.org/10.1117/12.964162
+  doi: 10.1117/12.964162
+  authors:
+  - Tao Li
+  - Luyuan Fang
+  - Gordon Stokes
+  first_author: Tao Li
+  year: 1986
+  venue: Proceedings of SPIE · Applications of Artificial Intelligence III
+  publication_kind: conference-paper
+  volume: '635'
+  pages: '464'
+  date: 1986.03.26
+  year_basis: 按会议录的出版年份著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-2945664
+  type: resource
+  name: 中国药用植物传统疗效的计算机统计分析Ⅰ木兰亚纲
+  paper_title: 中国药用植物传统疗效的计算机统计分析Ⅰ木兰亚纲
+  original_title: 中国药用植物传统疗效的计算机统计分析Ⅰ木兰亚纲
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=19860436&flag=1
+  summary_zh: 研究团队从各地收集的三万多张药用植物记录卡入手，用计算机比较木兰亚纲各分类群的传统用途。
+  tags:
+  - herbal-medicine
+  - data-mining
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=19860436&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/2945664/
+  pmid: '2945664'
+  authors:
+  - 肖培根
+  - 王立为
+  - 吕双进
+  - 仇桂生
+  - 孙靖
+  first_author: 肖培根
+  year: 1986
+  venue: 中西医结合杂志
+  publication_kind: journal-article
+  volume: '6'
+  issue: '4'
+  pages: 253-256,197,200
+  date: '1986.04'
+  indexed_title: Statistical analysis of ethnopharmacologic data on Chinese medicinal plants using an electronic computer I. Magnoliidae
+  related_ids:
+  - paper-pmid-12086505
+  - paper-pmid-2791165
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-3255534
+  type: resource
+  name: 血瘀证诊断标准的研究
+  paper_title: 血瘀证诊断标准的研究
+  original_title: 血瘀证诊断标准的研究
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=19881002&flag=1
+  summary_zh: 研究用 202 例资料比较症状、体征与血液流变学指标，再用逐步回归提出血瘀证评分方法。
+  tags:
+  - medical-records
+  - standards
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=19881002&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/3255534/
+  pmid: '3255534'
+  authors:
+  - 王阶
+  - 陈可冀
+  - 翁维良
+  - 钱振淮
+  - 王怡
+  - 刘剑刚
+  - 葛争艳
+  first_author: 王阶
+  year: 1988
+  venue: 中西医结合杂志
+  publication_kind: journal-article
+  volume: '8'
+  issue: '10'
+  pages: 585-587,589,580
+  date: '1988.10'
+  indexed_title: Research on the diagnostic criteria of the blood-stasis symptom-complex
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-2576343
+  type: resource
+  name: The Arterial Pulse Analyzer as A Potential Replacement for Manual Pulse Palpation in Oriental Medicine
+  paper_title: The Arterial Pulse Analyzer as A Potential Replacement for Manual Pulse Palpation in Oriental Medicine
+  original_title: The Arterial Pulse Analyzer as A Potential Replacement for Manual Pulse Palpation in Oriental Medicine
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/2576343/
+  summary_zh: 作者尝试用心电和动脉压力波形中的时间、幅度比例描述八种传统脉象。
+  tags:
+  - pulse
+  - signal-processing
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/2576343/
+    DOI: https://doi.org/10.3727/036012989816358380
+  doi: 10.3727/036012989816358380
+  pmid: '2576343'
+  authors:
+  - K Shinohara
+  - M F Gilula
+  first_author: K Shinohara
+  year: 1989
+  venue: 'Acupuncture &amp; Electro-Therapeutics Research: International Journal of Integrated Medicine'
+  publication_kind: journal-article
+  volume: '14'
+  issue: 3-4
+  pages: 235-252
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-2791165
+  type: resource
+  name: 中国药用植物传统疗效计算机统计分析 Ⅱ金缕梅亚纲及石竹亚纲
+  paper_title: 中国药用植物传统疗效计算机统计分析 Ⅱ金缕梅亚纲及石竹亚纲
+  original_title: 中国药用植物传统疗效计算机统计分析 Ⅱ金缕梅亚纲及石竹亚纲
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=19890727&flag=1
+  summary_zh: 第二篇沿用前文的统计办法，比较金缕梅亚纲和石竹亚纲中药用植物的记录分布。
+  tags:
+  - herbal-medicine
+  - data-mining
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=19890727&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/2791165/
+  pmid: '2791165'
+  authors:
+  - 肖培根
+  - 王立为
+  - 仇佳生
+  - 孙靖
+  first_author: 肖培根
+  year: 1989
+  venue: 中西医结合杂志
+  publication_kind: journal-article
+  volume: '9'
+  issue: '7'
+  pages: 429-432,390
+  date: '1989.07'
+  indexed_title: Statistical analysis of ethnopharmacologic data based on Chinese medicinal plants using a computer (II) Hamamelidae and Caryophyllidae
+  related_ids:
+  - paper-pmid-2945664
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-2268919
+  type: resource
+  name: 脉诊浮、沉、虚、实的客观指标探讨
+  paper_title: 脉诊浮、沉、虚、实的客观指标探讨
+  original_title: 脉诊浮、沉、虚、实的客观指标探讨
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=19901011&flag=1
+  summary_zh: 研究改变施加在传感器上的压力，比较四类脉象的主波幅怎样随压力变化。
+  tags:
+  - pulse
+  - signal-processing
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=19901011&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/2268919/
+  pmid: '2268919'
+  authors:
+  - 傅骢远
+  first_author: 傅骢远
+  year: 1990
+  venue: 中西医结合杂志
+  publication_kind: journal-article
+  volume: '10'
+  issue: '10'
+  pages: 603-605,581,582
+  date: '1990.10'
+  indexed_title: An approach to objective indexes for differentiating floating, sunken, feeble and forceful pulses in traditional Chinese medicine
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-1498541
+  type: resource
+  name: 电脑多项指标分析对病毒性肝炎血瘀证的诊断研究——附63例病例分析
+  paper_title: 电脑多项指标分析对病毒性肝炎血瘀证的诊断研究——附63例病例分析
+  original_title: 电脑多项指标分析对病毒性肝炎血瘀证的诊断研究——附63例病例分析
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=19920408&flag=1
+  summary_zh: 作者用 63 例资料把回归分级与临床辨证逐例比较，其中 59 例结果一致。
+  tags:
+  - pattern-classification
+  - machine-learning
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=19920408&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/1498541/
+  pmid: '1498541'
+  authors:
+  - 刘健生
+  - 魏贻宁
+  - 庄清治
+  - 朱琪
+  - 毕庶芝
+  - 李勤光
+  first_author: 刘健生
+  year: 1992
+  venue: 中国中西医结合杂志
+  publication_kind: journal-article
+  volume: '12'
+  issue: '4'
+  pages: 213-215,196
+  date: '1992.04'
+  indexed_title: Diagnosis on blood stasis in viral hepatitis by computer multi-criteria analysis--an analysis of 63 cases
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-7902644
+  type: resource
+  name: Computerized acupuncture medical system
+  paper_title: Computerized acupuncture medical system
+  original_title: Computerized acupuncture medical system
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/7902644/
+  summary_zh: 九个中心的经验和三万余份病例为研究团队编写针灸处方程序提供了依据。
+  tags:
+  - expert-system
+  - acupuncture
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/7902644/
+    DOI: https://doi.org/10.3727/036012993816357539
+  doi: 10.3727/036012993816357539
+  pmid: '7902644'
+  authors:
+  - V P Lisenyuk
+  - I Z Samosyuk
+  - R A Yakupov
+  first_author: V P Lisenyuk
+  year: 1993
+  venue: Acupuncture &amp; Electro-Therapeutics Research
+  publication_kind: journal-article
+  volume: '18'
+  issue: '2'
+  pages: 97-101
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-8591359
+  type: resource
+  name: Traditional Chinese medicine (TCM) expert system in postpartum nursing
+  paper_title: Traditional Chinese medicine (TCM) expert system in postpartum nursing
+  original_title: Traditional Chinese medicine (TCM) expert system in postpartum nursing
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/8591359/
+  summary_zh: 这份 1995 年的会议记录介绍产后护理专家系统，并列出当时运行程序所需的软硬件。
+  tags:
+  - expert-system
+  - reasoning
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/8591359/
+  pmid: '8591359'
+  authors:
+  - P Y Shi
+  first_author: P Y Shi
+  year: 1995
+  venue: MEDINFO
+  publication_kind: conference-paper
+  volume: 8 Pt 2
+  pages: '1032'
+  year_basis: 按会议录的出版年份著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-8591585
+  type: resource
+  name: The design and application of microcomputer human body information balance diagnosis and treatment instrument
+  paper_title: The design and application of microcomputer human body information balance diagnosis and treatment instrument
+  original_title: The design and application of microcomputer human body information balance diagnosis and treatment instrument
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/8591585/
+  summary_zh: 作者介绍用微机接收体表传感器信号、分析左右差异并再次读取信号的仪器设计。
+  tags:
+  - acupuncture
+  - measurement
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/8591585/
+  pmid: '8591585'
+  authors:
+  - Y Tengxiang
+  - Z Zequn
+  - D Yilin
+  first_author: Y Tengxiang
+  year: 1995
+  venue: MEDINFO
+  publication_kind: conference-paper
+  volume: 8 Pt 2
+  pages: '913'
+  year_basis: 按会议录的出版年份著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-8591609
+  type: resource
+  name: 'CHROMASSI: a therapy advice system based on chrono-massage and acupression using the method of ZiWuLiuZhu'
+  paper_title: 'CHROMASSI: a therapy advice system based on chrono-massage and acupression using the method of ZiWuLiuZhu'
+  original_title: 'CHROMASSI: a therapy advice system based on chrono-massage and acupression using the method of ZiWuLiuZhu'
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/8591609/
+  summary_zh: CHROMASSI 收录越南传统医学资料，可展示穴位图、按时间计算，并解释选择的依据。
+  tags:
+  - expert-system
+  - acupuncture
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/8591609/
+  pmid: '8591609'
+  authors:
+  - H P Nguyen
+  - D L Le
+  - Q M Tran
+  - V T Nguyen
+  - N O Nguyen
+  first_author: H P Nguyen
+  year: 1995
+  venue: MEDINFO
+  publication_kind: conference-paper
+  volume: 8 Pt 2
+  pages: '998'
+  year_basis: 按会议录的出版年份著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-9772589
+  type: resource
+  name: 计算机模式识别法对类风湿性关节炎中医证候判断与常规临床判断的比较
+  paper_title: 计算机模式识别法对类风湿性关节炎中医证候判断与常规临床判断的比较
+  original_title: 计算机模式识别法对类风湿性关节炎中医证候判断与常规临床判断的比较
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=19961210&flag=1
+  summary_zh: 研究比较 163 例资料的计算机分组和临床辨证结果，报告扣除偶然一致因素后的 Kappa 系数为 0.77。
+  tags:
+  - pattern-classification
+  - machine-learning
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=19961210&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/9772589/
+  pmid: '9772589'
+  authors:
+  - 邓兆智
+  - 何羿婷
+  - 余煜棉
+  first_author: 邓兆智
+  year: 1996
+  venue: 中国中西医结合杂志
+  publication_kind: journal-article
+  volume: '16'
+  issue: '12'
+  pages: 727-729
+  date: '1996.12'
+  indexed_title: Comparison between two diagnostic methods of computer's mathematic model and clinical diagnosis on TCM syndromes of rheumatoid arthritis
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-10179555
+  type: resource
+  name: A consultation system integrating Chinese medical practice in herbaltherapy, acupuncture and acupressure
+  paper_title: A consultation system integrating Chinese medical practice in herbaltherapy, acupuncture and acupressure
+  original_title: A consultation system integrating Chinese medical practice in herbaltherapy, acupuncture and acupressure
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/10179555/
+  summary_zh: 早期咨询程序将辨证、草药、针灸和按压资料组织在一起，并考虑教学用途。
+  tags:
+  - expert-system
+  - reasoning
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/10179555/
+  pmid: '10179555'
+  authors:
+  - A Raclariu
+  - S Alecu
+  - M Loghin
+  - L Serbu
+  first_author: A Raclariu
+  year: 1997
+  venue: Studies in Health Technology and Informatics
+  publication_kind: journal-article
+  volume: 43 Pt A
+  pages: 285-289
+  related_ids:
+  - paper-pmid-11317777
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-9288369
+  type: resource
+  name: Computerized Color Analysis of "Xue Yu" (Blood Stasis) in the Sublingual Vein Using a New Technology
+  paper_title: Computerized Color Analysis of "Xue Yu" (Blood Stasis) in the Sublingual Vein Using a New Technology
+  original_title: Computerized Color Analysis of "Xue Yu" (Blood Stasis) in the Sublingual Vein Using a New Technology
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/9288369/
+  summary_zh: 研究扫描 95 名医学生的舌部彩色幻灯片，比较舌下静脉的颜色分量与人工观察结果。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/9288369/
+    DOI: https://doi.org/10.1142/S0192415X97000251
+  doi: 10.1142/S0192415X97000251
+  pmid: '9288369'
+  authors:
+  - M Takeichi
+  - T Sato
+  first_author: M Takeichi
+  year: 1997
+  venue: The American Journal of Chinese Medicine
+  publication_kind: journal-article
+  volume: '25'
+  issue: '2'
+  pages: 213-219
+  related_ids:
+  - paper-pmid-12088588
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-9272992
+  type: resource
+  name: Transkranielle Doppler-Sonographie - Robotergesteuerte Sonden zur Quantifizierung des Einflusses der Akupunktur
+  paper_title: Transkranielle Doppler-Sonographie - Robotergesteuerte Sonden zur Quantifizierung des Einflusses der Akupunktur
+  original_title: Transkranielle Doppler-Sonographie - Robotergesteuerte Sonden zur Quantifizierung des Einflusses der Akupunktur
+  original_language: de
+  title_source: https://pubmed.ncbi.nlm.nih.gov/9272992/
+  summary_zh: 研究用自动定位的多普勒探头，连续观察 12 名健康志愿者在针刺前、中、后的血流速度。
+  tags:
+  - acupuncture
+  - measurement
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/9272992/
+    DOI: https://doi.org/10.1515/bmte.1997.42.5.116
+  doi: 10.1515/bmte.1997.42.5.116
+  pmid: '9272992'
+  authors:
+  - G Litscher
+  - G Schwarz
+  - A Sandner-Kiesling
+  - I Hadolt
+  first_author: G Litscher
+  year: 1997
+  venue: Biomedizinische Technik/Biomedical Engineering
+  publication_kind: journal-article
+  volume: '42'
+  issue: '5'
+  pages: 116-122
+  date: '1997.05'
+  indexed_title: Transcranial Doppler ultrasound--robotics-controlled transducers for quantifying the effect of acupuncture
+  related_ids:
+  - paper-pmid-10321052
+  - paper-pmid-9845012
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-9845012
+  type: resource
+  name: Robotic Transcranial Doppler Sonography Probes and Acupuncture
+  paper_title: Robotic Transcranial Doppler Sonography Probes and Acupuncture
+  original_title: Robotic Transcranial Doppler Sonography Probes and Acupuncture
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/9845012/
+  summary_zh: 这篇英文报告记录了 12 名健康志愿者的经颅多普勒测量，与同一团队前一年的德文报告可对读。
+  tags:
+  - acupuncture
+  - measurement
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/9845012/
+    DOI: https://doi.org/10.3109/00207459809000645
+  doi: 10.3109/00207459809000645
+  pmid: '9845012'
+  authors:
+  - G Litscher
+  - G Schwarz
+  - A Sandner-Kiesling
+  - I Hadolt
+  first_author: G Litscher
+  year: 1998
+  venue: International Journal of Neuroscience
+  publication_kind: journal-article
+  volume: '95'
+  issue: 1-2
+  pages: 1-15
+  related_ids:
+  - paper-pmid-10321052
+  - paper-pmid-9272992
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-10384579
+  type: resource
+  name: Present situation and characteristics of Traditional Chinese Medical Informatics (TCMI)
+  paper_title: Present situation and characteristics of Traditional Chinese Medical Informatics (TCMI)
+  original_title: Present situation and characteristics of Traditional Chinese Medical Informatics (TCMI)
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/10384579/
+  summary_zh: 这篇 1998 年的短文从信息分类入手，讨论中医药信息学当时研究什么、未来可能怎样发展。
+  tags:
+  - information-retrieval
+  - literature
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/10384579/
+  pmid: '10384579'
+  authors:
+  - S Cheng
+  - H Jinyan
+  - H Huamei
+  - Y Benlin
+  first_author: S Cheng
+  year: 1998
+  venue: Studies in Health Technology and Informatics
+  publication_kind: journal-article
+  volume: 52 Pt 2
+  pages: 841-844
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-10321052
+  type: resource
+  name: 'Computerkontrollierte Akupunktur®: Eine neue Konstruktion zur simultanen und kontinuierlichen Erfassung der Blutflußgeschwindigkeit in der A. supratrochlearis und der A. cerebri media'
+  paper_title: 'Computerkontrollierte Akupunktur®: Eine neue Konstruktion zur simultanen und kontinuierlichen Erfassung der Blutflußgeschwindigkeit in der A. supratrochlearis und der A. cerebri media'
+  original_title: 'Computerkontrollierte Akupunktur®: Eine neue Konstruktion zur simultanen und kontinuierlichen Erfassung der Blutflußgeschwindigkeit in der A. supratrochlearis und der A. cerebri media'
+  original_language: de
+  title_source: https://pubmed.ncbi.nlm.nih.gov/10321052/
+  summary_zh: 研究在两名受试者身上同步测量两条动脉的血流速度，借此展示一套连续监测装置。
+  tags:
+  - acupuncture
+  - measurement
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/10321052/
+    DOI: https://doi.org/10.1515/bmte.1999.44.3.58
+  doi: 10.1515/bmte.1999.44.3.58
+  pmid: '10321052'
+  authors:
+  - G Litscher
+  - N H Yang
+  - G Schwarz
+  - L Wang
+  first_author: G Litscher
+  year: 1999
+  venue: Biomedizinische Technik/Biomedical Engineering
+  publication_kind: journal-article
+  volume: '44'
+  issue: '3'
+  pages: 58-63
+  date: '1999.03'
+  indexed_title: Computer-controlled acupuncture. A new construction for simultaneous measurement of blood flow velocity of the supratrochlear and middle cerebral arteries
+  related_ids:
+  - paper-pmid-9272992
+  - paper-pmid-9845012
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-11317777
+  type: resource
+  name: CompAc information system for traditional Chinese medicine
+  paper_title: CompAc information system for traditional Chinese medicine
+  original_title: CompAc information system for traditional Chinese medicine
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/11317777/
+  summary_zh: CompAc 根据录入的表现给出初步判断，使用者可以确认或修改结果。论文还讨论了它在教学中的用途。
+  tags:
+  - expert-system
+  - reasoning
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/11317777/
+  pmid: '11317777'
+  authors:
+  - A Radu
+  - C S Alecu
+  - A Raclariu
+  - L Nanu
+  - M Loghin
+  - E Stanciu
+  - A Necula
+  - C Ionescu-Tirgoviste
+  - V Patrugan
+  first_author: A Radu
+  year: 2001
+  venue: Studies in Health Technology and Informatics
+  publication_kind: journal-article
+  volume: '81'
+  pages: 401-403
+  related_ids:
+  - paper-pmid-10179555
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-12575554
+  type: resource
+  name: 中风病舌诊定量研究
+  paper_title: 中风病舌诊定量研究
+  original_title: 中风病舌诊定量研究
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20010914&flag=1
+  summary_zh: 研究用彩色图像处理和模式识别记录 378 例中风患者的舌质与舌苔，并比较颜色分量。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20010914&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/12575554/
+  pmid: '12575554'
+  authors:
+  - 崔敏圭
+  - 顼宝玉
+  - 黄世敬
+  first_author: 崔敏圭
+  year: 2001
+  venue: 中国中西医结合杂志
+  publication_kind: journal-article
+  volume: '21'
+  issue: '9'
+  pages: 670-673
+  date: '2001.09'
+  guidance_credit: 翁维良
+  indexed_title: Quantitative study on tongue diagnosis in stroke patients
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-12086505
+  type: resource
+  name: A 3D Structure Database of Components from Chinese Traditional Medicinal Herbs
+  paper_title: A 3D Structure Database of Components from Chinese Traditional Medicinal Herbs
+  original_title: A 3D Structure Database of Components from Chinese Traditional Medicinal Herbs
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/12086505/
+  summary_zh: 作者把中药成分的三维结构与来源药材、拉丁名和药用部位联系起来，并介绍组合查询界面。
+  tags:
+  - herbal-medicine
+  - database
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/12086505/
+    DOI: https://doi.org/10.1021/ci010113h
+  doi: 10.1021/ci010113h
+  pmid: '12086505'
+  authors:
+  - Xuebin Qiao
+  - Tingjun Hou
+  - Wei Zhang
+  - SenLi Guo
+  - Xiaojie Xu
+  first_author: Xuebin Qiao
+  year: 2002
+  venue: Journal of Chemical Information and Computer Sciences
+  publication_kind: journal-article
+  volume: '42'
+  issue: '3'
+  pages: 481-489
+  related_ids:
+  - paper-pmid-2945664
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-12585159
+  type: resource
+  name: 模糊数学在中医学中的可能应用
+  paper_title: 模糊数学在中医学中的可能应用
+  original_title: 模糊数学在中医学中的可能应用
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20020234&flag=1
+  summary_zh: 文章讨论中医描述中边界不清的类别该怎样用数学表示，适合了解早期方法设想。
+  tags:
+  - pattern-classification
+  - machine-learning
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20020234&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/12585159/
+  pmid: '12585159'
+  authors:
+  - 张继增
+  first_author: 张继增
+  year: 2002
+  venue: 中国中西医结合杂志
+  publication_kind: journal-article
+  volume: '22'
+  issue: '2'
+  pages: 148-149
+  date: '2002.02'
+  indexed_title: The eventual application of fuzzy mathematics in traditional Chinese medicine
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-12088588
+  type: resource
+  name: Objective assessment of blood stasis using computerized inspection of sublingual veins
+  paper_title: Objective assessment of blood stasis using computerized inspection of sublingual veins
+  original_title: Objective assessment of blood stasis using computerized inspection of sublingual veins
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/12088588/
+  summary_zh: 研究按颜色与形状特征区分三组舌下静脉图像，每组 8 人。作者报告逐人留出测试的识别率为 87.5%。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/12088588/
+    DOI: https://doi.org/10.1016/s0169-2607(01)00181-x
+  doi: 10.1016/s0169-2607(01)00181-x
+  pmid: '12088588'
+  authors:
+  - Chuang-Chien Chiu
+  - Chen-Yen Lan
+  - Yung-Hsien Chang
+  first_author: Chuang-Chien Chiu
+  year: 2002
+  venue: Computer Methods and Programs in Biomedicine
+  publication_kind: journal-article
+  volume: '69'
+  issue: '1'
+  pages: 1-12
+  date: '2002.07'
+  related_ids:
+  - paper-pmid-18992958
+  - paper-pmid-9288369
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-12512788
+  type: resource
+  name: The Reliable Measurement of Radial Pulse Characteristics
+  paper_title: The Reliable Measurement of Radial Pulse Characteristics
+  original_title: The Reliable Measurement of Radial Pulse Characteristics
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/12512788/
+  summary_zh: 两名评估者用同一套触诊与记录方法，先后在 66 人和 30 人中测试，两次平均一致率均为 80%。
+  tags:
+  - pulse
+  - signal-processing
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/12512788/
+    DOI: https://doi.org/10.1136/aim.20.4.150
+  doi: 10.1136/aim.20.4.150
+  pmid: '12512788'
+  authors:
+  - Emma King
+  - Deirdre Cobbin
+  - Sean Walsh
+  - Damien Ryan
+  first_author: Emma King
+  year: 2002
+  venue: Acupuncture in Medicine
+  publication_kind: journal-article
+  volume: '20'
+  issue: '4'
+  pages: 150-159
+  date: '2002.12'
+  related_ids:
+  - paper-pmid-12512789
+  - paper-pmid-19789213
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-12512789
+  type: resource
+  name: 'The Reliable Measurement of Radial Pulse: Gender Differences in Pulse Profiles'
+  paper_title: 'The Reliable Measurement of Radial Pulse: Gender Differences in Pulse Profiles'
+  original_title: 'The Reliable Measurement of Radial Pulse: Gender Differences in Pulse Profiles'
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/12512789/
+  summary_zh: 研究比较 83 名女性和 65 名男性的桡动脉触诊记录，逐项考察寸、关、尺位置和脉力等差异。
+  tags:
+  - pulse
+  - signal-processing
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/12512789/
+    DOI: https://doi.org/10.1136/aim.20.4.160
+  doi: 10.1136/aim.20.4.160
+  pmid: '12512789'
+  authors:
+  - Emma King
+  - Deirdre Cobbin
+  - Damien Ryan
+  first_author: Emma King
+  year: 2002
+  venue: Acupuncture in Medicine
+  publication_kind: journal-article
+  volume: '20'
+  issue: '4'
+  pages: 160-167
+  date: '2002.12'
+  related_ids:
+  - paper-pmid-12512788
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-12851056
+  type: resource
+  name: 'Computerization of clinical practice in Hong Kong: a study of Chinese medicine practitioners'
+  paper_title: 'Computerization of clinical practice in Hong Kong: a study of Chinese medicine practitioners'
+  original_title: 'Computerization of clinical practice in Hong Kong: a study of Chinese medicine practitioners'
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/12851056/
+  summary_zh: 香港一项邮寄调查收到 1,036 份回复，其中 279 人报告在中医诊疗工作中用过电脑。
+  tags:
+  - knowledge-discovery
+  - electronic-records
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/12851056/
+    DOI: https://doi.org/10.1080/1463923031000124029
+  doi: 10.1080/1463923031000124029
+  pmid: '12851056'
+  authors:
+  - Moon Fai Chan
+  - Tse Sonny
+  - Mary Day
+  - T F Tong
+  - Lorna Suen
+  first_author: Moon Fai Chan
+  year: 2003
+  venue: Medical Informatics and the Internet in Medicine
+  publication_kind: journal-article
+  volume: '28'
+  issue: '1'
+  pages: 43-57
+  date: '2003.03'
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-12764921
+  type: resource
+  name: 中医药科技查新与中医药科技查新委托
+  paper_title: 中医药科技查新与中医药科技查新委托
+  original_title: 中医药科技查新与中医药科技查新委托
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20030440&flag=1
+  summary_zh: 文章从查新委托中常见的材料缺失和问题过宽谈起，说明怎样提出可检索的研究问题。
+  tags:
+  - information-retrieval
+  - literature
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20030440&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/12764921/
+  pmid: '12764921'
+  authors:
+  - 宋一伦
+  - 杨学智
+  first_author: 宋一伦
+  year: 2003
+  venue: 中国中西医结合杂志
+  publication_kind: journal-article
+  volume: '23'
+  issue: '4'
+  pages: 313-315
+  date: '2003.04'
+  indexed_title: Scientific technological retrieval of TCM and its commission
+  related_ids:
+  - paper-pmid-16983926
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-doi-d12dedcf6994
+  type: resource
+  name: 'TCM-SIRD: an integrated aided system for traditional Chinese medicine Sizheng'
+  paper_title: 'TCM-SIRD: an integrated aided system for traditional Chinese medicine Sizheng'
+  original_title: 'TCM-SIRD: an integrated aided system for traditional Chinese medicine Sizheng'
+  original_language: en
+  title_source: https://doi.org/10.1109/icsmc.2004.1400947
+  summary_zh: TCM-SIRD 试图把中医四诊观察和初步辨证放进同一套辅助系统，便于保存与回看。
+  tags:
+  - four-examinations
+  - diagnosis
+  links:
+    DOI: https://doi.org/10.1109/icsmc.2004.1400947
+  doi: 10.1109/icsmc.2004.1400947
+  authors:
+  - Nenggan Zheng
+  - Zhaohui Wu
+  first_author: Nenggan Zheng
+  year: 2004
+  venue: 2004 IEEE International Conference on Systems, Man and Cybernetics (IEEE Cat. No.04CH37583)
+  publication_kind: conference-paper
+  volume: '4'
+  pages: 3864-3868
+  year_basis: 按会议录的出版年份著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-doi-0717c323bae1
+  type: resource
+  name: Visualization techniques for tongue analysis in traditional Chinese medicine
+  paper_title: Visualization techniques for tongue analysis in traditional Chinese medicine
+  original_title: Visualization techniques for tongue analysis in traditional Chinese medicine
+  original_language: en
+  title_source: https://doi.org/10.1117/12.533392
+  summary_zh: 研究把舌像的颜色、纹理和表面特征放在一起，探索怎样让使用者交互查看计算结果和人工分组。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    DOI: https://doi.org/10.1117/12.533392
+  doi: 10.1117/12.533392
+  authors:
+  - Binh L. Pham
+  - Yang Cai
+  first_author: Binh L. Pham
+  year: 2004
+  venue: 'Proceedings of SPIE · Medical Imaging 2004: Visualization, Image-Guided Procedures, and Display'
+  publication_kind: conference-paper
+  volume: '5367'
+  pages: '171'
+  date: 2004.05.05
+  year_basis: 按会议录的出版年份著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-doi-fc6eeca471b6
+  type: resource
+  name: Tracking of dynamic tongue in traditional Chinese medicine
+  paper_title: Tracking of dynamic tongue in traditional Chinese medicine
+  original_title: Tracking of dynamic tongue in traditional Chinese medicine
+  original_language: en
+  title_source: https://doi.org/10.1109/icmlc.2005.1527886
+  summary_zh: 研究把舌体轮廓从一帧视频传到下一帧，再用边缘信息逐步修正，以便记录舌头的动态变化。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    DOI: https://doi.org/10.1109/icmlc.2005.1527886
+  doi: 10.1109/icmlc.2005.1527886
+  authors:
+  - Wen-Shu Li
+  - Chang-Le Zhou
+  - Hua-Xiong Zhang
+  - Jia-Tuo Xu
+  first_author: Wen-Shu Li
+  year: 2005
+  venue: 2005 International Conference on Machine Learning and Cybernetics
+  publication_kind: conference-paper
+  volume: '9'
+  pages: 5336-5340
+  year_basis: 按会议录的出版年份著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-doi-635a7c881b94
+  type: resource
+  name: An Effective Hypergraph Clustering in Multi-Stage Data Mining of Traditional Chinese Medicine Syndrome Differentiation
+  paper_title: An Effective Hypergraph Clustering in Multi-Stage Data Mining of Traditional Chinese Medicine Syndrome Differentiation
+  original_title: An Effective Hypergraph Clustering in Multi-Stage Data Mining of Traditional Chinese Medicine Syndrome Differentiation
+  original_language: en
+  title_source: https://doi.org/10.1109/icdmw.2006.27
+  summary_zh: 研究把辨证资料按层次组织，尝试用能同时连接多个对象的超图来划分相近记录。
+  tags:
+  - knowledge-representation
+  - clustering
+  links:
+    DOI: https://doi.org/10.1109/icdmw.2006.27
+  doi: 10.1109/icdmw.2006.27
+  authors:
+  - Wang Bo
+  - Zhang Ming-Wei
+  - Zhang Bin
+  - Wei Wei-Jie
+  first_author: Wang Bo
+  year: 2006
+  venue: Sixth IEEE International Conference on Data Mining - Workshops (ICDMW'06)
+  publication_kind: conference-paper
+  pages: 848-852
+  year_basis: 按会议录的出版年份著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-16613262
+  type: resource
+  name: 两种反向传播网络测试方法在抑郁症中医证型分类中的对比研究
+  paper_title: 两种反向传播网络测试方法在抑郁症中医证型分类中的对比研究
+  original_title: 两种反向传播网络测试方法在抑郁症中医证型分类中的对比研究
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20060306&flag=1
+  summary_zh: 1,731 例资料用两种方式测试同一类神经网络，测试敏感度分别为 72.7% 和 74.2%，均低于训练结果。
+  tags:
+  - pattern-classification
+  - machine-learning
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20060306&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/16613262/
+  pmid: '16613262'
+  authors:
+  - 唐凤英
+  - 胡随瑜
+  - 喻长远
+  - 谢雄伟
+  first_author: 唐凤英
+  year: 2006
+  venue: 中国中西医结合杂志
+  publication_kind: journal-article
+  volume: '26'
+  issue: '3'
+  pages: 209-211
+  date: '2006.03'
+  indexed_title: Comparative study on two methods of back propagation network test in TCM syndrome typing of depression
+  related_ids:
+  - paper-pmid-20329609
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-16983926
+  type: resource
+  name: PubMed-MEDLINE数据库英文中医药信息检索方法的探讨
+  paper_title: PubMed-MEDLINE数据库英文中医药信息检索方法的探讨
+  original_title: PubMed-MEDLINE数据库英文中医药信息检索方法的探讨
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20060728&flag=1
+  summary_zh: 文章把 PubMed 主题词与自由词检索放在一起讨论，归纳了七种补充查找英文中医药文献的办法。
+  tags:
+  - information-retrieval
+  - literature
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20060728&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/16983926/
+  pmid: '16983926'
+  authors:
+  - 宋一伦
+  - 杨学智
+  - 吕晓燕
+  - 张丽华
+  first_author: 宋一伦
+  year: 2006
+  venue: 中国中西医结合杂志
+  publication_kind: journal-article
+  volume: '26'
+  issue: '7'
+  pages: 651-654
+  date: '2006.07'
+  indexed_title: Discussion on methods for searching traditional Chinese medical literature in English in PubMed-MEDLINE database
+  related_ids:
+  - paper-pmid-12764921
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-doi-49cf401fbecc
+  type: resource
+  name: A Multi-feature CBIR Method Using in the Traditional Chinese Medicine Tongue Diagnosis
+  paper_title: A Multi-feature CBIR Method Using in the Traditional Chinese Medicine Tongue Diagnosis
+  original_title: A Multi-feature CBIR Method Using in the Traditional Chinese Medicine Tongue Diagnosis
+  original_language: en
+  title_source: https://doi.org/10.1109/spca.2006.297540
+  summary_zh: 作者把颜色和纹理写成 20 个数，用它们从图库中找出与查询图相似的舌像。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    DOI: https://doi.org/10.1109/spca.2006.297540
+  doi: 10.1109/spca.2006.297540
+  authors:
+  - Weina Zhu
+  - Changle Zhou
+  - Dan Xu
+  - Jiatuo Xu
+  first_author: Weina Zhu
+  year: 2006
+  venue: 2006 First International Symposium on Pervasive Computing and Applications
+  publication_kind: conference-paper
+  pages: 831-836
+  date: '2006.08'
+  year_basis: 按会议录的出版年份著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-17121034
+  type: resource
+  name: 基于决策树分析方法探索类风湿性关节炎证病信息与疗效的相关关系
+  paper_title: 基于决策树分析方法探索类风湿性关节炎证病信息与疗效的相关关系
+  original_title: 基于决策树分析方法探索类风湿性关节炎证病信息与疗效的相关关系
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20061002&flag=1
+  summary_zh: 研究来自 9 个中心的 397 例类风湿性关节炎患者，分组寻找初诊时与后续结局相关的信息。
+  tags:
+  - pattern-classification
+  - machine-learning
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20061002&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/17121034/
+  pmid: '17121034'
+  authors:
+  - 查青林
+  - 何羿婷
+  - 喻建平
+  - 闫小萍
+  - 苏励
+  - 宋跃进
+  - 曾升平
+  - 刘维
+  - 冯兴华
+  - 钱先
+  - 朱婉华
+  - 林色奇
+  - 吕诚
+  - 吕爱平
+  first_author: 查青林
+  year: 2006
+  venue: 中国中西医结合杂志
+  publication_kind: journal-article
+  volume: '26'
+  issue: '10'
+  pages: 871-876
+  date: '2006.10'
+  indexed_title: Correlations between diagnostic information and therapeutic efficacy in rheumatoid arthritis analyzed with decision tree model
+  related_ids:
+  - paper-pmid-17186727
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-17186727
+  type: resource
+  name: 类风湿关节炎中西医临床诊察的数据挖掘分析
+  paper_title: 类风湿关节炎中西医临床诊察的数据挖掘分析
+  original_title: 类风湿关节炎中西医临床诊察的数据挖掘分析
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20061108&flag=1
+  summary_zh: 研究从两个文献库提取类风湿关节炎诊察资料，把 85 项临床信息分成五类，比较记录频次。
+  tags:
+  - text-mining
+  - data-mining
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20061108&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/17186727/
+  pmid: '17186727'
+  authors:
+  - 李艳
+  - 李梢
+  - 吕爱平
+  first_author: 李艳
+  year: 2006
+  venue: 中国中西医结合杂志
+  publication_kind: journal-article
+  volume: '26'
+  issue: '11'
+  pages: 988-991
+  date: '2006.11'
+  indexed_title: Comparative analysis via data mining on the clinical features of Western medicine and Chinese medicine in diagnosing rheumatoid arthritis
+  related_ids:
+  - paper-pmid-17121034
+  - paper-pmid-24063206
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-doi-d2e365532480
+  type: resource
+  name: Color Active Contour Models Based Tongue Segmentation in Traditional Chinese Medicine
+  paper_title: Color Active Contour Models Based Tongue Segmentation in Traditional Chinese Medicine
+  original_title: Color Active Contour Models Based Tongue Segmentation in Traditional Chinese Medicine
+  original_language: en
+  title_source: https://doi.org/10.1109/icbbe.2007.275
+  summary_zh: 作者利用颜色信息先估计舌体轮廓，再让一条曲线逐步靠近舌体与周围区域的边界。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    DOI: https://doi.org/10.1109/icbbe.2007.275
+  doi: 10.1109/icbbe.2007.275
+  authors:
+  - Shengyang Yu
+  - Jie Yang
+  - Yonggang Wang
+  - Yan Zhang
+  first_author: Shengyang Yu
+  year: 2007
+  venue: 2007 1st International Conference on Bioinformatics and Biomedical Engineering
+  publication_kind: conference-paper
+  pages: 1065-1068
+  year_basis: 按会议录的出版年份著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-17879546
+  type: resource
+  name: 基于海量信息分析的中医药文献评价方法与技术的思考
+  paper_title: 基于海量信息分析的中医药文献评价方法与技术的思考
+  original_title: 基于海量信息分析的中医药文献评价方法与技术的思考
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20070827&flag=1
+  summary_zh: 文章把海量中医药文献评价拆成主题提取、筛选分类、分析和软件支持几个环节。
+  tags:
+  - information-retrieval
+  - literature
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20070827&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/17879546/
+  pmid: '17879546'
+  authors:
+  - 谢琪
+  - 崔蒙
+  - 潘艳丽
+  - 范为宇
+  - 何巍
+  - 胡艳敏
+  - 李凤玲
+  - 苏大明
+  - 童元元
+  - 徐俊
+  - 赵英凯
+  - 张早华
+  - 宿荣秦
+  first_author: 谢琪
+  year: 2007
+  venue: 中国中西医结合杂志
+  publication_kind: journal-article
+  volume: '27'
+  issue: '8'
+  pages: 753-756
+  date: '2007.08'
+  indexed_title: Thinking on TCM literature evaluation methods and techniques based on mass information
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-17969892
+  type: resource
+  name: 基于熵的复杂系统分划方法在冠心病心绞痛中医证候量化诊断标准研究中的应用
+  paper_title: 基于熵的复杂系统分划方法在冠心病心绞痛中医证候量化诊断标准研究中的应用
+  original_title: 基于熵的复杂系统分划方法在冠心病心绞痛中医证候量化诊断标准研究中的应用
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20070915&flag=1
+  summary_zh: 作者将 403 例资料分为 302 例建模、101 例考核，用症状信息估计不同证候的判别阈值。
+  tags:
+  - pattern-classification
+  - machine-learning
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20070915&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/17969892/
+  pmid: '17969892'
+  authors:
+  - 贾振华
+  - 李叶双
+  - 吴以岭
+  - 高怀林
+  - 西广成
+  - 陈静
+  - 谷春华
+  - 陈建新
+  - 袁国强
+  - 吴相春
+  - 魏聪
+  first_author: 贾振华
+  year: 2007
+  venue: 中国中西医结合杂志
+  publication_kind: journal-article
+  volume: '27'
+  issue: '9'
+  pages: 804-806
+  date: '2007.09'
+  indexed_title: Application of entropy-based complex systems partition method in research on quantizing TCM syndrome diagnostic criteria of angina pectoris
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-17990471
+  type: resource
+  name: 数据挖掘技术在小儿肺炎中医临床疗效评价研究中应用的思路与方法
+  paper_title: 数据挖掘技术在小儿肺炎中医临床疗效评价研究中应用的思路与方法
+  original_title: 数据挖掘技术在小儿肺炎中医临床疗效评价研究中应用的思路与方法
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20071031&flag=1
+  summary_zh: 文章讨论怎样从儿科诊疗资料中挑选评价指标，重点是定义变量和选择数据挖掘方法。
+  tags:
+  - medical-records
+  - standards
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20071031&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/17990471/
+  pmid: '17990471'
+  authors:
+  - 王雪峰
+  - 董丹
+  - 梁茂新
+  - 张斌
+  - 张明卫
+  first_author: 王雪峰
+  year: 2007
+  venue: 中国中西医结合杂志
+  publication_kind: journal-article
+  volume: '27'
+  issue: '10'
+  pages: 949-951
+  date: '2007.10'
+  indexed_title: Thinking and methods concerning applying data-mining technique in clinical efficacy evaluation of TCM treatment for child's pneumonia
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-doi-9320c8cba9bc
+  type: resource
+  name: A Computerized Diagnostic Model Based on Naive Bayesian Classifier in Traditional Chinese Medicine
+  paper_title: A Computerized Diagnostic Model Based on Naive Bayesian Classifier in Traditional Chinese Medicine
+  original_title: A Computerized Diagnostic Model Based on Naive Bayesian Classifier in Traditional Chinese Medicine
+  original_language: en
+  title_source: https://doi.org/10.1109/bmei.2008.292
+  summary_zh: 作者先从病例中挑选与目标最相关的一组症状，再用朴素贝叶斯分类器判断。会议摘要给出的准确率是 96.7%。
+  tags:
+  - pattern-classification
+  - machine-learning
+  links:
+    DOI: https://doi.org/10.1109/bmei.2008.292
+  doi: 10.1109/bmei.2008.292
+  authors:
+  - Huiyan Wang
+  first_author: Huiyan Wang
+  year: 2008
+  venue: 2008 International Conference on BioMedical Engineering and Informatics
+  publication_kind: conference-paper
+  pages: 474-477
+  date: '2008.05'
+  year_basis: 按会议录的出版年份著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: surv-pmid-19065904
+  type: survey
+  name: 数据挖掘技术在中医证治研究中的应用与展望
+  paper_title: 数据挖掘技术在中医证治研究中的应用与展望
+  original_title: 数据挖掘技术在中医证治研究中的应用与展望
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20080923&flag=1
+  summary_zh: 这篇综述梳理早期中医证治数据挖掘的用途和局限，讨论怎样结合不同算法。
+  tags:
+  - survey
+  - knowledge-discovery
+  - electronic-records
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20080923&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/19065904/
+  pmid: '19065904'
+  authors:
+  - 沈亚诚
+  - 王小云
+  - 蔡永铭
+  - 傅昊阳
+  - 黎霄羽
+  first_author: 沈亚诚
+  year: 2008
+  venue: 中国中西医结合杂志
+  publication_kind: review
+  volume: '28'
+  issue: '9'
+  pages: 847-850
+  date: '2008.09'
+  indexed_title: Application and expectation of data mining in traditional Chinese medical research of syndrome and treatment
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-doi-cccb5e60bf83
+  type: resource
+  name: Ontology Modeling and Development for Traditional Chinese Medicine
+  paper_title: Ontology Modeling and Development for Traditional Chinese Medicine
+  original_title: Ontology Modeling and Development for Traditional Chinese Medicine
+  original_language: en
+  title_source: https://doi.org/10.1109/bmei.2009.5301720
+  summary_zh: 团队建设中医药知识分类与实例库，分别报告一万多个类、约八万个实例，并介绍多人协作的网页编辑工具。
+  tags:
+  - knowledge-representation
+  - clustering
+  links:
+    DOI: https://doi.org/10.1109/bmei.2009.5301720
+  doi: 10.1109/bmei.2009.5301720
+  authors:
+  - Yuxin Mao
+  - Aining Yin
+  first_author: Yuxin Mao
+  year: 2009
+  venue: 2009 2nd International Conference on Biomedical Engineering and Informatics
+  publication_kind: conference-paper
+  pages: 1-5
+  year_basis: 按会议录的出版年份著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-19208167
+  type: resource
+  name: An unsupervised partition method based on association delineated revised mutual information
+  paper_title: An unsupervised partition method based on association delineated revised mutual information
+  original_title: An unsupervised partition method based on association delineated revised mutual information
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC2648777/
+  summary_zh: 研究者用 72 项症状寻找常一起出现的组合，并把组合与医生记录的证候进行比较。
+  tags:
+  - pattern-classification
+  - machine-learning
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC2648777/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/19208167/
+    DOI: https://doi.org/10.1186/1471-2105-10-S1-S63
+    许可: https://creativecommons.org/licenses/by/2.0/
+  doi: 10.1186/1471-2105-10-S1-S63
+  pmid: '19208167'
+  pmcid: PMC2648777
+  authors:
+  - Jing Chen
+  - Guangcheng Xi
+  first_author: Jing Chen
+  year: 2009
+  venue: BMC Bioinformatics
+  publication_kind: journal-article
+  volume: '10'
+  issue: Suppl 1
+  pages: S63
+  date: 2009.01.30
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 2.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-18992958
+  type: resource
+  name: Computerized feature quantification of sublingual veins from color sublingual images
+  paper_title: Computerized feature quantification of sublingual veins from color sublingual images
+  original_title: Computerized feature quantification of sublingual veins from color sublingual images
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/18992958/
+  summary_zh: 作者针对静脉边界清楚和对比度低的两类图像分别设计分割办法，再提取宽度和颜色。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/18992958/
+    DOI: https://doi.org/10.1016/j.cmpb.2008.09.006
+  doi: 10.1016/j.cmpb.2008.09.006
+  pmid: '18992958'
+  authors:
+  - Zifei Yan
+  - Kuanquan Wang
+  - Naimin Li
+  first_author: Zifei Yan
+  year: 2009
+  venue: Computer Methods and Programs in Biomedicine
+  publication_kind: journal-article
+  volume: '93'
+  issue: '2'
+  pages: 192-205
+  date: '2009.02'
+  online_first: '2008-11-06'
+  related_ids:
+  - paper-pmid-12088588
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-19386299
+  type: resource
+  name: Hedged predictions for traditional Chinese chronic gastritis diagnosis with confidence machine
+  paper_title: Hedged predictions for traditional Chinese chronic gastritis diagnosis with confidence machine
+  original_title: Hedged predictions for traditional Chinese chronic gastritis diagnosis with confidence machine
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/19386299/
+  summary_zh: 作者用随机森林评估慢性胃炎病例的不同候选分类，同时报告模型对单条预测的把握程度。
+  tags:
+  - pattern-classification
+  - machine-learning
+  links:
+    同题会议论文: https://doi.org/10.1109/iccsit.2008.144
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/19386299/
+    DOI: https://doi.org/10.1016/j.compbiomed.2009.02.002
+  doi: 10.1016/j.compbiomed.2009.02.002
+  pmid: '19386299'
+  authors:
+  - Huazhen Wang
+  - Chengde Lin
+  - Fan Yang
+  - Xueqin Hu
+  first_author: Huazhen Wang
+  year: 2009
+  venue: Computers in Biology and Medicine
+  publication_kind: journal-article
+  volume: '39'
+  issue: '5'
+  pages: 425-432
+  date: '2009.05'
+  online_first: '2009-04-21'
+  related_conference_doi: 10.1109/iccsit.2008.144
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-20329609
+  type: resource
+  name: 慢性乙型肝炎患者肝胆湿热证和肝郁脾虚证的决策树诊断模型初探
+  paper_title: 慢性乙型肝炎患者肝胆湿热证和肝郁脾虚证的决策树诊断模型初探
+  original_title: 慢性乙型肝炎患者肝胆湿热证和肝郁脾虚证的决策树诊断模型初探
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20091109&flag=1
+  summary_zh: 作者从 1,004 例调查中选出两类常见证候，结合回归、决策树和贝叶斯网络分析判别依据。
+  tags:
+  - pattern-classification
+  - machine-learning
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20091109&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/20329609/
+  pmid: '20329609'
+  authors:
+  - 李梢
+  - 张宁波
+  - 李志红
+  - 丁皓
+  - 叶永安
+  first_author: 李梢
+  year: 2009
+  venue: 中国中西医结合杂志
+  publication_kind: journal-article
+  volume: '29'
+  issue: '11'
+  pages: 993-996
+  date: '2009.11'
+  indexed_title: Decision tree diagnostic model of Gan-dan damp-heat syndrome and Gan-stagnancy pi-deficiency syndrome in patients with chronic hepatitis B
+  related_ids:
+  - paper-pmid-16613262
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-doi-26b03dfa5ff1
+  type: resource
+  name: The separation framework of tongue coating and proper in Traditional Chinese Medicine
+  paper_title: The separation framework of tongue coating and proper in Traditional Chinese Medicine
+  original_title: The separation framework of tongue coating and proper in Traditional Chinese Medicine
+  original_language: en
+  title_source: https://doi.org/10.1109/icics.2009.5397473
+  summary_zh: 研究在舌体内部区分舌苔和舌质，先按颜色确定起点，再逐步调整两者之间的边界。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    DOI: https://doi.org/10.1109/icics.2009.5397473
+  doi: 10.1109/icics.2009.5397473
+  authors:
+  - Wenshu Li
+  - Shenning Hu
+  - Jianfu Yao
+  - Hong Song
+  first_author: Wenshu Li
+  year: 2009
+  venue: 2009 7th International Conference on Information, Communications and Signal Processing (ICICS)
+  publication_kind: conference-paper
+  pages: 1-4
+  date: '2009.12'
+  year_basis: 按会议录的出版年份著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-19747872
+  type: resource
+  name: Wrist pulse signal diagnosis using modified Gaussian models and Fuzzy C-Means classification
+  paper_title: Wrist pulse signal diagnosis using modified Gaussian models and Fuzzy C-Means classification
+  original_title: Wrist pulse signal diagnosis using modified Gaussian models and Fuzzy C-Means classification
+  original_language: en
+  title_source: https://pubmed.ncbi.nlm.nih.gov/19747872/
+  summary_zh: 研究从 100 名健康者和 88 名患者的腕脉记录提取波形参数，先删去重复信息，再做模糊分类。
+  tags:
+  - pulse
+  - signal-processing
+  links:
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/19747872/
+    DOI: https://doi.org/10.1016/j.medengphy.2009.08.008
+  doi: 10.1016/j.medengphy.2009.08.008
+  pmid: '19747872'
+  authors:
+  - Yinghui Chen
+  - Lei Zhang
+  - David Zhang
+  - Dongyu Zhang
+  first_author: Yinghui Chen
+  year: 2009
+  venue: Medical Engineering &amp; Physics
+  publication_kind: journal-article
+  volume: '31'
+  issue: '10'
+  pages: 1283-1289
+  date: '2009.12'
+  online_first: '2009-09-10'
+  related_ids:
+  - paper-pmid-31885653
+  year_basis: 按原刊卷期年著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-21179744
+  type: resource
+  name: 魏子孝教授糖尿病周围神经病变医案数据挖掘分析
+  paper_title: 魏子孝教授糖尿病周围神经病变医案数据挖掘分析
+  original_title: 魏子孝教授糖尿病周围神经病变医案数据挖掘分析
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20100924&flag=1
+  summary_zh: 88 位患者有 103 次就诊记录。研究团队据此整理魏子孝诊治糖尿病周围神经病变的经验。
+  tags:
+  - knowledge-discovery
+  - electronic-records
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=20100924&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/21179744/
+  pmid: '21179744'
+  authors:
+  - 李兰涛
+  - 张北华
+  - 高蕊
+  - 朱正祥
+  - 顾基发
+  first_author: 李兰涛
+  year: 2010
+  venue: 中国中西医结合杂志
+  publication_kind: journal-article
+  volume: '30'
+  issue: '9'
+  pages: 986-988
+  date: '2010.09'
+  guidance_credit: 魏子孝
+  indexed_title: Medical data mining on cases of diabetic peripheral neuropathy from professor Wei Zi-Xiao
+  related_ids:
+  - paper-pmid-23980353
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-doi-c075b7c2b959
+  type: resource
+  name: Low-cost and wearable healthcare monitoring system for pulse analysis in Traditional Chinese Medicine
+  paper_title: Low-cost and wearable healthcare monitoring system for pulse analysis in Traditional Chinese Medicine
+  original_title: Low-cost and wearable healthcare monitoring system for pulse analysis in Traditional Chinese Medicine
+  original_language: en
+  title_source: https://doi.org/10.1109/mass.2010.5663822
+  summary_zh: 这篇系统演示介绍 TCM-PCA，重点是怎样控制接触压力、提取脉波特征并综合多类信号。
+  tags:
+  - pulse
+  - signal-processing
+  links:
+    DOI: https://doi.org/10.1109/mass.2010.5663822
+  doi: 10.1109/mass.2010.5663822
+  authors:
+  - Jibing Gong
+  - Shilong Lu
+  - Rui Wang
+  - Li Cui
+  first_author: Jibing Gong
+  year: 2010
+  venue: The 7th IEEE International Conference on Mobile Ad-hoc and Sensor Systems (IEEE MASS 2010)
+  publication_kind: conference-paper
+  pages: 754-756
+  date: '2010.11'
+  year_basis: 按会议录的出版年份著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-doi-38aefe16c5d1
+  type: resource
+  name: Procedure recording and telediagnosis of pulse diagnosis in Traditional Chinese Medicine
+  paper_title: Procedure recording and telediagnosis of pulse diagnosis in Traditional Chinese Medicine
+  original_title: Procedure recording and telediagnosis of pulse diagnosis in Traditional Chinese Medicine
+  original_language: en
+  title_source: https://doi.org/10.1109/bibmw.2010.5703890
+  summary_zh: 研究希望同时保存医生怎样按压、患者腕部信号怎样变化，让远程设备记录完整的交互过程。
+  tags:
+  - pulse
+  - signal-processing
+  links:
+    DOI: https://doi.org/10.1109/bibmw.2010.5703890
+  doi: 10.1109/bibmw.2010.5703890
+  authors:
+  - Bingyi Hu
+  - Lu Xu
+  - Ao Tong
+  - Yan Zhao
+  - Xu Zhang
+  first_author: Bingyi Hu
+  year: 2010
+  venue: 2010 IEEE International Conference on Bioinformatics and Biomedicine Workshops (BIBMW)
+  publication_kind: conference-paper
+  pages: 690-693
+  date: '2010.12'
+  year_basis: 按会议录的出版年份著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-21845200
+  type: resource
+  name: Developing the Effective Method of Spectral Harmonic Energy Ratio to Analyze the Arterial Pulse Spectrum
+  paper_title: Developing the Effective Method of Spectral Harmonic Energy Ratio to Analyze the Arterial Pulse Spectrum
+  original_title: Developing the Effective Method of Spectral Harmonic Energy Ratio to Analyze the Arterial Pulse Spectrum
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3152871/
+  summary_zh: 作者将脉波分解到不同频率，比较 30 名心悸患者与 30 名对照者的谐波能量分布。
+  tags:
+  - pulse
+  - signal-processing
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC3152871/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/21845200/
+    DOI: https://doi.org/10.1093/ecam/neq054
+    许可: https://creativecommons.org/licenses/by/3.0/
+  doi: 10.1093/ecam/neq054
+  pmid: '21845200'
+  pmcid: PMC3152871
+  authors:
+  - Chin-Ming Huang
+  - Ching-Chuan Wei
+  - Yin-Tzu Liao
+  - Hsien-Cheh Chang
+  - Shung-Te Kao
+  - Tsai-Chung Li
+  first_author: Chin-Ming Huang
+  year: 2011
+  venue: 'Evidence-based Complementary and Alternative Medicine : eCAM'
+  publication_kind: journal-article
+  volume: '2011'
+  article_number: '342462'
+  date: 2011.01.11
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 3.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-19789213
+  type: resource
+  name: A Clinical Study of the Pulse Wave Characteristics at the Three Pulse Diagnosis Positions of Chon, Gwan and Cheok
+  paper_title: A Clinical Study of the Pulse Wave Characteristics at the Three Pulse Diagnosis Positions of Chon, Gwan and Cheok
+  original_title: A Clinical Study of the Pulse Wave Characteristics at the Three Pulse Diagnosis Positions of Chon, Gwan and Cheok
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3137784/
+  summary_zh: 研究让同一组年轻男性在寸、关、尺三个位置分别重复测量，比较信号强度和波形指标。
+  tags:
+  - pulse
+  - signal-processing
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC3137784/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/19789213/
+    DOI: https://doi.org/10.1093/ecam/nep150
+    许可: https://creativecommons.org/licenses/by/3.0/
+  doi: 10.1093/ecam/nep150
+  pmid: '19789213'
+  pmcid: PMC3137784
+  authors:
+  - Young J. Jeon
+  - Jaeuk U. Kim
+  - Hae J. Lee
+  - Jeon Lee
+  - Hyun H. Ryu
+  - Yu J. Lee
+  - Jong Y. Kim
+  first_author: Young J. Jeon
+  year: 2011
+  venue: 'Evidence-based Complementary and Alternative Medicine : eCAM'
+  publication_kind: journal-article
+  volume: '2011'
+  article_number: '904056'
+  date: 2011.05.02
+  related_ids:
+  - paper-pmid-12512788
+  - paper-pmid-24024094
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 3.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-doi-e47ed7c483bd
+  type: resource
+  name: A multi-feature fusion method for tongue image matching in traditional chinese medicine
+  paper_title: A multi-feature fusion method for tongue image matching in traditional chinese medicine
+  original_title: A multi-feature fusion method for tongue image matching in traditional chinese medicine
+  original_language: en
+  title_source: https://doi.org/10.1109/socpar.2011.6089095
+  summary_zh: 作者用训练图像学习颜色、纹理和形状等特征的组合方式，再用这组权重比较舌像。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    DOI: https://doi.org/10.1109/socpar.2011.6089095
+  doi: 10.1109/socpar.2011.6089095
+  authors:
+  - Hong Liu
+  - Ye Wang
+  - Chang-Hai Lei
+  - Xiao-Qiang Yue
+  - Hui-Xia Yin
+  - Qing-Hui Zhou
+  first_author: Hong Liu
+  year: 2011
+  venue: 2011 International Conference of Soft Computing and Pattern Recognition (SoCPaR)
+  publication_kind: conference-paper
+  pages: 57-62
+  date: '2011.10'
+  year_basis: 按会议录的出版年份著录。
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: Public citation and original editorial note. Consult the publisher for access to the article and reuse terms.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-22908956
+  type: resource
+  name: Analysis of using the tongue deviation angle as a warning sign of a stroke
+  paper_title: Analysis of using the tongue deviation angle as a warning sign of a stroke
+  original_title: Analysis of using the tongue deviation angle as a warning sign of a stroke
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3507660/
+  summary_zh: 文章介绍舌偏角的图像测量办法，在三组各 25 人的资料中考察测量重复性与分组能力。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC3507660/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/22908956/
+    DOI: https://doi.org/10.1186/1475-925X-11-53
+    许可: https://creativecommons.org/licenses/by/2.0/
+  doi: 10.1186/1475-925X-11-53
+  pmid: '22908956'
+  pmcid: PMC3507660
+  authors:
+  - Ching-Chuan Wei
+  - Shu-Wen Huang
+  - Sheng-Lin Hsu
+  - Hsing-Chung Chen
+  - Jong-Shin Chen
+  - Hsinying Liang
+  first_author: Ching-Chuan Wei
+  year: 2012
+  venue: BioMedical Engineering OnLine
+  publication_kind: journal-article
+  volume: '11'
+  pages: '53'
+  date: 2012.08.21
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 2.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-22931752
+  type: resource
+  name: Analysis of prescription database extracted from standard textbooks of traditional Dai medicine
+  paper_title: Analysis of prescription database extracted from standard textbooks of traditional Dai medicine
+  original_title: Analysis of prescription database extracted from standard textbooks of traditional Dai medicine
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3485134/
+  summary_zh: 研究从两本傣医教材整理出 200 张处方、402 种药材，建立可按处方、药名和传统用途交叉查询的数据库。
+  tags:
+  - herbal-medicine
+  - data-mining
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC3485134/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/22931752/
+    DOI: https://doi.org/10.1186/1746-4269-8-34
+    许可: https://creativecommons.org/licenses/by/2.0/
+  doi: 10.1186/1746-4269-8-34
+  pmid: '22931752'
+  pmcid: PMC3485134
+  authors:
+  - Chuang Zhang
+  - Virasakdi Chongsuvivatwong
+  - Niwat Keawpradub
+  - Yanfang Lin
+  first_author: Chuang Zhang
+  year: 2012
+  venue: Journal of Ethnobiology and Ethnomedicine
+  publication_kind: journal-article
+  volume: '8'
+  pages: '34'
+  date: 2012.08.29
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 2.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-23071826
+  type: resource
+  name: Impact of Including Korean Randomized Controlled Trials in Cochrane Reviews of Acupuncture
+  paper_title: Impact of Including Korean Randomized Controlled Trials in Cochrane Reviews of Acupuncture
+  original_title: Impact of Including Korean Randomized Controlled Trials in Cochrane Reviews of Acupuncture
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3469498/
+  summary_zh: 补查韩国的数据库与期刊后，作者找出 16 项符合既有综述条件的试验，随后重新计算相关结果。
+  tags:
+  - medical-records
+  - standards
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC3469498/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/23071826/
+    DOI: https://doi.org/10.1371/journal.pone.0047619
+    许可: https://creativecommons.org/licenses/by/4.0/
+  doi: 10.1371/journal.pone.0047619
+  pmid: '23071826'
+  pmcid: PMC3469498
+  authors:
+  - Kun Hyung Kim
+  - Jae Cheol Kong
+  - Jun-Yong Choi
+  - Tae-Young Choi
+  - Byung-Cheul Shin
+  - Steve McDonald
+  - Myeong Soo Lee
+  first_author: Kun Hyung Kim
+  year: 2012
+  venue: PLoS ONE
+  publication_kind: journal-article
+  volume: '7'
+  issue: '10'
+  article_number: e47619
+  date: 2012.10.11
+  related_ids:
+  - paper-pmid-24280950
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-23555003
+  type: resource
+  name: Association Rule Mining and Network Analysis in Oriental Medicine
+  paper_title: Association Rule Mining and Network Analysis in Oriental Medicine
+  original_title: Association Rule Mining and Network Analysis in Oriental Medicine
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3598694/
+  summary_zh: 研究者从韩国方书《方药合编》整理出 521 张方剂和 305 种药材，用关联规则分析症状与用药组合。
+  tags:
+  - herbal-medicine
+  - data-mining
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC3598694/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/23555003/
+    DOI: https://doi.org/10.1371/journal.pone.0059241
+    许可: https://creativecommons.org/licenses/by/4.0/
+  doi: 10.1371/journal.pone.0059241
+  pmid: '23555003'
+  pmcid: PMC3598694
+  authors:
+  - Dong Hoon Yang
+  - Ji Hoon Kang
+  - Young Bae Park
+  - Young Jae Park
+  - Hwan Sup Oh
+  - Seoung Bum Kim
+  first_author: Dong Hoon Yang
+  year: 2013
+  venue: PLoS ONE
+  publication_kind: journal-article
+  volume: '8'
+  issue: '3'
+  article_number: e59241
+  date: 2013.03.15
+  related_ids:
+  - paper-pmid-23947955
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-23980353
+  type: resource
+  name: 中医药治疗肠易激综合征的专家经验挖掘分析
+  paper_title: 中医药治疗肠易激综合征的专家经验挖掘分析
+  original_title: 中医药治疗肠易激综合征的专家经验挖掘分析
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=2013060757&flag=1
+  summary_zh: 研究者从期刊和学位论文中整理了 46 名医家的 116 则医案，比较肠易激综合征不同分型的辨证记录。
+  tags:
+  - knowledge-discovery
+  - electronic-records
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=2013060757&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/23980353/
+  pmid: '23980353'
+  authors:
+  - 张北华
+  - 高蕊
+  - 李振华
+  - 李保双
+  - 王凤云
+  - 唐旭东
+  first_author: 张北华
+  year: 2013
+  venue: 中国中西医结合杂志
+  publication_kind: journal-article
+  volume: '33'
+  issue: '6'
+  pages: 757-760
+  date: '2013.06'
+  indexed_title: 'Treatment of irritable bowel syndrome by Chinese medicine and pharmacy: an analysis of data mining on experiences of experts'
+  related_ids:
+  - paper-pmid-21179744
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-24716178
+  type: resource
+  name: 'Breast Cancer Index: A Perspective on Tongue Diagnosis in Traditional Chinese Medicine'
+  paper_title: 'Breast Cancer Index: A Perspective on Tongue Diagnosis in Traditional Chinese Medicine'
+  original_title: 'Breast Cancer Index: A Perspective on Tongue Diagnosis in Traditional Chinese Medicine'
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3924992/
+  summary_zh: 文章报告 80% 的测试准确率。查看分组可知，测试集共 15 人，其中 12 人被正确分类。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC3924992/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/24716178/
+    DOI: https://doi.org/10.4103/2225-4110.114901
+    许可: https://creativecommons.org/licenses/by-nc-sa/3.0/
+  doi: 10.4103/2225-4110.114901
+  pmid: '24716178'
+  pmcid: PMC3924992
+  authors:
+  - Lun-Chien Lo
+  - Tsung-Lin Cheng
+  - John Y. Chiang
+  - Natsagdorj Damdinsuren
+  first_author: Lun-Chien Lo
+  year: 2013
+  venue: Journal of Traditional and Complementary Medicine
+  publication_kind: journal-article
+  volume: '3'
+  issue: '3'
+  pages: 194-203
+  date: '2013.07'
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY-NC-SA 3.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-24063206
+  type: resource
+  name: 文本挖掘探索参麦注射液的临床应用特点研究
+  paper_title: 文本挖掘探索参麦注射液的临床应用特点研究
+  original_title: 文本挖掘探索参麦注射液的临床应用特点研究
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=2013070883&flag=1
+  summary_zh: 研究者从 3,159 篇文献中提取疾病、症状、证型和药物名称，绘出参麦注射液在文献中的使用场景。
+  tags:
+  - text-mining
+  - data-mining
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=2013070883&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/24063206/
+  pmid: '24063206'
+  authors:
+  - 张琳琳
+  - 郭洪涛
+  - 郑光
+  - 刘丽梅
+  - 宋志前
+  - 吕爱平
+  - 刘振丽
+  first_author: 张琳琳
+  year: 2013
+  venue: 中国中西医结合杂志
+  publication_kind: journal-article
+  volume: '33'
+  issue: '7'
+  pages: 883-889
+  date: '2013.07'
+  indexed_title: Exploring the association rules of clinical application of shenmai injection through text mining
+  related_ids:
+  - paper-pmid-17186727
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-24063210
+  type: resource
+  name: 应用数据挖掘技术研究中医药治疗再生障碍性贫血的组方规律
+  paper_title: 应用数据挖掘技术研究中医药治疗再生障碍性贫血的组方规律
+  original_title: 应用数据挖掘技术研究中医药治疗再生障碍性贫血的组方规律
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=2013070906&flag=1
+  summary_zh: 311 篇文献提供了 677 首方剂。论文分别统计药材种类、出现次数和同方组合，展示三个数字如何得出。
+  tags:
+  - herbal-medicine
+  - data-mining
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=2013070906&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/24063210/
+  pmid: '24063210'
+  authors:
+  - 向阳
+  - 于景伟
+  - 成玉斌
+  - 李海霞
+  - 常晓慧
+  - 周大伟
+  - 孙锋
+  - 方永光
+  first_author: 向阳
+  year: 2013
+  venue: 中国中西医结合杂志
+  publication_kind: journal-article
+  volume: '33'
+  issue: '7'
+  pages: 906-910
+  date: '2013.07'
+  indexed_title: Study on composing prescription laws of treating aplastic anemia by Chinese medicine using applying data mining technique
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: surv-pmid-23983798
+  type: survey
+  name: Navigating Traditional Chinese Medicine Network Pharmacology and Computational Tools
+  paper_title: Navigating Traditional Chinese Medicine Network Pharmacology and Computational Tools
+  original_title: Navigating Traditional Chinese Medicine Network Pharmacology and Computational Tools
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3747450/
+  summary_zh: 综述按研究问题整理中药网络药理学的数据库、建图思路和计算工具，区分解释已知联系与提出新假设。
+  tags:
+  - survey
+  - herbal-medicine
+  - database
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC3747450/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/23983798/
+    DOI: https://doi.org/10.1155/2013/731969
+    许可: https://creativecommons.org/licenses/by/3.0/
+  doi: 10.1155/2013/731969
+  pmid: '23983798'
+  pmcid: PMC3747450
+  authors:
+  - Ming Yang
+  - Jia-Lei Chen
+  - Li-Wen Xu
+  - Guang Ji
+  first_author: Ming Yang
+  year: 2013
+  venue: 'Evidence-based Complementary and Alternative Medicine : eCAM'
+  publication_kind: review
+  volume: '2013'
+  article_number: '731969'
+  date: 2013.07.31
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 3.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-23947955
+  type: resource
+  name: 'Frequency and pattern of Chinese herbal medicine prescriptions for urticaria in Taiwan during 2009: analysis of the national health insurance database'
+  paper_title: 'Frequency and pattern of Chinese herbal medicine prescriptions for urticaria in Taiwan during 2009: analysis of the national health insurance database'
+  original_title: 'Frequency and pattern of Chinese herbal medicine prescriptions for urticaria in Taiwan during 2009: analysis of the national health insurance database'
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3751558/
+  summary_zh: 作者分析 2009 年台湾地区医保记录中与荨麻疹有关的 95,765 张中药处方，涉及 37,386 人。
+  tags:
+  - herbal-medicine
+  - data-mining
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC3751558/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/23947955/
+    DOI: https://doi.org/10.1186/1472-6882-13-209
+    许可: https://creativecommons.org/licenses/by/2.0/
+  doi: 10.1186/1472-6882-13-209
+  pmid: '23947955'
+  pmcid: PMC3751558
+  authors:
+  - Pei-Shan Chien
+  - Yu-Fang Tseng
+  - Yao-Chin Hsu
+  - Yu-Kai Lai
+  - Shih-Feng Weng
+  first_author: Pei-Shan Chien
+  year: 2013
+  venue: BMC Complementary and Alternative Medicine
+  publication_kind: journal-article
+  volume: '13'
+  pages: '209'
+  date: 2013.08.15
+  related_ids:
+  - paper-pmid-23555003
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 2.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-24024094
+  type: resource
+  name: New pulse wave measurement method using different hold-down wrist pressures according to individual patient characteristics
+  paper_title: New pulse wave measurement method using different hold-down wrist pressures according to individual patient characteristics
+  original_title: New pulse wave measurement method using different hold-down wrist pressures according to individual patient characteristics
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3766506/
+  summary_zh: 研究为 20 人分别采用两种腕部加压办法，其中 4 人的浮沉判断随测量办法改变。
+  tags:
+  - pulse
+  - signal-processing
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC3766506/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/24024094/
+    DOI: https://doi.org/10.1186/2193-1801-2-406
+    许可: https://creativecommons.org/licenses/by/2.0/
+  doi: 10.1186/2193-1801-2-406
+  pmid: '24024094'
+  pmcid: PMC3766506
+  authors:
+  - Seong Ki Yoo
+  - Ki Young Shin
+  - Tae Bum Lee
+  - Seung Oh Jin
+  first_author: Seong Ki Yoo
+  year: 2013
+  venue: SpringerPlus
+  publication_kind: journal-article
+  volume: '2'
+  article_number: '406'
+  date: 2013.08.27
+  related_ids:
+  - paper-pmid-19789213
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 2.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-24517074
+  type: resource
+  name: 运用数据挖掘技术探讨周仲瑛教授诊疗类风湿性关节炎经验
+  paper_title: 运用数据挖掘技术探讨周仲瑛教授诊疗类风湿性关节炎经验
+  original_title: 运用数据挖掘技术探讨周仲瑛教授诊疗类风湿性关节炎经验
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=2013121705&flag=1
+  summary_zh: 作者从周仲瑛诊治类风湿性关节炎的 153 份病历中，分析症状、病机和用药之间的联系。
+  tags:
+  - knowledge-discovery
+  - electronic-records
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=2013121705&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/24517074/
+  pmid: '24517074'
+  authors:
+  - 李玲
+  - 周学平
+  - 李国春
+  - 王韵琴
+  first_author: 李玲
+  year: 2013
+  venue: 中国中西医结合杂志
+  publication_kind: journal-article
+  volume: '33'
+  issue: '12'
+  pages: 1705-1707
+  date: '2013.12'
+  indexed_title: Experiences of Professor Zhou Zhong-ying in diagnosing and treating rheumatoid arthritis by data mining
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-24280950
+  type: resource
+  name: 'Randomised clinical trials on acupuncture in the Korean literature: bibliometric analysis and methodological quality'
+  paper_title: 'Randomised clinical trials on acupuncture in the Korean literature: bibliometric analysis and methodological quality'
+  original_title: 'Randomised clinical trials on acupuncture in the Korean literature: bibliometric analysis and methodological quality'
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3995291/
+  summary_zh: 研究检索韩国 11 个数据库和 7 种期刊，筛出 143 篇针灸随机试验报告，其中 131 篇以韩文发表。
+  tags:
+  - medical-records
+  - standards
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC3995291/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/24280950/
+    DOI: https://doi.org/10.1136/acupmed-2013-010470
+    许可: https://creativecommons.org/licenses/by-nc/3.0/
+  doi: 10.1136/acupmed-2013-010470
+  pmid: '24280950'
+  pmcid: PMC3995291
+  authors:
+  - Sina Kim
+  - Hye Seon Sagong
+  - Jae Cheol Kong
+  - Jun-Yong Choi
+  - Myeong Soo Lee
+  - L Susan Wieland
+  - Eric Manheimer
+  - Byung-Cheul Shin
+  first_author: Sina Kim
+  year: 2014
+  venue: Acupuncture in Medicine
+  publication_kind: journal-article
+  volume: '32'
+  issue: '2'
+  pages: 160-166
+  date: '2014.04'
+  online_first: '2013-11-26'
+  related_ids:
+  - paper-pmid-23071826
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY-NC 3.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-24877076
+  type: resource
+  name: OWL Reasoning Framework over Big Biological Knowledge Network
+  paper_title: OWL Reasoning Framework over Big Biological Knowledge Network
+  original_title: OWL Reasoning Framework over Big Biological Knowledge Network
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC4022201/
+  summary_zh: 作者用网络本体语言组织来自不同数据库的概念，区分已记录的联系和根据规则推得的联系。
+  tags:
+  - knowledge-representation
+  - clustering
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC4022201/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/24877076/
+    DOI: https://doi.org/10.1155/2014/272915
+    许可: https://creativecommons.org/licenses/by/3.0/
+  doi: 10.1155/2014/272915
+  pmid: '24877076'
+  pmcid: PMC4022201
+  authors:
+  - Huajun Chen
+  - Xi Chen
+  - Peiqin Gu
+  - Zhaohui Wu
+  - Tong Yu
+  first_author: Huajun Chen
+  year: 2014
+  venue: BioMed Research International
+  publication_kind: journal-article
+  volume: '2014'
+  article_number: '272915'
+  date: 2014.04.27
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 3.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-25610858
+  type: resource
+  name: Phenomics Research on Coronary Heart Disease Based on Human Phenotype Ontology
+  paper_title: Phenomics Research on Coronary Heart Disease Based on Human Phenotype Ontology
+  original_title: Phenomics Research on Coronary Heart Disease Based on Human Phenotype Ontology
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC4279366/
+  summary_zh: 研究者将 107 项四诊信息与人类表型本体中的概念对照，再用临床资料观察这些描述怎样共同出现。
+  tags:
+  - knowledge-representation
+  - clustering
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC4279366/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/25610858/
+    DOI: https://doi.org/10.1155/2014/240284
+    许可: https://creativecommons.org/licenses/by/3.0/
+  doi: 10.1155/2014/240284
+  pmid: '25610858'
+  pmcid: PMC4279366
+  authors:
+  - Qi Shi
+  - Kuo Gao
+  - Huihui Zhao
+  - Juan Wang
+  - Xing Zhai
+  - Peng Lu
+  - Jianxin Chen
+  - Wei Wang
+  first_author: Qi Shi
+  year: 2014
+  venue: BioMed Research International
+  publication_kind: journal-article
+  volume: '2014'
+  article_number: '240284'
+  date: 2014.12.15
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 3.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-25961013
+  type: resource
+  name: Relationship between Hyperuricemia and Haar-Like Features on Tongue Images
+  paper_title: Relationship between Hyperuricemia and Haar-Like Features on Tongue Images
+  original_title: Relationship between Hyperuricemia and Haar-Like Features on Tongue Images
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC4414229/
+  summary_zh: 作者从舌像中寻找对称区域的明暗差异，在 46 名高尿酸血症患者与 46 名对照者之间比较特征。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC4414229/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/25961013/
+    DOI: https://doi.org/10.1155/2015/363216
+    许可: https://creativecommons.org/licenses/by/3.0/
+  doi: 10.1155/2015/363216
+  pmid: '25961013'
+  pmcid: PMC4414229
+  authors:
+  - Yan Cui
+  - Shizhong Liao
+  - Hongwu Wang
+  - Hongyu Liu
+  - Wenhua Wang
+  - Liqun Yin
+  first_author: Yan Cui
+  year: 2015
+  venue: BioMed Research International
+  publication_kind: journal-article
+  volume: '2015'
+  article_number: '363216'
+  date: 2015.04.15
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 3.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-25923413
+  type: resource
+  name: 'The Core Pattern Analysis on Chinese Herbal Medicine for Sjögren''s syndrome: A Nationwide Population-Based Study'
+  paper_title: 'The Core Pattern Analysis on Chinese Herbal Medicine for Sjögren''s syndrome: A Nationwide Population-Based Study'
+  original_title: 'The Core Pattern Analysis on Chinese Herbal Medicine for Sjögren''s syndrome: A Nationwide Population-Based Study'
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC5386216/
+  summary_zh: 去重后共有 366 人、4,867 次就诊。2015 年更正涉及抽样总体和处方频次，2017 年另有机构更正。
+  tags:
+  - herbal-medicine
+  - data-mining
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC5386216/
+    更正（流程图、方法和结果）: https://doi.org/10.1038/srep14887
+    更正（机构）: https://doi.org/10.1038/srep46824
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/25923413/
+    DOI: https://doi.org/10.1038/srep09541
+    许可: https://creativecommons.org/licenses/by/4.0/
+  doi: 10.1038/srep09541
+  pmid: '25923413'
+  pmcid: PMC5386216
+  authors:
+  - Ching-Mao Chang
+  - Hsueh-Ting Chu
+  - Yau-Huei Wei
+  - Fang-Pey Chen
+  - Shengwen Wang
+  - Po-Chang Wu
+  - Hung-Rong Yen
+  - Tzeng-Ji Chen
+  - Hen-Hong Chang
+  first_author: Ching-Mao Chang
+  year: 2015
+  venue: Scientific Reports
+  publication_kind: journal-article
+  volume: '5'
+  article_number: '9541'
+  date: 2015.04.29
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-26677668
+  type: resource
+  name: 基于现代名老中医临床著作的肺病数据库建立及数据挖掘
+  paper_title: 基于现代名老中医临床著作的肺病数据库建立及数据挖掘
+  original_title: 基于现代名老中医临床著作的肺病数据库建立及数据挖掘
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=2015101186&flag=1
+  summary_zh: 该数据库用 123 个字段整理肺病相关著作，共有 34,414 条医案、医话与经验记录。
+  tags:
+  - knowledge-discovery
+  - electronic-records
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=2015101186&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/26677668/
+  pmid: '26677668'
+  authors:
+  - 蔡永敏
+  - 陈丽平
+  - 李建生
+  - 李庆磊
+  - 孙曙明
+  - 李成文
+  first_author: 蔡永敏
+  year: 2015
+  venue: 中国中西医结合杂志
+  publication_kind: journal-article
+  volume: '35'
+  issue: '10'
+  pages: 1186-1191
+  date: '2015.10'
+  indexed_title: Database Establishing and Data Mining of Pulmonary Diseases Based on Clinical Works by Modern Famous Veteran Doctors of Chinese Medicine
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+  related_ids:
+  - ds-cjim-pulmonary-2015
+- id: paper-pmid-26775492
+  type: resource
+  name: 基于美国ClinicalTrials.gov分析中医药临床试验注册特点
+  paper_title: 基于美国ClinicalTrials.gov分析中医药临床试验注册特点
+  original_title: 基于美国ClinicalTrials.gov分析中医药临床试验注册特点
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=2015111388&flag=1
+  summary_zh: 文章分析当时收集的 348 个中医药试验注册条目，比较主办方、研究状态和信息缺失情况。
+  tags:
+  - medical-records
+  - standards
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=2015111388&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/26775492/
+  pmid: '26775492'
+  authors:
+  - 卢鹏飞
+  - 廖星
+  - 谢雁鸣
+  - 王志国
+  first_author: 卢鹏飞
+  year: 2015
+  venue: 中国中西医结合杂志
+  publication_kind: journal-article
+  volume: '35'
+  issue: '11'
+  pages: 1388-1392
+  date: '2015.11'
+  indexed_title: Features of Clinical Register of Chinese Medicine and Pharmacy Based on ClinicalTrials.gov. (USA)
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-26821026
+  type: resource
+  name: Evaluation of the Bitterness of Traditional Chinese Medicines using an E-Tongue Coupled with a Robust Partial Least Squares Regression Method
+  paper_title: Evaluation of the Bitterness of Traditional Chinese Medicines using an E-Tongue Coupled with a Robust Partial Least Squares Regression Method
+  original_title: Evaluation of the Bitterness of Traditional Chinese Medicines using an E-Tongue Coupled with a Robust Partial Least Squares Regression Method
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC4801529/
+  summary_zh: 研究将 35 种药材的电子舌读数与人工苦味评价对照，比较六个异常样本对预测误差的影响。
+  tags:
+  - quality-control
+  - machine-learning
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC4801529/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/26821026/
+    DOI: https://doi.org/10.3390/s16020151
+    许可: https://creativecommons.org/licenses/by/4.0/
+  doi: 10.3390/s16020151
+  pmid: '26821026'
+  pmcid: PMC4801529
+  authors:
+  - Zhaozhou Lin
+  - Qiao Zhang
+  - Ruixin Liu
+  - Xiaojie Gao
+  - Lu Zhang
+  - Bingya Kang
+  - Junhan Shi
+  - Zidan Wu
+  - Xinjing Gui
+  - Xuelin Li
+  first_author: Zhaozhou Lin
+  year: 2016
+  venue: Sensors (Basel, Switzerland)
+  publication_kind: journal-article
+  volume: '16'
+  issue: '2'
+  article_number: '151'
+  date: 2016.01.25
+  related_ids:
+  - paper-pmid-31052476
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-27035407
+  type: resource
+  name: 'Potential screening and early diagnosis method for cancer: Tongue diagnosis'
+  paper_title: 'Potential screening and early diagnosis method for cancer: Tongue diagnosis'
+  original_title: 'Potential screening and early diagnosis method for cancer: Tongue diagnosis'
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC4864042/
+  summary_zh: 研究对照 286 名已确诊患者与 100 名健康者的舌像，比较颜色、舌苔和湿润度等特征。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC4864042/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/27035407/
+    DOI: https://doi.org/10.3892/ijo.2016.3466
+    许可: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  doi: 10.3892/ijo.2016.3466
+  pmid: '27035407'
+  pmcid: PMC4864042
+  authors:
+  - SHUWEN HAN
+  - XI YANG
+  - QUAN QI
+  - YUEFEN PAN
+  - YONGCHAO CHEN
+  - JUNJUN SHEN
+  - HAIHONG LIAO
+  - ZHAONING JI
+  first_author: SHUWEN HAN
+  year: 2016
+  venue: International Journal of Oncology
+  publication_kind: journal-article
+  volume: '48'
+  issue: '6'
+  pages: 2257-2264
+  date: '2016.06'
+  online_first: '2016-03-31'
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY-NC-ND 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-27491238
+  type: resource
+  name: 基于数据挖掘探析小儿厌食症推拿选穴规律
+  paper_title: 基于数据挖掘探析小儿厌食症推拿选穴规律
+  original_title: 基于数据挖掘探析小儿厌食症推拿选穴规律
+  original_language: zh
+  title_source: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=2016060753&flag=1
+  summary_zh: 研究者从文献中整理出 286 张推拿处方，比较 76 个穴位的出现频率和组合方式。
+  tags:
+  - expert-system
+  - acupuncture
+  links:
+    原刊: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=2016060753&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/27491238/
+  pmid: '27491238'
+  authors:
+  - 刘凯
+  - 王杰
+  - 王艳国
+  first_author: 刘凯
+  year: 2016
+  venue: 中国中西医结合杂志
+  publication_kind: journal-article
+  volume: '36'
+  issue: '6'
+  pages: 753-756
+  date: '2016.06'
+  indexed_title: 'Acupoint Selection Laws for Massage Therapy of Infantile Anorexia: an Analysis Based on Data Mining'
+  year_basis: 采用原刊卷期。网站后来上传旧文的日期另计。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: Read the original at the journal site. Public reading does not grant permission to redistribute the scan or its contents.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-27419092
+  type: resource
+  name: Tongue color changes within a menstrual cycle in eumenorrheic women
+  paper_title: Tongue color changes within a menstrual cycle in eumenorrheic women
+  original_title: Tongue color changes within a menstrual cycle in eumenorrheic women
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC4936755/
+  summary_zh: 研究在同一月经周期的两个阶段为 32 名志愿者拍摄舌像，比较五处区域的颜色。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC4936755/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/27419092/
+    DOI: https://doi.org/10.1016/j.jtcme.2015.07.004
+    许可: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  doi: 10.1016/j.jtcme.2015.07.004
+  pmid: '27419092'
+  pmcid: PMC4936755
+  authors:
+  - Shu-Feng Hsieh
+  - Li-Ling Shen
+  - Shan-Yu Su
+  first_author: Shu-Feng Hsieh
+  year: 2016
+  venue: Journal of Traditional and Complementary Medicine
+  publication_kind: journal-article
+  volume: '6'
+  issue: '3'
+  pages: 269-274
+  date: '2016.07'
+  online_first: '2015-08-20'
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY-NC-ND 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-27567605
+  type: resource
+  name: The association between arterial stiffness and tongue manifestations of blood stasis in patients with type 2 diabetes
+  paper_title: The association between arterial stiffness and tongue manifestations of blood stasis in patients with type 2 diabetes
+  original_title: The association between arterial stiffness and tongue manifestations of blood stasis in patients with type 2 diabetes
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC5002208/
+  summary_zh: 研究在 140 名 2 型糖尿病患者中，比较舌像特征与同次检查得到的动脉僵硬度指标。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC5002208/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/27567605/
+    DOI: https://doi.org/10.1186/s12906-016-1308-5
+    许可: https://creativecommons.org/licenses/by/4.0/
+  doi: 10.1186/s12906-016-1308-5
+  pmid: '27567605'
+  pmcid: PMC5002208
+  authors:
+  - Po-Chi Hsu
+  - Yu-Chuen Huang
+  - John Y. Chiang
+  - Hen-Hong Chang
+  - Pei-Yung Liao
+  - Lun-Chien Lo
+  first_author: Po-Chi Hsu
+  year: 2016
+  venue: BMC Complementary and Alternative Medicine
+  publication_kind: journal-article
+  volume: '16'
+  issue: '1'
+  article_number: '324'
+  date: 2016.08.27
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-28246538
+  type: resource
+  name: Study on the Depth, Rate, Shape, and Strength of Pulse with Cardiovascular Simulator
+  paper_title: Study on the Depth, Rate, Shape, and Strength of Pulse with Cardiovascular Simulator
+  original_title: Study on the Depth, Rate, Shape, and Strength of Pulse with Cardiovascular Simulator
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC5303610/
+  summary_zh: 研究者搭建心血管模拟器，分别改变压力、频率和反射波叠加时间，观察典型脉搏波形怎样形成。
+  tags:
+  - pulse
+  - signal-processing
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC5303610/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/28246538/
+    DOI: https://doi.org/10.1155/2017/2867191
+    许可: https://creativecommons.org/licenses/by/4.0/
+  doi: 10.1155/2017/2867191
+  pmid: '28246538'
+  pmcid: PMC5303610
+  authors:
+  - Ju-Yeon Lee
+  - Min Jang
+  - Sang-Hoon Shin
+  first_author: Ju-Yeon Lee
+  year: 2017
+  venue: 'Evidence-based Complementary and Alternative Medicine : eCAM'
+  publication_kind: journal-article
+  volume: '2017'
+  article_number: '2867191'
+  date: 2017.01.29
+  related_ids:
+  - paper-pmid-30602383
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-28219357
+  type: resource
+  name: 'Prescription frequency and patterns of Chinese herbal medicine for liver cancer patients in Taiwan: a cross-sectional analysis of the National Health Insurance Research Database'
+  paper_title: 'Prescription frequency and patterns of Chinese herbal medicine for liver cancer patients in Taiwan: a cross-sectional analysis of the National Health Insurance Research Database'
+  original_title: 'Prescription frequency and patterns of Chinese herbal medicine for liver cancer patients in Taiwan: a cross-sectional analysis of the National Health Insurance Research Database'
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC5319102/
+  summary_zh: 作者在台湾地区医保资料中比较肝癌确诊前后的中药记录，单味药、复方和使用人数分别计数。
+  tags:
+  - herbal-medicine
+  - data-mining
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC5319102/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/28219357/
+    DOI: https://doi.org/10.1186/s12906-017-1628-0
+    许可: https://creativecommons.org/licenses/by/4.0/
+  doi: 10.1186/s12906-017-1628-0
+  pmid: '28219357'
+  pmcid: PMC5319102
+  authors:
+  - Chin-Tsung Ting
+  - Chian-Jue Kuo
+  - Hsiao-Yun Hu
+  - Ya-Ling Lee
+  - Tung-Hu Tsai
+  first_author: Chin-Tsung Ting
+  year: 2017
+  venue: BMC Complementary and Alternative Medicine
+  publication_kind: journal-article
+  volume: '17'
+  article_number: '118'
+  date: 2017.02.20
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-28367222
+  type: resource
+  name: 'The Relationship between Ischemic Stroke Patients with and without Retroflex Tongue: A Retrospective Study'
+  paper_title: 'The Relationship between Ischemic Stroke Patients with and without Retroflex Tongue: A Retrospective Study'
+  original_title: 'The Relationship between Ischemic Stroke Patients with and without Retroflex Tongue: A Retrospective Study'
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC5358436/
+  summary_zh: 研究回顾 308 例缺血性卒中记录，按能否完成舌头后卷动作分组，比较入院时的功能评分。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC5358436/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/28367222/
+    DOI: https://doi.org/10.1155/2017/3195749
+    许可: https://creativecommons.org/licenses/by/4.0/
+  doi: 10.1155/2017/3195749
+  pmid: '28367222'
+  pmcid: PMC5358436
+  authors:
+  - Yung-Sheng Huang
+  - Mu-Chien Sun
+  - Po-Chi Hsu
+  - Yu-Liang Chen
+  - John Y. Chiang
+  - Lun-Chien Lo
+  first_author: Yung-Sheng Huang
+  year: 2017
+  venue: 'Evidence-based Complementary and Alternative Medicine : eCAM'
+  publication_kind: journal-article
+  volume: '2017'
+  article_number: '3195749'
+  date: 2017.03.06
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-28596793
+  type: resource
+  name: 'Comparative Analysis of Tongue Indices between Patients with and without a Self-Reported Yin Deficiency: A Cross-Sectional Study'
+  paper_title: 'Comparative Analysis of Tongue Indices between Patients with and without a Self-Reported Yin Deficiency: A Cross-Sectional Study'
+  original_title: 'Comparative Analysis of Tongue Indices between Patients with and without a Self-Reported Yin Deficiency: A Cross-Sectional Study'
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC5449755/
+  summary_zh: 研究先筛查 189 人，最后比较两组各 33 人。整舌和只看舌体时，红色分量的组间差别不同。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC5449755/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/28596793/
+    DOI: https://doi.org/10.1155/2017/1279052
+    许可: https://creativecommons.org/licenses/by/4.0/
+  doi: 10.1155/2017/1279052
+  pmid: '28596793'
+  pmcid: PMC5449755
+  authors:
+  - Su-Ryun Kim
+  - Woojin Choi
+  - Inkwon Yeo
+  - Dong-Hyun Nam
+  first_author: Su-Ryun Kim
+  year: 2017
+  venue: 'Evidence-based Complementary and Alternative Medicine : eCAM'
+  publication_kind: journal-article
+  volume: '2017'
+  article_number: '1279052'
+  date: 2017.05.17
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-28642801
+  type: resource
+  name: Differences in the Tongue Features of Primary Dysmenorrhea Patients and Controls over a Normal Menstrual Cycle
+  paper_title: Differences in the Tongue Features of Primary Dysmenorrhea Patients and Controls over a Normal Menstrual Cycle
+  original_title: Differences in the Tongue Features of Primary Dysmenorrhea Patients and Controls over a Normal Menstrual Cycle
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC5469986/
+  summary_zh: 这项研究入组 48 人，最终分析 43 人，用舌像系统比较月经周期不同阶段的舌苔特征。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC5469986/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/28642801/
+    DOI: https://doi.org/10.1155/2017/6435702
+    许可: https://creativecommons.org/licenses/by/4.0/
+  doi: 10.1155/2017/6435702
+  pmid: '28642801'
+  pmcid: PMC5469986
+  authors:
+  - Jihye Kim
+  - Haebeom Lee
+  - Hyunho Kim
+  - Jong Yeol Kim
+  - Keun Ho Kim
+  first_author: Jihye Kim
+  year: 2017
+  venue: 'Evidence-based Complementary and Alternative Medicine : eCAM'
+  publication_kind: journal-article
+  volume: '2017'
+  article_number: '6435702'
+  date: 2017.05.31
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-28894472
+  type: resource
+  name: Effective Heart Disease Detection Based on Quantitative Computerized Traditional Chinese Medicine Using Representation Based Classifiers
+  paper_title: Effective Heart Disease Detection Based on Quantitative Computerized Traditional Chinese Medicine Using Representation Based Classifiers
+  original_title: Effective Heart Disease Detection Based on Quantitative Computerized Traditional Chinese Medicine Using Representation Based Classifiers
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC5574276/
+  summary_zh: 研究用心脏病组和健康组各 581 份面部图像样本，比较不同面部区域及分类方法。
+  tags:
+  - facial-analysis
+  - classification
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC5574276/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/28894472/
+    DOI: https://doi.org/10.1155/2017/7483639
+    许可: https://creativecommons.org/licenses/by/4.0/
+  doi: 10.1155/2017/7483639
+  pmid: '28894472'
+  pmcid: PMC5574276
+  authors:
+  - Ting Shu
+  - Bob Zhang
+  - Yuan Yan Tang
+  first_author: Ting Shu
+  year: 2017
+  venue: 'Evidence-based Complementary and Alternative Medicine : eCAM'
+  publication_kind: journal-article
+  volume: '2017'
+  article_number: '7483639'
+  date: 2017.08.13
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-29629294
+  type: resource
+  name: Validity of Yin-Yang temperament in Sasang Personality Questionnaire
+  paper_title: Validity of Yin-Yang temperament in Sasang Personality Questionnaire
+  original_title: Validity of Yin-Yang temperament in Sasang Personality Questionnaire
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC5884035/
+  summary_zh: 韩国 247 名大学生相隔三个月两次完成四象人格问卷。研究分别比较总分相关性与分组一致性。
+  tags:
+  - knowledge-discovery
+  - electronic-records
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC5884035/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/29629294/
+    DOI: https://doi.org/10.1016/j.imr.2018.01.001
+    许可: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  doi: 10.1016/j.imr.2018.01.001
+  pmid: '29629294'
+  pmcid: PMC5884035
+  authors:
+  - Bo Kyung Hwang
+  - Yeo-Jin Yoon
+  - Sang Yun Han
+  - Soo Jin Lee
+  - Han Chae
+  first_author: Bo Kyung Hwang
+  year: 2018
+  venue: Integrative Medicine Research
+  publication_kind: journal-article
+  volume: '7'
+  issue: '1'
+  pages: 77-84
+  date: '2018.03'
+  online_first: '2018-02-02'
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY-NC-ND 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-29977315
+  type: resource
+  name: 'Relationship between Tongue Temperature Estimated by Infrared Thermography, Tongue Color, and Cold-Heat Pathological Patterns: A Retrospective Chart Review Study'
+  paper_title: 'Relationship between Tongue Temperature Estimated by Infrared Thermography, Tongue Color, and Cold-Heat Pathological Patterns: A Retrospective Chart Review Study'
+  original_title: 'Relationship between Tongue Temperature Estimated by Infrared Thermography, Tongue Color, and Cold-Heat Pathological Patterns: A Retrospective Chart Review Study'
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC5994269/
+  summary_zh: 作者回顾 134 名女性的病历，比较舌面七处温度、舌色、体温与寒热问卷得分。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC5994269/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/29977315/
+    DOI: https://doi.org/10.1155/2018/6841460
+    许可: https://creativecommons.org/licenses/by/4.0/
+  doi: 10.1155/2018/6841460
+  pmid: '29977315'
+  pmcid: PMC5994269
+  authors:
+  - Seung-Won Baek
+  - Jin-Moo Lee
+  - Young-Bae Park
+  - Young-Jae Park
+  first_author: Seung-Won Baek
+  year: 2018
+  venue: 'Evidence-based Complementary and Alternative Medicine : eCAM'
+  publication_kind: journal-article
+  volume: '2018'
+  article_number: '6841460'
+  date: 2018.05.27
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-30065781
+  type: resource
+  name: The Causality Research between Syndrome Elements by Attribute Topology
+  paper_title: The Causality Research between Syndrome Elements by Attribute Topology
+  original_title: The Causality Research between Syndrome Elements by Attribute Topology
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC6051293/
+  summary_zh: 研究把 500 条记录写成特征有无表，再从不同证素覆盖的记录中寻找依赖关系。
+  tags:
+  - knowledge-discovery
+  - electronic-records
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC6051293/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/30065781/
+    DOI: https://doi.org/10.1155/2018/9707581
+    许可: https://creativecommons.org/licenses/by/4.0/
+  doi: 10.1155/2018/9707581
+  pmid: '30065781'
+  pmcid: PMC6051293
+  authors:
+  - Tao Zhang
+  - Mengqi Liu
+  - Wenyuan Liu
+  first_author: Tao Zhang
+  year: 2018
+  venue: Computational and Mathematical Methods in Medicine
+  publication_kind: journal-article
+  volume: '2018'
+  article_number: '9707581'
+  date: 2018.07.02
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-30602383
+  type: resource
+  name: A compact pulsatile simulator based on cam-follower mechanism for generating radial pulse waveforms
+  paper_title: A compact pulsatile simulator based on cam-follower mechanism for generating radial pulse waveforms
+  original_title: A compact pulsatile simulator based on cam-follower mechanism for generating radial pulse waveforms
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC6317228/
+  summary_zh: 作者用一名志愿者的桡动脉波形设计小型脉搏模拟器，比较装置输出与原始记录的差异。
+  tags:
+  - pulse
+  - signal-processing
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC6317228/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/30602383/
+    DOI: https://doi.org/10.1186/s12938-018-0620-3
+    许可: https://creativecommons.org/licenses/by/4.0/
+  doi: 10.1186/s12938-018-0620-3
+  pmid: '30602383'
+  pmcid: PMC6317228
+  authors:
+  - Tae-Heon Yang
+  - Gwanghyun Jo
+  - Jeong-Hoi Koo
+  - Sam-Yong Woo
+  - Jaeuk U. Kim
+  - Young-Min Kim
+  first_author: Tae-Heon Yang
+  year: 2019
+  venue: BioMedical Engineering OnLine
+  publication_kind: journal-article
+  volume: '18'
+  article_number: '1'
+  date: 2019.01.03
+  related_ids:
+  - paper-pmid-28246538
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-31083226
+  type: resource
+  name: The tongue features associated with type 2 diabetes mellitus
+  paper_title: The tongue features associated with type 2 diabetes mellitus
+  original_title: The tongue features associated with type 2 diabetes mellitus
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC6531228/
+  summary_zh: 自动舌诊系统提取九类特征，研究者比较 199 名 2 型糖尿病患者和 372 名对照者的图像记录。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC6531228/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/31083226/
+    DOI: https://doi.org/10.1097/MD.0000000000015567
+    许可: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  doi: 10.1097/MD.0000000000015567
+  pmid: '31083226'
+  pmcid: PMC6531228
+  authors:
+  - Po-Chi Hsu
+  - Han-Kuei Wu
+  - Yu-Chuen Huang
+  - Hen-Hong Chang
+  - Tsung-Chieh Lee
+  - Yi-Ping Chen
+  - John Y. Chiang
+  - Lun-Chien Lo
+  first_author: Po-Chi Hsu
+  year: 2019
+  venue: Medicine
+  publication_kind: journal-article
+  volume: '98'
+  issue: '19'
+  article_number: e15567
+  date: '2019.05'
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY-NC-ND 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-31052476
+  type: resource
+  name: A Hyperspectral Imaging Approach for Classifying Geographical Origins of Rhizoma Atractylodis Macrocephalae Using the Fusion of Spectrum-Image in VNIR and SWIR Ranges (VNIR-SWIR-FuSI)
+  paper_title: A Hyperspectral Imaging Approach for Classifying Geographical Origins of Rhizoma Atractylodis Macrocephalae Using the Fusion of Spectrum-Image in VNIR and SWIR Ranges (VNIR-SWIR-FuSI)
+  original_title: A Hyperspectral Imaging Approach for Classifying Geographical Origins of Rhizoma Atractylodis Macrocephalae Using the Fusion of Spectrum-Image in VNIR and SWIR Ranges (VNIR-SWIR-FuSI)
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC6539508/
+  summary_zh: 研究从三个省的 28 批白术取 224 片样品，比较只看光谱、只看纹理和同时使用两者的分类结果。
+  tags:
+  - quality-control
+  - machine-learning
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC6539508/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/31052476/
+    DOI: https://doi.org/10.3390/s19092045
+    许可: https://creativecommons.org/licenses/by/4.0/
+  doi: 10.3390/s19092045
+  pmid: '31052476'
+  pmcid: PMC6539508
+  authors:
+  - Chenlei Ru
+  - Zhenhao Li
+  - Renzhong Tang
+  first_author: Chenlei Ru
+  year: 2019
+  venue: Sensors (Basel, Switzerland)
+  publication_kind: journal-article
+  volume: '19'
+  issue: '9'
+  article_number: '2045'
+  date: 2019.05.01
+  related_ids:
+  - paper-pmid-26821026
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-31192922
+  type: resource
+  name: 'The prescription patterns of traditional Chinese medicine for women with polycystic ovary syndrome in Taiwan: A nationwide population-based study'
+  paper_title: 'The prescription patterns of traditional Chinese medicine for women with polycystic ovary syndrome in Taiwan: A nationwide population-based study'
+  original_title: 'The prescription patterns of traditional Chinese medicine for women with polycystic ovary syndrome in Taiwan: A nationwide population-based study'
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC6587642/
+  summary_zh: 研究识别出 12,351 名多囊卵巢综合征患者，按是否就诊中医及就诊原因分组，再比较处方记录。
+  tags:
+  - herbal-medicine
+  - data-mining
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC6587642/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/31192922/
+    DOI: https://doi.org/10.1097/MD.0000000000015890
+    许可: https://creativecommons.org/licenses/by/4.0/
+  doi: 10.1097/MD.0000000000015890
+  pmid: '31192922'
+  pmcid: PMC6587642
+  authors:
+  - Mei-Jiun Lin
+  - Hsiao-Wei Chen
+  - Pi-Hua Liu
+  - Wei-Jen Cheng
+  - Shun-Li Kuo
+  - Ming-Chen Kao
+  first_author: Mei-Jiun Lin
+  year: 2019
+  venue: Medicine
+  publication_kind: journal-article
+  volume: '98'
+  issue: '24'
+  article_number: e15890
+  date: '2019.06'
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-31885653
+  type: resource
+  name: 'Fourier Series Analysis for Novel Spatiotemporal Pulse Waves: Normal, Taut, and Slippery Pulse Images'
+  paper_title: 'Fourier Series Analysis for Novel Spatiotemporal Pulse Waves: Normal, Taut, and Slippery Pulse Images'
+  original_title: 'Fourier Series Analysis for Novel Spatiotemporal Pulse Waves: Normal, Taut, and Slippery Pulse Images'
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC6900951/
+  summary_zh: 研究在 24 人中采集三维脉搏图像，用傅里叶分析比较平脉、弦脉和滑脉随时间与位置的变化。
+  tags:
+  - pulse
+  - signal-processing
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC6900951/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/31885653/
+    DOI: https://doi.org/10.1155/2019/5734018
+    许可: https://creativecommons.org/licenses/by/4.0/
+  doi: 10.1155/2019/5734018
+  pmid: '31885653'
+  pmcid: PMC6900951
+  authors:
+  - Bo Peng
+  - Ching-Hsing Luo
+  - Nilotpal Sinha
+  - Cheng-Chi Tai
+  - Xiaohua Xie
+  - Haiqing Xie
+  first_author: Bo Peng
+  year: 2019
+  venue: 'Evidence-based Complementary and Alternative Medicine : eCAM'
+  publication_kind: journal-article
+  volume: '2019'
+  article_number: '5734018'
+  date: 2019.11.27
+  related_ids:
+  - paper-pmid-19747872
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-31860990
+  type: resource
+  name: Gender- and age-dependent tongue features in a community-based population
+  paper_title: Gender- and age-dependent tongue features in a community-based population
+  original_title: Gender- and age-dependent tongue features in a community-based population
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC6940112/
+  summary_zh: 研究从 1,487 人中提取九类舌像特征。摘要和正文采用不同的年龄分组，复算时应以所用表格的分母为准。
+  tags:
+  - tongue
+  - image-analysis
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC6940112/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/31860990/
+    DOI: https://doi.org/10.1097/MD.0000000000018350
+    许可: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  doi: 10.1097/MD.0000000000018350
+  pmid: '31860990'
+  pmcid: PMC6940112
+  authors:
+  - Po-Chi Hsu
+  - Han-Kuei Wu
+  - Yu-Chuen Huang
+  - Hen-Hong Chang
+  - Yi-Ping Chen
+  - John Y. Chiang
+  - Lun-Chien Lo
+  first_author: Po-Chi Hsu
+  year: 2019
+  venue: Medicine
+  publication_kind: journal-article
+  volume: '98'
+  issue: '51'
+  article_number: e18350
+  date: '2019.12'
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY-NC-ND 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: paper-pmid-31856802
+  type: resource
+  name: Heterogeneous information network based clustering for precision traditional Chinese medicine
+  paper_title: Heterogeneous information network based clustering for precision traditional Chinese medicine
+  original_title: Heterogeneous information network based clustering for precision traditional Chinese medicine
+  original_language: en
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC6921410/
+  summary_zh: TCM-Clus 把方剂、药物和症状放进一张关系图，分别在药典和临床医案资料上比较聚类结果。
+  tags:
+  - knowledge-representation
+  - clustering
+  links:
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC6921410/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/31856802/
+    DOI: https://doi.org/10.1186/s12911-019-0963-0
+    许可: https://creativecommons.org/licenses/by/4.0/
+  doi: 10.1186/s12911-019-0963-0
+  pmid: '31856802'
+  pmcid: PMC6921410
+  authors:
+  - Xintian Chen
+  - Chunyang Ruan
+  - Yanchun Zhang
+  - Huijuan Chen
+  first_author: Xintian Chen
+  year: 2019
+  venue: BMC Medical Informatics and Decision Making
+  publication_kind: journal-article
+  volume: '19'
+  issue: Suppl 6
+  article_number: '264'
+  date: 2019.12.19
+  year_basis: 按原刊卷期年著录。
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  license_note: The article is marked CC BY 4.0. See the licence and the source for terms on individual figures, data and other materials.
+  status: published
+  verified_at: '2027-01-01'
+- id: ds-cjim-pulmonary-2015
+  type: dataset
+  name: 现代名老中医临床著作肺病数据库
+  summary_zh: 研究团队从 1911 至 2011 年的著作中整理出 34,414 条医案、医话和经验记录，设计了 123 个字段。原刊介绍建库方法，未查到可下载的整库。
+  tags:
+  - database
+  - electronic-records
+  links:
+    论文: https://cjim.ijournals.cn/zxyjhcn/zxyjhcn/ch/reader/view_abstract.aspx?file_no=2015101186&flag=1
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/26677668/
+  year: 2015
+  section: 临床结构化 / 处方
+  related_ids:
+  - paper-pmid-26677668
+  access: public-record
+  access_checked_at: '2027-01-01'
+  license_note: The article describes the database. No public database download or reuse licence confirmed.
+  status: published
+  verified_at: '2027-01-01'
