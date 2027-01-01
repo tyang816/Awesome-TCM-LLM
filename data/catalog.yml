@@ -410,13 +410,14 @@ items:
     DOI: https://doi.org/10.1186/s13020-025-01295-8
   type: resource
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2027-01-01'
   related_ids:
   - person-li-shao
   - person-zhang-peng-thu
   - surv-wangl2025
   - paper-pmid-38951913
   - tcm-ds
+  - paper-pmid-41566401
   first_author: Lan Wang
   license_note: The version of record is listed as CC BY 4.0 by Crossref. Check separate permissions for data and model weights.
   doi: 10.1186/s13020-025-01295-8
@@ -436,6 +437,9 @@ items:
   - Jiamin Gong
   - Shiyu Du
   - Shao Li
+  pmid: '41566401'
+  pmcid: PMC12825222
+  issue: '1'
 - id: mmir-tcm
   name: MMIR-TCM
   year: 2026
@@ -563,10 +567,11 @@ items:
     JMIR: https://medinform.jmir.org/2026/1/e87237
     PubMed: https://pubmed.ncbi.nlm.nih.gov/41818740/
     预印本: https://doi.org/10.2196/preprints.87237
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC13022551/
   align_note: 主链 DOI，JMIR 备选
   type: resource
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2027-01-01'
   doi: 10.2196/87237
   related_ids:
   - paper-pmid-42984981
@@ -576,6 +581,7 @@ items:
   - qibo
   - paper-pmid-37854324
   - shizhengpt
+  - paper-pmid-41818740
   paper_title: 'Application of a Large Visual Language Model on Tongue Image Description Generation and Physical Constitution Reasoning in Traditional Chinese Medicine (TongueVLM): Model Development and Validation Study'
   authors:
   - Chengdong Peng
@@ -590,6 +596,8 @@ items:
   pmid: '41818740'
   volume: '14'
   access_checked_at: '2026-12-28'
+  pmcid: PMC13022551
+  article_number: e87237
 - id: xinghe
   name: 杏核 (Xinghe)
   year: 2026
@@ -1250,7 +1258,7 @@ items:
     预印本登记: https://doi.org/10.48550/arxiv.2508.14706
   type: resource
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2027-01-01'
   doi: 10.18653/2026.findings-emnlp.2037
   related_ids:
   - shizhen-pretrain
@@ -1262,6 +1270,7 @@ items:
   - hf-medchatzh
   - tonguevlm
   - tool-shizhengpt-workflow
+  - paper-shizhengpt-emnlp-2026
   paper_title: 'ShizhenGPT: Towards Multimodal LLMs for Traditional Chinese Medicine'
   authors:
   - Junying Chen
@@ -1669,7 +1678,7 @@ items:
     版本 305d040d: https://huggingface.co/CMLM/ZhongjingGPT1_13B/tree/305d040d71bb401682c3464339f3d2bed8733d91
   type: resource
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2027-01-01'
   paper_title: 'ZhongJingGPT: An Expert Knowledge-Guided Language Model for Traditional Chinese Medicine'
   doi: 10.26599/tst.2025.9010046
   authors:
@@ -1712,6 +1721,7 @@ items:
   - surv-pmid-37417927
   - preprint-tcm-multi-turn-prompts
   - paper-zhongjing-local-tcmeval
+  - paper-zhongjinggpt-2026
   access_checked_at: '2026-12-27'
 - id: tianyi
   name: 天医 (Tianyi)
@@ -2029,21 +2039,45 @@ items:
   name: 悬壶 (XuanHuGPT)
   year: 2025
   venue: Chinese Medicine
-  summary_zh: 基于 ChatGLM2-6B，采用 LoRA 与 P-Tuning v2 进行中医领域参数高效微调。
+  summary_zh: 悬壶在 ChatGLM2-6B 上分别用 LoRA 和 P-Tuning v2 微调，使用神农问答等 10 万条样本。
   orgs:
   - 河北北方学院
   tags:
   - model
   links:
     DOI: https://doi.org/10.1186/s13020-025-01200-3
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41291896/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC12648848/
   type: resource
   status: published
-  verified_at: '2026-10-29'
+  verified_at: '2027-01-01'
+  paper_title: 'XuanHuGPT: parameter-efficient fine-tuning of large language model in the field of traditional Chinese medicine'
+  doi: 10.1186/s13020-025-01200-3
+  authors:
+  - Xuming Tong
+  - Xiaozheng Ding
+  - Huiru Jia
+  - Yanhong Yuan
+  - Liyan Liu
+  - Yapeng Wang
+  - Zhang Xiong
+  - Xu Yang
+  - Sio Kei Im
+  - Mini Han Wang
+  first_author: Xuming Tong
+  pmid: '41291896'
+  pmcid: PMC12648848
+  volume: '20'
+  issue: '1'
+  article_number: '204'
+  date: 2025.11.26
+  related_ids:
+  - paper-pmid-41291896
 - id: tcm-ds
   name: TCM-DS
   year: 2025
   venue: Chinese Medicine
-  summary_zh: TCM-DS 用低秩微调和检索增强来推荐食疗方。方法部分写 DeepSeek-LLM-7B，摘要写 DeepSeek R1。复现实验前需确认底座。附件是一份 Word 文档，研究数据需向通讯作者申请。
+  summary_zh: TCM-DS 结合低秩微调和检索来推荐食疗方。方法部分写 DeepSeek-LLM-7B，摘要写 DeepSeek R1，复现实验前需确认具体版本。研究数据需向通讯作者申请。
   orgs:
   - 澳门科技大学
   tags:
@@ -2056,7 +2090,7 @@ items:
     附件集合: https://doi.org/10.6084/m9.figshare.c.8150720.v1
   type: resource
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2027-01-01'
   paper_title: 'TCM-DS: a large language model for intelligent traditional Chinese medicine edible herbal formulas recommendations'
   pmid: '41243110'
   authors:
@@ -2087,6 +2121,7 @@ items:
   research_data_access: author-request
   base_model_note: 'Methods: DeepSeek-LLM-7B. Abstract: DeepSeek R1. Checkpoint not independently verified.'
   related_ids:
+  - paper-pmid-41243110
   - paper-pmid-42649519
   - tcm-gpt
   - paper-ptm-2018
@@ -2693,7 +2728,7 @@ items:
   - College of Korean Medicine, Woosuk University, Jeon-Ju 54987, Republic of Korea
   - Dongje Medical Co., Ltd., Daegu 42187, Republic of Korea
   - College of Medicine, Yeungnam University, Daegu 42415, Republic of Korea
-  summary_zh: 知识引导的生成式AI框架，用于辨证与疾病诊断的双向教学
+  summary_zh: 韩国团队设计了 28 个以疲劳为主诉的虚拟问诊案例，供学生练习询问病史、辨证和疾病诊断。16 位专家试用后对教学效果和操作便利性评分。
   tags:
   - model
   - evaluation
@@ -2701,13 +2736,28 @@ items:
     DOI: https://doi.org/10.3390/app15094862
   type: resource
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2027-01-01'
   related_ids:
   - paper-pmid-40896350
   - km-cpx-pilot
   - paper-pmid-26256132
   - paper-pmid-38100393
   - paper-pmid-39049066
+  - paper-gen-syndi-2025
+  paper_title: 'Gen-SynDi: Leveraging Knowledge-Guided Generative AI for Dual Education of Syndrome Differentiation and Disease Diagnosis'
+  doi: 10.3390/app15094862
+  authors:
+  - Won-Yung Lee
+  - Sang-Yun Han
+  - Ji-Hwan Kim
+  - Byung-Wook Lee
+  - Yejin Han
+  - Seungho Lee
+  first_author: Won-Yung Lee
+  volume: '15'
+  issue: '9'
+  article_number: '4862'
+  date: 2025.04.27
 - id: hengqin-ra
   name: Hengqin-RA-v1 · 撤回说明
   year: 2025
@@ -3318,7 +3368,7 @@ items:
     Europe PMC: https://europepmc.org/article/MED/42665833
   type: resource
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2027-01-01'
   paper_title: 'DFGLM-TCM: an integrated knowledge-and experience-driven large language model system for Traditional Chinese Medicine practice'
   pmid: '42665833'
   authors:
@@ -3356,7 +3406,7 @@ items:
     license_note: DataCite lists CC BY 4.0. Figshare displays CC BY + CC0. Check credit lines and underlying material separately.
   research_data_access: author-request
   code_access: author-request
-  year_basis: 期刊题录年。首发时间另查出版方。
+  year_basis: 期刊在线发表日期为 2026 年 8 月 28 日。
   access: public-reading
   access_checked_at: '2026-12-27'
   license_note: Europe PMC lists CC BY for the article. Check data and software terms separately.
@@ -3372,6 +3422,7 @@ items:
   - surv-pmid-37417927
   - preprint-mac-tcm-zbn
   - tcm-ds
+  - paper-pmid-42665833
 - id: bigdatatcm
   name: 大数中医 (BigDataTCM)
   year: 2024
@@ -3461,21 +3512,42 @@ items:
   orgs:
   - 安徽中医药大学
   - 中国中医科学院安徽中医药计算机应用研究所
-  summary_zh: 中成药指令数据的 ChatGLM 参数高效微调模型。OpenAlex/期刊单位为安徽中医药大学与中国中医科学院安徽中医药计算机应用研究所
+  summary_zh: CPMI-ChatGLM 在 ChatGLM-6B 上微调，面向中成药说明书问答。原论文比较 P-Tuning v2 和 LoRA，第 11 页列出说明书标注来源和项目地址。权重下载与许可仍待确认。
   tags:
   - model
   links:
     DOI: https://doi.org/10.1038/s41598-024-56874-w
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38493251/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC10944515/
   type: resource
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2027-01-01'
   related_ids:
+  - paper-pmid-38493251
   - surv-chen2025
   - paper-pmid-31800044
   - paper-tcm2vec
   - performance-assessment-chatgpt-4
   - paper-doi-9b551364d0a0
   - zhongjing
+  paper_title: 'CPMI-ChatGLM: parameter-efficient fine-tuning ChatGLM with Chinese patent medicine instructions'
+  doi: 10.1038/s41598-024-56874-w
+  authors:
+  - Can Liu
+  - Kaijie Sun
+  - Qingqing Zhou
+  - Yuchen Duan
+  - Jianhua Shu
+  - Hongxing Kan
+  - Zongyun Gu
+  - Jili Hu
+  first_author: Can Liu
+  volume: '14'
+  issue: '1'
+  article_number: '6403'
+  pmid: '38493251'
+  pmcid: PMC10944515
+  date: 2024.03.16
 - id: tcm-ftp
   name: TCM-FTP
   year: 2024
@@ -3615,19 +3687,21 @@ items:
   - paper-pmid-40176367
   - tcm-3ceval
 - id: tcm-kg-llm-electronics
-  name: LLM 构建中医知识图谱
+  name: Traditional Chinese Medicine Knowledge Graph Construction Based on Large Language Models
   year: 2024
   venue: Electronics
   orgs:
   - 同济大学
-  summary_zh: 基于大语言模型的中医知识图谱构建
+  summary_zh: 作者用大语言模型从中医网页文本识别实体和关系，在 200 条人工标注记录上比较不同提示方式，再把抽取结果存入知识图谱。
   tags:
   - kg
   links:
     DOI: https://doi.org/10.3390/electronics13071395
+    期刊原文: https://www.mdpi.com/2079-9292/13/7/1395
+    论文许可: https://creativecommons.org/licenses/by/4.0/
   type: resource
   status: published
-  verified_at: '2026-12-28'
+  verified_at: '2027-01-01'
   related_ids:
   - surv-shataer2025
   - surv-sun2026-generative
@@ -3639,6 +3713,25 @@ items:
   - tree-organized-qa
   - paper-doi-de621bddca04
   - paper-doi-2a228a27e41e
+  paper_title: Traditional Chinese Medicine Knowledge Graph Construction Based on Large Language Models
+  original_title: Traditional Chinese Medicine Knowledge Graph Construction Based on Large Language Models
+  original_language: en
+  title_zh: Traditional Chinese Medicine Knowledge Graph Construction Based on Large Language Models
+  title_source: https://www.mdpi.com/2079-9292/13/7/1395
+  date: 2024.04.07
+  online_first: '2024-04-07'
+  publication_kind: journal-article
+  doi: 10.3390/electronics13071395
+  authors:
+  - Yichong Zhang
+  - Yongtao Hao
+  first_author: Yichong Zhang
+  volume: '13'
+  article_number: '1395'
+  license_note: CC BY 4.0 applies to the article. Check any separate credit lines and terms for data, software or model weights.
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  issue: '7'
 - id: tcm-domain-kgc
   name: 中医领域知识图谱补全
   year: 2024
@@ -10059,7 +10152,7 @@ items:
   name: ChiMed 2.0
   section: 原始书籍 / 预训练语料
   title_zh: ChiMed 2.0 中文医疗预训练数据集（覆盖中医语料）
-  summary_zh: 论文报告约 2.044 亿字符，包含中医及其他医学内容。作者分别列出约 16.48 万篇预训练文档、35.16 万条问答和 4.17 万条偏好样本。项目链接本次返回 404，数据下载待核。
+  summary_zh: 论文列出约 2.044 亿字符，其中中医部分约 6,920 万字符，分成预训练文档、问答和偏好样本。数据文件的下载入口和使用条件仍待确认。
   tags:
   - corpus
   - general-medical
@@ -10077,6 +10170,7 @@ items:
   related_ids:
   - ds-chimed-vl
   - ds-chimed-39ask
+  - paper-arxiv-2507-15275
 - id: ds-linglan
   name: LingLanMedBench（灵兰）
   section: 评测基准
@@ -11538,7 +11632,7 @@ items:
   year: 2022
   section: 知识图谱
   title_zh: TCM-NER 中药说明书实体识别（OpenKG / CHIP）
-  summary_zh: 用于从中药说明书提取实体，支持知识图谱构建。与 ABL-TCM 的症状标注任务分开收录。天池有目录入口，文件和许可待核。
+  summary_zh: 天池 86819 收录中药说明书实体识别任务。CMed-Eval 将任务改为按指令识别实体，列出 1,997 条样本。原始文件的下载条件和许可待确认。
   tags:
   - kg
   - corpus
@@ -11546,6 +11640,7 @@ items:
     数据: https://tianchi.aliyun.com/dataset/dataDetail?dataId=86819
     资料: http://openkg.cn/dataset/tcm-ner
     天池条目: https://tianchi.aliyun.com/dataset/86819
+    评测论文: https://arxiv.org/abs/2612.16947
   status: published
   verified_at: '2026-12-28'
   access: catalog-public-fulltext-unverified
@@ -11553,6 +11648,8 @@ items:
   access_checked_at: '2026-12-27'
   related_ids:
   - paper-pmid-29635469
+  - paper-arxiv-2612-16947
+  - bench-cmed-eval-2026
 - id: ds-tcm-sd
   name: TCM-SD
   type: dataset
@@ -16509,20 +16606,44 @@ items:
   - sceikg
   - surv-pmid-38035021
 - id: surv-mahaswetha2026-prmcm
-  name: 'AI in TCM: multimodal data to pharmacology and clinical decision（PRMCM 综述）'
+  name: 'Artificial intelligence in traditional Chinese medicine: From multimodal data integration to pharmacological research and clinical decision support'
   year: 2026
-  summary_zh: 一篇英文综述，从多模态数据、药理研究写到临床决策。2026 年发表在 Pharmacological Research - Modern Chinese Medicine。
+  summary_zh: 综述按数据资源、研发、辅助诊疗和语言模型四条线索整理中医人工智能研究。后半部分比较模型用途，讨论训练集与评测集重合及外部验证不足的问题。
   tags:
   - survey
   - multimodal
   links:
     DOI: https://doi.org/10.1016/j.prmcm.2026.100842
+    期刊原文: https://www.sciencedirect.com/science/article/pii/S2667142526000874
+    论文许可: https://creativecommons.org/licenses/by/4.0/
   type: survey
   status: published
-  verified_at: '2026-08-08'
+  verified_at: '2027-01-01'
   venue: Pharmacological Research - Modern Chinese Medicine
   orgs:
   - Saveetha University
+  paper_title: 'Artificial intelligence in traditional Chinese medicine: From multimodal data integration to pharmacological research and clinical decision support'
+  original_title: 'Artificial intelligence in traditional Chinese medicine: From multimodal data integration to pharmacological research and clinical decision support'
+  original_language: en
+  title_zh: 'Artificial intelligence in traditional Chinese medicine: From multimodal data integration to pharmacological research and clinical decision support'
+  title_source: https://www.sciencedirect.com/science/article/pii/S2667142526000874
+  date: 2026.07.02
+  online_first: '2026-07-02'
+  publication_kind: journal-article
+  doi: 10.1016/j.prmcm.2026.100842
+  authors:
+  - Mahaswetha Kannuchamy
+  - Yokesh Shanmugam
+  - Lokeshvar Ravikumar
+  first_author: Mahaswetha Kannuchamy
+  volume: '20'
+  article_number: '100842'
+  license_note: CC BY 4.0 applies to the article. Check any separate credit lines and terms for data, software or model weights.
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  related_ids:
+  - lingdan
+  - medchatzh
 - id: surv-cai-osf
   name: 中医辨证与分类的大语言模型研究（OSF 范围综述预注册）
   year: 2026
@@ -20183,23 +20304,45 @@ items:
   status: published
   verified_at: '2026-10-21'
 - id: tcmqa
-  name: TCMQA
+  name: 'TCMQA: A 38K-Question Traditional Chinese Medicine Benchmark with a Licensed-Practitioner Reference'
   type: resource
   year: 2026
   venue: arXiv
-  summary_zh: 论文报告38,279题和101名执业医师；当前HF数据卡为qa 33,872题、医师标注5,250题（102名医师、15,151次作答）。两个配置不可直接相加为独立题数，使用时需固定公开版本。CC BY-NC-SA 4.0。
+  summary_zh: TCMQA 用 38,279 道中医考试题评测 29 个模型。文中 5,250 道题有医师作答，其中 4,801 道各有三份独立答案，用于人机比较。论文与公开数据卡分别报告各自的题数和人数。
   tags:
+  - preprint
   - benchmark
   - evaluation
   links:
     论文: https://arxiv.org/abs/2609.33014
     数据集: https://huggingface.co/datasets/TechTCM/TCMQA
+    第 1 版: https://arxiv.org/abs/2609.33014v1
+    PDF: https://arxiv.org/pdf/2609.33014
+    DOI: https://doi.org/10.48550/arxiv.2609.33014
+    论文许可: https://creativecommons.org/licenses/by/4.0/
   status: published
-  verified_at: '2026-11-05'
-  source_revision: a0f39cf06baf01065354f92a3edb5a7786bbf7ff
-  evidence_level: repository-api-and-card
-  access: public-files
-  license_note: CC BY-NC-SA 4.0；上游考试题素材另需核对
+  verified_at: '2027-01-01'
+  access: public-reading
+  license_note: The arXiv preprint is CC BY 4.0. The separate dataset card lists CC BY-NC-SA 4.0. Check the underlying exam material separately.
+  original_title: 'TCMQA: A 38K-Question Traditional Chinese Medicine Benchmark with a Licensed-Practitioner Reference'
+  paper_title: 'TCMQA: A 38K-Question Traditional Chinese Medicine Benchmark with a Licensed-Practitioner Reference'
+  original_language: en
+  title_zh: 'TCMQA: A 38K-Question Traditional Chinese Medicine Benchmark with a Licensed-Practitioner Reference'
+  title_source: https://arxiv.org/abs/2609.33014
+  authors:
+  - Tzu-Heng Huang
+  - Jet Lin
+  - Eric Lin
+  first_author: Tzu-Heng Huang
+  date: 2026.09.26
+  version: v1
+  revision_date: '2026-09-26'
+  publication_type: preprint
+  year_basis: 预印本首发年份
+  access_checked_at: '2027-01-01'
+  doi: 10.48550/arxiv.2609.33014
+  related_ids:
+  - ds-tcmqa
 - id: tcm-clinical-reason
   name: TCMClinicalReason-Bench
   type: resource
@@ -20333,7 +20476,7 @@ items:
   venue: arXiv
   section: 考试数据集
   title_zh: 带执业医师参照的中医考试基准（公开版与论文口径不同）
-  summary_zh: 论文报告38,279题和101名执业医师；当前HF数据卡为qa 33,872题、医师标注5,250题（102名医师、15,151次作答）。两个配置不可直接相加为独立题数，使用时需固定公开版本。CC BY-NC-SA 4.0。
+  summary_zh: 公开数据卡列出 33,872 条 qa 记录和 5,250 道医师作答题，两个配置有重合。数据卡记录 102 名医师，论文第 1 版记录 101 名，均报告 15,151 次作答。使用时请注明版本。
   tags:
   - benchmark
   links:
@@ -20359,6 +20502,8 @@ items:
   - cc-by-nc-sa-4.0
   listed_files: 4
   access_checked_at: '2026-12-31'
+  related_ids:
+  - tcmqa
 - id: ds-tcm-clinical-reason
   name: TCMClinicalReason-Bench
   type: dataset
@@ -22709,18 +22854,42 @@ items:
   type: resource
   year: 2026
   venue: Brain Behavior and Immunity Integrative
-  summary_zh: 在一份标准化偏头痛病例上，9个大语言模型与两名中医师及已发表病例对照作答，32名专家盲评；GPT o3、Qwen 3和Gemini 2.5 Pro在部分维度上不低于对照，Aya Expanse 32B得分更低。
+  summary_zh: 研究用同一则偏头痛病案比较九个语言模型、两名医师的现场作答和已发表病案中的回答。32 名专家在不知道来源的情况下评分，结果只适用于这道题。
   tags:
   - evaluation
   - prescription
   - herbal
   links:
     DOI: https://doi.org/10.1016/j.bbii.2026.100192
+    期刊原文: https://www.sciencedirect.com/science/article/pii/S2949834126000449
+    论文许可: https://creativecommons.org/licenses/by/4.0/
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2027-01-01'
   orgs:
   - Harvard University
   - Massachusetts General Hospital
+  paper_title: 'Large language models vs traditional Chinese medicine clinical reasoning: Analysis of a single migraine case study'
+  original_title: 'Large language models vs traditional Chinese medicine clinical reasoning: Analysis of a single migraine case study'
+  original_language: en
+  title_zh: 'Large language models vs traditional Chinese medicine clinical reasoning: Analysis of a single migraine case study'
+  title_source: https://www.sciencedirect.com/science/article/pii/S2949834126000449
+  date: 2026.09.07
+  online_first: '2026-09-07'
+  publication_kind: journal-article
+  doi: 10.1016/j.bbii.2026.100192
+  authors:
+  - Keming Yan
+  - Yuanyuan Li
+  - Yu Liu
+  - Kerun Li
+  - Jiani Wu
+  - Jian Kong
+  first_author: Keming Yan
+  volume: '16'
+  article_number: '100192'
+  license_note: CC BY 4.0 applies to the article. Check any separate credit lines and terms for data, software or model weights.
+  access: public-reading
+  access_checked_at: '2027-01-01'
 - id: intelligent-tcm-diagnosis
   name: An Intelligent TCM Diagnosis System with Localized LLMs and Modular Multimodal Reasoning Enhanced by RAG
   type: resource
@@ -22921,13 +23090,38 @@ items:
   type: survey
   year: 2026
   venue: Intelligence-Based Medicine
-  summary_zh: 这篇范围综述检索PubMed、Web of Science和中国知网截至2025年的文献，并写道深度学习和大语言模型在舌象分析与辨证上表现有前景，部分研究接近专家水平。
+  summary_zh: 这篇范围综述梳理了人工智能在中医药研发、机制研究、辅助诊断和质量控制中的任务。表 2 并列不同类型的评测，第 3 节讨论术语和数据格式差异。
   tags:
-  - reasoning
+  - survey
+  - evaluation
+  - quality-control
+  - ai
   links:
     DOI: https://doi.org/10.1016/j.ibmed.2026.100415
+    期刊原文: https://www.sciencedirect.com/science/article/pii/S2666521226000736
+    论文许可: https://creativecommons.org/licenses/by/4.0/
   status: published
-  verified_at: '2026-10-21'
+  verified_at: '2027-01-01'
+  paper_title: 'Artificial intelligence: A catalyst for the modernization of traditional Chinese medicine'
+  original_title: 'Artificial intelligence: A catalyst for the modernization of traditional Chinese medicine'
+  original_language: en
+  title_zh: 'Artificial intelligence: A catalyst for the modernization of traditional Chinese medicine'
+  title_source: https://www.sciencedirect.com/science/article/pii/S2666521226000736
+  date: 2026.06.19
+  online_first: '2026-06-19'
+  publication_kind: journal-article
+  doi: 10.1016/j.ibmed.2026.100415
+  authors:
+  - Jiezheng Dong
+  - Shuzhen Li
+  - Song Chen
+  - Lingshan Qiu
+  first_author: Jiezheng Dong
+  volume: '15'
+  article_number: '100415'
+  license_note: CC BY 4.0 applies to the article. Check any separate credit lines and terms for data, software or model weights.
+  access: public-reading
+  access_checked_at: '2027-01-01'
 - id: surv-domestic-international-research-trends-artific
   name: 'Domestic and International Research Trends in Artificial Intelligence Applications in Korean Medicine: An Analysis from 2019 to 2025'
   type: survey
@@ -24537,18 +24731,44 @@ items:
   related_ids:
   - paper-pmid-37324451
 - id: tcm-ml-safety
-  name: 中药化合物的多监管安全评价机器学习框架
+  name: Machine learning framework for multi-regulatory safety assessment of traditional Chinese medicine compounds
   type: resource
   year: 2026
   venue: Pharmacological Research - Modern Chinese Medicine
-  summary_zh: 从 TCMSP、TCMID、PubChem 和 ChEMBL 汇集 24 种药材的 127 个活性成分，用随机森林，并按 FDA、EMA 和 CFDA 的不同侧重点做安全评分。
+  summary_zh: 论文用多个数据库的化合物记录构建计算评分，并比较不同监管框架下的结果。外部检验只能取得部分训练字段，读者可对照图 5 和局限一节查看验证范围。
   tags:
   - herbal
   - safety
   links:
     DOI: https://doi.org/10.1016/j.prmcm.2026.100772
+    期刊原文: https://www.sciencedirect.com/science/article/pii/S2667142526000187
+    论文许可: https://creativecommons.org/licenses/by/4.0/
   status: published
-  verified_at: '2026-10-22'
+  verified_at: '2027-01-01'
+  paper_title: Machine learning framework for multi-regulatory safety assessment of traditional Chinese medicine compounds
+  original_title: Machine learning framework for multi-regulatory safety assessment of traditional Chinese medicine compounds
+  original_language: en
+  title_zh: Machine learning framework for multi-regulatory safety assessment of traditional Chinese medicine compounds
+  title_source: https://www.sciencedirect.com/science/article/pii/S2667142526000187
+  date: 2026.01.31
+  online_first: '2026-01-31'
+  publication_kind: journal-article
+  doi: 10.1016/j.prmcm.2026.100772
+  authors:
+  - Oluwaseun E. Agboola
+  - Zainab A. Ayinla
+  - Samuel S. Agboola
+  - Oluranti E. Olaiya
+  - Babatunji E. Oyinloye
+  first_author: Oluwaseun E. Agboola
+  volume: '18'
+  article_number: '100772'
+  license_note: CC BY 4.0 applies to the article. Check any separate credit lines and terms for data, software or model weights.
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  related_ids:
+  - ds-symmap
+  - ds-tcmsp
 - id: biobert-hdi
   name: BioBERT-HDI：草药与化学药相互作用预测
   type: resource
@@ -58531,7 +58751,7 @@ items:
   orgs:
   - 哈尔滨工业大学（深圳）
   - 中山大学附属第八医院
-  summary_zh: CMed-Eval 覆盖 15 项任务、19 个子数据集，共 215,152 条样本。中医药说明书实体抽取占 1,997 条，归入 CME1。
+  summary_zh: CMed-Eval 覆盖 15 类任务、19 个子数据集，共 215,152 条样本。其中 1,997 条中药说明书样本来自天池 86819 的实体识别任务，改写成了指令格式。
   tags:
   - benchmark
   - eval
@@ -58567,6 +58787,8 @@ items:
   - tool-cmed-eval
   - ds-promptcblue
   - ds-cblue
+  - paper-arxiv-2612-16947
+  - ds-tcm-ner
   reported_records: 215152
   version: 89c6cc421484
 - id: paper-du-2026-bmjopen-hf-tcm-kap
@@ -83551,7 +83773,7 @@ items:
   - east-asian-tm
   - herbal
   - kg
-  summary_zh: 研究者人工阅读色谱分析文献，整理 536 种药材与约 1.4 万个化合物的关系。查旧研究用到哪批记录时，可将初版规模与 2.0 版分开比较。
+  summary_zh: TM-MC 初版从文献整理 536 种药材和约 1.4 万个化合物的资料，并提供回查原始文献的链接。论文说明了同名异物和同物异名给外部数据库匹配带来的困难。
   links:
     DOI: https://doi.org/10.1186/s12906-015-0758-5
     PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC4495939/
@@ -83579,9 +83801,20 @@ items:
   - person-kiom-0635
   - person-kiom-1300
   - paper-pmid-37759722
-  license_note: Crossref lists CC BY 4.0 for the paper. Database records, images and imported fields require separate checks.
+  license_note: CC BY 4.0 applies to this article. Data, external databases, and software may have separate terms.
   status: published
-  verified_at: '2026-12-29'
+  verified_at: '2027-01-01'
+  original_title: 'TM-MC: a database of medicinal materials and chemical compounds in Northeast Asian traditional medicine'
+  original_language: en
+  pmid: '26156871'
+  pmcid: PMC4495939
+  online_first: '2015-07-09'
+  date: 2015.07.09
+  article_number: '218'
+  publication_kind: journal-article
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  title_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC4495939/
 - id: paper-tm-mc-2024
   type: resource
   name: 'TM-MC 2.0: an enhanced chemical database of medicinal materials in Northeast Asian traditional medicine'
@@ -182693,7 +182926,7 @@ items:
   source_title: zhaozhao436/CMed-Eval
   venue: GitHub
   type: resource
-  summary_zh: 程序提供实体识别、关系抽取和汇总评分入口。项目把中医药说明书抽取放在 CME1，列有 1,997 条样本。
+  summary_zh: 预印本列出的评测程序提供实体识别、关系抽取和汇总评分入口。中药说明书抽取归入 CME1，列有 1,997 条样本。
   links:
     固定版本: https://github.com/zhaozhao436/CMed-Eval/tree/89c6cc421484815749a7d0bf5a9f7c0f569eae2f
     README.md: https://github.com/zhaozhao436/CMed-Eval/blob/89c6cc421484815749a7d0bf5a9f7c0f569eae2f/README.md
@@ -182701,6 +182934,7 @@ items:
     eval_entity_extraction.py: https://github.com/zhaozhao436/CMed-Eval/blob/89c6cc421484815749a7d0bf5a9f7c0f569eae2f/code/eval_entity_extraction.py
     get_score.py: https://github.com/zhaozhao436/CMed-Eval/blob/89c6cc421484815749a7d0bf5a9f7c0f569eae2f/code/get_score.py
     LICENSE: https://github.com/zhaozhao436/CMed-Eval/blob/89c6cc421484815749a7d0bf5a9f7c0f569eae2f/LICENSE
+    评测论文: https://arxiv.org/abs/2612.16947
   repository_revision: 89c6cc421484815749a7d0bf5a9f7c0f569eae2f
   source_revision: 89c6cc421484815749a7d0bf5a9f7c0f569eae2f
   revision_url: https://github.com/zhaozhao436/CMed-Eval/tree/89c6cc421484815749a7d0bf5a9f7c0f569eae2f
@@ -182718,6 +182952,7 @@ items:
   related_ids:
   - bench-cmed-eval-2026
   - tool-promptcblue-evaluation
+  - paper-arxiv-2612-16947
 - id: tool-tcm-physician-analysis
   name: Analysis tools for a blinded physician and LLM comparison
   title_zh: 中医师与大模型盲评分的分析程序
@@ -248132,7 +248367,7 @@ items:
   paper_title: The cluster analysis of traditional Chinese medicine authenticity identification technique assisted by chemometrics
   original_title: The cluster analysis of traditional Chinese medicine authenticity identification technique assisted by chemometrics
   original_language: en
-  summary_zh: 文章分析四种柴胡属植物的红外光谱，比较聚类和其他分类方法在药材鉴别中的表现。
+  summary_zh: 研究比较四种柴胡属植物的红外光谱与聚类结果。评价指标一节却转用超声图像二分类举例，读分数时需要核对其对应任务。
   tags:
   - herbal-medicine
   - authentication
@@ -248154,13 +248389,14 @@ items:
   volume: '10'
   publication_kind: journal-article
   access: public-reading
-  access_checked_at: '2026-12-31'
-  verified_at: '2026-12-31'
+  access_checked_at: '2027-01-01'
+  verified_at: '2027-01-01'
   status: published
-  license_note: The publisher’s article metadata and the PDF identify an open Creative Commons Attribution licence. CC BY 4.0. Check individual credits for third-party material.
+  license_note: CC BY 4.0 applies to this article. Data, external databases, and software may have separate terms.
   issue: '18'
   article_number: e37479
   date: 2024.09.05
+  online_first: '2024-09-05'
 - id: paper-pmid-40028225
   type: resource
   name: Identification of Codonopsis Radix from different origins based on odor information
@@ -253750,7 +253986,7 @@ items:
   paper_title: 'Finding an appropriate equation to measure similarity between binary vectors: case studies on Indonesian and Japanese herbal medicines'
   original_title: 'Finding an appropriate equation to measure similarity between binary vectors: case studies on Indonesian and Japanese herbal medicines'
   original_language: en
-  summary_zh: 研究把方剂中有没有某种药材记作 1 或 0，用印尼 Jamu 和日本汉方数据比较 79 种相似与相异度算法。两套方剂中排名靠前的算法不同。
+  summary_zh: 作者收集 79 种二元相似度与相异度公式，其中 45 种进入最终比较。用印尼 Jamu 和日本汉方的药材构成分别测试时，两组排名靠前的公式有所不同。
   tags:
   - kampo
   - jamu
@@ -253778,10 +254014,10 @@ items:
   volume: '17'
   publication_kind: journal-article
   access: public-reading
-  access_checked_at: '2026-12-31'
-  verified_at: '2026-12-31'
+  access_checked_at: '2027-01-01'
+  verified_at: '2027-01-01'
   status: published
-  license_note: The article is published under CC BY 4.0. Check individual credits for third-party material.
+  license_note: CC BY 4.0 applies to this article. Data, external databases, and software may have separate terms.
   article_number: '520'
   online_first: '2016-12-07'
 - id: paper-pmid-27069494
@@ -261070,3 +261306,2521 @@ items:
   related_ids:
   - paper-hans-142006
   summary_zh: Kaggle 收录的齿痕舌图像分类资料。引用这份资料的论文报告共用 1,250 幅图，其中有齿痕 546 幅、无齿痕 704 幅。平台未列明图像的复用许可。
+- id: pat-cn110664373b
+  type: patent
+  name: 一种基于零样本学习的舌苔体质识别方法
+  original_title: 一种基于零样本学习的舌苔体质识别方法
+  venue: CN110664373B
+  year: 2022
+  date: 2022.04.22
+  inventors:
+  - 文贵华
+  - 马佳炯
+  - 梁浩赞
+  application_number: CN201910928674.0A
+  filing_date: '2019-09-28'
+  publication_date: '2022-04-22'
+  summary_zh: 系统将舌像特征转换为语义向量，再与各体质类别的属性向量比较，用相似度确定分类结果。
+  tags:
+  - patent
+  - tongue
+  - computer-vision
+  - zero-shot-learning
+  links:
+    专利: https://patentimages.storage.googleapis.com/cf/4e/93/8f47919457f9ac/CN110664373B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 华南理工大学
+  family_note: 同一申请于 2020-01-10 公开为 CN110664373A，于 2022-04-22 授权公告为 CN110664373B。
+  original_language: zh
+- id: pat-cn108734108b
+  type: patent
+  name: 一种基于SSD网络的裂纹舌识别方法
+  original_title: 一种基于SSD网络的裂纹舌识别方法
+  venue: CN108734108B
+  year: 2021
+  date: 2021.08.03
+  inventors:
+  - 王丽冉
+  - 汤一平
+  - 陈朋
+  - 何霞
+  - 袁公萍
+  application_number: CN201810371990.8A
+  filing_date: '2018-04-24'
+  publication_date: '2021-08-03'
+  summary_zh: 方法先分割舌体，再用 SSD 检测网络定位疑似裂纹区域，并按置信度筛选结果。
+  tags:
+  - patent
+  - tongue
+  - computer-vision
+  - deep-learning
+  links:
+    专利: https://patentimages.storage.googleapis.com/6c/b6/fc/b00ef51d17ca81/CN108734108B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 浙江工业大学
+  family_note: 同一申请于 2018-11-02 公开为 CN108734108A，于 2021-08-03 授权公告为 CN108734108B。
+  original_language: zh
+- id: pat-cn112025705b
+  type: patent
+  name: 一种基于协作机器人的中医针灸系统及方法
+  original_title: 一种基于协作机器人的中医针灸系统及方法
+  venue: CN112025705B
+  year: 2021
+  date: 2021.10.29
+  inventors:
+  - 吴开宇
+  - 张永德
+  - 杨健智
+  application_number: CN202010870100.5A
+  filing_date: '2020-08-26'
+  publication_date: '2021-10-29'
+  summary_zh: 针灸系统把双目视觉定位、操作者交互和协作机器人的运动控制连接起来。
+  tags:
+  - patent
+  - acupuncture
+  - robotics
+  - computer-vision
+  links:
+    专利: https://patentimages.storage.googleapis.com/31/dc/f5/bc2de1d03d0e9e/CN112025705B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 哈尔滨理工大学
+  family_note: 同一申请于 2020-12-04 公开为 CN112025705A，于 2021-10-29 授权公告为 CN112025705B。
+  original_language: zh
+- id: pat-cn115227569b
+  type: patent
+  name: 基于现实虚拟的人体穴位识别系统
+  original_title: 基于现实虚拟的人体穴位识别系统
+  venue: CN115227569B
+  year: 2024
+  date: 2024.02.23
+  inventors:
+  - 崔磊
+  - 王美祎
+  - 李有刚
+  - 单超
+  - 单丹丹
+  application_number: CN202210715208.6A
+  filing_date: '2022-06-23'
+  publication_date: '2024-02-23'
+  summary_zh: 系统用眼镜上的摄像头采集人体图像，提取图像特征并在虚拟或增强现实视野中定位穴位。
+  tags:
+  - patent
+  - acupuncture
+  - computer-vision
+  - augmented-reality
+  links:
+    专利: https://patentimages.storage.googleapis.com/87/94/1c/7e92d95b158e2c/CN115227569B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 齐齐哈尔市祥和中医器械有限责任公司
+  family_note: 同一申请于 2022-10-25 公开为 CN115227569A，于 2024-02-23 授权公告为 CN115227569B。
+  original_language: zh
+- id: pat-cn114612960b
+  type: patent
+  name: 一种通过面部图像进行中医健康管理的方法及装置
+  original_title: 一种通过面部图像进行中医健康管理的方法及装置
+  venue: CN114612960B
+  year: 2024
+  date: 2024.10.29
+  inventors:
+  - 万治
+  - 邹逊
+  - 张家齐
+  - 李纹婷
+  - 张瑞霞
+  application_number: CN202210134882.5A
+  filing_date: '2022-02-14'
+  publication_date: '2024-10-29'
+  summary_zh: 系统匹配面部图像与个人记录，再将面部特征与历史数据和参考值进行比较。
+  tags:
+  - patent
+  - computer-vision
+  - imaging
+  links:
+    专利: https://patentimages.storage.googleapis.com/1d/77/a1/94e915296e7f1d/CN114612960B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 桂林电子科技大学
+  family_note: 同一申请于 2022-06-10 公开为 CN114612960A，于 2024-10-29 授权公告为 CN114612960B。
+  original_language: zh
+- id: pat-cn118490171b
+  type: patent
+  name: 一种基于机器学习的中医康复理疗平台评估系统
+  original_title: 一种基于机器学习的中医康复理疗平台评估系统
+  venue: CN118490171B
+  year: 2024
+  date: 2024.10.11
+  inventors:
+  - 徐毓华
+  - 金桂兰
+  - 张爱萍
+  application_number: CN202410604887.9A
+  filing_date: '2024-05-15'
+  publication_date: '2024-10-11'
+  summary_zh: 系统整合睡眠记录和量表评分，用机器学习模型评估中医康复平台中的失眠相关数据。
+  tags:
+  - patent
+  - machine-learning
+  - rehabilitation
+  links:
+    专利: https://patentimages.storage.googleapis.com/4e/08/1e/ea3075cda89e72/CN118490171B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 江苏省捷达软件工程有限公司
+  family_note: 同一申请于 2024-08-16 公开为 CN118490171A，于 2024-10-11 授权公告为 CN118490171B。
+  original_language: zh
+- id: pat-cn118248293b
+  type: patent
+  name: 一种基于超声成像的穴位识别方法
+  original_title: 一种基于超声成像的穴位识别方法
+  venue: CN118248293B
+  year: 2024
+  date: 2024.08.09
+  inventors:
+  - 王怡杨
+  - 王强
+  - 赵伟
+  - 陈梦欣
+  - 潘建明
+  - 李平
+  - 谭念
+  - 刘建卫
+  - 孙炤瑛
+  - 宋石林
+  - 王泓午
+  - 徐盛慧
+  application_number: CN202410667569.7A
+  filing_date: '2024-05-28'
+  publication_date: '2024-08-09'
+  summary_zh: 方法从超声图像构建人体关节点的空间区域，并利用这些区域辅助识别穴位。
+  tags:
+  - patent
+  - acupuncture
+  - ultrasound
+  - imaging
+  links:
+    专利: https://patentimages.storage.googleapis.com/7b/64/4b/bb993c76c4faeb/CN118248293B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 天津中医药大学
+  family_note: 同一申请于 2024-06-25 公开为 CN118248293A，于 2024-08-09 授权公告为 CN118248293B。
+  original_language: zh
+- id: pat-cn109119133b
+  type: patent
+  name: 基于多标记特征选择及分类的中医临床大数据存储方法
+  original_title: 基于多标记特征选择及分类的中医临床大数据存储方法
+  venue: CN109119133B
+  year: 2021
+  date: 2021.07.23
+  inventors:
+  - 罗志明
+  - 孙振强
+  - 曹冬林
+  - 苏松志
+  - 李绍滋
+  application_number: CN201810879094.2A
+  filing_date: '2018-08-03'
+  publication_date: '2021-07-23'
+  summary_zh: 方法把中医临床记录中的症状和多个标签组织成向量数据，用于特征选择、分类与存储。
+  tags:
+  - patent
+  - machine-learning
+  - multi-label-classification
+  - clinical-data
+  links:
+    专利: https://patentimages.storage.googleapis.com/83/f3/8a/f9d47bf220caf0/CN109119133B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 厦门大学
+  family_note: 同一申请于 2019-01-01 公开为 CN109119133A，于 2021-07-23 授权公告为 CN109119133B。
+  original_language: zh
+- id: pat-cn109615010b
+  type: patent
+  name: 基于双尺度卷积神经网络的中药材识别方法及系统
+  original_title: 基于双尺度卷积神经网络的中药材识别方法及系统
+  venue: CN109615010B
+  year: 2020
+  date: 2020.11.10
+  inventors:
+  - 王琳
+  - 孙风阳
+  - 孙润元
+  - 杨华伟
+  - 张晓雪
+  - 倪庆瑞
+  application_number: CN201811525966.1A
+  filing_date: '2018-12-13'
+  publication_date: '2020-11-10'
+  summary_zh: 系统将中药材整体和局部图像配对输入双尺度卷积网络，利用两种视野中的特征识别药材类别。
+  tags:
+  - patent
+  - chinese-herbs
+  - computer-vision
+  - deep-learning
+  links:
+    专利: https://patentimages.storage.googleapis.com/27/fd/bf/ad23668aae6628/CN109615010B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 济南大学
+  family_note: 同一申请于 2019-04-12 公开为 CN109615010A，于 2020-11-10 授权公告为 CN109615010B。
+  original_language: zh
+- id: pat-cn116646052b
+  type: patent
+  name: 一种基于三维人体模型的辅助针灸定位系统与方法
+  original_title: 一种基于三维人体模型的辅助针灸定位系统与方法
+  venue: CN116646052B
+  year: 2024
+  date: 2024.02.09
+  inventors:
+  - 安鹏
+  - 吴喜利
+  - 王亚峰
+  - 王文方
+  - 李流云
+  - 张涛
+  - 李星瑶
+  - 高琪
+  - 李金娥
+  application_number: CN202310777244.XA
+  filing_date: '2023-06-28'
+  publication_date: '2024-02-09'
+  summary_zh: 系统用头显获取人体图像和深度信息，估计人体姿态后，将虚拟穴位与三维人体模型对齐。
+  tags:
+  - patent
+  - acupuncture
+  - computer-vision
+  - pose-estimation
+  links:
+    专利: https://patentimages.storage.googleapis.com/69/67/d9/0842fa637af2c6/CN116646052B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 西安交通大学医学院第二附属医院
+  family_note: 同一申请于 2023-08-25 公开为 CN116646052A，于 2024-02-09 授权公告为 CN116646052B。
+  original_language: zh
+- id: pat-cn112667922b
+  type: patent
+  name: 基于协同过滤的新型冠状病毒中药组方推荐方法及系统
+  original_title: 基于协同过滤的新型冠状病毒中药组方推荐方法及系统
+  venue: CN112667922B
+  year: 2022
+  date: 2022.06.28
+  inventors:
+  - 杨帆
+  - 薛付忠
+  - 张琪
+  - 李江冰
+  - 薛浩
+  application_number: CN202110037705.0A
+  filing_date: '2021-01-12'
+  publication_date: '2022-06-28'
+  summary_zh: 该专利用协同过滤对已有中药组方记录进行相似性分析和候选排序。
+  tags:
+  - patent
+  - prescription
+  - collaborative-filtering
+  - retrieval
+  links:
+    专利: https://patentimages.storage.googleapis.com/1c/13/bc/6708dae5218809/CN112667922B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 山东大学
+  family_note: 同一申请于 2021-04-16 公开为 CN112667922A，于 2022-06-28 授权公告为 CN112667922B。
+  original_language: zh
+- id: pat-cn116598003b
+  type: patent
+  name: 一种用于经络检测的量化系统与方法
+  original_title: 一种用于经络检测的量化系统与方法
+  venue: CN116598003B
+  year: 2023
+  date: 2023.11.07
+  inventors:
+  - 瞿存业
+  - 李俊宜
+  - 年福忠
+  - 屈小丰
+  - 严子其
+  - 莫亚宇
+  - 高彭飞
+  application_number: CN202310614279.1A
+  filing_date: '2023-05-29'
+  publication_date: '2023-11-07'
+  summary_zh: 系统按预设规则采集和量化经络检测数据，分别完成分析和评估。
+  tags:
+  - patent
+  - acupuncture
+  - measurement
+  - data-analysis
+  links:
+    专利: https://patentimages.storage.googleapis.com/af/cb/cf/a55543b993310c/CN116598003B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 南京真经智能科技有限公司
+  family_note: 同一申请于 2023-08-15 公开为 CN116598003A，于 2023-11-07 授权公告为 CN116598003B。
+  original_language: zh
+- id: pat-cn105662368a
+  type: patent
+  name: 中医脉诊传感器、中医脉诊诊疗系统及健康服务平台
+  original_title: 中医脉诊传感器、中医脉诊诊疗系统及健康服务平台
+  venue: CN105662368A
+  year: 2016
+  date: 2016.06.15
+  inventors:
+  - 刘苏
+  - 耿兴光
+  - 张劭龙
+  - 侯洁娜
+  - 张以涛
+  - 张俊
+  - 张海英
+  application_number: CN201610124454.9A
+  filing_date: '2016-03-04'
+  publication_date: '2016-06-15'
+  summary_zh: 按中医脉诊部位布置压力传感器阵列，采集多点脉搏信号，再用采样电路处理并转换为数字信号。
+  tags:
+  - patent
+  - pulse
+  - sensors
+  - device
+  links:
+    专利: https://patentimages.storage.googleapis.com/d8/f0/95/93f835a6212a2d/CN105662368A.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 中国科学院微电子研究所
+  original_language: zh
+- id: pat-cn109065163a
+  type: patent
+  name: 中医诊断服务平台
+  original_title: 中医诊断服务平台
+  venue: CN109065163A
+  year: 2018
+  date: 2018.12.21
+  inventors:
+  - 李福凤
+  - 李雪
+  - 钱鹏
+  application_number: CN201810795128.XA
+  filing_date: '2018-07-19'
+  publication_date: '2018-12-21'
+  summary_zh: 平台连接脉象采集装置、移动终端和服务器，用于显示脉图、采集问诊信息并回传分析结果。
+  tags:
+  - patent
+  - pulse
+  - telemedicine
+  - device
+  links:
+    专利: https://patentimages.storage.googleapis.com/36/ec/8e/34c310510cf1b6/CN109065163A.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 上海泰怡健康科技有限公司
+  original_language: zh
+- id: pat-cn203609411u
+  type: patent
+  name: 中医自动脉诊装置
+  original_title: 中医自动脉诊装置
+  venue: CN203609411U
+  year: 2014
+  date: 2014.05.28
+  inventors:
+  - 马山
+  application_number: CN201320279805.5U
+  filing_date: '2013-05-21'
+  publication_date: '2014-05-28'
+  summary_zh: 装置由电机带动摆架上的电阻应变传感器移动，可在同一摆架安装多个传感器以采集脉搏信号。
+  tags:
+  - patent
+  - pulse
+  - sensors
+  - device
+  links:
+    专利: https://patentimages.storage.googleapis.com/d8/3d/f1/879109b07477ad/CN203609411U.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  original_language: zh
+- id: pat-cn109273083b
+  type: patent
+  name: 一种用于辅助脉诊的身体检测系统
+  original_title: 一种用于辅助脉诊的身体检测系统
+  venue: CN109273083B
+  year: 2020
+  date: 2020.10.13
+  inventors:
+  - 白雪扬
+  application_number: CN201811282314.XA
+  filing_date: '2018-10-30'
+  publication_date: '2020-10-13'
+  summary_zh: 系统定期采集生理指标，将超出预设范围的记录发给监测端和医生端，并支持远程视频交流。
+  tags:
+  - patent
+  - pulse
+  - telemedicine
+  - monitoring
+  links:
+    专利: https://patentimages.storage.googleapis.com/ff/30/56/56f905d3058398/CN109273083B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 北京雪扬科技有限公司
+  family_note: 同一申请于 2019-01-25 公开为 CN109273083A，于 2020-10-13 授权公告为 CN109273083B。
+  original_language: zh
+- id: pat-cn213282858u
+  type: patent
+  name: 一种脉诊仪红光信息采集器
+  original_title: 一种脉诊仪红光信息采集器
+  venue: CN213282858U
+  year: 2021
+  date: 2021.05.28
+  inventors:
+  - 王晋中
+  - 李云
+  application_number: CN202020470949.9U
+  filing_date: '2020-04-03'
+  publication_date: '2021-05-28'
+  summary_zh: 采集器用升降机构调节手托上方的脉诊仪位置，在安装板与移动板之间设置缓冲结构。
+  tags:
+  - patent
+  - pulse
+  - sensors
+  - device
+  links:
+    专利: https://patentimages.storage.googleapis.com/e8/f9/a9/a80bab0eee8864/CN213282858U.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 常州金姆健康科技有限公司
+  original_language: zh
+- id: pat-cn101773385b
+  type: patent
+  name: 智能中医脉诊系统
+  original_title: 智能中医脉诊系统
+  venue: CN101773385B
+  year: 2011
+  date: 2011.08.31
+  inventors:
+  - 姜岩峰
+  application_number: CN201010034524.4A
+  filing_date: '2010-01-19'
+  publication_date: '2011-08-31'
+  summary_zh: 微桥传感器从阵列中心到边缘按不同间距排列，读出电路将多点脉搏信号转换为数字数据。
+  tags:
+  - patent
+  - pulse
+  - sensors
+  - device
+  links:
+    专利: https://patentimages.storage.googleapis.com/b3/56/68/dce3c2a999bc88/CN101773385B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 北方工业大学
+  original_language: zh
+- id: pat-cn102772200b
+  type: patent
+  name: 脉诊信号传感器探头及光纤脉诊信息采集系统
+  original_title: 脉诊信号传感器探头及光纤脉诊信息采集系统
+  venue: CN102772200B
+  year: 2013
+  date: 2013.12.18
+  inventors:
+  - 倪家升
+  - 王昌
+  - 刘统玉
+  - 赵燕杰
+  - 孙志慧
+  - 张晓磊
+  - 李淑娟
+  - 翟瑞占
+  application_number: CN201210275739.4A
+  filing_date: '2012-08-06'
+  publication_date: '2013-12-18'
+  summary_zh: 脉诊探头通过联动件把脉搏变化传给光纤光栅，再由光谱测量仪和计算机读取信号。
+  tags:
+  - patent
+  - pulse
+  - sensors
+  - optical
+  links:
+    专利: https://patentimages.storage.googleapis.com/60/fe/fa/ae59c2a2a1959e/CN102772200B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 山东省科学院激光研究所
+  original_language: zh
+- id: pat-cn101919685b
+  type: patent
+  name: 一种舌诊智能控制及诊断系统
+  original_title: 一种舌诊智能控制及诊断系统
+  venue: CN101919685B
+  year: 2012
+  date: 2012.12.05
+  inventors:
+  - 陈群
+  - 韦玉科
+  - 刘梅
+  application_number: CN201010169412.XA
+  filing_date: '2010-04-30'
+  publication_date: '2012-12-05'
+  summary_zh: 系统识别舌部位置并调节摄像装置，检查图像质量后，将舌像特征与病例和诊断规则结合分析。
+  tags:
+  - patent
+  - tongue
+  - computer-vision
+  - decision-support
+  links:
+    专利: https://patentimages.storage.googleapis.com/17/bb/5f/344ec67a12841c/CN101919685B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 广州中医药大学
+  - 广东工业大学
+  original_language: zh
+- id: pat-cn117562514b
+  type: patent
+  name: 一种用于远程传输脉象的诊脉装置及应用方法
+  original_title: 一种用于远程传输脉象的诊脉装置及应用方法
+  venue: CN117562514B
+  year: 2024
+  date: 2024.04.16
+  inventors:
+  - 曾林生
+  - 刘禹翔
+  - 余双烨
+  - 李悦杨
+  - 利曼
+  application_number: CN202410051186.7A
+  filing_date: '2024-01-15'
+  publication_date: '2024-04-16'
+  summary_zh: 用户端记录脉搏振动和按压时的回弹力，远端用仿生手臂上的按键重现振动与阻力。
+  tags:
+  - patent
+  - pulse
+  - telemedicine
+  - haptics
+  links:
+    专利: https://patentimages.storage.googleapis.com/f0/e1/a6/5ba2367994e948/CN117562514B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 深圳市中医院
+  family_note: 同一申请于 2024-02-20 公开为 CN117562514A，于 2024-04-16 授权公告为 CN117562514B。
+  original_language: zh
+- id: pat-cn101836855b
+  type: patent
+  name: 中医舌象及面色一体诊断仪
+  original_title: 中医舌象及面色一体诊断仪
+  venue: CN101836855B
+  year: 2014
+  date: 2014.03.26
+  inventors:
+  - 王忆勤
+  - 李福凤
+  - 钱鹏
+  - 宫爱民
+  - 邸丹
+  - 潘越
+  application_number: CN200910047681.6A
+  filing_date: '2009-03-17'
+  publication_date: '2014-03-26'
+  summary_zh: 仪器在暗箱内用滑动部件调节摄像装置相对于拍摄孔的位置，供舌象和面色采集共用。
+  tags:
+  - patent
+  - tongue
+  - imaging
+  - device
+  links:
+    专利: https://patentimages.storage.googleapis.com/2b/6b/6f/25fd2744796150/CN101836855B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 上海道生医疗科技有限公司
+  original_language: zh
+- id: pat-cn201481397u
+  type: patent
+  name: 中医舌面象数据采集装置
+  original_title: 中医舌面象数据采集装置
+  venue: CN201481397U
+  year: 2010
+  date: 2010.05.26
+  inventors:
+  - 潘哲
+  - 周会林
+  - 潘越
+  application_number: CN200920074455.2U
+  filing_date: '2009-09-01'
+  publication_date: '2010-05-26'
+  summary_zh: 舌面象采集装置在箱体内设置光源与摄像组件，由电机带动摄像组件沿导柱升降并调节拍摄角度。
+  tags:
+  - patent
+  - tongue
+  - imaging
+  - device
+  links:
+    专利: https://patentimages.storage.googleapis.com/cf/a9/33/6238b74174ffcc/CN201481397U.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 上海道生医疗科技有限公司
+  original_language: zh
+- id: pat-cn103654743b
+  type: patent
+  name: 一种脉象测试仪
+  original_title: 一种脉象测试仪
+  venue: CN103654743B
+  year: 2015
+  date: 2015.09.09
+  inventors:
+  - 金雷
+  - 姜永涛
+  - 刘文权
+  - 于文龙
+  - 冯广智
+  - 陈毅
+  - 崔晗
+  application_number: CN201310670508.8A
+  filing_date: '2013-12-10'
+  publication_date: '2015-09-09'
+  summary_zh: 脉象测试仪设有三个并列探头，通过滑槽和气囊调节传感器的位置，采集腕部不同部位的脉搏信号。
+  tags:
+  - patent
+  - pulse
+  - sensors
+  - device
+  links:
+    专利: https://patentimages.storage.googleapis.com/8e/f7/d9/7f791fc51e4e59/CN103654743B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 深圳先进技术研究院
+  original_language: zh
+- id: pat-cn110916623b
+  type: patent
+  name: 一种主动施压的小型柔性脉诊仪及其检测方法
+  original_title: 一种主动施压的小型柔性脉诊仪及其检测方法
+  venue: CN110916623B
+  year: 2022
+  date: 2022.02.01
+  inventors:
+  - 彭玉鑫
+  - 宋宪
+  - 王健翔
+  - 仲亮
+  application_number: CN201911095121.8A
+  filing_date: '2019-11-11'
+  publication_date: '2022-02-01'
+  summary_zh: 柔性脉诊仪用气室和传感器采集脉象信号，将信号转换成图像后送入卷积神经网络识别。
+  tags:
+  - patent
+  - pulse
+  - sensors
+  - deep-learning
+  links:
+    专利: https://patentimages.storage.googleapis.com/01/c1/bb/bc42484582734a/CN110916623B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 浙江大学
+  family_note: 同一申请于 2020-03-27 公开为 CN110916623A，于 2022-02-01 授权公告为 CN110916623B。
+  original_language: zh
+- id: pat-cn115374125a
+  type: patent
+  name: 脉象诊断分类方法、数据库构建方法、装置及存储介质
+  original_title: 脉象诊断分类方法、数据库构建方法、装置及存储介质
+  venue: CN115374125A
+  year: 2022
+  date: 2022.11.22
+  inventors:
+  - 段晓东
+  - 史心群
+  application_number: CN202211065471.1A
+  filing_date: '2022-09-01'
+  publication_date: '2022-11-22'
+  summary_zh: 方法分别建立脉搏特征识别和脉象分类模型，并按脉象类别组织参考数据库。
+  tags:
+  - patent
+  - pulse
+  - classification
+  - machine-learning
+  links:
+    专利: https://patentimages.storage.googleapis.com/17/66/7a/47d46b8a90e0bb/CN115374125A.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 无锡市华焯光电科技有限公司
+  original_language: zh
+- id: pat-cn118626937a
+  type: patent
+  name: 脉象分类模型的训练方法及装置
+  original_title: 脉象分类模型的训练方法及装置
+  venue: CN118626937A
+  year: 2024
+  date: 2024.09.10
+  inventors:
+  - 董军
+  application_number: CN202411002912.2A
+  filing_date: '2024-07-25'
+  publication_date: '2024-09-10'
+  summary_zh: 方法把直接标注和间接标注的脉象样本分组，按匹配结果更新样本集，再训练和测试分类模型。
+  tags:
+  - patent
+  - pulse
+  - classification
+  - machine-learning
+  links:
+    专利: https://patentimages.storage.googleapis.com/04/00/82/31af7b314c6961/CN118626937A.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 中国科学院苏州纳米技术与纳米仿生研究所
+  original_language: zh
+- id: pat-cn117911254a
+  type: patent
+  name: 一种基于DCGAN网络的舌诊图像增强方法
+  original_title: 一种基于DCGAN网络的舌诊图像增强方法
+  venue: CN117911254A
+  year: 2024
+  date: 2024.04.19
+  inventors:
+  - 宋烨
+  - 王效灵
+  application_number: CN202311183430.7A
+  filing_date: '2023-09-14'
+  publication_date: '2024-04-19'
+  summary_zh: 方法按舌象特征整理图片，先做常规图像变换，再训练深度卷积生成对抗网络，生成额外的舌象图片。
+  tags:
+  - patent
+  - tongue
+  - generative-models
+  - computer-vision
+  links:
+    专利: https://patentimages.storage.googleapis.com/f4/99/fc/5650fb7b516375/CN117911254A.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 浙江工商大学
+  original_language: zh
+- id: pat-cn113361513a
+  type: patent
+  name: 移动端舌象采集方法、装置及设备
+  original_title: 移动端舌象采集方法、装置及设备
+  venue: CN113361513A
+  year: 2021
+  date: 2021.09.07
+  inventors:
+  - 王文君
+  - 朱婷
+  - 侯建伟
+  - 王东
+  - 苏登高
+  - 刘雪瑞
+  - 程京
+  application_number: CN202110631540.XA
+  filing_date: '2021-06-07'
+  publication_date: '2021-09-07'
+  summary_zh: 移动端通过图像识别模型判断舌像是否符合采集条件，在拍摄过程中给出调整提示，并从合格图像中选取结果。
+  tags:
+  - patent
+  - tongue
+  - computer-vision
+  - mobile
+  links:
+    专利: https://patentimages.storage.googleapis.com/54/ef/c0/ebdfbef72ff5f6/CN113361513A.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 博奥生物集团有限公司
+  original_language: zh
+- id: pat-cn110532907b
+  type: patent
+  name: 基于面象和舌象双模态特征提取的中医人体体质分类方法
+  original_title: 基于面象和舌象双模态特征提取的中医人体体质分类方法
+  venue: CN110532907B
+  year: 2022
+  date: 2022.01.21
+  inventors:
+  - 商秀芹
+  - 包音
+  - 沈震
+  - 董西松
+  - 熊刚
+  - 刘胜
+  - 颜军
+  - 罗璨
+  - 王飞跃
+  application_number: CN201910748649.4A
+  filing_date: '2019-08-14'
+  publication_date: '2022-01-21'
+  summary_zh: 方法融合二维面部和舌象图像与三维人脸数据，提取颜色、纹理及几何特征，再用多类支持向量机进行体质分类。
+  tags:
+  - patent
+  - tongue
+  - multimodal
+  - machine-learning
+  links:
+    专利: https://patentimages.storage.googleapis.com/d2/43/91/fc4549474b95bb/CN110532907B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 中国科学院自动化研究所
+  family_note: 同一申请于 2019-12-03 公开为 CN110532907A，于 2022-01-21 授权公告为 CN110532907B。
+  original_language: zh
+- id: pat-cn116189856a
+  type: patent
+  name: 一种面向舌象特征的轻量级多分类方法及其系统
+  original_title: 一种面向舌象特征的轻量级多分类方法及其系统
+  venue: CN116189856A
+  year: 2023
+  date: 2023.05.30
+  inventors:
+  - 邱鲤鲤
+  - 吴清锋
+  - 房夕乔
+  - 周昌乐
+  - 阮群生
+  application_number: CN202211474626.7A
+  filing_date: '2022-11-23'
+  publication_date: '2023-05-30'
+  summary_zh: 方法为多种舌象特征组织训练集和测试集，用轻量级网络和分类阈值优化器对舌象图像分类。
+  tags:
+  - patent
+  - tongue
+  - classification
+  - deep-learning
+  links:
+    专利: https://patentimages.storage.googleapis.com/cc/73/93/c6e2628d3a8021/CN116189856A.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 厦门大学
+  original_language: zh
+- id: pat-cn119207786a
+  type: patent
+  name: 基于多维度检测的健康管理方法、系统、设备及存储介质
+  original_title: 基于多维度检测的健康管理方法、系统、设备及存储介质
+  venue: CN119207786A
+  year: 2024
+  date: 2024.12.27
+  inventors:
+  - 戴韵峰
+  application_number: CN202411164345.0A
+  filing_date: '2024-08-23'
+  publication_date: '2024-12-27'
+  summary_zh: 系统汇集中医体质辨识、舌诊和经络检测结果，在特征和分类结果两个层面进行融合。
+  tags:
+  - patent
+  - tongue
+  - multimodal
+  - classification
+  links:
+    专利: https://patentimages.storage.googleapis.com/8d/83/06/b748ae9a255534/CN119207786A.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 广州杜仲哥互联网科技有限公司
+  original_language: zh
+- id: pat-cn115083628a
+  type: patent
+  name: 一种基于中医望诊客观化的医教协同系统
+  original_title: 一种基于中医望诊客观化的医教协同系统
+  venue: CN115083628A
+  year: 2022
+  date: 2022.09.20
+  inventors:
+  - 宋海贝
+  - 温川飙
+  - 孙涛
+  application_number: CN202210996171.9A
+  filing_date: '2022-08-19'
+  publication_date: '2022-09-20'
+  summary_zh: 教学系统结合面舌图像和问诊信息生成模型预测，记录学生的辨证作答和反馈，并设置典型病例题库。
+  tags:
+  - patent
+  - medical-education
+  - tongue
+  - computer-vision
+  - deep-learning
+  links:
+    专利: https://patentimages.storage.googleapis.com/d8/e2/9d/379f432ba3e7f4/CN115083628A.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 成都中医药大学
+  original_language: zh
+- id: pat-cn113143201a
+  type: patent
+  name: 基于舌苔舌质图像的诊断系统
+  original_title: 基于舌苔舌质图像的诊断系统
+  venue: CN113143201A
+  year: 2021
+  date: 2021.07.23
+  inventors:
+  - 徐明
+  - 李响
+  - 张诗琴
+  - 赵礴
+  - 王春勇
+  - 蔡志斌
+  - 朱敏
+  application_number: CN202010074743.9A
+  filing_date: '2020-01-22'
+  publication_date: '2021-07-23'
+  summary_zh: 系统在终端采集和校正图像，再用卷积神经网络定位舌部，分别对舌质颜色和舌苔颜色分类。
+  tags:
+  - patent
+  - tongue
+  - computer-vision
+  - deep-learning
+  links:
+    专利: https://patentimages.storage.googleapis.com/74/e8/1f/25d5f35765d39e/CN113143201A.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 北京大学第三医院
+  original_language: zh
+- id: pat-cn106295139a
+  type: patent
+  name: 一种基于深度卷积神经网络的舌体自诊健康云服务系统
+  original_title: 一种基于深度卷积神经网络的舌体自诊健康云服务系统
+  venue: CN106295139A
+  year: 2017
+  date: 2017.01.04
+  inventors:
+  - 汤一平
+  application_number: CN201610620506.1A
+  filing_date: '2016-07-29'
+  publication_date: '2017-01-04'
+  summary_zh: 云服务平台用全卷积网络分割舌体，再用深度卷积神经网络分类舌象，向用户返回分析报告。
+  tags:
+  - patent
+  - tongue
+  - computer-vision
+  - deep-learning
+  links:
+    专利: https://patentimages.storage.googleapis.com/e6/b4/ae/606ac06a6825df/CN106295139A.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  original_language: zh
+- id: pat-cn109558891b
+  type: patent
+  name: 一种识别模型构建方法和基于舌诊的肠胃病预警方法
+  original_title: 一种识别模型构建方法和基于舌诊的肠胃病预警方法
+  venue: CN109558891B
+  year: 2024
+  date: 2024.09.13
+  inventors:
+  - 邓立邦
+  - 王列娜
+  - 周恒达
+  - 陈泽然
+  - 王蕾
+  - 林煦蓝
+  - 王佳兵
+  application_number: CN201811172063.XA
+  filing_date: '2018-10-09'
+  publication_date: '2024-09-13'
+  summary_zh: 方法从图片提取舌体和疑似裂纹区域，与识别模型进行比对后发出提示。
+  tags:
+  - patent
+  - tongue
+  - computer-vision
+  - classification
+  links:
+    专利: https://patentimages.storage.googleapis.com/6d/6e/f3/9c6eeb3bc5c59b/CN109558891B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 广东数相智能科技有限公司
+  family_note: 同一申请于 2019-04-02 公开为 CN109558891A，于 2024-09-13 授权公告为 CN109558891B。
+  original_language: zh
+- id: pat-cn114511567b
+  type: patent
+  name: 舌体与舌苔图像识别分离方法
+  original_title: 舌体与舌苔图像识别分离方法
+  venue: CN114511567B
+  year: 2022
+  date: 2022.08.05
+  inventors:
+  - 周鹏
+  - 杨佳欣
+  - 陈露诗
+  - 徐向阳
+  - 夏瑮烨
+  - 周威
+  application_number: CN202210412947.8A
+  filing_date: '2022-04-20'
+  publication_date: '2022-08-05'
+  summary_zh: 方法根据采集设备校正舌像颜色，结合卷积神经网络、图像定位与分割，区分舌体和舌苔区域。
+  tags:
+  - patent
+  - tongue
+  - computer-vision
+  - segmentation
+  links:
+    专利: https://patentimages.storage.googleapis.com/19/ec/18/e25249c01a2621/CN114511567B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 天中依脉（天津）智能科技有限公司
+  family_note: 同一申请于 2022-05-17 公开为 CN114511567A，于 2022-08-05 授权公告为 CN114511567B。
+  original_language: zh
+- id: pat-cn113989623a
+  type: patent
+  name: 一种中药饮片图像的自动识别方法
+  original_title: 一种中药饮片图像的自动识别方法
+  venue: CN113989623A
+  year: 2022
+  date: 2022.01.28
+  inventors:
+  - 王健庆
+  application_number: CN202111474451.5A
+  filing_date: '2021-12-03'
+  publication_date: '2022-01-28'
+  summary_zh: 方法从多片中药饮片的图像中分出单片，训练改进的卷积神经网络识别饮片类别。
+  tags:
+  - patent
+  - herbal-medicine
+  - computer-vision
+  - segmentation
+  - classification
+  links:
+    专利: https://patentimages.storage.googleapis.com/cb/59/95/beeddbdf1ee0d2/CN113989623A.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 浙江中医药大学
+  original_language: zh
+- id: pat-cn109934277b
+  type: patent
+  name: 一种基于人工智能的中药材采收时间的鉴别方法
+  original_title: 一种基于人工智能的中药材采收时间的鉴别方法
+  venue: CN109934277B
+  year: 2023
+  date: 2023.05.12
+  inventors:
+  - 蒋安
+  - 许慧
+  - 张群华
+  application_number: CN201910168799.8A
+  filing_date: '2019-03-06'
+  publication_date: '2023-05-12'
+  summary_zh: 方法从中药材图像中提取特征，按已知采收时段训练支持向量机，判断待测药材的采收时段。
+  tags:
+  - patent
+  - herbal-medicine
+  - quality-control
+  - computer-vision
+  - machine-learning
+  links:
+    专利: https://patentimages.storage.googleapis.com/d9/84/22/6620e7a9554468/CN109934277B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 颐保医疗科技（上海）有限公司
+  family_note: 同一申请于 2019-06-25 公开为 CN109934277A，于 2023-05-12 授权公告为 CN109934277B。
+  original_language: zh
+- id: pat-cn113887389a
+  type: patent
+  name: 一种基于图像识别的中药饮片质检与分级方法
+  original_title: 一种基于图像识别的中药饮片质检与分级方法
+  venue: CN113887389A
+  year: 2022
+  date: 2022.01.04
+  inventors:
+  - 林承雄
+  - 田玉桥
+  - 蒋忠权
+  - 陈三春
+  - 尹庆铁
+  - 薛华丽
+  - 曾申磊
+  - 赵国成
+  - 孙晓鹏
+  application_number: CN202111151004.6A
+  filing_date: '2021-09-29'
+  publication_date: '2022-01-04'
+  summary_zh: 系统在输送过程中采集饮片图像，结合大小、颜色等特征，用朴素贝叶斯分类模型评定饮片等级。
+  tags:
+  - patent
+  - herbal-medicine
+  - quality-control
+  - computer-vision
+  - classification
+  links:
+    专利: https://patentimages.storage.googleapis.com/16/61/1b/1032883bed25c0/CN113887389A.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 湖南省博世康中医药有限公司
+  original_language: zh
+- id: pat-cn120198705a
+  type: patent
+  name: 一种中药饮片的品相分级方法、装置及品相检测系统
+  original_title: 一种中药饮片的品相分级方法、装置及品相检测系统
+  venue: CN120198705A
+  year: 2025
+  date: 2025.06.24
+  inventors:
+  - 张步镇
+  - 周玉明
+  - 陈维明
+  - 程伟兵
+  - 张俊海
+  application_number: CN202510101185.3A
+  filing_date: '2025-01-22'
+  publication_date: '2025-06-24'
+  summary_zh: 方法对检测箱中拍摄的中药饮片图像进行处理，提取并融合特征，根据模型判断和品相评价规则给出等级。
+  tags:
+  - patent
+  - herbal-medicine
+  - quality-control
+  - computer-vision
+  - classification
+  links:
+    专利: https://patentimages.storage.googleapis.com/21/b0/db/a72bc5ce8ae66b/CN120198705A.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 广州金方尚药科技有限公司
+  original_language: zh
+- id: pat-cn104730030a
+  type: patent
+  name: 基于近红外分析技术的党参真伪鉴别和产地判定的方法
+  original_title: 基于近红外分析技术的党参真伪鉴别和产地判定的方法
+  venue: CN104730030A
+  year: 2015
+  date: 2015.06.24
+  inventors:
+  - 臧恒昌
+  - 曾英姿
+  - 聂磊
+  - 杨海龙
+  - 胡甜
+  - 于洪亮
+  application_number: CN201510141871.XA
+  filing_date: '2015-03-27'
+  publication_date: '2015-06-24'
+  summary_zh: 方法根据近红外光谱建立两个判别模型，分别判断党参样品的真伪与产地。
+  tags:
+  - patent
+  - herbal-medicine
+  - quality-control
+  - spectroscopy
+  - classification
+  links:
+    专利: https://patentimages.storage.googleapis.com/60/39/43/a9b078017c932d/CN104730030A.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 山东大学
+  original_language: zh
+- id: pat-cn109490246a
+  type: patent
+  name: 一种前胡药材质量的快速检测方法
+  original_title: 一种前胡药材质量的快速检测方法
+  venue: CN109490246A
+  year: 2019
+  date: 2019.03.19
+  inventors:
+  - 胡轶娟
+  - 浦锦宝
+  - 梁卫青
+  - 楼柯浪
+  - 王佳晨
+  - 张宏建
+  - 徐攀
+  - 周洁
+  application_number: CN201811216311.6A
+  filing_date: '2018-10-18'
+  publication_date: '2019-03-19'
+  summary_zh: 方法根据前胡药材的近红外光谱建立真伪和产地判别模型，并用校正模型估计质量指标。
+  tags:
+  - patent
+  - herbal-medicine
+  - quality-control
+  - spectroscopy
+  - classification
+  links:
+    专利: https://patentimages.storage.googleapis.com/0a/69/5a/e827ee4041ee00/CN109490246A.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 浙江省中医药研究院
+  original_language: zh
+- id: pat-cn115953671a
+  type: patent
+  name: 一种基于CNN和Transformer的中药材识别方法
+  original_title: 一种基于CNN和Transformer的中药材识别方法
+  venue: CN115953671A
+  year: 2023
+  date: 2023.04.11
+  inventors:
+  - 王滢涛
+  application_number: CN202310022224.1A
+  filing_date: '2023-01-07'
+  publication_date: '2023-04-11'
+  summary_zh: 方法筛选并扩充中药材图片，结合卷积神经网络与 Transformer 识别药材种类。
+  tags:
+  - patent
+  - herbal-medicine
+  - computer-vision
+  - deep-learning
+  - classification
+  links:
+    专利: https://patentimages.storage.googleapis.com/ac/0e/f2/8742e357bda81c/CN115953671A.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 昆明理工大学
+  original_language: zh
+- id: pat-cn119622603a
+  type: patent
+  name: 中药异常状态识别方法、系统、设备及存储介质
+  original_title: 中药异常状态识别方法、系统、设备及存储介质
+  venue: CN119622603A
+  year: 2025
+  date: 2025.03.14
+  inventors:
+  - 贺少伟
+  application_number: CN202510153058.8A
+  filing_date: '2025-02-12'
+  publication_date: '2025-03-14'
+  summary_zh: 方法融合中药的图像和光谱特征，用多视图表示学习识别异常状态。
+  tags:
+  - patent
+  - herbal-medicine
+  - quality-control
+  - multimodal
+  - spectroscopy
+  links:
+    专利: https://patentimages.storage.googleapis.com/08/ef/d9/e99bd75e86660a/CN119622603A.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 同力天合（北京）管理软件股份有限公司
+  original_language: zh
+- id: pat-cn107680644b
+  type: patent
+  name: 智能中药饮片调配控制管理系统及方法
+  original_title: 智能中药饮片调配控制管理系统及方法
+  venue: CN107680644B
+  year: 2020
+  date: 2020.11.03
+  inventors:
+  - 潘礼庆
+  - 吴彦
+  - 王健庆
+  - 赖小波
+  - 潘承政
+  application_number: CN201710947672.7A
+  filing_date: '2017-10-12'
+  publication_date: '2020-11-03'
+  summary_zh: 系统把电子处方、称重和图像核对结合起来，记录中药饮片调配时的确认与反馈。
+  tags:
+  - patent
+  - herbal-medicine
+  - dispensing
+  - prescription
+  - computer-vision
+  links:
+    专利: https://patentimages.storage.googleapis.com/f1/dc/82/cba844ae81a2b1/CN107680644B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 浙江中医药大学
+  family_note: 同一申请于 2018-02-09 公开为 CN107680644A，于 2020-11-03 授权公告为 CN107680644B。
+  original_language: zh
+- id: pat-cn112861724a
+  type: patent
+  name: 一种中药识别系统
+  original_title: 一种中药识别系统
+  venue: CN112861724A
+  year: 2021
+  date: 2021.05.28
+  inventors:
+  - 王汇芳
+  application_number: CN202110175969.2A
+  filing_date: '2021-02-06'
+  publication_date: '2021-05-28'
+  summary_zh: 系统从多个角度采集中药图像，提取颜色等特征，结合数据库中的样本识别药材。
+  tags:
+  - patent
+  - herbal-medicine
+  - computer-vision
+  - identification
+  links:
+    专利: https://patentimages.storage.googleapis.com/e9/b7/3c/ce71ea80328454/CN112861724A.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 安徽理工大学
+  original_language: zh
+- id: pat-cn116051913b
+  type: patent
+  name: 一种鹿茸饮片分类识别模型、方法及系统
+  original_title: 一种鹿茸饮片分类识别模型、方法及系统
+  venue: CN116051913B
+  year: 2023
+  date: 2023.05.30
+  inventors:
+  - 李东明
+  - 姚芮
+  - 马丽
+  - 贾亚博
+  - 杨承霖
+  application_number: CN202310339474.8A
+  filing_date: '2023-04-03'
+  publication_date: '2023-05-30'
+  summary_zh: 模型用多尺度网络和通道注意机制提取鹿茸饮片图像特征，对饮片进行分类。
+  tags:
+  - patent
+  - herbal-medicine
+  - computer-vision
+  - classification
+  - deep-learning
+  links:
+    专利: https://patentimages.storage.googleapis.com/0a/d4/32/f7bcfe69ac9ac8/CN116051913B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 吉林农业大学
+  family_note: 同一申请于 2023-05-02 公开为 CN116051913A，于 2023-05-30 授权公告为 CN116051913B。
+  original_language: zh
+- id: pat-cn109615574b
+  type: patent
+  name: 基于GPU和双尺度图像特征比对的中药识别方法及系统
+  original_title: 基于GPU和双尺度图像特征比对的中药识别方法及系统
+  venue: CN109615574B
+  year: 2022
+  date: 2022.09.23
+  inventors:
+  - 孙润元
+  - 孙风阳
+  - 王琳
+  - 杨华伟
+  - 张晓雪
+  - 倪庆瑞
+  - 于士国
+  application_number: CN201811527910.XA
+  filing_date: '2018-12-13'
+  publication_date: '2022-09-23'
+  summary_zh: 方法将同一药材的整体图像和局部图像成对输入双尺度卷积神经网络，比对特征以识别药材。
+  tags:
+  - patent
+  - herbal-medicine
+  - computer-vision
+  - deep-learning
+  - identification
+  links:
+    专利: https://patentimages.storage.googleapis.com/09/1e/4f/9626f2af1c233e/CN109615574B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 济南大学
+  family_note: 同一申请于 2019-04-12 公开为 CN109615574A，于 2022-09-23 授权公告为 CN109615574B。
+  original_language: zh
+- id: pat-cn106730346b
+  type: patent
+  name: 针灸机器人及智能针灸系统
+  original_title: 针灸机器人及智能针灸系统
+  venue: CN106730346B
+  year: 2018
+  date: 2018.07.13
+  inventors:
+  - 董希婢
+  application_number: CN201710051113.8A
+  filing_date: '2017-01-23'
+  publication_date: '2018-07-13'
+  summary_zh: 针灸机器人把电极和主机安装在手掌固定架上，由控制器与服务器交换指令。授权文本第 1 项列明握杆的转动连接结构。
+  tags:
+  - patent
+  - acupuncture
+  - robotics
+  - device
+  links:
+    专利: https://patentimages.storage.googleapis.com/cf/96/f6/39572d667c02fe/CN106730346B.pdf#page=1
+    CN106730346A: https://patentimages.storage.googleapis.com/f8/b4/ea/f85b88e572625b/CN106730346A.pdf#page=1
+    US11596576B2: https://patentimages.storage.googleapis.com/7b/6c/0a/26189c4dda76e6/US11596576.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  family_note: 中国申请 201710051113.8 的公开本为 CN106730346A，授权本为 CN106730346B。美国 US11596576B2 第（30）栏列出这件中国申请，第（86）栏为 PCT/CN2017/083677。美国申请号为 16/328,552，公开本为 US20210308008A1。
+  original_language: zh
+- id: pat-cn113018163b
+  type: patent
+  name: 一种中西医内科临床针灸治疗用穴位定位器
+  original_title: 一种中西医内科临床针灸治疗用穴位定位器
+  venue: CN113018163B
+  year: 2022
+  date: 2022.08.12
+  inventors:
+  - 谢宝全
+  application_number: CN202110280749.6A
+  filing_date: '2021-03-16'
+  publication_date: '2022-08-12'
+  summary_zh: 定位器在柔性基体上排列电极和指示器，用处理器读取各检测位置的电流信号并控制指示。
+  tags:
+  - patent
+  - acupuncture
+  - sensors
+  - device
+  links:
+    专利: https://patentimages.storage.googleapis.com/f8/7e/7e/7542c39c8ae726/CN113018163B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 赣州市人民医院
+  family_note: 同一申请于 2021-06-25 公开为 CN113018163A，于 2022-08-12 授权公告为 CN113018163B。
+  original_language: zh
+- id: pat-us5339827a
+  type: patent
+  name: ACUPUNCTURE SYSTEM AND METHOD
+  original_title: ACUPUNCTURE SYSTEM AND METHOD
+  venue: US5339827A
+  year: 1994
+  date: 1994.08.23
+  inventors:
+  - Jiri Masopust
+  application_number: US08/016,745
+  filing_date: '1993-02-11'
+  publication_date: '1994-08-23'
+  summary_zh: 该美国专利提出以探头和参考电极测量穴位附近的阻抗，并保存和分析测量记录。1994 年的 A 标记表示授权。
+  tags:
+  - patent
+  - acupuncture
+  - sensors
+  - device
+  links:
+    专利: https://patentimages.storage.googleapis.com/45/66/ad/ea09673fd45e19/US5339827.pdf#page=1
+    USPTO: https://www.uspto.gov/news/og/2002/week43/patexpi.htm
+    Kind codes: https://www.uspto.gov/patents/search/authority-files/uspto-kind-codes
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - Intech Scientific, Inc.
+  original_language: en
+- id: pat-us20120209137a1
+  type: patent
+  name: SYSTEM AND METHODS FOR ASSESSMENT OF ACUPUNCTURE POINTS
+  original_title: SYSTEM AND METHODS FOR ASSESSMENT OF ACUPUNCTURE POINTS
+  venue: US20120209137A1
+  year: 2012
+  date: 2012.08.16
+  inventors:
+  - Igor Raykhman
+  application_number: US13/207,273
+  filing_date: '2011-08-10'
+  publication_date: '2012-08-16'
+  summary_zh: 申请提出用两个探头和测量电路采集信号，仪表显示阻性与电抗成分之间的关系。
+  tags:
+  - patent
+  - acupuncture
+  - sensors
+  - device
+  links:
+    专利: https://patentimages.storage.googleapis.com/70/65/a0/9c11a706d620d4/US20120209137A1.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  priority_date: '2010-08-10'
+  family_note: 首页第（60）栏列出 2010-08-10 的两件临时申请 61/372,356 和 61/372,407。正式申请于 2011-08-10 提交。
+  original_language: en
+- id: pat-wo2018161435a1
+  type: patent
+  name: 一种中医证素的辨证方法及装置
+  original_title: 一种中医证素的辨证方法及装置
+  original_language: zh
+  venue: WO2018161435A1
+  year: 2018
+  date: 2018.09.13
+  inventors:
+  - 李坚强
+  - 朱灿杰
+  - 颜果开
+  - 邓根强
+  application_number: PCT/CN2017/085353
+  filing_date: '2017-05-22'
+  publication_date: '2018-09-13'
+  summary_zh: 方法用随机森林组成的分类器链初步识别证素，按置信度阈值复核，再把选出的证素组合成证名。
+  tags:
+  - patent
+  - pattern-identification
+  - machine-learning
+  - classification
+  links:
+    专利: https://patentimages.storage.googleapis.com/c5/bb/e6/3a5ae8fd74e236/WO2018161435A1.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 深圳大学
+  priority_date: '2017-03-10'
+- id: pat-wo2015037316a1
+  type: patent
+  name: 器官画像撮影装置および器官画像撮影方法
+  original_title: 器官画像撮影装置および器官画像撮影方法
+  original_language: ja
+  venue: WO2015037316A1
+  year: 2015
+  date: 2015.03.19
+  inventors:
+  - 片桐 哲也
+  - 松田 伸也
+  - 馬場 真意
+  application_number: PCT/JP2014/068249
+  filing_date: '2014-07-09'
+  publication_date: '2015-03-19'
+  summary_zh: 装置在预览画面显示定位框，比较器官轮廓与框线的偏差并提示。说明书用舌像拍摄解释如何控制构图。
+  tags:
+  - patent
+  - tongue
+  - imaging
+  - computer-vision
+  - device
+  links:
+    专利: https://patentimages.storage.googleapis.com/71/61/74/898b17e1ee0e38/WO2015037316A1.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - コニカミノルタ株式会社
+  priority_date: '2013-09-10'
+  family_note: 国际申请 PCT/JP2014/068249 列出特願 2013-187325 与特願 2014-015415 两项优先权。
+- id: pat-wo2019061939a1
+  type: patent
+  name: 带有盲人控制盘的中医体质辨识仪
+  original_title: 带有盲人控制盘的中医体质辨识仪
+  original_language: zh
+  venue: WO2019061939A1
+  year: 2019
+  date: 2019.04.04
+  inventors:
+  - 张贯京
+  - 葛新科
+  - 高伟明
+  - 刘志凡
+  - 张红治
+  application_number: PCT/CN2018/071572
+  filing_date: '2018-01-05'
+  publication_date: '2019-04-04'
+  summary_zh: 中医体质辨识仪把语音模块、扬声器和带盲文标记的控制盘接入操作台，供视障用户输入和确认信息。
+  tags:
+  - patent
+  - device
+  - accessibility
+  - constitution
+  links:
+    专利: https://patentimages.storage.googleapis.com/3f/ac/8e/c407e9e905857e/WO2019061939A1.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 深圳市易特科信息技术有限公司
+  priority_date: '2017-09-30'
+- id: pat-tw201328686a
+  type: patent
+  name: 針灸治療系統及方法
+  original_title: 針灸治療系統及方法
+  original_language: zh-Hant
+  venue: TW201328686A
+  year: 2013
+  date: 2013.07.16
+  inventors:
+  - 葉明莉
+  - 張英睿
+  application_number: TW101100747A
+  filing_date: '2012-01-09'
+  publication_date: '2013-07-16'
+  summary_zh: 系统连接挂号、开方和处方输出终端，记录穴位图示、用针时间和针具回收环节。
+  tags:
+  - patent
+  - acupuncture
+  - prescription
+  - device
+  links:
+    专利: https://patentimages.storage.googleapis.com/78/78/3a/b55366c5e8b9a0/TW201328686A.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 亞東技術學院
+  family_note: 首页印作 TW 201328686 A1，文件名为 TW201328686A.pdf。两种写法对应同一件公开本，申请号 101100747。
+- id: pat-twi840158b
+  type: patent
+  name: 針灸針電子標籤結構
+  original_title: 針灸針電子標籤結構
+  original_language: zh-Hant
+  venue: TWI840158B
+  year: 2024
+  date: 2024.04.21
+  inventors:
+  - 白東昇
+  application_number: TW112109080A
+  filing_date: '2023-03-13'
+  publication_date: '2024-04-21'
+  summary_zh: 针柄内设置无线识别器，电子标签与绝缘结构结合，供针具识别和使用记录管理。
+  tags:
+  - patent
+  - acupuncture
+  - rfid
+  - device
+  links:
+    专利: https://patentimages.storage.googleapis.com/07/bb/44/0b717e35202a3a/TWI840158B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 永豐泰科技企業有限公司
+- id: pat-twi777099b
+  type: patent
+  name: 檢測裝置
+  original_title: 檢測裝置
+  original_language: zh-Hant
+  venue: TWI777099B
+  year: 2022
+  date: 2022.09.11
+  inventors:
+  - 許清華
+  - 陳禹達
+  - 黃仲欽
+  - 張倚涵
+  - 江旻謙
+  - 劉育榮
+  - 徐文斌
+  - 謝昊倫
+  application_number: TW108139314A
+  filing_date: '2019-10-30'
+  publication_date: '2022-09-11'
+  summary_zh: 装置在多个腕部位置逐级施压并采集传感信号，再与已存波形比对，查找关联的症状记录。
+  tags:
+  - patent
+  - pulse
+  - sensors
+  - device
+  links:
+    专利: https://patentimages.storage.googleapis.com/a5/d4/f4/6118dd40dbb304/TWI777099B.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - 友達光電股份有限公司
+- id: pat-ep4035644a1
+  type: patent
+  name: ACUPUNCTURE OR OPTICAL STIMULATION SYSTEM
+  original_title: ACUPUNCTURE OR OPTICAL STIMULATION SYSTEM
+  original_language: en
+  venue: EP4035644A1
+  year: 2022
+  date: 2022.08.03
+  inventors:
+  - FRANCO, Antonio
+  - SCALISE, Lorenzo
+  application_number: EP22152893.8A
+  filing_date: '2022-01-24'
+  publication_date: '2022-08-03'
+  summary_zh: 系统用体表标记和三维扫描建立位置对应，把穴位映射到体表投影，并用光学检测模块检查对准情况。
+  tags:
+  - patent
+  - acupuncture
+  - imaging
+  - sensors
+  - device
+  links:
+    专利: https://patentimages.storage.googleapis.com/47/39/9e/2452a5f2f4b0f1/EP4035644A1.pdf#page=1
+  license_note: Bibliographic metadata only. Check claims and legal status with the issuing office.
+  status: published
+  verified_at: '2027-01-01'
+  orgs:
+  - Praxe Srl
+  priority_date: '2021-01-27'
+- id: expert-hk-cmchk-licensing-handbook-2024
+  type: expert
+  name: 2024年中醫執業資格試考生手冊
+  original_title: 2024年中醫執業資格試考生手冊
+  original_language: zh-Hant
+  year: 2023
+  year_basis: 封面标明二零二三年九月，手册适用于 2024 年考试。
+  venue: 香港中醫藥管理委員會
+  orgs:
+  - 香港中醫藥管理委員會
+  links:
+    2024 年考试公告: https://www.info.gov.hk/gia/general/202309/08/P2023090700440p.htm
+    中醫執業資格試: https://www.cmchk.org.hk/cmp/chi/main_rcmp09.htm
+  summary_zh: 香港 2024 年中医执业资格试怎么考？附录二和三分列笔试十三科与临床六科。第 25 页说明口试如何使用四诊资料。
+  tags:
+  - education
+  - licensure
+  - traditional-medicine
+  status: published
+  verified_at: '2027-01-01'
+  access_checked_at: '2027-01-01'
+  access: public-reading
+  license_note: Read at the issuing authority. Confirm permission before reproducing the material.
+  section: 传承与人才
+  related_ids:
+  - expert-moex-tcm-exam-syllabus
+- id: expert-moex-tcm-exam-syllabus
+  type: expert
+  name: 專門職業及技術人員高等考試中醫師考試分階段考試各應試專業科目命題大綱
+  original_title: 專門職業及技術人員高等考試中醫師考試分階段考試各應試專業科目命題大綱
+  original_language: zh-Hant
+  year: 2020
+  year_basis: 依首页修订日期 2020 年 11 月 3 日，2021 年首次考试起实施。
+  venue: 考選部
+  orgs:
+  - 考選部
+  links:
+    考選部命題大綱: https://wwwc.moex.gov.tw/main/content/wfrmContentLink4.aspx?inc_url=1&menu_id=154&sub_menu_id=613
+  summary_zh: 查看台湾中医师分阶段考试六科范围。第 1 页区分方剂和四诊，第 2 页列临床各科与针灸。读模型测评时，可先看研究用了哪几科。
+  tags:
+  - education
+  - licensure
+  - traditional-medicine
+  status: published
+  verified_at: '2027-01-01'
+  access_checked_at: '2027-01-01'
+  access: public-reading
+  license_note: Read at the issuing authority. Confirm permission before reproducing the material.
+  section: 传承与人才
+  related_ids:
+  - expert-hk-cmchk-licensing-handbook-2024
+  - gpt4-tw-tcm-exam
+  - gpt-tcm-tw-exam
+- id: ds-gcmti-confused-cmm
+  type: dataset
+  name: 香港容易混淆中药鉴别图册与检索
+  original_title: 香港容易混淆中藥的性狀及顯微鑒別研究
+  original_language: zh-Hant
+  year: 2021
+  year_basis: 本批凡例和专论均在末页标明 2021 年 12 月修订，采用该版本年。
+  venue: 衞生署政府中藥檢測中心
+  orgs:
+  - 衞生署政府中藥檢測中心
+  links:
+    研究说明: https://www.cmro.gov.hk/html/b5/useful_information/pgcmti/innovation_and_standards_setting/research/mmi/confused_CMM.html
+    中药材检索: https://www.cmro.gov.hk/html/b5/utils/pgcmti/research/mmi/search_ech/disclaimer.php
+    中文专论: https://www.cmro.gov.hk/html/b5/utils/pgcmti/research/mmi/search_ech/monograph_toc.php
+    English monographs: https://www.cmro.gov.hk/html/eng/utils/pgcmti/research/mmi/search_ech/monograph_toc.php
+    Study: https://www.cmro.gov.hk/html/eng/useful_information/pgcmti/innovation_and_standards_setting/research/mmi/confused_CMM.html
+  summary_zh: 按中文名或学名查找易混淆的中药材。先看两种药材各自的外形图，再看显微图和差异小结。板蓝根和南板蓝根一组还列出各自对应的香港标准分册。
+  tags:
+  - dataset
+  - herbal
+  - image
+  - quality-standard
+  status: published
+  verified_at: '2027-01-01'
+  access_checked_at: '2027-01-01'
+  access: public-reading
+  license_note: Credit the Government Chinese Medicines Testing Institute for non-commercial reproduction of booklet information. Commercial use requires prior written permission. Check the terms of individual resources.
+  section: 中药组方 / 提取物
+  related_ids:
+  - expert-hkcmms-volumes
+  - ds-hkbu-cmmid
+  - paper-doi-1caa98d02b69
+- id: ds-gcmti-cortex-cmm
+  type: dataset
+  name: 香港常见皮类中药饮片鉴定检索表和图册
+  original_title: 香港常見皮類中藥飲片的性狀及顯微鑒定
+  original_language: zh-Hant
+  year: 2026
+  year_basis: 本批凡例、鉴定检索表和 19 种皮类饮片专论均在末页标明 2026 年 3 月修订。
+  venue: 衞生署政府中藥檢測中心
+  orgs:
+  - 衞生署政府中藥檢測中心
+  links:
+    研究说明: https://www.cmro.gov.hk/html/b5/useful_information/pgcmti/innovation_and_standards_setting/research/mmi/Cortex-type-of-Decoction-Pieces-Commonly-Found-in-HK.html
+    中文专论: https://www.cmro.gov.hk/html/b5/useful_information/pgcmti/research/mmi/list_of_monographs.html
+    English monographs: https://www.cmro.gov.hk/html/eng/useful_information/pgcmti/research/mmi/list_of_monographs.html
+    Identification key: https://www.cmro.gov.hk/html/eng/useful_information/pgcmti/innovation_and_standards_setting/research/mmi/Cortex-type-of-Decoction-Pieces-Commonly-Found-in-HK.html
+  summary_zh: 用中英文检索表查 19 种皮类饮片。以五加皮为例，检索表第 3 页第 16 项指向同名专论，专论第 2 页起看外形，第 5 页起看显微图。
+  tags:
+  - dataset
+  - herbal
+  - image
+  - quality-standard
+  status: published
+  verified_at: '2027-01-01'
+  access_checked_at: '2027-01-01'
+  access: public-reading
+  license_note: Credit the Government Chinese Medicines Testing Institute for non-commercial reproduction of booklet information. Obtain prior written permission for commercial use.
+  section: 中药组方 / 提取物
+  related_ids:
+  - expert-hkcmms-volumes
+  - ds-gcmti-confused-cmm
+  - ds-hkbu-cmmid
+- id: expert-gcmti-morphology-sharing
+  type: expert
+  name: 香港政府中药检测中心的药材鉴别讲座
+  original_title: 分享會 (按主題分類)
+  original_language: zh-Hant
+  year: 2025
+  year_basis: 按此次选读的五份讲义中最近一次讲座日期。
+  venue: 衞生署政府中藥檢測中心
+  orgs:
+  - 衞生署政府中藥檢測中心
+  links:
+    按主题分类: https://www.cmro.gov.hk/html/b5/useful_information/pgcmti/training_and_international_collaboration/sharing/sharing_by_cate.html
+    按年份分类: https://www.cmro.gov.hk/html/b5/useful_information/pgcmti/training_and_international_collaboration/sharing/sharing_by_date.html
+  summary_zh: 从专题目录找中药鉴别讲义。2021 年讲座对照金银花和山银花，2024 年讲怎么查种子图册，2025 年讲五加皮与香加皮。
+  tags:
+  - education
+  - herbal
+  - image
+  status: published
+  verified_at: '2027-01-01'
+  access_checked_at: '2027-01-01'
+  access: public-reading
+  license_note: Original lecture slides are available from the institute. Check reuse terms with the issuer.
+  section: 传承与人才
+  related_ids:
+  - ds-hk-digital-herbarium
+  - ds-gcmti-confused-cmm
+  - ds-gcmti-cortex-cmm
+- id: ds-hk-digital-herbarium
+  type: dataset
+  name: 香港数码中药标本馆
+  original_title: 數碼中藥標本館
+  original_language: zh-Hant
+  year: 2024
+  year_basis: 按香港政府公布的网站启用日期。
+  venue: 衞生署政府中藥檢測中心
+  orgs:
+  - 衞生署政府中藥檢測中心
+  links:
+    馆藏与检索介绍: https://www.digitalpolicy.gov.hk/tc/our_work/success_stories/digital_herbarium_for_chinese_medicines_website/
+    标本馆入口: https://www.cmherbarium.gov.hk/
+    香港政府答复: https://www.info.gov.hk/gia/general/202412/11/P2024121100220.htm
+    Launch: https://www.info.gov.hk/gia/general/202403/26/P2024032600455p.htm
+  summary_zh: 按药材、植物名称或药用部位找标本照片，部分品种有三维图。2024 年 12 月的政府答复列出 220 种，2025 年讲义列出 230 种。
+  tags:
+  - dataset
+  - herbal
+  - image
+  - 3d
+  status: published
+  verified_at: '2027-01-01'
+  access_checked_at: '2027-01-01'
+  access: bibliographic
+  license_note: Check the institution’s terms for individual images, models and any bulk reuse.
+  section: 中药组方 / 提取物
+  related_ids:
+  - expert-gcmti-morphology-sharing
+  - ds-hkbu-mpid
+  - ds-hkbu-cmmid
+  - ds-gcmti-confused-cmm
+  - ds-gcmti-cortex-cmm
+- id: paper-arxiv-2612-16947
+  type: resource
+  name: 'CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models'
+  original_title: 'CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models'
+  paper_title: 'CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models'
+  original_language: en
+  title_zh: 'CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models'
+  title_source: https://arxiv.org/abs/2612.16947
+  authors:
+  - Mengchen Zhao
+  - Shuoran Jiang
+  - Yang Yang
+  - Xiangping Wu
+  - Mushi Liu
+  - Huiyuan Guo
+  - Fen Yang
+  - Qingcai Chen
+  first_author: Mengchen Zhao
+  year: 2026
+  date: 2026.12.10
+  venue: arXiv
+  version: v1
+  revision_date: '2026-12-10'
+  publication_type: preprint
+  year_basis: 预印本首发年份
+  status: published
+  verified_at: '2027-01-01'
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  summary_zh: CMed-Eval 把中药说明书中的实体识别改成按指令作答的任务，收录 1,997 条样本。预印本比较模型在不同示例数量下能否按格式给出答案，以及能识别出多少实体。
+  tags:
+  - preprint
+  - benchmark
+  - named-entity-recognition
+  - llm
+  doi: 10.48550/arxiv.2612.16947
+  related_ids:
+  - bench-cmed-eval-2026
+  - ds-tcm-ner
+  - tool-cmed-eval
+  license_note: The arXiv preprint is CC BY 4.0. The study directs data requests to the corresponding author. The separate code repository has its own terms.
+  links:
+    预印本: https://arxiv.org/abs/2612.16947
+    第 1 版: https://arxiv.org/abs/2612.16947v1
+    PDF: https://arxiv.org/pdf/2612.16947
+    DOI: https://doi.org/10.48550/arxiv.2612.16947
+    论文许可: https://creativecommons.org/licenses/by/4.0/
+    代码: https://github.com/zhaozhao436/CMed-Eval
+    中药说明书实体识别: https://tianchi.aliyun.com/dataset/86819
+- id: paper-arxiv-2507-15275
+  type: resource
+  name: 'ChiMed 2.0: Advancing Chinese Medical Dataset in Facilitating Large Language Modeling'
+  original_title: 'ChiMed 2.0: Advancing Chinese Medical Dataset in Facilitating Large Language Modeling'
+  paper_title: 'ChiMed 2.0: Advancing Chinese Medical Dataset in Facilitating Large Language Modeling'
+  original_language: en
+  title_zh: 'ChiMed 2.0: Advancing Chinese Medical Dataset in Facilitating Large Language Modeling'
+  title_source: https://arxiv.org/abs/2507.15275
+  authors:
+  - Yuanhe Tian
+  - Junjie Liu
+  - Zhizhou Kou
+  - Yuxiang Li
+  - Yan Song
+  first_author: Yuanhe Tian
+  year: 2025
+  date: 2025.07.21
+  venue: arXiv
+  version: v1
+  revision_date: '2025-07-21'
+  publication_type: preprint
+  year_basis: 预印本首发年份
+  status: published
+  verified_at: '2027-01-01'
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  summary_zh: ChiMed 2.0 把中医和综合医学材料分成预训练文本、问答和偏好样本。表 4 分列中医部分，表 6 比较两种规模的 Qwen-3 在医学选择题上的表现。
+  tags:
+  - preprint
+  - dataset
+  - medical-corpus
+  - llm
+  doi: 10.48550/arxiv.2507.15275
+  related_ids:
+  - ds-chimed2
+  license_note: The arXiv preprint is CC BY 4.0. The paper licence does not establish access or reuse rights for the corpus.
+  links:
+    预印本: https://arxiv.org/abs/2507.15275
+    第 1 版: https://arxiv.org/abs/2507.15275v1
+    PDF: https://arxiv.org/pdf/2507.15275
+    DOI: https://doi.org/10.48550/arxiv.2507.15275
+    论文许可: https://creativecommons.org/licenses/by/4.0/
+- id: paper-pmid-38493251
+  type: resource
+  name: 'CPMI-ChatGLM: parameter-efficient fine-tuning ChatGLM with Chinese patent medicine instructions'
+  paper_title: 'CPMI-ChatGLM: parameter-efficient fine-tuning ChatGLM with Chinese patent medicine instructions'
+  original_title: 'CPMI-ChatGLM: parameter-efficient fine-tuning ChatGLM with Chinese patent medicine instructions'
+  original_language: en
+  title_zh: 'CPMI-ChatGLM: parameter-efficient fine-tuning ChatGLM with Chinese patent medicine instructions'
+  title_source: https://www.nature.com/articles/s41598-024-56874-w
+  year: 2024
+  date: 2024.03.16
+  online_first: '2024-03-16'
+  publication_kind: journal-article
+  venue: Scientific Reports
+  doi: 10.1038/s41598-024-56874-w
+  authors:
+  - Can Liu
+  - Kaijie Sun
+  - Qingqing Zhou
+  - Yuchen Duan
+  - Jianhua Shu
+  - Hongxing Kan
+  - Zongyun Gu
+  - Jili Hu
+  first_author: Can Liu
+  volume: '14'
+  article_number: '6403'
+  links:
+    DOI: https://doi.org/10.1038/s41598-024-56874-w
+    期刊原文: https://www.nature.com/articles/s41598-024-56874-w
+    论文许可: https://creativecommons.org/licenses/by/4.0/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/38493251/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC10944515/
+    说明书标注来源: https://tianchi.aliyun.com/dataset/86819
+  tags:
+  - llm
+  - fine-tuning
+  - evaluation
+  - chinese-patent-medicine
+  summary_zh: 作者用中成药说明书等材料微调 ChatGLM-6B，比较两种微调方法，并请五名有中医背景的评审为 20 个问题的回答打分。
+  license_note: CC BY 4.0 applies to the article. Check any separate credit lines and terms for data, software or model weights.
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  status: published
+  verified_at: '2027-01-01'
+  pmcid: PMC10944515
+  pmid: '38493251'
+  issue: '1'
+  related_ids:
+  - cpmi-chatglm
+  - ds-tcm-ner
+- id: paper-pmid-41243110
+  type: resource
+  name: 'TCM-DS: a large language model for intelligent traditional Chinese medicine edible herbal formulas recommendations'
+  paper_title: 'TCM-DS: a large language model for intelligent traditional Chinese medicine edible herbal formulas recommendations'
+  original_title: 'TCM-DS: a large language model for intelligent traditional Chinese medicine edible herbal formulas recommendations'
+  original_language: en
+  title_zh: 'TCM-DS: a large language model for intelligent traditional Chinese medicine edible herbal formulas recommendations'
+  title_source: https://cmjournal.biomedcentral.com/articles/10.1186/s13020-025-01249-0
+  year: 2025
+  date: 2025.11.17
+  online_first: '2025-11-17'
+  publication_kind: journal-article
+  venue: Chinese Medicine
+  doi: 10.1186/s13020-025-01249-0
+  authors:
+  - Xuanfeng Li
+  - Haining He
+  - Guibin Lu
+  - Peng Yue
+  - Junying Chen
+  - Zifeng Yang
+  - Chitin Hon
+  first_author: Xuanfeng Li
+  volume: '20'
+  article_number: '191'
+  links:
+    DOI: https://doi.org/10.1186/s13020-025-01249-0
+    期刊原文: https://cmjournal.biomedcentral.com/articles/10.1186/s13020-025-01249-0
+    论文许可: https://creativecommons.org/licenses/by/4.0/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41243110/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC12621383/
+  tags:
+  - llm
+  - evaluation
+  - rag
+  - formula-recommendation
+  summary_zh: TCM-DS 在食疗方数据上比较微调与检索对推荐精确率的影响。摘要和方法写的基础模型不同，文中的测试分数只反映与题库标注的吻合程度。
+  license_note: CC BY 4.0 applies to the article. Check any separate credit lines and terms for data, software or model weights.
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  status: published
+  verified_at: '2027-01-01'
+  pmcid: PMC12621383
+  pmid: '41243110'
+  issue: '1'
+  related_ids:
+  - tcm-ds
+- id: paper-pmid-41291896
+  type: resource
+  name: 'XuanHuGPT: parameter-efficient fine-tuning of large language model in the field of traditional Chinese medicine'
+  paper_title: 'XuanHuGPT: parameter-efficient fine-tuning of large language model in the field of traditional Chinese medicine'
+  original_title: 'XuanHuGPT: parameter-efficient fine-tuning of large language model in the field of traditional Chinese medicine'
+  original_language: en
+  title_zh: 'XuanHuGPT: parameter-efficient fine-tuning of large language model in the field of traditional Chinese medicine'
+  title_source: https://cmjournal.biomedcentral.com/articles/10.1186/s13020-025-01200-3
+  year: 2025
+  date: 2025.11.26
+  publication_kind: journal-article
+  venue: Chinese Medicine
+  doi: 10.1186/s13020-025-01200-3
+  authors:
+  - Xuming Tong
+  - Xiaozheng Ding
+  - Huiru Jia
+  - Yanhong Yuan
+  - Liyan Liu
+  - Yapeng Wang
+  - Zhang Xiong
+  - Xu Yang
+  - Sio Kei Im
+  - Mini Han Wang
+  first_author: Xuming Tong
+  links:
+    DOI: https://doi.org/10.1186/s13020-025-01200-3
+    期刊原文: https://cmjournal.biomedcentral.com/articles/10.1186/s13020-025-01200-3
+    论文许可: https://creativecommons.org/licenses/by/4.0/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41291896/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC12648848/
+  tags:
+  - llm
+  - evaluation
+  summary_zh: 论文比较在 ChatGLM2-6B 上分别采用 LoRA 和 P-Tuning v2 训练悬壶模型的结果，公布训练资料组成和多项问答评分。
+  license_note: CC BY 4.0 applies to the article. Check any separate credit lines and terms for data, software or model weights.
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  status: published
+  verified_at: '2027-01-01'
+  pmcid: PMC12648848
+  pmid: '41291896'
+  online_first: '2025-11-26'
+  volume: '20'
+  issue: '1'
+  article_number: '204'
+  related_ids:
+  - xuanhugpt
+  - ds-shennong
+  - ds-tcmbank
+- id: paper-pmid-41566401
+  type: resource
+  name: 'GastroTCM: a large language model assistant for gastroenterology in traditional Chinese medicine'
+  paper_title: 'GastroTCM: a large language model assistant for gastroenterology in traditional Chinese medicine'
+  original_title: 'GastroTCM: a large language model assistant for gastroenterology in traditional Chinese medicine'
+  original_language: en
+  title_zh: 'GastroTCM: a large language model assistant for gastroenterology in traditional Chinese medicine'
+  title_source: https://link.springer.com/10.1186/s13020-025-01295-8
+  year: 2026
+  date: 2026.01.22
+  publication_kind: journal-article
+  venue: Chinese Medicine
+  doi: 10.1186/s13020-025-01295-8
+  authors:
+  - Lan Wang
+  - Kaiqiang Tang
+  - Zhichuan Yang
+  - Yan Wang
+  - Peng Zhang
+  - Bowen Wu
+  - Weibo Zhao
+  - Jun Chen
+  - Jiamin Gong
+  - Shiyu Du
+  - Shao Li
+  first_author: Lan Wang
+  links:
+    DOI: https://doi.org/10.1186/s13020-025-01295-8
+    期刊原文: https://link.springer.com/10.1186/s13020-025-01295-8
+    论文许可: https://creativecommons.org/licenses/by/4.0/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41566401/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC12825222/
+  tags:
+  - llm
+  - rag
+  - evaluation
+  summary_zh: 作者用消化专科问答和对话训练 GastroTCM，再比较接入检索前后，回答与参考答案的重合程度以及主动追问的频率。
+  license_note: CC BY 4.0 applies to the article. Check any separate credit lines and terms for data, software or model weights.
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  status: published
+  verified_at: '2027-01-01'
+  pmcid: PMC12825222
+  pmid: '41566401'
+  online_first: '2026-01-22'
+  volume: '21'
+  issue: '1'
+  article_number: '46'
+  related_ids:
+  - gastro-tcm
+- id: paper-pmid-42665833
+  type: resource
+  name: 'DFGLM-TCM: an integrated knowledge-and experience-driven large language model system for Traditional Chinese Medicine practice'
+  paper_title: 'DFGLM-TCM: an integrated knowledge-and experience-driven large language model system for Traditional Chinese Medicine practice'
+  original_title: 'DFGLM-TCM: an integrated knowledge-and experience-driven large language model system for Traditional Chinese Medicine practice'
+  original_language: en
+  title_zh: 'DFGLM-TCM: an integrated knowledge-and experience-driven large language model system for Traditional Chinese Medicine practice'
+  title_source: https://link.springer.com/10.1186/s13020-026-01512-y
+  year: 2026
+  date: 2026.08.28
+  publication_kind: journal-article
+  venue: Chinese Medicine
+  doi: 10.1186/s13020-026-01512-y
+  authors:
+  - Ruikang Zhong
+  - Dianna Liu
+  - Yuewen Dai
+  - Zexing Li
+  - Zilin Song
+  - Zhixing Li
+  - Le Zhang
+  - Siyi Chen
+  - Yisha Su
+  - Yue Sun
+  - Wenzheng Zhang
+  - Pengfei Jia
+  - Min Jiang
+  - Lei Gao
+  - Kaiwen Hu
+  first_author: Ruikang Zhong
+  links:
+    DOI: https://doi.org/10.1186/s13020-026-01512-y
+    期刊原文: https://link.springer.com/10.1186/s13020-026-01512-y
+    论文许可: https://creativecommons.org/licenses/by/4.0/
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/42665833/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC13523272/
+    论文附件: https://doi.org/10.6084/m9.figshare.33384091.v1
+    附件集合: https://doi.org/10.6084/m9.figshare.c.8681263.v1
+  tags:
+  - llm
+  - evaluation
+  summary_zh: DFGLM-TCM 将通用中医知识问答和特定医家的处方习惯分开评测。论文分别报告回答评分和模型与该医家处方的一致程度。
+  license_note: CC BY 4.0 applies to the article. Check any separate credit lines and terms for data, software or model weights.
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  status: published
+  verified_at: '2027-01-01'
+  pmcid: PMC13523272
+  pmid: '42665833'
+  online_first: '2026-08-28'
+  volume: '21'
+  issue: '1'
+  article_number: '215'
+  supplements:
+  - doi: 10.6084/m9.figshare.33384091.v1
+    version: '1'
+    collection_doi: 10.6084/m9.figshare.c.8681263.v1
+    file_name: 13020_2026_1512_MOESM1_ESM.pdf
+    bytes: 129088
+    format: PDF
+    article_doi: 10.1186/s13020-026-01512-y
+    verified_at: '2026-12-27'
+    license_note: DataCite lists CC BY 4.0. Figshare displays CC BY + CC0. Check credit lines and underlying material separately.
+  code_access: author-request
+  research_data_access: author-request
+  related_ids:
+  - dfglm-tcm
+- id: paper-pmid-41818740
+  type: resource
+  name: 'Application of a Large Visual Language Model on Tongue Image Description Generation and Physical Constitution Reasoning in Traditional Chinese Medicine (TongueVLM): Model Development and Validation Study'
+  paper_title: 'Application of a Large Visual Language Model on Tongue Image Description Generation and Physical Constitution Reasoning in Traditional Chinese Medicine (TongueVLM): Model Development and Validation Study'
+  original_title: 'Application of a Large Visual Language Model on Tongue Image Description Generation and Physical Constitution Reasoning in Traditional Chinese Medicine (TongueVLM): Model Development and Validation Study'
+  original_language: en
+  title_zh: 'Application of a Large Visual Language Model on Tongue Image Description Generation and Physical Constitution Reasoning in Traditional Chinese Medicine (TongueVLM): Model Development and Validation Study'
+  title_source: https://medinform.jmir.org/2026/1/e87237
+  year: 2026
+  date: 2026.03.12
+  publication_kind: journal-article
+  venue: JMIR Medical Informatics
+  doi: 10.2196/87237
+  authors:
+  - Chengdong Peng
+  - Jun Gao
+  - Nuo Yang
+  - Yong Wang
+  - Renming Chen
+  - Changwu Dong
+  first_author: Chengdong Peng
+  links:
+    DOI: https://doi.org/10.2196/87237
+    期刊原文: https://medinform.jmir.org/2026/1/e87237
+    论文许可: https://creativecommons.org/licenses/by/4.0/
+    较早预印本: https://doi.org/10.2196/preprints.87237
+    PubMed: https://pubmed.ncbi.nlm.nih.gov/41818740/
+    PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC13022551/
+  tags:
+  - multimodal
+  - evaluation
+  - tongue
+  summary_zh: TongueVLM 将舌像特征与中医用语对齐。论文分别测试舌像描述、健康状态推理和对话生成，列出完整、部分和零分答案的数量。
+  license_note: CC BY 4.0 applies to the article. Check any separate credit lines and terms for data, software or model weights.
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  status: published
+  verified_at: '2027-01-01'
+  pmcid: PMC13022551
+  pmid: '41818740'
+  online_first: '2026-03-12'
+  volume: '14'
+  article_number: e87237
+  related_ids:
+  - tonguevlm
+- id: paper-gen-syndi-2025
+  type: resource
+  name: 'Gen-SynDi: Leveraging Knowledge-Guided Generative AI for Dual Education of Syndrome Differentiation and Disease Diagnosis'
+  paper_title: 'Gen-SynDi: Leveraging Knowledge-Guided Generative AI for Dual Education of Syndrome Differentiation and Disease Diagnosis'
+  original_title: 'Gen-SynDi: Leveraging Knowledge-Guided Generative AI for Dual Education of Syndrome Differentiation and Disease Diagnosis'
+  original_language: en
+  title_zh: 'Gen-SynDi: Leveraging Knowledge-Guided Generative AI for Dual Education of Syndrome Differentiation and Disease Diagnosis'
+  title_source: https://www.mdpi.com/2076-3417/15/9/4862
+  year: 2025
+  date: 2025.04.27
+  publication_kind: journal-article
+  venue: Applied Sciences
+  doi: 10.3390/app15094862
+  authors:
+  - Won-Yung Lee
+  - Sang-Yun Han
+  - Ji-Hwan Kim
+  - Byung-Wook Lee
+  - Yejin Han
+  - Seungho Lee
+  first_author: Won-Yung Lee
+  links:
+    DOI: https://doi.org/10.3390/app15094862
+    期刊原文: https://www.mdpi.com/2076-3417/15/9/4862
+    论文许可: https://creativecommons.org/licenses/by/4.0/
+  tags:
+  - education
+  - evaluation
+  summary_zh: 韩国研究团队把疾病诊断与传统医学辨证放进同一组虚拟问诊练习。论文说明如何设计 28 个疲劳主诉案例，并报告专家试用评价。
+  license_note: CC BY 4.0 applies to the article. Check any separate credit lines and terms for data, software or model weights.
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  status: published
+  verified_at: '2027-01-01'
+  online_first: '2025-04-27'
+  volume: '15'
+  issue: '9'
+  article_number: '4862'
+  related_ids:
+  - gen-syndi
+- id: paper-shizhengpt-emnlp-2026
+  type: resource
+  name: 'ShizhenGPT: Towards Multimodal LLMs for Traditional Chinese Medicine'
+  paper_title: 'ShizhenGPT: Towards Multimodal LLMs for Traditional Chinese Medicine'
+  original_title: 'ShizhenGPT: Towards Multimodal LLMs for Traditional Chinese Medicine'
+  original_language: en
+  title_zh: 'ShizhenGPT: Towards Multimodal LLMs for Traditional Chinese Medicine'
+  title_source: https://aclanthology.org/2026.findings-emnlp.2037
+  year: 2026
+  date: '2026.10'
+  publication_kind: proceedings-article
+  venue: 'Findings of the Association for Computational Linguistics: EMNLP 2026'
+  doi: 10.18653/2026.findings-emnlp.2037
+  authors:
+  - Junying Chen
+  - Zhenyang Cai
+  - Zhiheng Liu
+  - Yunjin Yang
+  - Rongsheng Wang
+  - Qingying Xiao
+  - Xiangyi Feng
+  - Zhan Su
+  - Jing Guo
+  - Xiang Wan
+  - Guangjun Yu
+  - Haizhou Li
+  - Benyou Wang
+  first_author: Junying Chen
+  links:
+    DOI: https://doi.org/10.18653/2026.findings-emnlp.2037
+    会议论文: https://aclanthology.org/2026.findings-emnlp.2037/
+    论文许可: https://creativecommons.org/licenses/by/4.0/
+    版权声明: https://aclanthology.org/faq/copyright/
+    较早预印本: https://arxiv.org/abs/2508.14706
+    项目主页: https://github.com/FreedomIntelligence/ShizhenGPT
+  tags:
+  - multimodal
+  - evaluation
+  - benchmark
+  summary_zh: 论文介绍多模态中医模型 ShizhenGPT，通过中医考试和 TCM-Vision 的药材及诊察图像任务比较 7B 与 32B 两个版本。
+  license_note: CC BY 4.0 applies to the article. Check any separate credit lines and terms for data, software or model weights.
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  status: published
+  verified_at: '2027-01-01'
+  year_basis: 2026 年 10 月正式会议论文。早期预印本于 2025 年公开。
+  pages: 43353-43375
+  related_ids:
+  - shizhengpt
+  - shizhen-pretrain
+  - ds-shizhen-sft
+  - ds-tcm-text-exams
+  - ds-tcm-vision
+- id: paper-zhongjinggpt-2026
+  type: resource
+  name: 'ZhongJingGPT: An Expert Knowledge-Guided Language Model for Traditional Chinese Medicine'
+  paper_title: 'ZhongJingGPT: An Expert Knowledge-Guided Language Model for Traditional Chinese Medicine'
+  original_title: 'ZhongJingGPT: An Expert Knowledge-Guided Language Model for Traditional Chinese Medicine'
+  original_language: en
+  title_zh: 'ZhongJingGPT: An Expert Knowledge-Guided Language Model for Traditional Chinese Medicine'
+  title_source: https://www.sciopen.com/article/10.26599/TST.2025.9010046
+  year: 2026
+  date: 2026.07.13
+  publication_kind: journal-article
+  venue: Tsinghua Science and Technology
+  doi: 10.26599/tst.2025.9010046
+  authors:
+  - Yanlan Kang
+  - Yang Chang
+  - Sunsi Wu
+  - Xuening Wu
+  - Yuqi Jiao
+  - Jiyuan Fu
+  - Qingshan Ma
+  - Yide Fang
+  - Yue Chen
+  - Xue Zhao
+  - Xukun Zhang
+  - Jingyi Zhu
+  - Xiyu Liu
+  - Yan Wang
+  - Haofen Wang
+  - William Cheng-Chung Chu
+  - Wenqiang Zhang
+  first_author: Yanlan Kang
+  links:
+    DOI: https://doi.org/10.26599/tst.2025.9010046
+    期刊原文: https://www.sciopen.com/article/10.26599/TST.2025.9010046
+    论文许可: https://creativecommons.org/licenses/by/4.0/
+  tags:
+  - llm
+  - evaluation
+  summary_zh: 作者比较仲景模型单用知识指令和加入场景指令两种训练方式，并在 100 个案例上测试按问诊步骤管理对话的模块。
+  license_note: CC BY 4.0 applies to the article. Check any separate credit lines and terms for data, software or model weights.
+  access: public-reading
+  access_checked_at: '2027-01-01'
+  status: published
+  verified_at: '2027-01-01'
+  online_first: '2026-07-13'
+  volume: '32'
+  issue: '1'
+  issue_year: 2027
+  year_basis: 按 2026 年 7 月在线发表日期。刊期为 2027 年 2 月。
+  pages: 199-217
+  related_ids:
+  - zhongjing
+  - ds-tcm-sd
+  - ds-tcm-humanities-mcq
+  - ds-famous-old-tcm-cases

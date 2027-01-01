@@ -2,20 +2,20 @@
 
 [中文](README.md) · English ｜ [TCMLM](https://tcmlm.cn/en/) · [Browse guides](https://tcmlm.cn/en/topics/#guides) · [Start here](wiki/Getting-Started_EN.md) · [Search](https://tcmlm.cn/catalog/?lang=en) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**7,355 entries** · Updated 2027-01-01 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**7,432 entries** · Updated 2027-01-01 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 3060](wiki/Papers_EN.md) · [Surveys 398](wiki/Surveys_EN.md) · [With code 83](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/?lang=en) |
+| **Research** | [Papers and tools 3071](wiki/Papers_EN.md) · [Surveys 398](wiki/Surveys_EN.md) · [With code 84](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/?lang=en) |
 | **Check studies** | [Registrations and papers](wiki/ClinicalStudies_EN.md) | [Compare samples and dates](https://tcmlm.cn/en/topics/study-registrations/) |
-| **Datasets** | [All datasets 791](wiki/Datasets_EN.md) · [Versions and access 791](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/?lang=en) |
+| **Datasets** | [All datasets 794](wiki/Datasets_EN.md) · [Versions and access 794](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/?lang=en) |
 | **Models** | [Models and products 196](wiki/Models_EN.md) · [TCM checkpoints 97](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/?lang=en) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks_EN.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks_EN.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/?lang=en) |
 | **People** | [By region and institution 808](wiki/People_EN.md) · [Experts and standards](wiki/Expert_EN.md) | [Browse](https://tcmlm.cn/people/?lang=en) |
 | **Learn** | [Courses 223](wiki/Courses_EN.md) · [Getting started](wiki/Getting-Started_EN.md) | [Browse](https://tcmlm.cn/materials/?lang=en) |
-| **Updates** | [Patents 1074](wiki/Patents_EN.md) · [News 162](wiki/News_EN.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
+| **Updates** | [Patents 1134](wiki/Patents_EN.md) · [News 162](wiki/News_EN.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
-**Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 323](wiki/Topics.md#catalog-topic-2) · [Pulse signals 98](wiki/Topics.md#catalog-topic-3) · [Acupuncture 336](wiki/Topics.md#catalog-topic-4) · [Safety 103](wiki/Topics.md#catalog-topic-5)
+**Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 324](wiki/Topics.md#catalog-topic-2) · [Pulse signals 98](wiki/Topics.md#catalog-topic-3) · [Acupuncture 336](wiki/Topics.md#catalog-topic-4) · [Safety 103](wiki/Topics.md#catalog-topic-5)
 
 Check citations and primary links here. [TCMLM](https://tcmlm.cn/en/) adds bilingual guides, links papers to models and compares dataset versions. The two collections update separately. Some details require sign-in.
 
@@ -200,7 +200,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 
 - [*Zenodo*] **Herbal cross-section classifiers · checkpoints** Five architectures, two settings, three seeds and five folds yield 150 trained states. Zenodo lists 12 outer files for this release. [[DOI](https://doi.org/10.5281/zenodo.23934271)] [[Files](https://zenodo.org/records/23934271)] [[DOI](https://doi.org/10.5281/zenodo.23934270)]
 - [*Chinese Medicine*] **DFGLM-TCM** DFGLM-TCM separates general knowledge from practitioner experience. It uses a 22 GB corpus, roughly 5,000 outpatient records and 2,000 reviewed augmented cases. [Beijing University of Chinese Medicine, Zhipu AI] [[DOI](https://doi.org/10.1186/s13020-026-01512-y)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42665833/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13523272/)] [[Link](https://doi.org/10.6084/m9.figshare.33384091.v1)] [[Link](https://doi.org/10.6084/m9.figshare.c.8681263.v1)] [[Europe PMC](https://europepmc.org/article/MED/42665833)]
-- [*JMIR Medical Informatics*] **TongueVLM** TongueVLM combines visual encoding and language generation for tongue descriptions and constitution reasoning. Report each evaluation task separately. [Hefei University of Technology, Anhui University of Chinese Medicine et al.] [[Paper](https://doi.org/10.2196/87237)] [[JMIR](https://medinform.jmir.org/2026/1/e87237)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41818740/)] [[Preprint](https://doi.org/10.2196/preprints.87237)]
+- [*JMIR Medical Informatics*] **TongueVLM** TongueVLM combines visual encoding and language generation for tongue descriptions and constitution reasoning. Report each evaluation task separately. [Hefei University of Technology, Anhui University of Chinese Medicine et al.] [[Paper](https://doi.org/10.2196/87237)] [[JMIR](https://medinform.jmir.org/2026/1/e87237)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41818740/)] [[Preprint](https://doi.org/10.2196/preprints.87237)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13022551/)]
 - [*Chinese Medicine*] **GastroTCM** The team adapted Llama3-8B for TCM gastroenterology using about 20 million tokens. The paper evaluates single and multi-turn answers and tests how retrieval affects unsupported sta… [Tsinghua University, China-Japan Friendship Hospital] [[Paper](https://link.springer.com/article/10.1186/s13020-025-01295-8)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41566401/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12825222/)] [[DOI](https://doi.org/10.1186/s13020-025-01295-8)]
 - [*Digital Chinese Medicine*] **QingNangTCM** GLM-4-9B-Chat adapted with P-Tuning v2 for TCM question answering and clinical reasoning; trained with the 100,000-entry QnTCM_Dataset. [Hebei North University] [[DOI](https://doi.org/10.1016/j.dcmed.2026.02.002)]
 - [*ISCTIS 2026*] **Tongue–face multimodal fusion diagnosis** Tongue–face multimodal feature fusion with LLM-driven intelligent TCM diagnosis. [Xiamen University of Technology] [[DOI](https://doi.org/10.1109/ISCTIS70043.2026.11572361)]
@@ -220,12 +220,13 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <details>
 <summary>2025 · 22</summary>
 
-- [*Chinese Medicine*] **TCM-DS** TCM-DS combines low-rank tuning and retrieval for formula recommendations. The methods name DeepSeek-LLM-7B while the abstract names DeepSeek R1. [Macau University of Science and Technology] [[DOI](https://doi.org/10.1186/s13020-025-01249-0)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41243110/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12621383/)] [[Link](https://doi.org/10.6084/m9.figshare.30633005.v1)] [[Link](https://doi.org/10.6084/m9.figshare.c.8150720.v1)]
+- [*Chinese Medicine*] **XuanHuGPT** XuanHuGPT fine-tunes ChatGLM2-6B with LoRA or P-Tuning v2 on 100,000 examples including ShenNong questions and answers. [Hebei North University] [[DOI](https://doi.org/10.1186/s13020-025-01200-3)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41291896/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12648848/)]
+- [*Chinese Medicine*] **TCM-DS** TCM-DS combines low-rank tuning and retrieval. The methods identify DeepSeek-LLM-7B and the abstract names DeepSeek R1. Check the checkpoint before replication. [Macau University of Science and Technology] [[DOI](https://doi.org/10.1186/s13020-025-01249-0)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41243110/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12621383/)] [[Link](https://doi.org/10.6084/m9.figshare.30633005.v1)] [[Link](https://doi.org/10.6084/m9.figshare.c.8150720.v1)]
 - [*Expert Systems with Applications*] **Qibo** The team used continued pretraining and supervised fine-tuning to develop Qibo and created Qibo-Benchmark to test question answering and other language tasks in Chinese medicine. [Tianjin University, Tianjin University of Traditional Chinese Medicine] [[Published](https://doi.org/10.1016/j.eswa.2025.127672)] [[Paper](https://arxiv.org/abs/2403.16056)] [[DOI](https://doi.org/10.1016/j.eswa.2025.127672)] [[Journal page](https://www.sciencedirect.com/science/article/pii/S0957417425012941)]
+- [*Applied Sciences*] **Gen-SynDi** A Korean team designed 28 virtual fatigue cases to practice history taking, syndrome differentiation and disease diagnosis. [College of Korean Medicine, Wonkwang University, Iksan 54538, Republic of Korea, College of Korean Medicine, Woosuk University, Jeon-Ju 54987, Republic of Korea, Dongje Medical Co., Ltd., Daegu 42187, Republic of Korea, College of Medicine, Yeungnam University, Daegu 42415, Republic of Korea] [[DOI](https://doi.org/10.3390/app15094862)]
 - [*Computers in Biology and Medicine*] **TCM-KLLaMA** KG-fused LLM for intelligent TCM formula generation. PubMed 40056842 lists Zhejiang Gongshang University and Hangzhou First People's Hospital (Westlake University School of Medicin… [Zhejiang Gongshang University, Hangzhou First People's Hospital, Westlake University School of Medicine] [[DOI](https://doi.org/10.1016/j.compbiomed.2025.109887)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40056842)] [[Europe PMC](https://europepmc.org/article/MED/40056842)]
 - **Xinhuo Zhongguoyao** Beijing University of Chinese Medicine describes Xinhuo Zhongguoyao as an education and research service. University notices distinguish classroom uses from the service filing. [Beijing University of Chinese Medicine, iFLYTEK, China Press of Traditional Chinese Medicine] [[Website](https://www.bucm.edu.cn/xwgl/6762cbff37ae4939829bbd3efae96225.htm)] [[Website](https://www.bucm.edu.cn/bzyyw/1c0b0fe535764fcc886c87b560caa0ee.htm)] [[News](https://www.beijing.gov.cn/fuwu/lqfw/gggs/202604/t20260423_4605343.html)]
 - [*arXiv*] **ZMT-M1** The team fine-tuned DeepSeek-R1 on questions paired with reasoning and evaluated it on TCM-Eval. Version 2 reports 96.26 in Table 4, 96.32 in the introduction and 96. [Beihang University, Beijing Zhimingtang Technology Co., Ltd., Beijing Zhiyan AI Technology Co., Ltd., Guangzhou University of Chinese Medicine] [[Paper](https://arxiv.org/abs/2511.07148)] [[Platform](https://tcmeval.bamaidical.com)] [[arXiv v2](https://arxiv.org/html/2511.07148v2)] [[TCM-PQ-Exam](https://tcmeval.bamaidical.com/leaderboard)]
-- [*Chinese Medicine*] **XuanHuGPT** ChatGLM2-6B adapted to TCM using parameter-efficient fine-tuning with LoRA and P-Tuning v2. [Hebei North University] [[DOI](https://doi.org/10.1186/s13020-025-01200-3)]
 - **张仲景中医药大模型** The Zhang Zhongjing TCM model, released by Henan University of Chinese Medicine and the University of Science and Technology Beijing, covers syndrome differentiation, syndrome-elem… [[Website](https://hactcm.edu.cn/info/1022/211754.htm)] [[Website](https://news.ustb.edu.cn/info/1981/67772.htm)]
 - **Guangyi Qizhi** Guang’anmen Hospital describes Guangyi Qizhi as a tool for intake, triage and drafting records. A separate 2.0 release describes agents participating in the consultation workflow. [Guang’anmen Hospital, China Academy of Chinese Medical Sciences] [[News](https://www.gamyy.cn/gzb/news/big/113898.html)] [[Website](https://www.gamyy.cn/gzb/news/big/110133.html)] [[Website](https://www.gamyy.cn/gzb/news/big/114632.html)]
 - **女娲 (Nüwa / TCM-Nvwa)** A TCM training stack on Ziya-LLaMA-13B: continued pretraining, supervised fine-tuning, a reward model, and RLAIF. [[Code](https://github.com/synbol/TCM-Nvwa)]
@@ -238,7 +239,6 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - [*arXiv*] **RACE-Align** RACE-Align: retrieval-augmented, CoT-style DPO alignment of a compact Qwen3-1.7B for TCM reasoning. [ShanghaiTech University, Henan University, Liaoning University of Traditional Chinese Medicine] [[arXiv](https://arxiv.org/abs/2506.02726)]
 - [*IEEE ICIP 2025*] **MCM** Multi-agent collaborative multimodal TCM diagnosis framework (IEEE ICIP 2025). [Shanghai Computer Software Technology Development Center] [[Code](https://github.com/JerryMazeyu/MCM)] [[Published](https://doi.org/10.1109/icip55913.2025.11084334)]
 - [*arXiv*] **Ladder-base (GRPO-TCM)** First GRPO reinforcement-learning-aligned TCM LLM, from the TCM-Ladder team. arXiv PDF authors at University of Missouri and Shanghai University of TCM et al. [University of Missouri, Shanghai University of Traditional Chinese Medicine et al.] [[Paper](https://arxiv.org/abs/2510.17402)]
-- [*Applied Sciences*] **Gen-SynDi** Knowledge-guided generative-AI framework for dual education of syndrome differentiation and disease diagnosis. [College of Korean Medicine, Wonkwang University, Iksan 54538, Republic of Korea, College of Korean Medicine, Woosuk University, Jeon-Ju 54987, Republic of Korea, Dongje Medical Co., Ltd., Daegu 42187, Republic of Korea, College of Medicine, Yeungnam University, Daegu 42415, Republic of Korea] [[DOI](https://doi.org/10.3390/app15094862)]
 - [*arXiv*] **DoPI** Proactive inquiry system combining guidance and expert models; DoPI-7B achieves 84.68% final diagnostic accuracy in the paper's simulated-consultation evaluation. [Tianjin University, The Chinese University of Hong Kong et al.] [[Paper](https://arxiv.org/abs/2507.04877)]
 - [*IEEE BIBM 2025*] **ChatGLM-FGIDs-TCM** Knowledge-fused ChatGLM clinical decision-support model for functional gastrointestinal disorders (FGIDs). [CAMS / Peking Union Medical College] [[DOI](https://doi.org/10.1109/BIBM66473.2025.11356283)]
 - [*arXiv*] **BenCao** Instruction-aligned multimodal TCM assistant (ChatGPT/GPTs Store) with tongue APIs and knowledge bases (distinct from HuaTuo/BenCao). [University of Missouri, Shanghai University of Traditional Chinese Medicine et al.] [[Paper](https://arxiv.org/abs/2510.17415)]
@@ -248,6 +248,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <details>
 <summary>2024 · 9</summary>
 
+- [*Scientific Reports*] **CPMI-ChatGLM** CPMI-ChatGLM adapts ChatGLM-6B for Chinese patent medicine leaflet questions. The paper compares P-Tuning v2 and LoRA. Its data statement identifies the source labels and project. [Anhui University of Chinese Medicine, Anhui Computer Application Research Institute of Chinese Medicine, CACMS] [[DOI](https://doi.org/10.1038/s41598-024-56874-w)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38493251/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10944515/)]
 - **Tiangong by Zhifu Qihuang** Zhifu Qihuang’s Tiangong page describes case records, examination devices and constitution classification. Its company profile gives the development context. [Zhifu Qihuang, Harbin Institute of Technology] [[Website](https://qihuang-ai.com/ai-platform/tiangong)] [[Website](https://qihuang-ai.com/about)]
 - **Shuzhi Bencao** Tasly and Huawei Cloud presented Shuzhi Bencao as a project combining language tasks with molecular computation for Chinese medicine literature and drug research. [Tasly, Huawei Cloud] [[News](https://www.news.cn/politics/20240509/be28f085474b45fd9d6829766195568d/c.html)] [[Website](https://tjdsj.tjcac.gov.cn/tjsg/hyzx/202405/t20240523_6632807.html)] [[Website](https://www.huawei.com/cn/huaweitech/publication/202503/pioneer-developers-of-huaweicloud)]
 - **数智岐黄** Shuzhi Qihuang is a TCM model from East China Normal University and partner institutes; version 1.0 offers QA and knowledge-graph interaction, and version 2. [[Website](https://www.ecnu.edu.cn/info/1426/65503.htm)] [[Website](https://www.shanghai.gov.cn/nw4411/20240120/1a19dcf117f7430b971db72e53ed4d9b.html)] [[News](https://hub.baai.ac.cn/view/41476)]
@@ -256,7 +257,6 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - **Dayi Jingui** Wenge and the China Academy of Chinese Medical Sciences describe Dayi Jingui as both a Chinese medicine model and the basis of a health management platform. [Zhongke Wenge, China Academy of Chinese Medical Sciences] [[Project overview](https://www.wenge.com/cityMini/site/a/202511/19/details_53_4793.html)] [[Launch coverage](https://www.wenge.com/cityMini/site/a/202511/19/details_53_4862.html)] [[Website](https://tcm.wenge.com/)]
 - **Zhongsi** Zhongsi is a collaboration between Zhaolian, academic partners and a hospital. Its public account describes question answering and consultation notes in Shenzhen community care. [Merchants Union Consumer Finance (Zhaolian), Sun Yat-sen University, Shenzhen Hospital of Guangzhou University of Chinese Medicine] [[News](https://www.stcn.com/article/detail/1454029.html)]
 - [*Computer Methods and Programs in Biomedicine Update*] **TCM-GPT** Efficient pre-training of LLMs for domain adaptation in Traditional Chinese Medicine. Journal metadata lists BUPT and UCL. [Beijing University of Posts and Telecommunications, University College London] [[DOI](https://doi.org/10.1016/j.cmpbup.2024.100158)] [[Paper](https://arxiv.org/abs/2311.01786)]
-- [*Scientific Reports*] **CPMI-ChatGLM** Parameter-efficient fine-tuning of ChatGLM with Chinese patent medicine instructions. Authors at Anhui University of Chinese Medicine and CACMS Anhui Computer Application Research… [Anhui University of Chinese Medicine, Anhui Computer Application Research Institute of Chinese Medicine, CACMS] [[DOI](https://doi.org/10.1038/s41598-024-56874-w)]
 
 </details>
 
@@ -454,16 +454,16 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 3060 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 3071 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (30)
 - **Multimodal** (184)
 - **RAG / knowledge graphs** (146)
 - **Prescription** (293)
 - **Extraction / PLM** (35)
-- **Evaluation** (197)
+- **Evaluation** (207)
 - **Platforms / tools** (52)
-- **Other methods** (699)
+- **Other methods** (700)
 - **Before LLMs** (1424)
 
 
@@ -474,9 +474,9 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 <summary>Datasets</summary>
 
 
-Full list of 791 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks_EN.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 794 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks_EN.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (218) · Formula / extract databases (73) · Clinical structured / prescription sets (30) · General Chinese medical data (19) · East Asian traditional medicine (263) · Books / pretraining corpora (31) · Benchmarks (62) · Exam datasets (14) · Instruction / dialogue datasets (25) · Knowledge graphs (49) · Other (4) · Retrieval training corpora (3)
+- **By category**: Curated lists (218) · Formula / extract databases (76) · Clinical structured / prescription sets (30) · General Chinese medical data (19) · East Asian traditional medicine (263) · Books / pretraining corpora (31) · Benchmarks (62) · Exam datasets (14) · Instruction / dialogue datasets (25) · Knowledge graphs (49) · Other (4) · Retrieval training corpora (3)
 
 
 </details>
@@ -585,7 +585,7 @@ Start with a task. Compare how universities teach language models, how a clinica
 <summary>Expert references</summary>
 
 
-[Browse 652 references](wiki/Expert_EN.md) by topic, including terminology, devices, herbal materials, testing, pharmacopoeias, historical texts and projects. Relevant news items link to their existing records.
+[Browse 655 references](wiki/Expert_EN.md) by topic, including terminology, devices, herbal materials, testing, pharmacopoeias, historical texts and projects. Relevant news items link to their existing records.
 
 | Category | Count |
 | --- | ---: |
@@ -595,7 +595,7 @@ Start with a task. Compare how universities teach language models, how a clinica
 | Insurance & drug lists | 7 |
 | Classic formulas & preparations | 7 |
 | Ancient texts & cases | 30 |
-| Inheritance & talent | 16 |
+| Inheritance & talent | 19 |
 | Research & programs | 155 |
 | Ethnic medicine & international | 27 |
 | Materia medica & industry | 7 |
@@ -608,7 +608,7 @@ Start with a task. Compare how universities teach language models, how a clinica
 <summary>Patents</summary>
 
 
-[Browse 1074 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
+[Browse 1134 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
 
 - [*CN123299704A*] **基于超图与多视图融合的中药推荐方法及系统** The proposal combines symptom co-occurrence, herb co-occurrence and links between the two. It was filed on 10 October 2026 and published on 15 December in family 102385543. Family 102385543 [[Publication](https://patents.google.com/patent/CN123299704A/zh)] [[Link](https://eureka.patsnap.com/patent/CN123299704A)]
 - [*CN123277786A*] **一种基于证候锚点与药理靶点的中药组方筛选方法及系统** The proposal organizes pattern features and herb attributes to compare candidate combinations and trace their selection. Family 102363531 [[Publication](https://patents.google.com/patent/CN123277786A/zh)] [[Patent family](https://patents.google.com/patent/CN123277786A/en)]

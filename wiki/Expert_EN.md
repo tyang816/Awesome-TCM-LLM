@@ -4,7 +4,7 @@
 
 [中文](Expert.md) · English
 
-643 references plus 9 cross-listed news items.
+646 references plus 9 cross-listed news items.
 
 [Study designs, enrolment and linked papers](ClinicalStudies_EN.md)
 
@@ -531,7 +531,7 @@ ISO references are based on the [iso_deliverables_metadata](https://www.iso.org/
 
 ## Inheritance & talent
 
-16 records.
+19 records.
 
 - **北京市中医药管理局关于公布第七批北京市级中医药专家学术经验继承工作指导老师及学术继承人名单的通知（京中医药科字〔2026〕87号）** (2026) — Beijing Administration of TCM notice (京中医药科字〔2026〕87号, 26 Oct 2026) publishing 200 mentors and 399 apprentices for the 7th municipal TCM academic inheritance program. [[Link](https://zyj.beijing.gov.cn/sy/tzgg/202610/t20261028_4921592.html)]
 - **湖南省中医药管理局关于开展2026年度全省传统医学师承和确有专长人员医师资格考核考试工作的通知** (2026) — Hunan Provincial Administration of TCM notice (2026-07-14) on the 2026 traditional medicine apprenticeship and special-expertise physician qualification examinations. [[Link](https://tcm.hunan.gov.cn/xxgk/tzgg/202607/t20260714_34026467.html)]
@@ -541,12 +541,15 @@ ISO references are based on the [iso_deliverables_metadata](https://www.iso.org/
 - **Cupping therapy: descriptive synthesis of training** (2026) — The report surveys how cupping training is described and organized across settings, including differences in education and oversight. [[Library](https://iris.who.int/handle/10665/387901)] [[Link](https://www.who.int/publications/i/item/9789240125964)]
 - **Development and classroom use of an interactive 3D meridian display** (2026) — China Medical University Hospital describes a teaching device with 3D anatomical views, animated meridian paths and narration in Chinese and English. [[Project overview](https://www.cmuh.cmu.edu.tw/CMUHPagesSubDetail/SmartMedical/%E6%95%B8%E4%BD%8D%E5%BD%B1%E5%83%8F/%E5%8B%95%E6%85%8B%E4%B8%89%E7%B6%AD%E4%BA%BA%E9%AB%94%E7%B6%93%E7%B5%A1%E7%B3%BB%E7%B5%B1)] [[Link](https://patents.google.com/patent/TWM622486U/zh)] [[Link](https://patents.google.com/patent/TWI799964B/ja)]
 - **Longhua Hospital links simulated interviews to 3D practice** (2025) — Longhua’s first training release connects simulated patient interviews, reasoning exercises and 3D practice in a Chinese surgery course, with feedback for teachers. [[University report](https://xxgk.shutcm.edu.cn/_t89/2025/0926/c1341a169212/page.htm)]
+- **Chinese medicine identification lectures from the Government Chinese Medicines Testing Institute** (2025) — Browse the lecture slides by topic. Compare honeysuckles in 2021, use a seed identification key in 2024, or compare two medicinal barks in 2025. [[Link](https://www.cmro.gov.hk/html/b5/useful_information/pgcmti/training_and_international_collaboration/sharing/sharing_by_cate.html)] [[Link](https://www.cmro.gov.hk/html/b5/useful_information/pgcmti/training_and_international_collaboration/sharing/sharing_by_date.html)]
 - **《中医医师规范化培训实施办法》及培训标准（2023版）** (2024) — NATCM, NHC and MOE issued the revised TCM Physician Standardized Training Implementation Measures and the 2023 training standards (posted 26 Jan 2024). [[NATCM](http://www.natcm.gov.cn/renjiaosi/zhengcewenjian/2024-01-26/33151.html)] [[Link](http://www.natcm.gov.cn/renjiaosi/zhengcewenjian/2024-01-26/33152.html)]
 - **Six-station graduation assessment in Anhui** (2023) — Six stations assessed 1,222 graduates. Three used standardised patients and three did not. Tasks covered reasoning, procedures and herb identification. [[University report](https://jwc.ahtcm.edu.cn/info/1161/5641.htm)]
 - **中医药专业技术人员师承教育管理办法** (2023) — NATCM Measures for Apprenticeship Education of TCM Professionals (国中医药人教函〔2023〕63号, 17 Apr 2023). [[Link](https://www.gov.cn/zhengce/zhengceku/202307/content_6889358.htm)]
 - **Supplement to the study of continuing Chinese medicine education preferences** (2023) — The supplement record lists a single 125,973-byte PDF. Separate identifiers lead to the article, the collection and the individual item. [[DOI](https://doi.org/10.6084/m9.figshare.24499378.v1)] [[Link](https://doi.org/10.6084/m9.figshare.c.6914242.v1)] [[Journal article](https://doi.org/10.1186/s12913-023-10153-y)]
+- **Candidate handbook for the 2024 Chinese Medicine Practitioners Licensing Examination** (2023) — For Hong Kong’s 2024 examination, Appendix II lists 13 written subjects and Appendix III lists six clinical subjects. [[2024](https://www.info.gov.hk/gia/general/202309/08/P2023090700440p.htm)] [[Link](https://www.cmchk.org.hk/cmp/chi/main_rcmp09.htm)]
 - **Clinical communication and procedures in a Taichung OSCE** (2022) — On 10 July 2022, 14 residents took a clinical skills examination involving standardised patients, interviewing, explanations, communication, acupuncture and traumatology. [[University report](https://www.cmu.edu.tw/news_detail.php?id=5165)]
 - **关于加强新时代中医药人才工作的意见（国中医药人教发〔2022〕4号）** (2022) — Four ministries issued Opinions on Strengthening TCM Talent Work in the New Era (国中医药人教发〔2022〕4号, 8 Apr 2022), covering school, postgraduate, continuing and apprenticeship educatio… [[Link](https://www.gov.cn/zhengce/zhengceku/2022-06/23/content_5697348.htm)] [[Link](http://www.natcm.gov.cn/renjiaosi/zhengcewenjian/2022-06-24/26829.html)]
+- **Subject outline for the staged Chinese medicine practitioner examination in Taiwan** (2020) — Check which subjects a model evaluation covers. The six-subject outline used in Taiwan from 2021 lists formulas and the four examinations on page 1, with clinical specialties and a… [[Link](https://wwwc.moex.gov.tw/main/content/wfrmContentLink4.aspx?inc_url=1&menu_id=154&sub_menu_id=613)]
 - **Don Baker on Korean medicine past and present** (2018) — A 2014 lecture on the history and contemporary practice of Korean medicine. The catalogue uses the USC Digital Library deposit year of 2018. Playback access is unverified. [[DOI](https://doi.org/10.25549/pck-c86-46)] [[Library](https://digitallibrary.usc.edu/asset-management/2A3BF1OL69L1E)]
 - **UFSC auriculotherapy training for primary care workers in Brazil** (2016) — The Portuguese program description sets out 75 hours across five distance modules plus five hours in person. [[Link](https://auriculoterapiasus.ufsc.br/informacoes-gerais/)]
 

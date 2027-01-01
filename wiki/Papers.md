@@ -4,7 +4,7 @@
 
 中文 · [English](Papers_EN.md) · [综述](Surveys.md) · [模型](Models.md) · [登记与论文](ClinicalStudies.md)
 
-目录有 3,060 条论文和工具记录。先选方向，再按年份查看题名、出处与链接。综述单列，论文和配套代码可能各有一条记录。
+目录有 3,071 条论文和工具记录。先选方向，再按年份查看题名、出处与链接。综述单列，论文和配套代码可能各有一条记录。
 
 [主站检索](https://tcmlm.cn/papers/) · [免登录论文趋势](https://tcmlm.cn/topics/paper-trends/) · [核对检索范围](https://tcmlm.cn/about/methodology/)
 
@@ -15,9 +15,9 @@
 | [检索与知识图谱](Papers-rag-kg.md) | 146 | 2023–2026 | [按案例读](https://tcmlm.cn/topics/graph-versions/) |
 | [中药与方剂推荐](Papers-prescription.md) | 293 | 2023–2027 | [按案例读](https://tcmlm.cn/topics/prescription-ranking/) |
 | [术语识别与信息提取](Papers-extract.md) | 35 | 2023–2026 | [按案例读](https://tcmlm.cn/topics/entity-recognition/) |
-| [基准与能力评测](Papers-eval.md) | 197 | 2023–2026 | [按案例读](https://tcmlm.cn/topics/tcm-assessment/) |
+| [基准与能力评测](Papers-eval.md) | 207 | 2023–2026 | [按案例读](https://tcmlm.cn/topics/tcm-assessment/) |
 | [数据库与研究工具](Papers-tool.md) | 52 | 2023–2026 | [按案例读](https://tcmlm.cn/topics/source-map/) |
-| [训练方法与专科任务](Papers-method.md) | 699 | 2023–2027 | [按案例读](https://tcmlm.cn/topics/model-selection/) |
+| [训练方法与专科任务](Papers-method.md) | 700 | 2023–2027 | [按案例读](https://tcmlm.cn/topics/model-selection/) |
 | [早期研究与术语](Papers-history.md) | 1,424 | 1973–2026 | [按案例读](https://tcmlm.cn/topics/text-mining/) |
 
 **术语系列** · [原文与年份对照](Terminology.md) · [核对中医问诊论文 MedChatZH](https://tcmlm.cn/topics/medchatzh/)
@@ -58,7 +58,7 @@
 
 ## 基准与能力评测
 
-[2026 · 122](Papers-eval.md#year-2026) · [2025 · 38](Papers-eval.md#year-2025) · [2024 · 24](Papers-eval.md#year-2024) · [2023 · 13](Papers-eval.md#year-2023)
+[2026 · 128](Papers-eval.md#year-2026) · [2025 · 41](Papers-eval.md#year-2025) · [2024 · 25](Papers-eval.md#year-2024) · [2023 · 13](Papers-eval.md#year-2023)
 
 <a name="catalog-topic-7"></a>
 
@@ -70,7 +70,7 @@
 
 ## 训练方法与专科任务
 
-[2027 · 4](Papers-method.md#year-2027) · [2026 · 260](Papers-method.md#year-2026) · [2025 · 193](Papers-method.md#year-2025) · [2024 · 145](Papers-method.md#year-2024) · [2023 · 97](Papers-method.md#year-2023)
+[2027 · 4](Papers-method.md#year-2027) · [2026 · 260](Papers-method.md#year-2026) · [2025 · 194](Papers-method.md#year-2025) · [2024 · 145](Papers-method.md#year-2024) · [2023 · 97](Papers-method.md#year-2023)
 
 <a name="catalog-topic-9"></a>
 

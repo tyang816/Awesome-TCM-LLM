@@ -64,7 +64,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 舌像 · Tongue imaging（323）
+## 舌像 · Tongue imaging（324）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -86,6 +86,7 @@
 | 2026 | 研究 | Accurate fatty liver disease diagnosis with a multi-source feature fusion model on the segmented tongue image dataset | [DOI](<https://doi.org/10.1016/j.jare.2025.10.003>) · [代码](<https://github.com/MLDMXM2017/MFF-TDF>) |
 | 2026 | 研究 | Multi-label tongue image classification via label semantics-driven feature interaction enhancement | [DOI](<https://doi.org/10.1016/j.compbiolchem.2025.108735>) |
 | 2026 | 研究 | Tongue image analysis for accurate prediction of nutritional risk screening in cancer patients during radiochemotherapy: a feature selection network and aliasing attention mechanism approach | [DOI](<https://doi.org/10.3389/fnut.2025.1752250>) · [更正](<https://doi.org/10.3389/fnut.2026.1846974>) |
+| 2026 | 研究 | Application of a Large Visual Language Model on Tongue Image Description Generation and Physical Constitution Reasoning in Traditional Chinese Medicine (TongueVLM): Model Development and Validation Study | [DOI](<https://doi.org/10.2196/87237>) |
 | 2026 | 研究 | Predicting cardiovascular events in hemodialysis patients based on the fusion of physicochemical indicators and tongue images: a prospective and multicenter study | [DOI](<https://doi.org/10.3389/fphys.2026.1782190>) |
 | 2026 | 研究 | Intelligent tongue and facial image analysis for noninvasive prediction of glucolipid metabolic disorders | [DOI](<https://doi.org/10.1177/20552076261435866>) |
 | 2026 | 研究 | Interactive multimodal disease risk evaluation using a self-service non-invasive device | [DOI](<https://doi.org/10.1038/s43856-026-01594-7>) |
@@ -872,7 +873,7 @@
 | 2026 | 综述 | AI-enabled comprehensive patient safety management in acupuncture: from risk identification to continuous quality improvement | [DOI](<https://doi.org/10.3389/fmed.2026.1959255>) |
 | 2026 | 综述 | 构建以临床需求为导向的中西药联用安全性数智评价系统: 临床困境、问题特征与方法路径 | [DOI](<https://doi.org/10.1360/csb-2026-0084>) |
 | 2026 | 综述 | Wang et al. 2026: AI-enabled moxibustion safety: intelligent monitoring and risk prediction | [DOI](<https://doi.org/10.3389/fmed.2026.2019131>) |
-| 2026 | 研究 | 中药化合物的多监管安全评价机器学习框架 | [DOI](<https://doi.org/10.1016/j.prmcm.2026.100772>) |
+| 2026 | 研究 | Machine learning framework for multi-regulatory safety assessment of traditional Chinese medicine compounds | [DOI](<https://doi.org/10.1016/j.prmcm.2026.100772>) |
 | 2026 | 研究 | 中西藥併用提示系統建構 | [来源](<https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22114CMCH0050009%22.&searchmode=basic>) |
 | 2026 | 研究 | 泰国 DHFI-C 药物、草药与食物关系查询工具 | [DOI](<https://doi.org/10.5281/zenodo.20795205>) |
 | 2026 | 研究 | 比较美日两套报告库的草药心律失常信号 | [DOI](<https://doi.org/10.5281/zenodo.24720370>) |

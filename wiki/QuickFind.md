@@ -114,7 +114,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 附代码的研究（83）
+## 附代码的研究（84）
 
 按年份查方法和实现。遇到数据链接时，请另查下载条件和训练测试划分。
 
@@ -126,6 +126,7 @@
 | 2026 | LingLanMedBench: A Unified Benchmark for Evaluating Large Language Models in Traditional Chinese Medicine | [代码](<https://github.com/TCMAI-BJTU/LingLan>) · [论文](<https://arxiv.org/abs/2602.01779v2>) |
 | 2026 | Med-Bench-Arena | [代码](<https://github.com/pariskang/Med-Bench-Arena>) |
 | 2026 | A multi-task benchmark dataset for assessing large language models in traditional Chinese medicine | [代码](<https://github.com/Wayyuanyuan/MTCMB>) · [论文](<https://doi.org/10.1038/s41597-026-07967-w>) |
+| 2026 | CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models | [代码](<https://github.com/zhaozhao436/CMed-Eval>) · [论文](<https://doi.org/10.48550/arxiv.2612.16947>) |
 | 2026 | When audio-visual deep learning meets TCM facial inspection: A novel depression detection method for Chinese population | [代码](<https://github.com/Mar-rill3/AVDD-TCMI>) · [数据](<https://github.com/Mar-rill3/AVDD-TCMI-dataset>) · [论文](<https://doi.org/10.1016/j.eswa.2026.132655>) |
 | 2026 | Accurate fatty liver disease diagnosis with a multi-source feature fusion model on the segmented tongue image dataset | [代码](<https://github.com/MLDMXM2017/MFF-TDF>) · [论文](<https://doi.org/10.1016/j.jare.2025.10.003>) |
 | 2026 | Cross-View Multimodal Vision-Based Assessment Framework for Traditional Chinese Medicine Rehabilitation Training | [代码](<https://github.com/FrancisXZhang/cme-aqa>) · [数据](<https://researchdata.durham.ac.uk/collections/r1jm214p229>) · [论文](<https://doi.org/10.1109/tnsre.2026.3705649>) |
@@ -206,7 +207,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（791）
+## 数据版本与访问（794）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -326,6 +327,7 @@
 | 2026 | Fu_TCM · f55c3328 · 文件可见 | [记录](<https://huggingface.co/datasets/fudanxai/Fu_TCM>) · [版本](<https://huggingface.co/datasets/fudanxai/Fu_TCM/tree/f55c332884b4b50b83e0ebb8197f06397ac0bc11>) |
 | 2026 | 广安门医院慢性胃炎数据集 · 机构或授权 | [记录](<https://www.cntcm.com.cn/content/202609/24/c505607.html>) |
 | 2026 | Gancao-TCM-Instruct · 38f42347 · 文件可见 | [记录](<https://huggingface.co/datasets/GancaoDoctorAI/gancao-tcm-instruct>) · [版本](<https://huggingface.co/datasets/GancaoDoctorAI/gancao-tcm-instruct/tree/38f42347a88a67ec67cff65cb0e4f6e774ad6d9b>) |
+| 2026 | 香港常见皮类中药饮片鉴定检索表和图册 · 在线阅读 | [记录](<https://www.cmro.gov.hk/html/b5/useful_information/pgcmti/innovation_and_standards_setting/research/mmi/Cortex-type-of-Decoction-Pieces-Commonly-Found-in-HK.html>) |
 | 2026 | 中药相关分子描述符的 GE-MTS 建模表与汇总结果 · 10.5281/zenodo.22168815 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.22168815>) |
 | 2026 | 人参压片光学常数与四套输入特征 · 1 · 公开记录 | [记录](<https://doi.org/10.17632/k4pjjjmgnr.1>) |
 | 2026 | 同一根人参的多角度照片 · 2 · 公开记录 | [记录](<https://doi.org/10.17632/z57msctftm.2>) |
@@ -770,6 +772,7 @@
 | 2024 | 国医典藏（中国中医古籍数字资源库） · 机构或授权 | [记录](<https://gydc-v4.cintcm.cn/>) |
 | 2024 | 中药异构网络结构集 · v6 · 公开记录 | [记录](<https://doi.org/10.1016/j.dib.2024.110962>) |
 | 2024 | 香港中医师对新冠康复期证候的三轮意见调查 · 公开记录 | [记录](<https://doi.org/10.17632/chs8n985w4.1>) |
+| 2024 | 香港数码中药标本馆 · 核对发布页 | [记录](<https://www.digitalpolicy.gov.hk/tc/our_work/success_stories/digital_herbarium_for_chinese_medicines_website/>) |
 | 2024 | 药用植物叶片分类实验资料 · 1 · 核对发布页 | [记录](<https://www.kaggle.com/datasets/huynhphuochai/medicinal-plant-leafs-images/versions/1>) |
 | 2024 | HWTCMBench 中医能力评测集 · dd9cdf56 · 文件可见 | [记录](<https://huggingface.co/datasets/Monor/hwtcm>) · [版本](<https://huggingface.co/datasets/Monor/hwtcm/tree/dd9cdf56c1d7d1a5c7b17d02f3ff5b50928b3b8f>) |
 | 2024 | hwtcm-sft-v1 · a508560d · 文件可见 | [记录](<https://huggingface.co/datasets/Monor/hwtcm-sft-v1>) · [版本](<https://huggingface.co/datasets/Monor/hwtcm-sft-v1/tree/a508560de1e51a16252b3a5a044b5b73473a8560>) |
@@ -887,6 +890,7 @@
 | 2021 | 经穴名称与定位 · 可查目录 | [记录](<https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=397548AE7248D3D87DD15E0AB8107185>) |
 | 2021 | 中医病证分类与代码 · 可查目录 | [记录](<https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=41FD9D06E5BE4F84EA1D8D07101BED2C>) |
 | 2021 | 中医临床诊疗术语 第2部分：证候 · 可查目录 | [记录](<https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C71A9DAD24CB1252F12439D1F045DA6A>) |
+| 2021 | 香港容易混淆中药鉴别图册与检索 · 在线阅读 | [记录](<https://www.cmro.gov.hk/html/b5/useful_information/pgcmti/innovation_and_standards_setting/research/mmi/confused_CMM.html>) |
 | 2021 | 白芷、当归与葛根的电子鼻产地数据 · 44de1833 · 核对发布页 | [记录](<https://github.com/xzhan96-stf/Herbal-medicine-origin-e-nose>) |
 | 2021 | 韩医症状与药材名称对照表 · 核对发布页 | [记录](<https://www.bigdata-forest.kr/product/TKM002501>) |
 | 2021 | 韩药基原辞典 · 核对发布页 | [记录](<https://kiom.re.kr/herblib/>) |

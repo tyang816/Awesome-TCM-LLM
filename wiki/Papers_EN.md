@@ -4,7 +4,7 @@
 
 [中文](Papers.md) · English · [Reviews](Surveys_EN.md) · [Models](Models_EN.md) · [Study registrations](ClinicalStudies_EN.md)
 
-Browse 3,060 paper and tool records by topic and year. Reviews have a separate index. Articles and associated software can have distinct records.
+Browse 3,071 paper and tool records by topic and year. Reviews have a separate index. Articles and associated software can have distinct records.
 
 [Search papers](https://tcmlm.cn/papers/?lang=en) · [Public subset trends](https://tcmlm.cn/en/topics/paper-trends/) · [Coverage and methods](https://tcmlm.cn/en/about/methodology/)
 
@@ -15,9 +15,9 @@ Browse 3,060 paper and tool records by topic and year. Reviews have a separate i
 | [Retrieval and knowledge graphs](Papers-rag-kg_EN.md) | 146 | 2023–2026 | [Read a guide](https://tcmlm.cn/en/topics/graph-versions/) |
 | [Herbs and formula recommendation](Papers-prescription_EN.md) | 293 | 2023–2027 | [Read a guide](https://tcmlm.cn/en/topics/prescription-ranking/) |
 | [Entity and relation extraction](Papers-extract_EN.md) | 35 | 2023–2026 | [Read a guide](https://tcmlm.cn/en/topics/entity-recognition/) |
-| [Benchmarks and evaluation](Papers-eval_EN.md) | 197 | 2023–2026 | [Read a guide](https://tcmlm.cn/en/topics/tcm-assessment/) |
+| [Benchmarks and evaluation](Papers-eval_EN.md) | 207 | 2023–2026 | [Read a guide](https://tcmlm.cn/en/topics/tcm-assessment/) |
 | [Databases and research tools](Papers-tool_EN.md) | 52 | 2023–2026 | [Read a guide](https://tcmlm.cn/en/topics/source-map/) |
-| [Training and specialist tasks](Papers-method_EN.md) | 699 | 2023–2027 | [Read a guide](https://tcmlm.cn/en/topics/model-selection/) |
+| [Training and specialist tasks](Papers-method_EN.md) | 700 | 2023–2027 | [Read a guide](https://tcmlm.cn/en/topics/model-selection/) |
 | [Earlier work and terminology](Papers-history_EN.md) | 1,424 | 1973–2026 | [Read a guide](https://tcmlm.cn/en/topics/text-mining/) |
 
 **Terminology series** · [Sources by year](Terminology_EN.md) · [A worked example with MedChatZH](https://tcmlm.cn/en/topics/medchatzh/)
@@ -58,7 +58,7 @@ Browse 3,060 paper and tool records by topic and year. Reviews have a separate i
 
 ## Benchmarks and evaluation
 
-[2026 · 122](Papers-eval_EN.md#year-2026) · [2025 · 38](Papers-eval_EN.md#year-2025) · [2024 · 24](Papers-eval_EN.md#year-2024) · [2023 · 13](Papers-eval_EN.md#year-2023)
+[2026 · 128](Papers-eval_EN.md#year-2026) · [2025 · 41](Papers-eval_EN.md#year-2025) · [2024 · 25](Papers-eval_EN.md#year-2024) · [2023 · 13](Papers-eval_EN.md#year-2023)
 
 <a name="catalog-topic-7"></a>
 
@@ -70,7 +70,7 @@ Browse 3,060 paper and tool records by topic and year. Reviews have a separate i
 
 ## Training and specialist tasks
 
-[2027 · 4](Papers-method_EN.md#year-2027) · [2026 · 260](Papers-method_EN.md#year-2026) · [2025 · 193](Papers-method_EN.md#year-2025) · [2024 · 145](Papers-method_EN.md#year-2024) · [2023 · 97](Papers-method_EN.md#year-2023)
+[2027 · 4](Papers-method_EN.md#year-2027) · [2026 · 260](Papers-method_EN.md#year-2026) · [2025 · 194](Papers-method_EN.md#year-2025) · [2024 · 145](Papers-method_EN.md#year-2024) · [2023 · 97](Papers-method_EN.md#year-2023)
 
 <a name="catalog-topic-9"></a>
 
