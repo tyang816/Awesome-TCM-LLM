@@ -202,7 +202,10 @@ zhifangdantai:
   - Capital Normal University
   - University of Queensland
 shennong-alpha:
-  summary_en: 'ShennongAlpha (Westlake University): an AI-driven sharing and collaboration platform for intelligent curation, acquisition and translation of natural-medicinal-material knowledge (Cell Discov. 2025).'
+  name_en: 'ShennongAlpha: an AI-driven sharing and collaboration platform for intelligent curation, acquisition, and translation of natural medicinal material knowledge'
+  summary_en: The paper describes how ShennongAlpha uses systematic names, common names and unique identifiers to support bilingual search, question answering and translation. It also identifies the naming, search and evaluation repositories.
+  orgs_en:
+  - Westlake University
 jingfang:
   summary_en: Multi-agent TCM consultation and treatment system combining Ten Questions Song-guided inquiry, syndrome classification, and two-stage prescription retrieval.
   name_en: Jingfang
@@ -834,8 +837,8 @@ tcm-5llm-comparison:
   orgs_en:
   - Nanjing University of Chinese Medicine
 tcm-guideline-adherence:
-  summary_en: Content-analysis evaluation of LLM adherence to clinical practice guidelines in Chinese medicine.
-  name_en: TCM guideline adherence evaluation
+  name_en: 'Assessing the adherence of large language models to clinical practice guidelines in Chinese medicine: a content analysis'
+  summary_en: The authors developed 150 questions from ten Chinese medicine guidelines. They compared eight models on guideline agreement, readability and safety notices in Chinese and English.
   orgs_en:
   - Lanzhou University
 tcm-formula-voting:
@@ -926,7 +929,8 @@ acu-point-re:
   summary_en: Fine-tuned GPT-3.5 reached a micro F1 of 0.92 for relation extraction from 361 WHO point descriptions.
   name_en: 'Relation extraction using large language models: a case study on acupuncture point locations'
 tcm-llm-bias:
-  summary_en: Eight models answered 140 Chinese licensing exam questions in Chinese. An item counted as correct if at least two of three calls were correct. The models came from different countries. The first supplement is a PDF.
+  name_en: 'Language and cultural bias in AI: comparing the performance of large language models developed in different countries on Traditional Chinese Medicine highlights the need for localized models'
+  summary_en: This research letter compares eight models on 140 items from the first unit of the 2022 TCM licensing exam. It counts two correct responses in three Chinese-language attempts. The supplement gives two other thresholds.
 tcm-kg-llm-electronics:
   name_en: Traditional Chinese Medicine Knowledge Graph Construction Based on Large Language Models
   summary_en: The authors used language models to extract entities and relations from Chinese medicine web pages, compared prompts on 200 manually labelled records and stored the extracted triples in a knowledge graph.
@@ -1384,10 +1388,10 @@ pat-cn118230893:
   - Hangzhou Ganzhicao Technology
   summary_en: Trains an AI large model on medical records to recommend personalized TCM prescriptions, wired into a hospital IS.
 pat-cn117828050:
-  name_en: Long-document retrieval-augmented generation for TCM question answering
+  name_en: 基于长文档检索增强生成的中医问答方法、设备及介质
   orgs_en:
-  - Beijing Zhipu Huazhang Technology
-  summary_en: Long-document RAG for TCM question answering, with expansion, recall, reranking, and source citations. Published on 5 April 2024 and granted on 9 July 2024.
+  - Beijing Zhipu Huazhang Technology Co., Ltd.
+  summary_en: The system expands a Chinese medicine question, retrieves and reranks passages labelled with book and section information, then generates an answer with sources. Granted claim 1 incorporates the document splitting steps from published claim 2.
 ds-tcmsp:
   title_en: TCMSP
   summary_en: TCMSP lists the legacy 2.3 service and a newer platform. Record the version used for ingredient, target and disease links. Check release-specific permissions.
@@ -2129,7 +2133,8 @@ tongue-mllm-region:
 ai-tongue-abdominal:
   summary_en: A mobile tongue-diagnosis expert system that uses large language models to detect abdominal disease.
 km-rag-jmir:
-  summary_en: An open-weight LLM chatbot for Korean medical consultation, comparing retrieval-augmented generation with metadata filtering.
+  name_en: 'Korean Medical Consultation With Open-Weight Large Language Models: Pilot Comparative Evaluation of Retrieval-Augmented Generation With Metadata Filtering'
+  summary_en: The study compares five models on 226 Korean-language general medical questions with no retrieval, retrieval alone and metadata-filtered retrieval. It provides a methodological comparison for search systems.
 ai-tcm-cms:
   summary_en: Reviews multimodal fusion and machine learning for AI-assisted diagnosis and treatment in traditional Chinese medicine.
 ds-acusim:
@@ -7234,7 +7239,7 @@ paper-pmid-37442993:
   summary_en: Six pharmacists and three pharmacy students provided 900 questions on 33 formulations. F1 of 0.949 measures information matching. Three images and a document are listed, with no verified release of the full question set.
 paper-pmid-36642513:
   name_en: 'Machine Learning-based Models for Outpatient Prescription of Kampo Formulations: An Analysis of a Health Insurance Claims Database'
-  summary_en: The authors used 2018 and 2019 insurance claims for training and testing respectively and predicted prescriptions for ten Kampo formulations.
+  summary_en: The study uses Japanese claims to predict outpatient prescriptions of ten common Kampo formulations in the following year, comparing full models with simplified scores.
 surv-pmid-39944111:
   name_en: Exploring the potential of acupuncture practice education using artificial intelligence
   summary_en: A review of AI-assisted acupuncture education covers point selection and practical skills training.
@@ -7366,7 +7371,7 @@ paper-pmid-41953554:
   summary_en: Focus groups across 12 institutions informed a plan for Korean medicine education units. The proposed stages cover accreditation, faculty development and quality control, then AI integration.
 paper-pmid-41756384:
   name_en: 'Machine learning-based prediction of herbal medicine response in functional dyspepsia: protocol for a randomized, assessor-blinded, multicenter trial'
-  summary_en: This randomized trial protocol plans to enroll 100 people at two Korean medicine hospitals to assess predicted responses to three formulas. It describes allocation and assessor blinding, with outcomes still to be collected.
+  summary_en: A two-hospital protocol plans to compare eight-week symptom score changes in 100 participants assigned to an option that agrees or disagrees with a model prediction.
 paper-pmid-42134197:
   name_en: 'Predicting depression in middle-aged adults using kidney deficiency questionnaire: an exploratory machine learning study'
   summary_en: Using baseline data from 1,000 adults, the study combines a Korean medicine questionnaire with social support and body mass index to predict a depression screening threshold. The outcome is a scale score category.
@@ -8900,6 +8905,9 @@ pat-jp2015016268a:
 pat-jp2025068199a:
   name_en: 脈圧測定装置
   summary_en: A device estimates a vessel path from pressure readings at several positions. Related documents from multiple jurisdictions are linked to the Japanese publication.
+  orgs_en:
+  - GUANGZHOU LUXVISIONS INNOVATION TECHNOLOGY LIMITED
+  family_note_en: Japanese application 2024-91125 led to grant publication JP7664460B1 on 17 April 2025. The application publication followed on 25 April. Field (62) of JP7741343B2 identifies this application as the parent of divisional application 2025-46055, filed on 19 March.
 pat-kr101033295b1:
   name_en: Piezoelectric sensor array for traditional pulse measurement
   summary_en: Describes an array of piezoelectric sensors for pulse measurement, a comparison point for single-site and spatial recording systems.
@@ -9421,8 +9429,8 @@ paper-face-joint-2017:
   summary_en: The journal paper considers shared and modality-specific signals from facial, tongue and sublingual images. It has five authors. Independence from the four-author preprint has not been established.
 paper-prescdrl-2024:
   name_en: 'PrescDRL: deep reinforcement learning for herbal prescription planning in treatment of chronic diseases'
+  summary_en: PrescDRL learns from ordered visits to predict later prescriptions. The paper compares simulated rewards and overlap with recorded prescriptions.
   title_en: 'PrescDRL: deep reinforcement learning for herbal prescription planning in treatment of chronic diseases'
-  summary_en: The team evaluates PrescDRL on sequences of visits for diabetes. Reward and prescription prediction metrics answer different questions. These metrics do not establish patient benefit.
 ds-kyoto-rb00000833:
   name_en: Ian ruigo (1846) · Kyoto transcription
   title_en: Ian ruigo (1846) · Kyoto transcription
@@ -9665,8 +9673,8 @@ paper-pmid-38737973:
   orgs_en: []
 paper-pmid-27258404:
   name_en: Chinese Herbal Medicine Image Recognition and Retrieval by Convolutional Neural Network
+  summary_en: The authors curated 5,523 web images in 95 medicinal material categories and tested classification and similarity retrieval separately.
   title_en: Chinese Herbal Medicine Image Recognition and Retrieval by Convolutional Neural Network
-  summary_en: The study uses convolutional features for both image recognition and retrieval under cluttered backgrounds. Compare class predictions with the ranking of similar images.
   orgs_en: []
 paper-pmid-34243140:
   name_en: Identification of different bran-fried Atractylodis Rhizoma and prediction of atractylodin content based on multivariate data mining combined with intelligent color recognition and near-infrared spectroscopy
@@ -10581,8 +10589,8 @@ paper-pmid-29317897:
   summary_en: The revision of the 2012 approach changes variable selection and accounts for age and class balance in data splitting. Reported gains concern sensitivity in specific subgroups.
   name_en: Modification of the Integrated Sasang Constitutional Diagnostic Model
 ds-kiom-kcmb:
-  summary_en: KIOM reported about 14,900 records in 2013. A bank overview, a later paper and a fusion study describe 10,412, 3,711 and 2,973 participants under different dates and selection criteria.
   name_en: Korea Constitutional Multicenter Bank (KCMB)
+  summary_en: KCMB held questionnaires for 10,412 people in July 2011. KIOM reported about 14,900 records in 2013. Other papers describe samples of 3,711, 2,973 or fewer people under different dates and selection criteria.
 ds-kdc-formula-study:
   summary_en: Ten institutions supplied observational data. Among 973 selected participants, 709 had complete features. The authors separately evaluated 23 published cases. The paper describes the required permissions.
   name_en: KDC cohort for formula prediction
@@ -11284,8 +11292,8 @@ paper-pmid-38974044:
   summary_en: A brief report discusses opportunities and challenges for large language models in Chinese medicine research and development, citing MedChatZH among related studies.
 paper-pmid-42889100:
   name_en: 'Harmonizing Vietnamese traditional and western medicine: a digital health blueprint and the IMKE architectural framework'
+  summary_en: The authors review ways of connecting Vietnamese traditional and Western medical knowledge. They propose an IMKE architecture and illustrate terminology mapping, reasoning and human review through three simulated scenarios.
   title_en: 'Harmonizing Vietnamese traditional and western medicine: a digital health blueprint and the IMKE architectural framework'
-  summary_en: This Vietnamese digital health proposal outlines an Integrative Medicine Knowledge Engine linking text mining, knowledge organization and clinical queries. It describes an architecture.
 paper-pmid-42884426:
   name_en: 'Individuality in Visual Representation of Pulse: A Comprehensive Analysis'
   title_en: 'Individuality in Visual Representation of Pulse: A Comprehensive Analysis'
@@ -11902,7 +11910,7 @@ paper-pmid-41786750:
   summary_en: This atlas harmonizes 362 expression profiles covering 27 traditional medicines and 137 derived ingredients.
 paper-pmid-42984981:
   name_en: 'TongueBench: performance of prompt-engineered large multimodal models in Traditional Chinese Medicine tongue diagnosis'
-  summary_en: TongueBench compares nine multimodal models on 2,694 images with 22 adjudicated labels and three prompting strategies.
+  summary_en: TongueBench evaluates three prompt strategies for nine multimodal models on 2,694 tongue images with 22 labels. A separate comparison with three supervised models uses the same 270 test images.
 paper-pmid-41243954:
   name_en: 'NPASS database update 2026: comprehensive quantitative composition, bioactivity, and ADME-Tox data of natural products for biomedical research'
   summary_en: The 2026 NPASS update expands species provenance and quantitative composition records for natural products.
@@ -11944,10 +11952,10 @@ paper-pmid-26474972:
   summary_en: The study compared measurements at the edge, back, middle and tip of the tongue with endoscopy and laboratory findings.
 paper-pmid-42137180:
   name_en: Prior-guided feature fusion for tongue image-based gastrointestinal disease auxiliary diagnosis
-  summary_en: The study uses a TransNeXt backbone and channel gating to combine local and global tongue features with clinical information in a multicentre study.
+  summary_en: The study compares feature combinations for 4,820 tongue images from three hospitals in Sichuan and tests transfer by holding out each hospital in turn.
 paper-pmid-42740897:
   name_en: A cross-modal feature fusion model integrating tongue image phenotypes and accessible endocrine profiles for the screening of polycystic ovary syndrome
-  summary_en: The study combines colour, texture and coating features with clinical variables to compare classification models for polycystic ovary syndrome.
+  summary_en: The researchers combined tongue images with clinical and laboratory variables for polycystic ovary syndrome classification, testing on 463 people held out at one center.
 paper-pmid-40956751:
   name_en: 'T2Net: Tongue Image-Based T2DM Detection via Simulated Clinical Diagnostic Reasoning'
   summary_en: T2Net uses the DMT collection to study type 2 diabetes classification. It locates regions, combines clues and estimates confidence in each prediction.
@@ -12191,7 +12199,7 @@ paper-spleen-cpe-2021:
   summary_en: The paper examines deep learning for spleen and stomach disease classification. It appeared online in 2019 and in volume 33 in 2021.
 paper-pmid-40062244:
   name_en: 'Tuck-KGC: based on tensor decomposition for diabetes knowledge graph completion model integrating Chinese and Western medicine'
-  summary_en: Tuck-KGC uses entity types for link prediction on Dia, a Chinese and Western medicine graph with 10,294 entities and 214 relations.
+  summary_en: Tuck-KGC adds entity types to a tensor decomposition model and tests recovery of missing links in Dia, a diabetes graph combining Chinese and Western medicine.
 paper-pmid-36777631:
   name_en: Combining the External Medical Knowledge Graph Embedding to Improve the Performance of Syndrome Differentiation Model
   summary_en: The study combines record text with external graph embeddings and reports an improvement of about 1% in P@1 over BERT.
@@ -12212,7 +12220,7 @@ paper-pmid-40792098:
   summary_en: The study compared 100 patients with non-puerperal mastitis and 100 healthy volunteers, evaluating tongue features alongside other information.
 paper-pmid-42415771:
   name_en: 'TongueNet-GYN: a multimodal deep learning framework for non-invasive gynecological disease screening in digital public health'
-  summary_en: TongueNet-GYN used 3,167 images, five-fold cross-validation on 85% of the data and a held-out 15% test split.
+  summary_en: A single hospital supplied 3,167 tongue images. The study compares classification methods using groups adjudicated from examination findings.
 paper-pmid-38914599:
   name_en: Tongue image fusion and analysis of thermal and visible images in diabetes mellitus using machine learning techniques
   summary_en: The authors tested wavelet fusion rules for thermal and visible tongue images in a comparison of diabetes and control groups.
@@ -14291,7 +14299,7 @@ paper-pmid-41649195:
   summary_en: The study examines low-latency entity recognition for transcribed speech, combining TCM corpora with other biomedical resources.
 paper-pmid-42378239:
   name_en: 'From a shared origin to divergent frames: A computational analysis of media representations of Kampo Medicine and Traditional Chinese Medicine in Asahi Shimbun'
-  summary_en: The study used topics and word embeddings to compare mentions of Kampo and Chinese medicine in Asahi Shimbun from 1984 to 2025.
+  summary_en: The authors analyze 5,602 Asahi Shimbun articles from 1984 to 2025 to compare the topics and neighboring words associated with Kampo and Chinese medicine.
 paper-pmid-34394900:
   name_en: A Core Drug Discovery Framework from Large-Scale Literature for Cold Pathogenic Disease Treatment in Traditional Chinese Medicine
   summary_en: SSP2VEC representations linked drugs by semantic similarity across 4,681 CNKI records. The network yielded 12 communities.
@@ -18925,41 +18933,41 @@ paper-doi-03874f81ed0b:
   name_en: A Proposal of Sasang Constitution Classification in Middle-aged Women Using Image and Voice Signals Process
   summary_en: The study compares images and speech across Sasang groups in middle-aged women from Seoul. Restricting the sample helps control variation in age, sex and region.
 paper-doi-2ad358c5d78e:
-  name_en: A Study about Reliability of Sasang Constitutional Voice Diagnosis according to Operator Presence
-  summary_en: One man and one woman provided 96 recordings over four days. The study compares voice variables and Sasang classification probabilities with and without an operator present.
+  name_en: 전문조작원 유무에 따른 사상체질 음성진단의 신뢰성 분석
+  summary_en: One man and one woman recorded their voices first independently and then with guidance. The study compares repeated voice features and three scores calculated by the system.
 paper-doi-5f3cc99056de:
-  name_en: The Web Application of Integrated Sasang Constitutional Diagnosis β-version
-  summary_en: The ISCD beta application combines face, body shape, voice and questionnaire inputs. The design separates work by participants, staff and practitioners.
+  name_en: 통합 체질진단 툴 β-version의 웹기반 응용프로그램
+  summary_en: The authors describe how the ISCD beta collected facial, voice, body and questionnaire data online and report use at seven Korean medical centers in 2011.
 paper-doi-af78f46d180c:
-  name_en: The Web Application of Constitution Analysis System - SCAT (Sasang Constitution Analysis Tool) -
-  summary_en: The SCAT web application organizes constitution data entry and presents each participant's status in a table for practitioners.
+  name_en: 웹 기반 통합체질진단 시스템 - SCAT (Sasang Constitution Analysis Tool) -
+  summary_en: This article presents the SCAT web architecture, separate user and administrator menus, and the workflow from initial entry to expert records.
 paper-doi-b83651779f4c:
-  name_en: The Preliminary Study on the Coincidence between Sasang Constitutional Analysis Tool β-version and Expert of Sasang Constitution
-  summary_en: Across 371 participants from six clinics, the SCAT beta tool agreed with experts in 69.3% of cases. Chance-adjusted agreement, measured by kappa, was 0.510.
+  name_en: 안면 체형 음성 및 설문 기반 사상체질 진단 툴 베타버전과 전문가의 체질진단 일치도 예비 연구
+  summary_en: The study compares SCAT beta classifications with expert judgments for 371 participants. It reports both agreement and the number retained at higher score thresholds.
 paper-doi-d0f42477912e:
-  name_en: Comparison between Diagnostic Results of the Sasang Constitutional Analysis Tool (SCAT) and a Sasang Constitution Expert
-  summary_en: For 108 patients, agreement with expert classification was 65.9% in men and 59.4% in women. Agreement rose in selected cases with larger probability differences.
+  name_en: 체질점수 복용첩수 내원회수 연령에 따른 사상체질진단툴(SCAT)과 전문가의 체질진단 일치도 연구
+  summary_en: The study compares SCAT outputs with one expert’s judgments in 108 cases. Restricting the comparison to a five-point gap between the two leading scores changes the sample and agreement rates.
 paper-doi-ec65f3bc4e7b:
-  name_en: The Preliminary Study on the Possibility of Applying Sasang Constitutional Analysis Tool to Foreign Site based on Yanbian Chinese
-  summary_en: A cross-sectional study in Yanbian compared SCAT with expert judgment. Overall agreement was 61.1%, with a kappa of 0.408.
+  name_en: 연변 거주 중국인 대상자를 통해 살펴본 체질 진단툴(Sasang Constitutional Analysis Tool)의 해외 적용 가능성 탐색 연구
+  summary_en: The authors collected data in Yanbian, China, to compare a Korean Sasang classification tool with expert judgments. They discuss the limits of the translated questionnaire and local sample.
 paper-pmid-29984175:
   name_en: Test-retest reliability of the questionnaire in the Sasang constitutional analysis tool (SCAT)
   summary_en: In 176 university students in their twenties, the same questionnaire was repeated four weeks later. The authors evaluate internal consistency and agreement in rank over time.
 paper-doi-dfe8ce6456c2:
-  name_en: The Methodological Review on the Accuracy Study of Questionnaire for Sasang Constitution Diagnosis
-  summary_en: A review of 28 studies identifies gaps in reference standards, reporting of uninterpretable results and explanations of withdrawals.
+  name_en: 체질진단설문지 정확률 연구의 연구방법론 고찰
+  summary_en: This methodological review groups 46 papers into 28 studies and examines reference standards, uninterpretable results and withdrawals.
 paper-doi-a5347587d544:
-  name_en: A Preliminary Study on the Repeatability of Facial Feature Variables Used in the Sasang Constitutional Diagnosis
-  summary_en: Each of two participants was photographed 24 times over two days. The paper examines variation in individual measurements and identifies ambiguous landmarks.
+  name_en: 체질진단에 활용되는 안면 특징 변수들의 반복성에 대한 예비 연구
+  summary_en: Two participants were photographed 24 times each. The authors compare variation in frontal and profile measurements and identify forehead and jaw landmarks that were difficult to place consistently.
 paper-doi-2134e076bbbf:
-  name_en: The Concordance and Validity Assessment of Diagnosis for the Expert in Sasang Constitution
-  summary_en: Three experienced practitioners classified Sasang types independently. Agreement between practitioners ranged from 52.5% to 68.4%. The paper separately compares each practitioner with the study reference.
+  name_en: 사상체질 전문가의 체질진단 일치도 및 타당도 평가
+  summary_en: Three specialists independently reviewed 81 records from the Korea Constitutional Multicenter Bank. The paper compares their judgments with each other and with a study-defined reference.
 paper-doi-d9766199a790:
-  name_en: Patent Analysis of Sasang Constitution Medicine
-  summary_en: The authors examined 151 patent records retrieved through Wintelips and grouped them by year, contributor and subject. Diagnostic technology accounted for the largest group.
+  name_en: 사상체질의학의 특허 동향 분석
+  summary_en: The authors describe their search terms and screening rules for Korean Sasang medicine patents and classify 151 records by year, subject and applicant.
 paper-doi-8aaba015720b:
-  name_en: 'Analysis of the Statistical Techniques and Errors in the Field of Sasang Constitution Researches: from 2011 to 2015'
-  summary_en: The authors review the selection and reporting of statistical methods in 118 original studies retrieved from OASIS and PubMed.
+  name_en: 최근 5년간(2011~2015) 사상체질분야 논문의 통계기법 분석 및 오류에 관한 연구
+  summary_en: The authors reviewed 118 Sasang studies, counted statistical methods and examined reporting of analysis of variance, chi-square tests and regression.
 paper-pmid-28486407:
   name_en: 'Identification of Chinese Herbal Medicines with Electronic Nose Technology: Applications and Challenges'
   summary_en: A review of electronic noses for identifying herbs by origin, identity, processing and storage, with attention to odor standards and reproducibility.
@@ -19084,11 +19092,11 @@ paper-doi-21e3b6cefb52:
   name_en: 中医学の考え方と生薬のかおりの活用について
   summary_en: A Japanese feature article describes aromatic crude drugs in Chinese medicine and Kampo, offering context for instrumental studies of smell.
 paper-doi-57b1d7508100:
-  name_en: An Overview on the Construction of Korea Constitutional Multicenter Bank for Sasang Constitutional Medicine
-  summary_en: A 2012 account of the Korea Constitutional Multicenter Bank describes 28 collaborating institutions and 10,412 people across clinical, measurement and biological records.
+  name_en: 체질정보은행 구축현황에 관한 소고
+  summary_en: This report describes recruitment, entry and checking for the Korea Constitutional Multicenter Bank. Coverage varied across questionnaires, body measurements, facial records and voice recordings in July 2011.
 paper-doi-8f4c3b75939d:
-  name_en: The Characteristics of Taeyangin on Body Shape, Face, Voice and Temperament
-  summary_en: A Taeyangin comparison examines body shape, face, voice and temperament, checking which differences persist after adjusting for age and body mass index.
+  name_en: 태양인 체형, 안면, 음성, 성격 특성
+  summary_en: Using records from the Korea Institute of Oriental Medicine, the authors compare Tae-yang with the other groups across four kinds of measurements and examine the effects of adjusting for age and body mass index.
 paper-doi-da2132b9cf77:
   name_en: Classification of Pungent Chinese Herbals by Using Electronic Nose
   summary_en: A ten-channel PEN3 electronic nose is paired with locally linear embedding and Fisher discrimination for classifying pungent herbs.
@@ -19580,13 +19588,13 @@ paper-pmid-32570491:
   summary_en: The ontoMEDTRAD work combines plant photographs with formal icon descriptions to represent African traditional medicine knowledge across language and literacy barriers.
 paper-doi-d63589fb2707:
   name_en: 일본인 대상자를 통해 살펴본 KIOM 체질 설문지의 신뢰도 평가
-  summary_en: Of 119 participants in Japan, 112 completed a retest. Among 77 items in the KIOM questionnaire, four could not be scored for agreement and 56 had kappa between 0.4 and 0.8.
+  summary_en: The study compares responses from 112 people who completed the questionnaire twice in Japan. It reports agreement by item and includes the Japanese form in an appendix.
 paper-doi-03e6242382ca:
   name_en: 한국인과 일본인의 환자용 사상체질 설문지 문항 응답 비교 연구
-  summary_en: The authors compared item responses from 301 patients using SSCQ-P in Busan with those of 361 using SSCQ-J in Tokyo. They examined response patterns for questions related to different constitutions.
+  summary_en: The authors compare two questionnaire versions used in Busan and Tokyo. They ask which items distinguished groups in both samples and whether responses pointed in the same direction.
 paper-doi-589500a0be6d:
   name_en: 베트남인 대상자를 통해 살펴본 KIOM 체질 설문지 신뢰도 검증
-  summary_en: In Hanoi, 135 participants completed both rounds eight weeks apart. Of 91 items, 13 with continuous or multiple responses were excluded. Kappa was computable for 75 of the 78 analysed items.
+  summary_en: The authors compare questionnaires completed eight weeks apart by 135 participants in Hanoi, Vietnam. They report item-level agreement and include the Vietnamese form.
 paper-doi-dec64a5a1807:
   name_en: 자연어 처리에 기반한 사상체질 치험례의 텍스트 마이닝 분석과 체질 진단을 위한 머신러닝 모델 선정
   summary_en: The authors extracted 454 cases from 343 publications and compared five classifiers on weighted terms. Logistic regression led on accuracy at about 83.94%. XGBoost led on F1 at about 0.740.
@@ -26884,7 +26892,7 @@ ds-gcmti-confused-cmm:
   name_en: Identification of Easily Confused Species of Chinese Materia Medica in Hong Kong by Macroscopic and Microscopic Characteristics
   orgs_en:
   - Government Chinese Medicines Testing Institute, Department of Health
-  summary_en: Search by Chinese or scientific name. Compare photographs, microscopic features and a summary of differences. The Isatis and Baphicacanthus pair also points to the relevant Hong Kong standards.
+  summary_en: Search 100 pairs by Chinese or scientific name. Compare Cortex Acanthopanacis with Caulis Hedyotidis in pair 013 or Cortex Periplocae in 059. Pages 2 and 3 show the two materials, page 4 shows micrographs and page 5 summarizes the differences.
 ds-gcmti-cortex-cmm:
   name_en: Macroscopic and Microscopic Identification of Cortex type of Decoction Pieces Commonly Found in Hong Kong
   orgs_en:
@@ -26933,3 +26941,468 @@ paper-shizhengpt-emnlp-2026:
 paper-zhongjinggpt-2026:
   name_en: 'ZhongJingGPT: An Expert Knowledge-Guided Language Model for Traditional Chinese Medicine'
   summary_en: The authors compare knowledge-only and scenario-augmented instruction training for ZhongJingGPT, then test a dialogue manager on 100 cases.
+pat-wo2014183245a1:
+  name_en: 一种医学影像检索方法与系统
+  summary_en: The method segments the tongue in digital images, applies independent component analysis to pixel proportion vectors and matches the resulting features to retrieve similar images.
+pat-wo2013151509a1:
+  name_en: APPARATUS AND METHOD FOR IMAGE ACQUISITION AND PROCESSING
+  summary_en: The device controls lighting with an enclosure and a matt reflector. The processing method uses a colour chart to check colour differences. The description illustrates both with tongue imaging in Chinese medicine.
+pat-wo2019151728a1:
+  name_en: 건강 관리 시스템 및 이를 이용한 건강 관리 방법
+  summary_en: A user terminal captures tongue images. The server compares records by tongue colour, moisture, thickness, shape and coating extent. It can also forward information to a clinician.
+pat-wo2019222923a1:
+  name_en: 一种脉象仪及脉象仪系统
+  summary_en: An air channel in the cuff conveys pressure to a sensor. A controller derives pulse and blood pressure information. A mobile terminal can forward the measurements to a server.
+  orgs_en:
+  - SHENZHEN DEDAO HEALTH MANAGEMENT CO., LTD.
+pat-wo2022247604a1:
+  name_en: 一种可穿戴设备
+  summary_en: The wristband adjusts sensor contact pressure through a liquid chamber to record pulse waves. The description shows a pulse diagram. A further claim compares pulse rates from optical and pressure sensors.
+  orgs_en:
+  - HUAWEI TECHNOLOGIES CO., LTD.
+pat-cn114783571a:
+  name_en: 基于深度强化学习的中医动态诊疗方案优化方法及系统
+  summary_en: The method uses reinforcement learning to compare treatment plans across visits. A neural network predicts a herbal prescription from symptoms and the selected plan.
+  orgs_en:
+  - Beijing Jiaotong University
+pat-cn115618225a:
+  name_en: 基于图注意力网络的中医状态辨识方法
+  summary_en: The method links symptoms by traditional Chinese medicine patterns. A graph attention network combines symptom information to predict several state elements for each record.
+  orgs_en:
+  - Minjiang University
+pat-cn113889220a:
+  name_en: 一种用于慢性阻塞性肺疾病的处方推荐方法及系统
+  summary_en: For chronic obstructive pulmonary disease, the method ranks herbs using symptom features and predicted pattern features. A traditional Chinese medicine diagnosis can inform subsequent corrections.
+  orgs_en:
+  - Huazhong University of Science and Technology
+pat-cn117133414a:
+  name_en: 一种中草药推荐方法、装置、电子设备和存储介质
+  summary_en: The method builds separate symptom graphs using shared pattern elements and full patterns. It combines features from both graphs to rank Chinese medicinal herbs by predicted probability.
+  orgs_en:
+  - Nanjing Dajing TCM Information Technology Co., Ltd.
+pat-cn113539486a:
+  name_en: 一种基于中医面舌象动态变化的健康状态辨识系统
+  summary_en: The system tracks facial images, tongue images and symptom reports over time. It processes the records with a neural network and compares them with traditional Chinese medicine patterns of chronic disease using grey relational analysis.
+  orgs_en:
+  - Chengdu University of Traditional Chinese Medicine
+pat-cn104792652b:
+  name_en: 一种黄芪药材多指标快速检测方法
+  summary_en: The method uses principal components of near-infrared spectra and a neural network to estimate moisture, extractives, astragaloside IV and calycosin-7-O-glucoside in Astragalus root.
+  orgs_en:
+  - Zhejiang University
+  family_note_en: This application was published as CN104792652A on 2015-07-22 and granted as CN104792652B on 2017-07-25.
+pat-cn101776671b:
+  name_en: 一种用于中药复杂成分分析的实时特征提取方法
+  summary_en: The method matches signals in successive liquid chromatography–mass spectrometry scans in both directions. It estimates local noise and baseline levels to separate features in Chinese medicinal samples as data arrive.
+  orgs_en:
+  - Zhejiang University
+  family_note_en: This application was published as CN101776671A on 2010-07-14 and granted as CN101776671B on 2012-06-27.
+pat-cn102716026b:
+  name_en: 一种能够测量中医针刺手法六分量微力的针灸针
+  summary_en: The needle uses strain gauges and bridge circuits to measure small forces and moments produced by lifting, thrusting and rotating movements in acupuncture.
+  orgs_en:
+  - Northwestern Polytechnical University
+  - Nankai University
+  family_note_en: This application was published as CN102716026A on 2012-10-10 and granted as CN102716026B on 2014-02-26.
+pat-cn109427065b:
+  name_en: 基于热成像的关脉识别系统
+  summary_en: The system combines wrist contours and a fitted line representing the radial artery in a thermal image to position a pulse sensor at the guan site.
+  orgs_en:
+  - Institute of Microelectronics, Chinese Academy of Sciences
+  family_note_en: This application was published as CN109427065A on 2019-03-05 and granted as CN109427065B on 2022-02-25. Field (66) identifies an earlier Chinese application, 201710778428.2, dated 2017-08-31.
+pat-cn112820370b:
+  name_en: 基于舌象信息的健康管理系统
+  summary_en: The system estimates how likely a prescription associated with a tongue image is to include certain medicines. It uses these probabilities as indirect health indicators and retrieves similar cases.
+  orgs_en:
+  - Tsinghua University
+  family_note_en: This application was published as CN112820370A on 2021-05-18 and granted as CN112820370B on 2024-12-03.
+pat-cn109036063b:
+  name_en: 一种针灸治疗模拟训练方法及系统
+  summary_en: The system compares measurements from an acupuncture training mannequin with stored references, projects meridian and point locations, and alerts learners to mismatches.
+  orgs_en:
+  - Wuhan Wanliu Technology Co., Ltd.
+  family_note_en: This application was published as CN109036063A on 2018-12-18 and granted as CN109036063B on 2021-03-26.
+pat-cn111671404b:
+  name_en: 仿生诊脉系统
+  summary_en: The system relays pressure changes from wrist sensors to an artificial arm. It adjusts a flexible tube and liquid flow to reproduce a palpable pulse.
+  orgs_en:
+  - Chongqing University
+  family_note_en: This application was published as CN111671404A on 2020-09-18 and granted as CN111671404B on 2022-04-12.
+pat-cn103655177b:
+  name_en: 自助式智能针灸循证保健仪及其使用方法
+  summary_en: The device combines acupuncture reference material and prior visit records to display acupoint guidance. It includes controls, a communication interface and a pulse generator.
+  orgs_en:
+  - Chengdu Songxing Technology Co., Ltd.
+  - Chengdu University of Traditional Chinese Medicine
+course-shutcm-four-examinations-practice:
+  name_en: Two practical syllabi on the four examinations at Shanghai University of Traditional Chinese Medicine
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+  summary_en: Both courses run for 28 hours. Pages 28 and 35 list digital tongue imaging equipment. Compare the requirements for tongue inspection and pulse waveform analysis on pages 30 and 37.
+course-shutcm-health-informatics:
+  name_en: Digital Image Processing at Shanghai University of Traditional Chinese Medicine
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+  summary_en: Page 34 covers image enhancement, segmentation and registration. Page 35 lists tongue images in the chapter on medical image databases. The syllabus includes no image dataset.
+course-shutcm-acupuncture-syllabus:
+  name_en: Engineering Techniques and Applications in Chinese Medicine at Shanghai University of Traditional Chinese Medicine
+  orgs_en:
+  - Shanghai University of Traditional Chinese Medicine
+  summary_en: Page 86 introduces measurement in Chinese medicine. Pages 87 and 88 outline data analysis and mining methods and show where pulse wave analysis and diagnostic devices fit in the course.
+expert-ces-109-2022:
+  name_en: 'T/CES 109-2022 · Tongue diagnostic equipment—Part I: General requirements'
+  orgs_en:
+  - China Electrotechnical Society
+  summary_en: Sections 6 and 7 cover image capture and storage, then lighting properties such as illuminance, colour temperature and colour rendering.
+expert-ces-110-2022:
+  name_en: 'T/CES 110-2022 · Tongue diagnostic equipment—Part II: Security requirements'
+  orgs_en:
+  - China Electrotechnical Society
+  summary_en: Find the equipment safety categories and general requirements. The contents also point to sections on electrical protection, temperature, controls and indicators.
+expert-ces-111-2022:
+  name_en: 'T/CES 111-2022 · Tongue diagnostic equipment—Part III: Biosafety requirements'
+  orgs_en:
+  - China Electrotechnical Society
+  summary_en: Locate provisions on equipment use, contact surfaces and hazard identification for tongue image acquisition.
+expert-ces-162-2022:
+  name_en: 'T/CES 162-2022 · Tongue diagnostic equipment—Part Ⅳ: Data acquisition requirements'
+  orgs_en:
+  - China Electrotechnical Society
+  summary_en: Compare the timing, surroundings and lighting for image capture in Section 4. Part 5 covers storage.
+expert-ces-163-2022:
+  name_en: 'T/CES 163-2022 · Tongue diagnostic equipment—Part Ⅴ: Data storage requirements'
+  orgs_en:
+  - China Electrotechnical Society
+  summary_en: Use Table 2 for image information and Table 3 for image sequences. Section 4.2 covers storage formats, exports and file naming.
+expert-ccmp92-rd-102:
+  name_en: Computer-assisted teaching and assessment of tongue diagnosis (CCMP92-RD-102)
+  summary_en: The system turns tongue images into quiz questions and selects follow-up images after a missed feature. See the architecture on page 11 and feedback on page 13 of the annual report.
+  orgs_en:
+  - Department of Chinese Medicine and Pharmacy, Ministry of Health and Welfare
+expert-ccmp97-rd-023:
+  name_en: An online training database for Chinese medicine diagnostics (CCMP97-RD-023)
+  summary_en: A research report on using tongue and voice data in online training. Page 15 maps the learning process, page 17 discusses data standards and page 22 covers quizzes and questionnaires.
+  orgs_en:
+  - Department of Chinese Medicine and Pharmacy, Ministry of Health and Welfare
+expert-ccmp98-rd-018:
+  name_en: Online teaching and adaptive assessment of visual inspection in Chinese medicine (CCMP98-RD-018)
+  summary_en: This report links visual inspection concepts and tongue images with online exercises. Compare it with the earlier report on tongue diagnosis assessment.
+  orgs_en:
+  - Department of Chinese Medicine and Pharmacy, Ministry of Health and Welfare
+expert-ccmp98-rd-040:
+  name_en: A multimedia platform for exchanging tongue images and voice data (CCMP98-RD-040)
+  summary_en: Two tables on page 8 list XML fields for voice recordings and tongue images. Page 9 maps format conversion and page 12 shows the platform functions.
+  orgs_en:
+  - Department of Chinese Medicine and Pharmacy, Ministry of Health and Welfare
+expert-csbme-066-2023:
+  name_en: T/CSBME 066-2023 · Data collection and storage formats in Chinese medicine, Part 1 — Tongue images
+  summary_en: Use this standard to compare how tongue imaging devices collect and store data.
+  orgs_en:
+  - Chinese Society of Biomedical Engineering
+expert-ciatcm-020-2025:
+  name_en: T/CIATCM 020-2025 · Codes for basic symptoms in Chinese medicine
+  summary_en: Look up basic symptoms by name and code. Separate standards cover tongue and pulse findings.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-122-2025:
+  name_en: T/CIATCM 122-2025 · Classifying clinical literature in Chinese medicine
+  summary_en: Use categories and codes to index clinical literature in Chinese medicine.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-130-2025:
+  name_en: T/CIATCM 130-2025 · Collecting data for rehabilitation assessment in Chinese orthopaedics
+  summary_en: Compare manual entry with device capture for four-examination findings, physical examinations and rehabilitation rating scales.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-131-2025:
+  name_en: T/CIATCM 131-2025 · Putting information standards into practice in a Chinese medicine hospital
+  summary_en: Plan the steps, technical resources and funding for introducing information standards in a Chinese medicine hospital.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-134-2025:
+  name_en: T/CIATCM 134-2025 · Codes for external therapies in Chinese medicine
+  summary_en: Read the 13-character codes across six levels. The acupuncture example shows where to find the therapy identifier, categories and sequence number.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-135-2025:
+  name_en: T/CIATCM 135-2025 · Acceptance checks for hospital information projects in Chinese medicine
+  summary_en: Distinguish initial from final checks and identify the documents needed for each kind of hospital information project.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-136-2025:
+  name_en: T/CIATCM 136-2025 · Setting up online services for a Chinese medicine hospital
+  summary_en: Explore online consultations, herbal decoction and delivery services, along with platform security and maintenance.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-140-2025:
+  name_en: T/CIATCM 140-2025 · Symptom codes for integrated Chinese and Western medicine
+  summary_en: Look up symptom categories for integrated Chinese and Western medicine. Check the scope before comparing with the Chinese medicine symptom code list.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ciatcm-141-2025:
+  name_en: T/CIATCM 141-2025 · Choosing patient-reported outcome measures in Chinese and Western medicine
+  summary_en: Find the workflow for choosing patient-reported outcome measures and testing revised or electronic questionnaires.
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+expert-ws-445-4-2014:
+  name_en: 'WS 445.4—2014 Basic dataset of electronic medical record — Part 4: Examination and laboratory test record'
+  orgs_en:
+  - National Health and Family Planning Commission of the People’s Republic of China
+  summary_en: Table 3 separates the anaesthesia category from the method. The 2023 data element directory also allows “other” for the category, alongside Chinese and Western medicine.
+expert-ciatcm-001-2019:
+  name_en: T/CIATCM 001-2019 · Common terms in Chinese medicine informatics
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Start with the terminology and use the data element directory to check field names.
+expert-ciatcm-010-2019:
+  name_en: T/CIATCM 010-2019 · Codes for tongue findings
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Look up codes for tongue findings. Table C.5 in the 2025 clinical knowledge graph standard points here for its tongue finding identifier.
+expert-ciatcm-011-2019:
+  name_en: T/CIATCM 011-2019 · Codes for pulse findings
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Look up pulse names and codes. Table C.6 in the 2025 clinical knowledge graph standard points here for both attributes.
+expert-ciatcm-012-2019:
+  name_en: T/CIATCM 012-2019 · Building an electronic record system for Chinese medicine
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Read the system guide alongside standard 013 to connect design decisions with the basic record dataset.
+expert-ciatcm-013-2019:
+  name_en: T/CIATCM 013-2019 · Core data for electronic Chinese medicine records
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Start with the general record and compare it with the datasets for tuina, orthopaedics and acupuncture.
+expert-ciatcm-014-2019:
+  name_en: T/CIATCM 014-2019 · Core electronic records for tuina
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Compare tuina records with the general Chinese medicine dataset and the list of treatment codes.
+expert-ciatcm-015-2019:
+  name_en: T/CIATCM 015-2019 · Core electronic records for Chinese orthopaedics
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Section 6.2.2 of the rehabilitation assessment standard points here for imaging and laboratory records.
+expert-ciatcm-016-2019:
+  name_en: T/CIATCM 016-2019 · Core electronic records for acupuncture and moxibustion
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Locate the core fields for acupuncture and moxibustion records and compare them with the classification of external therapies.
+expert-ciatcm-018-2019:
+  name_en: T/CIATCM 018-2019 · Mobile health systems in Chinese medicine hospitals
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Compare mobile functions inside a hospital with the guidance on running an online Chinese medicine hospital.
+expert-ciatcm-019-2019:
+  name_en: T/CIATCM 019-2019 · Clinical pathway systems for Chinese medicine
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Check the scope of clinical pathway software and consult the record dataset when planning its interface.
+expert-ciatcm-021-2019:
+  name_en: T/CIATCM 021-2019 · Describing attributes of disease and pattern terms
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Use this model to describe disease and pattern terms, then compare their attributes with the clinical knowledge graph.
+expert-ciatcm-022-2019:
+  name_en: T/CIATCM 022-2019 · Codes for distinctive Chinese medicine treatments
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Look up treatment project codes. For external therapies, compare the dedicated 2025 classification.
+expert-ciatcm-023-2019:
+  name_en: T/CIATCM 023-2019 · Core data for decoction preparation and quality control
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Identify the core data for decoction preparation and quality control, then consult standard 025 for system design.
+expert-ciatcm-024-2019:
+  name_en: T/CIATCM 024-2019 · Codes for clinical information on Chinese medicines
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Check categories and codes for medicines and compare them with the electronic Chinese medicine prescription document.
+expert-ciatcm-025-2019:
+  name_en: T/CIATCM 025-2019 · Systems for decoction preparation and quality control
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Review the service and technical design of a decoction quality system. Standard 023 covers the corresponding data.
+expert-ciatcm-026-2019:
+  name_en: T/CIATCM 026-2019 · Nursing management data elements in Chinese medicine hospitals
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Find nursing management data elements and use standard 027 to identify their coded values.
+expert-ciatcm-027-2019:
+  name_en: T/CIATCM 027-2019 · Coded nursing management values in Chinese medicine hospitals
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Check coded values for nursing management and return to directory 026 for field names and definitions.
+expert-ciatcm-036-2019:
+  name_en: T/CIATCM 036-2019 · Core ethics review data in Chinese medicine hospitals
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Consult the ethics review dataset alongside the hospital research management system specification.
+expert-ciatcm-037-2019:
+  name_en: T/CIATCM 037-2019 · Describing the characteristics of Chinese medicine information standards
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Use the framework to describe and compare the features of information standards for Chinese medicine.
+expert-ciatcm-038-2019:
+  name_en: T/CIATCM 038-2019 · Research management systems in Chinese medicine hospitals
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Look up the functions of research management systems and follow the separate standards on ethics review and drug trials.
+expert-ciatcm-039-2019:
+  name_en: T/CIATCM 039-2019 · Teaching management systems in Chinese medicine hospitals
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Find hospital teaching management functions. Standards 054 and 055 cover distance education in primary care.
+expert-ciatcm-040-2019:
+  name_en: T/CIATCM 040-2019 · Electronic records in primary care Chinese medicine clinics
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Start with the clinic record system, then compare its core data and document sharing specifications.
+expert-ciatcm-041-2019:
+  name_en: T/CIATCM 041-2019 · Core record data for primary care Chinese medicine clinics
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Check the core record fields for primary care and compare them with the shared documents in standard 042.
+expert-ciatcm-042-2019:
+  name_en: T/CIATCM 042-2019 · Sharing electronic records in primary care Chinese medicine clinics
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Review record sharing requirements and use standard 041 to look up the clinic dataset.
+expert-ciatcm-043-2019:
+  name_en: T/CIATCM 043-2019 · Health platform terminals for primary care Chinese medicine clinics
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Use the terminal guide with the data element directory and coded value list for the health platform.
+expert-ciatcm-044-2019:
+  name_en: T/CIATCM 044-2019 · Knowledge base systems for primary care Chinese medicine clinics
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Check what the knowledge base system should do, and use standard 045 for its core dataset.
+expert-ciatcm-045-2019:
+  name_en: T/CIATCM 045-2019 · Knowledge base data for primary care Chinese medicine clinics
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Consult the core dataset for a clinic knowledge base and match it to the functions in standard 044.
+expert-ciatcm-046-2019:
+  name_en: T/CIATCM 046-2019 · Health platform fields for primary care Chinese medicine clinics
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Find health platform data elements and follow standard 047 for coded values.
+expert-ciatcm-047-2019:
+  name_en: T/CIATCM 047-2019 · Coded health platform values for primary care Chinese medicine clinics
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Look up coded values for the clinic platform and use directory 046 for the corresponding field definitions.
+expert-ciatcm-048-2019:
+  name_en: T/CIATCM 048-2019 · Basic care management systems in primary care Chinese medicine clinics
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Review technical and functional requirements for managing care and use standard 049 for the corresponding data.
+expert-ciatcm-049-2019:
+  name_en: T/CIATCM 049-2019 · Care management data for primary care Chinese medicine clinics
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Compare the core data used to manage care with the system functions in standard 048.
+expert-ciatcm-050-2019:
+  name_en: T/CIATCM 050-2019 · Preventive care systems for primary care Chinese medicine clinics
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Compare the clinic specification for preventive care with the broader system standard 017.
+expert-ciatcm-051-2019:
+  name_en: T/CIATCM 051-2019 · Preventive care data for primary care Chinese medicine clinics
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Locate the core data for preventive services and consult standard 050 for the system functions.
+expert-ciatcm-052-2019:
+  name_en: T/CIATCM 052-2019 · Remote consultation systems for primary care Chinese medicine clinics
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Look up teleconsultation system functions and follow standard 053 for the consultation dataset.
+expert-ciatcm-053-2019:
+  name_en: T/CIATCM 053-2019 · Remote consultation data for primary care Chinese medicine clinics
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Check the data used in remote consultations and compare the system requirements in standard 052.
+expert-ciatcm-054-2019:
+  name_en: T/CIATCM 054-2019 · Setting up distance education for primary care Chinese medicine clinics
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Start with the system design guide and turn to standard 055 to look up functions for distance education.
+expert-ciatcm-055-2019:
+  name_en: T/CIATCM 055-2019 · Distance education functions for primary care Chinese medicine clinics
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Check the functions of the distance education system and use standard 054 for implementation guidance.
+expert-ciatcm-056-2019:
+  name_en: T/CIATCM 056-2019 · Setting up provincial Chinese medicine data centres
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Check infrastructure, applications, security and operations for a provincial data centre. Standard 057 covers management.
+expert-ciatcm-057-2019:
+  name_en: T/CIATCM 057-2019 · Managing provincial Chinese medicine data centres
+  orgs_en:
+  - China Information Association of Traditional Chinese Medicine
+  summary_en: Review how a provincial Chinese medicine data centre is managed and return to standard 056 for construction guidance.
+course-ahtcm-diagnostics-syllabi-2018:
+  name_en: Anhui University of Chinese Medicine · Three syllabi for Chinese medicine diagnostics
+  orgs_en:
+  - Anhui University of Chinese Medicine
+  summary_en: Page 2 lists tongue examination separately from general inspection. The Chinese medicine and acupuncture programmes give it 5 hours each. The integrated programme adds 2 hours of practice. Pages 5–6 cover the tongue body and coating.
+book-kiom-fifty-projects:
+  name_en: Fifty research projects from the Korea Institute of Oriental Medicine
+  orgs_en:
+  - Korea Institute of Oriental Medicine
+  summary_en: This collection describes 50 projects. PDF pages 7–8 cover digital pulse and tongue instruments. Page 48 introduces semantic search, followed by the classics database and a dictionary of medicinal origins.
+expert-nikom-2026-overview:
+  name_en: A guide to NIKOM’s experimental data and AI platform
+  orgs_en:
+  - National Institute for Korean Medicine Development
+  summary_en: Compare the experiment information system and the AI platform on page 13 of the 2026 brochure. Page 11 of the 15-page bilingual edition gives the Korean and English terms for clinical guidelines, electronic records and herbal medicine AI.
+resource-nikom-korean-medicine-introduction:
+  name_en: A six-language introduction to Korean medicine
+  orgs_en:
+  - National Institute for Korean Medicine Development
+  summary_en: Compare the diagnostic diagrams on page 3. Chinese lists four methods, Korean three. English, Russian and Arabic focus on the pulse. Spanish includes hearing and smell. Turn to pages 8 and 10 for training and research. The issue year is unknown. The catalogue year of 2019 comes from the Korean file’s creation date.
+tool-shennongname:
+  name_en: ShennongName
+  summary_en: The package assembles systematic names from origin, medicinal part, descriptors and processing information, with a different order for Chinese names.
+tool-pycgs:
+  name_en: pycgs
+  summary_en: The software follows directed name links to a primary term. Its evaluation directory separates the data, scoring scripts and results for medicinal material names.
+tool-mlmd:
+  name_en: Multilingual Markdown (MLMD)
+  summary_en: A single document can store parallel names and descriptions. The parser displays the selected language while preserving links and references.
+tool-shennongllm-evals:
+  name_en: shennongllm-evals
+  summary_en: Separate directories test retrieval of the correct medicinal material entry and factual answers about its identifier with and without supplied context.
+ds-shennong-nmm-data:
+  name_en: Natural Materia Medica Catalogue
+  summary_en: This independently compiled table covers 616 entries from the 2020 Chinese Pharmacopoeia. It lists catalogue order, Chinese, Latin and English names, and source categories.
+tool-shennongsearch:
+  name_en: ShennongSearch
+  summary_en: The Python client queries ShennongAlpha for species origins and standardized translations of medicinal material names. The repository declares version 0.1.0 and Python 3.13 or later.
+paper-pmid-36832160:
+  name_en: Resting Metabolic Rate for Diagnosing Tae-Eum Sasang Type and Unraveling the Mechanism of Type-Specific Obesity
+  summary_en: The study compares two regression models against labels from the Sasang Constitutional Analysis Tool. The reported correct classification rates are close, but the tabulated totals differ.
+paper-pmid-29853979:
+  name_en: Pulmonary Function Difference in Sasang Constitutional Types
+  summary_en: The authors analyzed 391 participants drawn from the Korea Constitutional Multicenter Bank and compared lung measurements across tool-assigned Sasang groups.
+paper-pmid-38792363:
+  name_en: Identifying Novel Subtypes of Functional Gastrointestinal Disorder by Analyzing Nonlinear Structure in Integrative Biopsychosocial Questionnaire Data
+  summary_en: The researchers combined Korean medicine, digestive symptom and health questionnaires. They selected 50 items for exploratory clustering and tested whether a model could reproduce the groups.
+paper-pmid-28400841:
+  name_en: 'Effects of a Herbal Medicine, Yukgunja-Tang, on Functional Dyspepsia Patients Classified by 3-Dimensional Facial Measurement: A Study Protocol for Placebo-Controlled, Double-Blind, Randomized Trial'
+  summary_en: This protocol describes three-dimensional facial scanning, allocation and planned assessments. It gives target enrollment and does not report completed trial results.
+paper-pmid-25990754:
+  name_en: Sasang constitution affects the prevalence of functional dyspepsia
+  summary_en: The authors recruited 517 people in Daejeon to compare digestive symptoms across Sasang groups. Overall and sex-stratified analyses gave different statistical results.
+paper-pmid-21822442:
+  name_en: A Study on the Reliability of Sasang Constitutional Body Trunk Measurement
+  summary_en: Five inexperienced observers measured the same participants before and after training. The paper separates repeatability within one observer from agreement between observers.
+paper-pmid-25164072:
+  name_en: Biopsychological traits of Sasang typology based on Sasang personality questionnaire and body mass index
+  summary_en: The authors compare a Sasang personality questionnaire and body mass index by group and age, examining how closely the two measures correlate.
+paper-pmid-27231654:
+  name_en: Biopsychological structure of Yin-Yang using Cloninger’s Temperament model and Carver and White’s BIS/BAS scale
+  summary_en: This study of 188 Korean medicine students compares the Sasang Personality Questionnaire with temperament and behavioral inhibition and activation measures.

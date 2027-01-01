@@ -4,7 +4,7 @@
 
 中文 · [English](Expert_EN.md)
 
-646 份专业资料，另附 9 条已收录的相关新闻。
+705 份专业资料，另附 9 条已收录的相关新闻。
 
 [按研究设计与入组人数查登记和关联论文](ClinicalStudies.md)
 
@@ -49,9 +49,9 @@
 
 ## 标准
 
-337 条。
+392 条。
 
-[术语、编码与信息模型 (43)](#standards-data) · [诊断、针灸与器具 (36)](#standards-devices) · [药材、种苗与加工品 (68)](#standards-materials) · [检测、生产与流通 (29)](#standards-quality) · [其他标准与指南 (161)](#standards-other)
+[术语、编码与信息模型 (43)](#standards-data) · [诊断、针灸与器具 (36)](#standards-devices) · [药材、种苗与加工品 (68)](#standards-materials) · [检测、生产与流通 (29)](#standards-quality) · [其他标准与指南 (216)](#standards-other)
 
 ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso_deliverables_metadata](https://www.iso.org/open-data.html#iso_deliverables_metadata) 整理，采用 [ODC-By 1.0](https://opendatacommons.org/licenses/by/1-0/)。标准正文的获取和使用条件请查各出版页。
 
@@ -278,15 +278,24 @@ ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso
 - **GB/T 46946-2025 藏医疾病分类与代码** (2025) — 用于核对藏医疾病的分类和代码。中文标准于 2025 年发布，2026 年另有外文版发布报道。 [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=qSfDjIMXgnw%3D&mode=p)] [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=041DB33E009F6134437E4006D6CB67D0&refer=outter)]
 - **GB/T 46940-2025 中医药 中医临床术语系统分类框架** (2025) — 关注临床术语系统如何分类。用于跨库对齐时，可先比较类别边界，再逐词核对。2026 年 4 月实施。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=422C459E72161A195B68B2DAF45EC791)] [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=473EBB99D72A455EE06397BE0A0ABB9A)]
 - **T/CIATCM 143—2025 中医药科技成果转化评价技术规范** (2025) — 中医药研究成果准备转化时，可按评价目标、方法和流程整理需要说明的材料。 [[国家标准馆](https://ndls.cnis.ac.cn/standard/detail/37925d568e85c39139ea2a92156c4b7d)]
+- **T/CIATCM 141—2025 中西医临床患者报告结局测量工具选择系统的工作流规范** (2025) — 可查如何为临床研究选择患者自报量表，以及量表改版或改为电子填写后要做哪些测试。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)]
+- **T/CIATCM 140—2025 中西医结合基本症状信息分类与代码** (2025) — 供中西医结合症状研究查分类和编码。与中医临床基本症状代码表并读时，要先区分各自的适用范围。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)]
 - **T/CIATCM 137—2025 中医医院药物临床试验项目管理信息系统基本功能规范** (2025) — 规划药物临床试验项目管理系统时，分别看项目管理功能和对接其他系统的接口要求。 [[国家标准馆](https://ndls.cnis.ac.cn/standard/detail/0facc5980354e89b0f887b36ab37d38d)]
+- **T/CIATCM 136—2025 互联网中医医院建设指南** (2025) — 可查中医医院如何安排线上诊疗、中药代煎和配送服务，以及平台安全和运维要求。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)]
+- **T/CIATCM 135—2025 中医医院信息化建设项目验收规范** (2025) — 项目交付前，可分清初验与终验各查什么，并按项目类型准备验收资料。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖北中医药大学发布说明](https://www.hbucm.edu.cn/info/1044/198881.htm)]
+- **T/CIATCM 134—2025 中医外治疗法基本信息分类与代码** (2025) — 用六层、十三位的编码区分外治疗法。可从针灸的标识开始，逐层看类别和顺序号。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)]
 - **T/CIATCM 133—2025 中医临床诊疗数据知识图谱本体模型** (2025) — 从诊疗事件出发，给知识图谱里的对象和关系划分类型，适合检查一条关系连接了谁、发生在哪一次就诊。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4ODA0)]
 - **T/CIATCM 132—2025 名老中医经验传承信息系统基本功能规范** (2025) — 说明临床资料采集、跟师教学等功能如何在传承系统中组织，可用于核对案例来源和教学记录的区别。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4ODAz)]
+- **T/CIATCM 131—2025 中医医院信息化应用标准实施指南** (2025) — 医院准备实施信息标准时，可查实施步骤、技术条件和经费安排。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)]
+- **T/CIATCM 130—2025 中医骨伤康复评估数据采集技术规范** (2025) — 可查四诊、体格检查和量表分别采集哪些数据，哪些适合人工录入，哪些可以由设备传送。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)]
 - **T/CIATCM 128—2025 中医特色治疗信息管理系统功能规范** (2025) — 介绍记录中医特色治疗所需的系统框架和功能单元，便于区分软件能提供的功能与数据库实际保留的内容。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4Nzk5)]
 - **T/CIATCM 127—2025 中医病案数据知识化技术操作规范** (2025) — 说明如何把病例中的症状、诊断和处方等信息转成可查的知识条目，适合追踪原始表述与编码之间的关系。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4Nzk4)] [[登记页](https://www.ttbz.org.cn/standardDetail.html?id=gh5623y3s7w1s5fql31er698txtycqs)]
 - **T/CIATCM 126—2025 中医专家门诊病例数据采集技术规范** (2025) — 把门诊病例采集内容、操作流程、质量控制与隐私保护放在同一份规范里。可对照检查研究资料从哪里来。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4Nzk3)]
 - **T/CIATCM 125—2025 国家区域医疗中心（中医）信息平台基本数据集** (2025) — 给信息平台采集和共享基础信息时使用的主数据列出统一说明，便于核对各系统里的基础记录能否对应。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4Nzk2)]
 - **T/CIATCM 124—2025 国家区域医疗中心（中医）信息平台基本功能规范** (2025) — 先看平台怎样统一基础数据，再对照 125 号标准里的数据集，了解区域医疗中心之间怎样共享信息。 [[标准封面](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4Nzk1#page=1)] [[相关条文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsMTU4Nzk1#page=7)]
 - **T/CIATCM 123—2025 中医医院数据安全管理技术规范** (2025) — 把院内数据的日常管理与处理环节分开梳理，便于准备医院的数据安全评估。 [[国家标准馆](https://www.ndls.org.cn/standard/detail/809ea3e72b0674dc78d6a882fb892e93)]
+- **T/CIATCM 122—2025 中医临床文献信息分类与代码** (2025) — 整理中医临床文献时，可对照分类和代码建立检索目录。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖北中医药大学发布说明](https://www.hbucm.edu.cn/info/1044/198881.htm)]
+- **T/CIATCM 020—2025 中医临床基本症状信息分类与代码** (2025) — 按名称和分类码整理中医症状。舌象和脉象另有标准，不在这份代码表内。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖北中医药大学发布说明](https://www.hbucm.edu.cn/info/1044/198881.htm)]
 - **中医药标准体系表（2025年版）** (2025) — 国家中医药管理局综合司印发《中医药标准体系表（2025年版）》（国中医药综法监函〔2025〕269号，成文2025年11月26日），用于指导中医药国家标准、行业标准制修订，按基础、技术、管理、工作四类标准子体系定位紧缺度与优先级。 [[四川省中医药管理局](https://sctcm.sc.gov.cn/sctcm/gjxwj/2025/12/2/af789446ecb24138a5147ce233c0799e.shtml)] [[中国中医药科技发展中心](https://cstdccm.cn/?m=home&c=View&a=index&aid=267)]
 - **《中医内科病证诊断与疗效评价规范 第1部分：哮病》等5项中医药行业标准** (2025) — 国家中医药管理局发布《中医内科病证诊断与疗效评价规范 第1部分：哮病》等5项中医药行业标准（通告成文2025年11月11日，官网发布2025年11月26日），包括 ZY/T 1.1—2025 中医内科病证诊断与疗效评价规范 第1部分：哮病、ZY/T 1.2—2025 第2部分：中风、ZY/T 1.3—2025 第3部分：眩晕、ZY/T 3。 [[国家中医药管理局](http://www.natcm.gov.cn/fajiansi/zhengcewenjian/2025-11-26/37324.html)]
 - **《中医药国家（行业）标准管理办法》** (2025) — 国家中医药管理局印发《中医药国家（行业）标准管理办法》（国中医药法监发〔2025〕8号，成文2025年10月25日，官网发布2025年11月5日），系对《中医药标准管理办法》的修订，适用于中医药国家标准、行业标准的制定、实施和监督，规范立项、起草、审查、批准发布、复审等环节。国家中医药管理局官网政策文件页可打开通知及办法全文。 [[国家中医药管理局](http://www.natcm.gov.cn/fajiansi/zhengcewenjian/2025-11-05/37194.html)]
@@ -336,6 +345,7 @@ ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso
 - **T/CIATCM 097—2023 中医药科学数据汇交信息基本数据集** (2023) — 整理科研项目交付数据时应保留的说明信息。适合核对一项研究提交了哪些材料，以及将来怎样找到对应版本。 [[标准原文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsOTAxODM%28eq%29)]
 - **T/CIATCM 096—2023 中医药科学数据汇交系统基本功能规范** (2023) — 按功能模块检查数据汇交系统的建设要求。配套的 097 号标准列出汇交时要记录的信息。 [[国家标准馆](https://www.ndls.org.cn/standard/detail/5550db3dc849e8db999580e788faebd7)]
 - **T/CIATCM 095—2023 中医药科学数据汇交技术与管理规范** (2023) — 了解科研项目汇交数据时的原则，以及组织方和提交方怎样分工。 [[标准封面](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsOTAxNzg%28eq%29#page=1)] [[相关条文](https://www.ttbz.org.cn/Home/PdfFileStreamGet/c3QsOTAxNzg%28eq%29#page=4)]
+- **T/CSBME 066-2023 中医数据采集与存储格式要求 第1部分：舌象** (2023) — 比较舌象采集设备时，可查这项标准对舌象数据采集和存储格式的要求。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)]
 - **GB/T 42467.9-2023 中医临床名词术语 第9部分：耳鼻喉科学** (2023) — 耳鼻喉科学分册。用于整理耳、鼻、咽喉部位与症状时的术语核查。与其他专科合并检索时，保留分册号，便于回查同名词在不同专科的用法。 [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660FA2B223E05397BE0A0AE533)]
 - **GB/T 42467.8-2023 中医临床名词术语 第8部分：眼科学** (2023) — 眼科学分册。用于整理眼部体征与病名时的术语核查。与其他专科合并检索时，保留分册号，便于回查同名词在不同专科的用法。 [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660F9DB223E05397BE0A0AE533)]
 - **GB/T 42467.7-2023 中医临床名词术语 第7部分：儿科学** (2023) — 儿科学分册。用于整理儿科病证与年龄表述时的术语核查。与其他专科合并检索时，保留分册号，便于回查同名词在不同专科的用法。 [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=F78920660FA0B223E05397BE0A0AE533)]
@@ -355,6 +365,11 @@ ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso
 - **新西兰中医临床记录指南** (2023) — 查病历怎样记、怎样译、怎样保管。第 3 页讲图像和电子签署，第 4 页讨论语言与翻译，第 5 页介绍信息安全。 [[政策与指南](https://www.chinesemedicinecouncil.org.nz/Public/Practitioners/Council-policies-and-guidelines.aspx)] [[执业标准](https://www.chinesemedicinecouncil.org.nz/Public/Public/Practitioners/Practice-Standards.aspx)]
 - **国际电信联盟传统医学人工智能评测工作组技术文件（DEL10.23）** (2023) — 怎样判断传统医学人工智能评测集是否可靠？第 38 至 39 页列出采集、标注和偏差检查问题。第 21 至 22 页可查中医数据资源。 [[正式出版页](https://www.itu.int/pub/T-FG-AI4H-2023-29/en)] [[系列目录](https://www.itu.int/pub/T-FG-AI4H)] [[许可](https://creativecommons.org/licenses/by-nc-sa/3.0/igo/)]
 - **公立中医医院病案首页数据质量与接口标准（2023 版）** (2023) — 附件 3 是中医医院绩效考核用的病案首页接口资料。对照医院历史上报字段时，可留意这版新增的中药配方颗粒费用。 [[湖南省中医药局附件 3](https://tcm.hunan.gov.cn/tcm/bsfw/ggfw/xzfq/202401/t20240104_32618733.html)]
+- **T/CES 163-2022 舌诊仪 第五部分：数据存储要求** (2022) — 表 2 列舌象图像信息，表 3 列序列图信息。第 4.2 节可以查存储格式、数据导出和图像命名。 [[全国团体标准信息平台（按标准号查询）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)]
+- **T/CES 162-2022 舌诊仪 第四部分：数据采集要求** (2022) — 比较不同设备采集的舌象时，可先查第 4 章的采集时间、环境和光线，再对照第 5 部分的存储要求。 [[全国团体标准信息平台（按标准号查询）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)]
+- **T/CES 111-2022 舌诊仪 第三部分：生物安全要求** (2022) — 用于查找舌象采集设备的使用限制、接触部件和风险识别条款。 [[全国团体标准信息平台（按标准号查询）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)]
+- **T/CES 110-2022 舌诊仪 第二部分：安全要求** (2022) — 查舌诊仪的安全分类和通用要求。目录还列出电击防护、温度、控制器和仪表等章节。 [[全国团体标准信息平台（按标准号查询）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)]
+- **T/CES 109-2022 舌诊仪 第一部分：一般要求** (2022) — 从第 6、7 章了解舌诊仪要具备的图像采集、存储功能，以及照度、色温和显色性等成像指标。 [[全国团体标准信息平台（按标准号查询）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)]
 - **韩国韩医药临床研究数据标准化指南（2.1 版）** (2022) — 设计病例报告表时，可按 16 个数据域核对变量名称和格式。分类页还区分必填变量与建议采集的变量。 [[指南发布页](https://nikom.or.kr/nckm/board/view.do?board_idx=19924&group_depth=0&group_idx=19925&manage_idx=130&menu_idx=181&parent_idx=0)] [[变量分类](https://nikom.or.kr/nckm/html.do?menu_idx=229)] [[变量检索](https://nikom.or.kr/nckm/module/metaApiData/index.do?menu_idx=191)] [[数据平台说明](https://nikom.or.kr/nckm/html.do?menu_idx=187)] [[平台版权政策](https://nikom.or.kr/nckm/html.do?menu_idx=95)]
 - **加拿大安大略省中医远程执业指南** (2022) — 第 4–5 页讨论哪些中医服务适合远程开展。第 7–10 页依次介绍隐私、技术、知情同意和病历记录。 [[指南目录](https://www.ctcmpao.on.ca/regulation/guidelines/)] [[执业标准目录](https://www.ctcmpao.on.ca/regulation/standards-of-practice/)]
 - **GB/T 40665.4-2021 中医四诊操作规范 第4部分：切诊** (2021) — 切诊操作与电子波形的保存格式分别有资料可查。做跨设备比较时，需要同时说明信号如何取得、如何保存。 [[国家标准目录](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=CFC4EA711AD306093A5F560DE8907F84)] [[标准信息平台](https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=D1E86BE73A38430EE05397BE0A0A206B)]
@@ -380,10 +395,49 @@ ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso
 - **世界卫生组织推拿培训基准（2020 年馆藏版）** (2020) — 比较推拿课程时，可按学习者背景、学习内容和能力要求对照。新版有独立书号，可据此追踪与 2010 年文件的差异。 [[馆藏](https://iris.who.int/handle/10665/341724)] [[出版页](https://www.who.int/publications/i/item/9789240017986)]
 - **GB/T 38327-2019 健康信息学 中医药数据集分类** (2019) — 做中医数据目录时可用来核查一项数据集如何归类。可并读 ISO/TS 22558 的适用范围。公开系统提示该页不提供全文阅读。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=4D629E067D549CCEB3567AAF60CAC82A)] [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=996A838ABFF98372E05397BE0A0AD949)]
 - **GB/T 38324-2019 健康信息学 中医药学语言系统语义网络框架** (2019) — 给构建中医药语义网络的研究提供框架参考。整理知识图谱时，可用来复查节点类型和关系命名。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=2232EE282778781129324CBCA2567988)] [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=996A838AC0078372E05397BE0A0AD949)]
+- **T/CIATCM 057—2019 省级中医药数据中心管理规范** (2019) — 查省级中医药数据中心的管理规范。规划建设时，可回看第 056 号。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 056—2019 省级中医药数据中心建设指南** (2019) — 搭建省级中医药数据中心时，可查基础设施、应用、安全和运维。第 057 号补充管理要求。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 055—2019 基层医疗卫生机构中医诊疗区（中医馆）远程教育信息系统基本功能规范** (2019) — 查基层中医馆远程教学系统有哪些功能。第 054 号另给出建设指南。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 054—2019 基层医疗卫生机构中医诊疗区（中医馆）远程教育信息系统建设指南** (2019) — 规划中医馆远程教学系统时先读建设指南，再用第 055 号查基本功能。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 053—2019 基层医疗卫生机构中医诊疗区（中医馆）远程会诊信息基本数据集** (2019) — 查基层中医馆远程会诊的基本数据，并对照第 052 号的会诊系统规范。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 052—2019 基层医疗卫生机构中医诊疗区（中医馆）远程会诊信息系统基本功能规范** (2019) — 开设远程会诊时可查中医馆系统的基本功能。会诊信息的字段见第 053 号。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 051—2019 基层医疗卫生机构中医诊疗区（中医馆）治未病信息基本数据集** (2019) — 查基层治未病服务的基本数据。第 050 号给出相应系统的功能范围。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 050—2019 基层医疗卫生机构中医诊疗区（中医馆）治未病信息系统基本功能规范** (2019) — 查基层中医馆治未病系统的基本功能。可与通用的第 017 号系统规范对照。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 049—2019 基层医疗卫生机构中医诊疗区（中医馆）基本医疗管理信息基本数据集** (2019) — 整理中医馆基本医疗管理数据时，可同第 048 号系统功能要求逐项对照。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 048—2019 基层医疗卫生机构中医诊疗区（中医馆）基本医疗管理信息系统基本功能规范** (2019) — 查中医馆基本医疗管理系统的技术与功能要求，配合第 049 号查看管理数据。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 047—2019 基层医疗卫生机构中医诊疗区（中医馆）健康信息平台信息数据元值域代码** (2019) — 查中医馆健康平台的值域代码。要追溯字段的含义，返回第 046 号目录。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 046—2019 基层医疗卫生机构中医诊疗区（中医馆）健康信息平台信息数据元目录** (2019) — 查健康信息平台有哪些数据元。要确认字段的代码取值，可接着查第 047 号。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 045—2019 基层医疗卫生机构中医诊疗区（中医馆）知识库信息基本数据集** (2019) — 整理中医馆知识库时，可查基本数据集，再与第 044 号的系统功能对照。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 044—2019 基层医疗卫生机构中医诊疗区（中医馆）知识库信息系统基本功能规范** (2019) — 查基层中医馆知识库系统要实现哪些功能。第 045 号列出知识库信息基本数据。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 043—2019 基层医疗卫生机构中医诊疗区（中医馆）健康信息平台终端建设指南** (2019) — 建设中医馆健康信息平台终端时，可以顺着编号查相配的数据元目录和值域代码。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 042—2019 基层医疗卫生机构中医诊疗区（中医馆）电子病历共享文档规范** (2019) — 查中医馆电子病历共享文档的要求。准备交换字段时，可配合第 041 号数据集。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 041—2019 基层医疗卫生机构中医诊疗区（中医馆）电子病历基本数据集** (2019) — 查基层中医馆电子病历的基本数据。与第 042 号配读可区分字段清单和共享文档。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 040—2019 基层医疗卫生机构中医诊疗区（中医馆）电子病历系统基本功能规范** (2019) — 先看中医馆电子病历系统需要哪些功能，再分别查病历字段和共享文档。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 039—2019 中医医院教学管理信息系统基本功能规范** (2019) — 可查医院教学管理系统的功能。基层中医馆开展远程教学时，另看第 054、055 号。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 038—2019 中医医院科研管理信息系统基本功能规范** (2019) — 查中医医院科研管理系统的基本功能。伦理审查和药物临床试验另有专门标准。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 037—2019 中医医疗信息标准特征性描述框架** (2019) — 比较不同中医医疗信息标准时，可参看描述它们特征的框架。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 036—2019 中医医院伦理审查信息基本数据集** (2019) — 整理科研伦理审查信息时，可查基本数据目录，再对照科研管理系统的功能范围。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 027—2019 中医医院护理管理信息数据元值域代码** (2019) — 用于核对护理管理字段的代码取值。字段名称和含义可返回第 026 号目录查找。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 026—2019 中医医院护理管理信息数据元目录** (2019) — 查中医医院护理管理的数据元。字段可以填哪些代码，配合第 027 号查看。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 025—2019 中药煎药管理与质量控制系统建设指南** (2019) — 查煎药管理与质控系统的架构、服务和技术要求。第 023 号另列相关基本数据。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 024—2019 临床中药基本信息分类与代码** (2019) — 整理临床用药信息时，查中药基本信息的分类和代码，再与中药处方文档对照。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)] [[参编单位实施说明](https://xxgc.hnucm.edu.cn/info/1025/3222.htm)]
+- **T/CIATCM 023—2019 中药煎药管理与质量控制信息基本数据集** (2019) — 要记录中药煎煮和质控过程，可先查基本数据集，再对照第 025 号的系统建设指南。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 022—2019 中医特色治疗项目信息分类与代码** (2019) — 按项目分类和编码中医特色治疗。若只查外治法，可继续查 2025 年的外治疗法代码表。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 021—2019 中医病证术语属性描述基本模型** (2019) — 建术语库时，可查怎样描述中医病名和证候的属性，再与诊疗知识图谱中的概念对照。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 019—2019 中医临床路径信息系统基本功能规范** (2019) — 查中医临床路径系统的功能范围。设计病历接口时，可同时翻查通用病历数据集。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 018—2019 中医医院移动医疗系统功能规范** (2019) — 梳理医院移动医疗功能时，可与互联网中医医院建设指南对照，分清两份文件的适用场景。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
 - **T/CIATCM 017—2019 治未病管理信息系统基本功能规范** (2019) — 从体质测评、四诊信息到效果评估，可以用这份功能清单规划治未病管理系统。 [[国家标准馆](https://www.ndls.org.cn/standard/detail/6528b7765f99aa15f198d49dcc6443f0)]
+- **T/CIATCM 016—2019 针灸科电子病历基本数据集** (2019) — 查针灸科电子病历的基本数据。为疗法编码时，还可参看中医外治疗法分类。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 015—2019 骨伤科电子病历基本数据集** (2019) — 中医骨伤康复评估采集标准第 6.2.2 节引用这份数据集。可沿引用查影像和检验两类记录。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 014—2019 推拿科电子病历基本数据集** (2019) — 整理推拿科病历字段时，可与中医通用病历和特色治疗项目代码表对照。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 013—2019 中医电子病历基本数据集** (2019) — 先查中医电子病历的通用数据，再对照推拿、骨伤或针灸专科各自的数据集。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 012—2019 中医电子病历系统建设指南** (2019) — 规划中医电子病历系统时，可与第 013 号的基本数据集搭配使用。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 011—2019 中医脉象诊断信息分类与代码** (2019) — 查脉象的名称和代码。临床诊疗知识图谱标准表 C.6 列出这两项属性和取值出处。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
+- **T/CIATCM 010—2019 中医舌象诊断信息分类与代码** (2019) — 查舌象的分类和代码。临床诊疗知识图谱标准表 C.5 指定这份代码表作为舌象标识符的来源。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
 - **T/CIATCM 006—2019 中医药综合统计信息基本数据集** (2019) — 整理医院年报、医疗服务月报或诊所统计时，可按报表类别查看要收集哪些数据。 [[国家标准馆](https://www.ndls.org.cn/standard/detail/62b422885debd4546c6c7bf7e2c85f36)]
 - **T/CIATCM 003—2019 中医药信息数据元值域代码** (2019) — 字段名称相同，取值方式也可能不同。整理数据时可据此核对代码表的名称、编号和写法。 [[国家标准馆](https://www.ndls.org.cn/standard/detail/4abee299109819163dd177fb574e534b)]
 - **T/CIATCM 002—2019 中医药信息数据元目录** (2019) — 先给每个字段写清名称、含义和数据类型，再对照记录格式和标识符，方便不同系统交换数据。 [[国家标准馆](https://www.ndls.org.cn/standard/detail/4469da7c9b30468a68e3bdd8b6e76e8b)]
+- **T/CIATCM 001—2019 中医药信息化常用术语** (2019) — 整理中医药信息系统名词时，先看常用术语，再查数据元目录中的字段名称。 [[全国团体标准信息平台（按标准号检索）](https://www.ttbz.org.cn/standard.html)] [[全国标准信息公共服务平台](https://std.samr.gov.cn/tb)] [[湖南中医药大学发布说明](https://www.hnucm.edu.cn/info/1094/2949.htm)]
 - **加拿大三省中医与针灸安全课程手册（2018 年修订）** (2018) — 查中药名在记录中怎样写。第 92–94 页讨论植物名、拉丁药名、汉字和拼音，第 97–99 页讲药品标签与记录。 [[执业范围说明](https://cchpbc.ca/for-professionals/)] [[中药执业说明](https://cchpbc.ca/using-tcm-herbal-therapies-and-natural-health-products-in-practice/)]
 - **WS/T 500.5—2016 电子病历共享文档规范 第5部分：中药处方** (2016) — 中药处方的诊断、用药和费用信息怎样组织成可交换的文档？印刷页 8 起讲用药章节，附录 A 从第 15 页给出例子。 [[国家卫生健康委](https://www.nhc.gov.cn/wjw/s9497/201611/87742453c224467dabedde66a5a8915e.shtml)] [[标准登记](https://std.samr.gov.cn/hb/search/stdHBDetailed?id=8B1827F207F7BB19E05397BE0A0AB44A)]
 - **WS/T 500.53—2016 电子病历共享文档规范 第53部分：出院小结** (2016) — 印刷页 7–10 分列入院和出院诊断。查出院证候时，可对照表 10 的条目说明和表 11 的字段名。第 15–16 页另列出院医嘱中的中药字段。 [[吉林省卫生健康委](https://wsjkw.jl.gov.cn/zfxxgk/fdzdgknr/qtxx/wsbz/201702/t20170221_7854382.html)]
@@ -398,6 +452,7 @@ ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso
 - **WS/T 500.34—2016 电子病历共享文档规范 第34部分：入院记录** (2016) — 入院记录把中医四诊结果和诊断放在哪一节？印刷页 24 的表 28 列出条目，表 29 分别说明初步、修正和确定诊断的写法。 [[吉林省卫生健康委](https://wsjkw.jl.gov.cn/zfxxgk/fdzdgknr/qtxx/wsbz/201702/t20170220_7854358.html)]
 - **WS/T 500.33—2016 电子病历共享文档规范 第33部分：中医住院病案首页** (2016) — 交换中医住院病案首页时，可按印刷页 10 起的章节核对诊断、出院信息和费用。附录 A 从第 55 页给出文档示例。 [[吉林省卫生健康委](https://wsjkw.jl.gov.cn/zfxxgk/fdzdgknr/qtxx/wsbz/201702/t20170220_7854356.html)] [[标准登记](https://std.samr.gov.cn/hb/search/stdHBDetailed?id=8B1827F20863BB19E05397BE0A0AB44A)]
 - **YY/T 1489-2016 中医脉图采集设备** (2016) — 可查寸、关、尺三个位置的脉图采集设备适用范围。比较脉图数据时，可先核对测量部位和加压方式。 [[行业标准详情](https://std.samr.gov.cn/hb/search/stdHBDetailed?id=8B1827F23ECFBB19E05397BE0A0AB44A)] [[备案公告](https://std.sacinfo.org.cn/gnocHb/queryInfo?id=3E2A9DA9E4899B4EFA1CD3349E218F05)]
+- **WS 445.4—2014 电子病历基本数据集 第4部分：检查检验记录** (2014) — 表 3 用一个字段区分中医麻醉和西医麻醉，另一个字段记录具体方法。对照 2023 年数据元目录，可以看出同一类别代码多了“其他麻醉”选项。 [[吉林省卫生健康委](https://wsjkw.jl.gov.cn/zfxxgk/fdzdgknr/qtxx/wsbz/201702/t20170221_7854386.html)]
 - **WS 445.3—2014 电子病历基本数据集 第3部分：门（急）诊处方** (2014) — 第 5.2.2 节单列中药处方字段，从印刷页 5 开始。可与第 3 页的西药处方字段对照，第 9 页另有代码表。 [[吉林省卫生健康委](https://wsjkw.jl.gov.cn/zfxxgk/fdzdgknr/qtxx/wsbz/201702/t20170221_7854385.html)]
 - **WS 445.2—2014 电子病历基本数据集 第2部分：门（急）诊病历** (2014) — 印刷页 4 和 7 分别列出门急诊与急诊留观的字段。可对照四诊观察结果、初步诊断、辨证依据和治则治法。 [[吉林省卫生健康委](https://wsjkw.jl.gov.cn/zfxxgk/fdzdgknr/qtxx/wsbz/201702/t20170221_7854384.html)]
 - **WS 445.1—2014 电子病历基本数据集 第1部分：病历概要** (2014) — 病历概要把中医病名、证候和中药使用类别分开记录。印刷页 8 的表 5 可查各自的字段标识。 [[吉林省卫生健康委](https://wsjkw.jl.gov.cn/zfxxgk/fdzdgknr/qtxx/wsbz/201702/t20170221_7854383.html)]
@@ -557,7 +612,7 @@ ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso
 
 ## 科研与项目
 
-155 条。
+159 条。
 
 - **国际传统医学临床试验注册平台（ITMCTR）** (2026) — 国际传统医学临床试验注册平台（ITMCTR）为世界卫生组织国际临床试验注册平台（ICTRP）一级注册机构，承接传统医学领域临床试验注册与检索。官网可核验机构定位、注册入口与公告。核验日期记为2026-12-12。 [[官网](https://itmctr.ccebtcm.org.cn/)]
 - [NCT07985380](https://clinicaltrials.gov/study/NCT07985380) · **用中西医信息预测溃疡性结肠炎病变范围** (2026) · 实际 704
@@ -709,9 +764,13 @@ ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso
 - [NCT01864837](https://clinicaltrials.gov/study/NCT01864837) · **舌诊仪对舌苔厚度的测量** (2013) · 预计 60
 - [NCT01806233](https://clinicaltrials.gov/study/NCT01806233) · **陆氏针灸与缺血性脑卒中康复** (2013) · 预计 120
 - [NCT01486186](https://clinicaltrials.gov/study/NCT01486186) · **轻中度慢阻肺的中医药研究登记** (2011) · 预计 504
+- **舌象和语音资料的多媒体交换平台（CCMP98-RD-040）** (2011) — 第 8 页的两个表分别列出闻诊和舌诊的 XML 字段。第 9 页画出格式转换流程，第 12 页说明平台有哪些功能。 [[年报分册目录](https://dep.mohw.gov.tw/DOCMAP/fp-2670-29248-108.html)] [[年报期次](https://dep.mohw.gov.tw/DOcMAP/lp-2670-108.html)]
+- **望诊的网上教学与动态评量（CCMP98-RD-018）** (2011) — 看研究团队如何把望诊知识、舌象图和在线练习组织成教学系统。可与同系列早期的舌诊评量报告对照。 [[年报分册目录](https://dep.mohw.gov.tw/DOCMAP/cp-2670-29233-108.html)] [[年报期次](https://dep.mohw.gov.tw/DOcMAP/lp-2670-108.html)]
 - [NCT00964314](https://clinicaltrials.gov/study/NCT00964314) · **五行音乐与晚期肿瘤患者生活质量** (2009) · 实际 146
+- **中医诊断教学数据库如何组织练习与测验（CCMP97-RD-023）** (2009) — 这份研究报告介绍如何把舌诊和闻诊资料用于网络教学。第 15 页看学习流程，第 17 页看数据标准，第 22 页看测验和问卷。 [[年报分册目录](https://dep.mohw.gov.tw/DOCMAP/cp-2672-29449-108.html)] [[年报期次](https://dep.mohw.gov.tw/DOcMAP/lp-2672-108-1-20.html)]
 - **中西药联用警示系统项目 CCMP96-RD-020** (2007) — 项目登记列出医院如何建设中西药联用提示机制，记录林圣兴、谢庆良等参与者。 [[机构说明](https://dhi.cmu.edu.tw/ccmp/ccmp1.php?GrantNumber=CCMP96-RD-020)]
 - [NCT00357838](https://clinicaltrials.gov/study/NCT00357838) · **月经周期不同阶段的舌象与脉波记录** (2006) · 入组数未填
+- **中医舌诊的图像教学和动态评量（CCMP92-RD-102）** (2006) — 看系统怎样把舌象图编成练习题，并根据答错的特征继续出题。年度报告第 11 页介绍系统结构，第 13 页演示答题后的反馈。 [[年报分册目录](https://dep.mohw.gov.tw/DOcMAP/cp-2675-29557-108.html)] [[年报期次](https://dep.mohw.gov.tw/DOcMAP/lp-2675-108-1-20.html)]
 - **中西药交互作用资讯网** (2004) — 校方介绍了从 2004 年起整理中西药联用文献的历程，记录 2008 年和 2011 年的扩充及专业人员参与的讨论。 [[机构说明](https://dhi.cmu.edu.tw/info/)]
 - **世界卫生组织传统医学研究与评价方法指南** (2000) — 对照英、日、俄三种版本，查传统医学研究常用定义、评价方法和研究伦理。 [[馆藏](https://iris.who.int/handle/10665/66783)] [[出版页](https://www.who.int/publications/i/item/9789241506090)]
 

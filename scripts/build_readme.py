@@ -3336,14 +3336,26 @@ PATENT_NUMBER = re.compile(
 )
 
 
+NUMBERED_PATENT_PDF = re.compile(
+    r"https://patentimages\.storage\.googleapis\.com/"
+    r"(?:[0-9a-f]{2}/){3}[0-9a-f]{14}/([A-Z0-9]+)\.pdf(?:#page=[1-9][0-9]*)?"
+)
+
+
 def patent_publications(item: dict) -> set[str]:
     """Count each publication once across the primary record, family and legacy links."""
     numbers = {item.get("venue", "")}
     numbers.update(m.get("publication", "") for m in item.get("family_members", []))
-    for url in (item.get("links") or {}).values():
+    for label, url in (item.get("links") or {}).items():
         match = re.match(r"https://patents\.google\.com/patent/([^/?#]+)(?:[/?#]|$)", url)
         if match:
             numbers.add(match[1])
+            continue
+        # Earlier versions can share an application without a verified family ID.
+        # Only count a linked document when its label and full filename agree.
+        pdf = NUMBERED_PATENT_PDF.fullmatch(url)
+        if pdf and pdf[1] == label:
+            numbers.add(label)
     return {n for n in numbers if n and PATENT_NUMBER.fullmatch(n)}
 
 

@@ -4,7 +4,7 @@
 
 [中文](Courses.md) · [Compare AI courses](https://tcmlm.cn/en/topics/ai-courses/) · [Getting started](Getting-Started_EN.md)
 
-223 source records. The date is qualified for 197 records, including 173 with a listed course run. Entries include programmes, syllabi, lectures and exams. Separate identifiers may refer to the same course.
+227 source records. The date is qualified for 197 records, including 173 with a listed course run. Entries include programmes, syllabi, lectures and exams. Separate identifiers may refer to the same course.
 
 [Source notes and open questions](../data/research/2026-12-30-course-catalogue.md) · Names retain their original spelling.
 
@@ -12,7 +12,7 @@ Select a title to open its source. Publication and verification dates do not est
 
 For dates, providers, named staff and available hour breakdowns, look for <code>course_info</code> in the [public catalogue](../data/catalog.json).
 
-[AI and data science (21)](#catalog-topic-1) · [Introductions and health education (28)](#catalog-topic-2) · [Examination, patterns and research methods (13)](#catalog-topic-3) · [Classics and medical Chinese (29)](#catalog-topic-4) · [History, regions and languages (25)](#catalog-topic-5) · [Clinical subjects and nursing (27)](#catalog-topic-6) · [Materia medica, formulas and safety (24)](#catalog-topic-7) · [Processing, pharmaceutics and chemistry (15)](#catalog-topic-8) · [Acupuncture, tuina and movement (32)](#catalog-topic-9) · [Other teaching materials (9)](#catalog-topic-10)
+[AI and data science (21)](#catalog-topic-1) · [Introductions and health education (28)](#catalog-topic-2) · [Examination, patterns and research methods (14)](#catalog-topic-3) · [Classics and medical Chinese (29)](#catalog-topic-4) · [History, regions and languages (25)](#catalog-topic-5) · [Clinical subjects and nursing (27)](#catalog-topic-6) · [Materia medica, formulas and safety (24)](#catalog-topic-7) · [Processing, pharmaceutics and chemistry (15)](#catalog-topic-8) · [Acupuncture, tuina and movement (32)](#catalog-topic-9) · [Other teaching materials (12)](#catalog-topic-10)
 
 <a name="catalog-topic-1"></a>
 
@@ -81,7 +81,7 @@ For dates, providers, named staff and available hour breakdowns, look for <code>
 
 <a name="catalog-topic-3"></a>
 
-## Examination, patterns and research methods (13)
+## Examination, patterns and research methods (14)
 
 | Course and source | Edition and date | What to look for |
 | --- | --- | --- |
@@ -97,6 +97,7 @@ For dates, providers, named staff and available hour breakdowns, look for <code>
 | [Diagnostics in Chinese medicine](https://www.icourse163.org/course/FJZYY-1206696807)<br>Fujian University of Traditional Chinese Medicine<br>李灿东 | China University MOOC<br>FJZYY-1206696807<br>Listed term 2026-09-01 to 2026-12-31<br>Earliest run found 2019-12-24 | The inspection chapter compares four traditional descriptions of shen. List the visible details in a teaching example before matching them to the interpretive categories used in class. |
 | [TCM diagnostics syllabus at Shanghai University of Traditional Chinese Medicine](https://jwc.shutcm.edu.cn/_upload/article/files/0f/7f/b8921e0b4db4af1d5d52f2801232/c9328800-969d-42b5-aad5-d79a8b775a14.pdf) | Index year 2026 | A first-year syllabus for the integrated 5+3 programme describes teaching, case discussions and assessment. |
 | [Chinese medicine diagnostics, part 1 at Beijing University of Chinese Medicine](https://www.icourse163.org/course/BUCM-388001) | Index year 2015 | Diagnostics of Traditional Chinese Medicine (Part I), an open China University MOOC course led by Professor Wang Tianfang of Beijing University of Chinese Medicine, with Professors Wu Xiuyan, Xue Xiaolin, and Zhao Yan, and Associate Professors Guan Jing, Song Yuehan, and Ma Jie. The official course page was opened in this pass. The current term runs from 31 August 2026 to 31 December 2026 (Asia/Shanghai) and lists 5,735 enrolments; the earliest term recorded on the page begins on 29 October 2015. The current-term outline begins with an introduction and inspection (wangzhen), corresponding to the diagnostic-methods half of the course. No videos were downloaded. This is a formal university open course, not a marketing short video. |
+| [Anhui University of Chinese Medicine · Three syllabi for Chinese medicine diagnostics](https://gjjk.ahtcm.edu.cn/zyzdx/jxzy.htm) | Index year 2018 | Page 2 lists tongue examination separately from general inspection. The Chinese medicine and acupuncture programmes give it 5 hours each. The integrated programme adds 2 hours of practice. Pages 5–6 cover the tongue body and coating. |
 | [TCM diagnostics exam outline at Guangxi University of Chinese Medicine](https://www.gxtcmu.edu.cn/upload/jcyxy/contentmanage/article/file/2023/05/06/%E4%B8%AD%E5%8C%BB%E5%AD%A6%E4%B8%93%E4%B8%9A%E3%80%8A%E4%B8%AD%E5%8C%BB%E8%AF%8A%E6%96%AD%E5%AD%A6%E3%80%8B%E8%AF%BE%E7%A8%8B%E8%80%83%E8%AF%95%E5%A4%A7%E7%BA%B2.pdf) | Index year 2026 | The outline for an 88-hour, 5.5-credit foundation course in diagnostics sets out its assessment scope. |
 
 <a name="catalog-topic-4"></a>
@@ -295,10 +296,13 @@ For dates, providers, named staff and available hour breakdowns, look for <code>
 
 <a name="catalog-topic-10"></a>
 
-## Other teaching materials (9)
+## Other teaching materials (12)
 
 | Course and source | Edition and date | What to look for |
 | --- | --- | --- |
+| [Engineering Techniques and Applications in Chinese Medicine at Shanghai University of Traditional Chinese Medicine](https://jwc.shutcm.edu.cn/2022/1103/c656a145998/page.htm) | Index year 2022 | Page 86 introduces measurement in Chinese medicine. Pages 87 and 88 outline data analysis and mining methods and show where pulse wave analysis and diagnostic devices fit in the course. |
+| [Two practical syllabi on the four examinations at Shanghai University of Traditional Chinese Medicine](https://jwc.shutcm.edu.cn/2022/1103/c656a145994/page.htm) | Index year 2022 | Both courses run for 28 hours. Pages 28 and 35 list digital tongue imaging equipment. Compare the requirements for tongue inspection and pulse waveform analysis on pages 30 and 37. |
+| [Digital Image Processing at Shanghai University of Traditional Chinese Medicine](https://jwc.shutcm.edu.cn/2022/1103/c656a145993/page.htm) | Index year 2022 | Page 34 covers image enhancement, segmentation and registration. Page 35 lists tongue images in the chapter on medical image databases. The syllabus includes no image dataset. |
 | [Three graduate syllabi on constitution in Chinese medicine at Beijing University of Chinese Medicine](https://tizhi.bucm.edu.cn/rcpy/yjsjy/xgxz4/index.htm) | Index year 2023 | The introductory master’s course and the advanced doctoral course each take 54 hours. A separate 36-hour doctoral course covers clinical practice, public health and health management. |
 | [Traditional Chinese Medicine Constitution, undergraduate syllabus at Beijing University of Chinese Medicine](https://tizhi.bucm.edu.cn/rcpy/bksjy/xgxz3/index.htm) | Index year 2023 | This 36-hour course is for second- and third-year undergraduates. Start with the four prerequisites, then follow the units on how constitutions develop and how they are classified and identified. |
 | [Introduction to Traditional Chinese Medicine, undergraduate syllabus at Beijing University of Chinese Medicine](https://tizhi.bucm.edu.cn/rcpy/bksjy/xgxz3/index.htm) | Index year 2023 | This 36-hour first-year course introduces reasoning in Chinese medicine, holistic thinking and pattern-based treatment. The syllabus lists topics and assessment methods. |

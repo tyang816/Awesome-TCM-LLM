@@ -170,7 +170,7 @@
 | 2025 | 仁术AI (RenShu-AI) | [代码](<https://github.com/yanlinPeng-code/RenShu-AI>) |
 | 2025 | APUS 医疗问答 MCP 服务 | [代码](<https://github.com/quafulz/apus-medical-mcp-server>) |
 | 2025 | 灵枢智联多模态中医智能体 | [代码](<https://github.com/LiangRichard13/LingshuSmartLink>) |
-| 2025 | 神农Alpha | [代码](<https://github.com/shennong-program/shennongname>) · [论文](<https://www.nature.com/articles/s41421-025-00776-2>) |
+| 2025 | ShennongAlpha: an AI-driven sharing and collaboration platform for intelligent curation, acquisition, and translation of natural medicinal material knowledge | [代码](<https://github.com/shennong-program/shennongname>) · [论文](<https://www.nature.com/articles/s41421-025-00776-2>) |
 | 2025 | Drug-drug interaction prediction of traditional Chinese medicine based on graph attention networks | [代码](<https://github.com/dooliu/DGAT4TCMDDI>) · [论文](<https://doi.org/10.1038/s41598-025-00725-9>) |
 | 2025 | TCM-Ladder | [代码](<https://github.com/orangeshushu/TCM-Ladder>) · [数据](<https://huggingface.co/datasets/timzzyus/TCM-Ladder>) · [论文](<https://proceedings.neurips.cc/paper_files/paper/2025/file/cbdd26a4490f5a8dad0d732508714029-Paper-Datasets_and_Benchmarks_Track.pdf>) |
 | 2025 | TCM-Sage | [代码](<https://github.com/AndyZHENG0715/TCM-Sage>) |
@@ -207,7 +207,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（794）
+## 数据版本与访问（795）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -523,6 +523,7 @@
 | 2026 | 三位医师标注的 1,194 张多标签舌像 · V4 · 公开记录 | [记录](<https://www.scidb.cn/detail?dataSetId=8417299de5ef4f3db5ec62e01a969d54>) · [出处](<https://doi.org/10.57760/sciencedb.11000>) |
 | 2026 | 中草药原植物形态图像集（18 类） · f128c059ea · 核对发布页 | [记录](<https://github.com/secanter/Plant-morphology-of-Chinese-herbal-medicine>) |
 | 2026 | 《伤寒论》注家资料中的方药与症状语句 · v178_zhujia2c-r6 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.25471901>) |
+| 2026 | 2020 年版《中国药典》药材名称对照目录 · 2020 edition of the Chinese Pharmacopoeia · catalogue · 文件可见 | [记录](<https://github.com/shennong-program/nmm-data>) |
 | 2026 | ShenNongDiet 论文补充文档 · 1 · 核对发布页 | [记录](<https://doi.org/10.6084/m9.figshare.33346790.v1>) · [出处](<https://doi.org/10.1186/s13020-026-01505-x>) |
 | 2026 | ShizhenGPT 语料的第三方检索索引 · 3bb655ac · 文件可见 | [记录](<https://huggingface.co/datasets/wulezhi/tcm-kb-shizhengpt>) · [版本](<https://huggingface.co/datasets/wulezhi/tcm-kb-shizhengpt/tree/3bb655ac777eacb675c60349ae6078e57175f53f>) |
 | 2026 | 上海中医药大学馆藏古籍库 · 校园访问 | [记录](<https://lib.shutcm.edu.cn/Home/dbdetails/0eb195a0-b9ca-4248-ae41-c356a772cd96>) |

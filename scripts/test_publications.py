@@ -172,6 +172,21 @@ class PatentLinkTests(unittest.TestCase):
         self.assertFalse(self.check(self.record))
         self.assertEqual(build_readme.patent_publications(self.record), {"WO12345A1", "CN12345A"})
 
+    def test_distinct_pdf_for_an_earlier_publication(self):
+        url = "https://patentimages.storage.googleapis.com/aa/18/ff/5da21c3456a2c2/CN123456789A.pdf"
+        record = dict(id="grant", venue="CN123456789B", links={"CN123456789A": url + "#page=1"})
+        self.assertEqual(build_readme.patent_publications(record), {"CN123456789A", "CN123456789B"})
+        self.assertFalse(self.check(record))
+        self.assertTrue(self.check(record, dict(id="other", venue="CN123456789A")))
+        for label, target in [
+            ("CN123456789A", url.replace("18/ff/", "18/")), ("PDF", url), ("CN123456788A", url), ("CN123456789A", url + "?token"),
+            ("CN123456789A", url.replace("storage.googleapis.com", "example.org")),
+            ("EP1234567C0", url.replace("CN123456789A", "EP1234567C0")),
+            ("CN123456789A", url.replace("789A.pdf", "789.pdf")),
+        ]:
+            item = dict(record, links={label: target})
+            self.assertEqual(build_readme.patent_publications(item), {"CN123456789B"}, target)
+
     def test_series_prefix_check_letter_and_registration_markers(self):
         valid = {"BRPI0607593A2", "SG11201901540UA"}
         invalid = {"SG1120190154UA", "SG11201901540UA1", "BRPI0607593AA", "EP1234567C0"}

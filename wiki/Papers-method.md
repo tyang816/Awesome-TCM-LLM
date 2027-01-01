@@ -2,9 +2,9 @@
 
 [全部方向](Papers.md) · [English](Papers-method_EN.md) · [主站案例](https://tcmlm.cn/topics/model-selection/)
 
-700 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
+702 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
 
-[2027 · 4](#year-2027) · [2026 · 260](#year-2026) · [2025 · 194](#year-2025) · [2024 · 145](#year-2024) · [2023 · 97](#year-2023)
+[2027 · 4](#year-2027) · [2026 · 261](#year-2026) · [2025 · 194](#year-2025) · [2024 · 146](#year-2024) · [2023 · 97](#year-2023)
 
 <a name="year-2027"></a>
 
@@ -22,7 +22,7 @@
 <a name="year-2026"></a>
 
 <details>
-<summary>2026 · 260</summary>
+<summary>2026 · 261</summary>
 
 - [*Tạp chí Y học Cộng đồng*] **KHÁM PHÁ QUY LUẬT PHỐI HỢP HUYỆT VỊ TRONG ĐIỀU TRỊ ĐAU THẮT LƯNG MẠN TÍNH THEO HỘI CHỨNG Y HỌC CỔ TRUYỀN BẰNG DATA MINING** 作者整理 42 项慢性腰痛随机试验的用穴资料，统一穴名后用 Apriori 找出按证候分组时常见的穴位组合。频繁共现不能证明疗效。 [[原刊](https://tapchiyhcd.vn/index.php/yhcd/vi/article/view/7608)] [[DOI](https://doi.org/10.52163/yhc.v67i12.7608)] [[许可声明](https://creativecommons.org/licenses/by/4.0/)]
 - [*软件工程与应用*] **基于多任务学习与注意力机制的舌象分割与分类方法** 研究比较了同时勾画舌体、区分舌色和苔色的几种模型。引导模型关注不同区域后，苔色识别有所改善，样本很少的红绛舌仍难辨认。 [[DOI](https://doi.org/10.12677/sea.2026.156084)] [[原刊](https://www.hanspub.org/journal/paperinformation?paperid=156496)] [[原刊 PDF](https://pdf.hanspub.org/sea_2691316.pdf)]
@@ -160,7 +160,7 @@
 - [*四川大学学报（医学版）*] **针灸治疗干预下脑梗死恢复期患者并发肺部感染的列线图预测模型构建及验证** 这项研究使用 500 名接受针灸干预的脑梗死恢复期患者资料，建立并验证肺部感染风险列线图。数据中记录了 131 例感染。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42688615/)] [[Europe PMC](https://europepmc.org/article/MED/42688615)] [[DOI](https://doi.org/10.12182/20260760504)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13534581/)]
 - [*Translation Review*] **Beyond the Poetic Bard（中医AI翻译评论）** 讨论生成式AI翻译中医文本的精确性、认识论与医学语境局限（Translation Review） [[DOI](https://doi.org/10.1080/07374836.2026.2679929)]
 - [*J Bodyw Mov Ther*] **Integration of computerized acupoint identification into clinical reasoning in knee osteoarthritis rehabilitation from acupuncturists' perspectives: A qualitative study** 研究访谈七位有执业资格的针灸师，围绕膝骨关节炎康复，整理工具如何参与复核、判断和沟通。 [[DOI](https://doi.org/10.1016/j.jbmt.2026.06.028)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43200434/)] [[Europe PMC](https://europepmc.org/article/MED/43200434)]
-- [*PLoS One*] **From a shared origin to divergent frames: A computational analysis of media representations of Kampo Medicine and Traditional Chinese Medicine in Asahi Shimbun** 研究分析 1984 至 2025 年《朝日新闻》报道，用主题分析和词向量比较两种说法所在的语境。 [[DOI](https://doi.org/10.1371/journal.pone.0351860)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42378239/)] [[Europe PMC](https://europepmc.org/article/MED/42378239)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13318050/)]
+- [*PLOS One*] **From a shared origin to divergent frames: A computational analysis of media representations of Kampo Medicine and Traditional Chinese Medicine in Asahi Shimbun** 研究分析《朝日新闻》1984 至 2025 年的 5,602 篇报道，比较汉方和中医经常出现的话题及其邻近词。 [[DOI](https://doi.org/10.1371/journal.pone.0351860)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42378239/)] [[Europe PMC](https://europepmc.org/article/MED/42378239)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13318050/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13318050/)] [[论文许可](https://creativecommons.org/licenses/by/4.0/)] [[期刊原文](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0351860)] [[论文附件](https://doi.org/10.1371/journal.pone.0351860.s007)] [[附件发布页](https://plos.figshare.com/articles/journal_contribution/_p_East_Asian_Traditional_Medicine_Terminology_List_p_/32838645)] [[术语表原始出处](https://www.keio-kampo.jp/pdf/who_international_standard_terminologies.pdf)]
 - [*Integr Med Res*] **Spatial profiles of acupoint use across the distal-proximal Five-Shu sequence** 研究把五输穴的先后次序与累积解剖距离对照，再分析用穴在空间上的分布。 [[DOI](https://doi.org/10.1016/j.imr.2026.101382)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43034772/)] [[Europe PMC](https://europepmc.org/article/MED/43034772)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13769310/)]
 - [*Front Endocrinol (Lausanne)*] **Traditional Chinese medicine syndrome patterns and associated factors in adults with type 2 diabetes and metabolic syndrome: a data-driven analysis** 论文分析香港 505 名成年人的资料。主成分分析配合聚类和潜在类别分析都得到五组，但组名和人数占比并不一致。 [[DOI](https://doi.org/10.3389/fendo.2026.1843491)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42388871/)] [[Europe PMC](https://europepmc.org/article/MED/42388871)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13318567/)] [[研究登记](https://clinicaltrials.gov/study/NCT06703684)] [[ClinicalTrials.gov](https://clinicaltrials.gov/study/NCT06703684)]
 - [*Science of Traditional Chinese Medicine*] **Top 10 academic advances in traditional Chinese medicine in 2025** China Association of Chinese Medicine 等于 2026.06.17 发表在 Science of Traditional Chinese Medicine 的中医药研究论文，围绕“Top 10 academic advances in traditional Chinese medicine in 2025”展开系统研究与… [[DOI](https://doi.org/10.1097/st9.0000000000000133)]
@@ -247,6 +247,7 @@
 - [*Zhongguo Gu Shang*] **[Exploration and prospects of large language models in traditional Chinese medicine orthopedics and traumatology]** 《中国骨伤》从经验传承和诊疗规范化切入，讨论大模型在骨伤专科中可承担的工作。适合了解专科需求，不能据此判断模型的临床准确率。 [[DOI](https://doi.org/10.12200/j.issn.1003-0034.20251037)] [[Europe PMC](https://europepmc.org/article/MED/41663252)] [[国家科技期刊平台](https://opaj.napstic.cn/periodicalArticle/0120260302454140)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41663252/)]
 - [*Foods*] **Authenticity Identification and Quantitative Analysis of Dendrobium officinale Based on Near-Infrared Spectroscopy Combined with Chemometrics** 作者用近红外光谱识别掺假的铁皮石斛，比较分类模型，并估计混入物的比例。 [[DOI](https://doi.org/10.3390/foods15010121)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41517187/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12785345/)]
 - [*Digit Health*] **A portable non-contact tongue imaging system with automated analysis for community and home settings** 这套非接触设备用预览、语音和补光协助采集。TSegNet 用于分离舌体，ResKAN 用于分析裂纹，两个步骤分别评价。 [[DOI](https://doi.org/10.1177/20552076261455223)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42370002/)] [[Europe PMC](https://europepmc.org/article/MED/42370002)]
+- [*韩国韩医药振兴院*] **한국한의약진흥원 홍보 브로슈어 (2026)** 2026 年版第 13 页把实验信息系统和人工智能平台画在一起。15 页韩英双语版第 11 页可对照临床指南、电子病历和韩药人工智能平台的英文术语。 [韩国韩医药振兴院] [[韩文官网资料目录](https://nikom.or.kr/nikom/board/index.do?manage_idx=48&menu_idx=32)] [[英文官网资料目录](https://nikom.or.kr/engnikom/board/index.do?manage_idx=48&menu_idx=10)]
 - [*Expert Systems with Applications*] **Brain compensation mechanisms of large language models in clinical decision-making in acupuncture: A fusion study using fNIRS and eye-tracking** 团队在腧穴配伍任务中结合眼动和功能近红外信号，研究人在使用大语言模型辅助决策时如何分配注意力。 [[DOI](https://doi.org/10.1016/j.eswa.2025.130870)] [[校方报道](https://www.cdutcm.edu.cn/info/1075/138561.htm)]
 - [*長庚大學*] **舌診影像於憂鬱、睡眠、及體質判斷之研究** 论文以舌像为输入，分别研究抑郁、睡眠问题和体质类型的判别任务。 [[学位库](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id%3D%22114CGU05442071%22.&searchmode=basic)]
 - [*Journal of Integrative Medicine*] **肺磨玻璃结节的中医症状风险模型** 把中医临床症状和影像进展合在一起，评估肺磨玻璃结节往后发展的风险。2026 年发表在 Journal of Integrative Medicine。 [[DOI](https://doi.org/10.1016/j.joim.2026.01.002)]
@@ -494,7 +495,7 @@
 <a name="year-2024"></a>
 
 <details>
-<summary>2024 · 145</summary>
+<summary>2024 · 146</summary>
 
 - [*Sci Rep*] **Research on multi-label recognition of tongue features in stroke patients based on deep learning** 研究让模型同时识别同一张舌像中的多种特征，并与单任务分类模型比较。 [[DOI](https://doi.org/10.1038/s41598-024-84002-1)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39739087/)] [[Europe PMC](https://europepmc.org/article/MED/39739087)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11685935/)]
 - [*Medicine*] **Risk prediction of integrated traditional Chinese and western medicine for diabetes retinopathy based on optimized gradient boosting classifier model** 研究用 2 型糖尿病患者的既往记录，比较纳入中医证型和化验指标的多种视网膜病变风险预测模型。 [[DOI](https://doi.org/10.1097/md.0000000000040896)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/39705459/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11666193/)]
@@ -559,6 +560,7 @@
 - [*Tạp chí Y học Cộng đồng*] **12. XÂY DỰNG TIÊU CHÍ CHẨN ĐOÁN THỂ BỆNH Y HỌC CỔ TRUYỀN TĂNG SINH LÀNH TÍNH TUYẾN TIỀN LIỆT BẰNG MÔ HÌNH CÂY TIỀM ẨN NĂM 2024** 研究分析 394 名良性前列腺增生患者的 65 项症状，先得到 12 个隐变量，再结合传统医学理论归为 5 组。 [[DOI](https://doi.org/10.52163/yhc.v65icd4.1161)]
 - [*BMC Med Educ*] **Barriers and future improvements of workplace-based learning in Korean medicine clinical clerkship: perspectives of graduates** 研究访谈毕业生，追问哪些在校练习有助于入职，以及在哪些工作场景中仍感到准备不足。 [[DOI](https://doi.org/10.1186/s12909-024-05288-3)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38783257/)] [[Europe PMC](https://europepmc.org/article/MED/38783257)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11119396/)]
 - [*BMJ Open*] **Exploration of registration and the risk of bias in acupuncture randomised controlled trials: a systematic review protocol** 作者预先列出筛选和评价针灸随机试验的方法，准备比较不同注册情况的研究。 [[DOI](https://doi.org/10.1136/bmjopen-2023-083213)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38772884/)] [[Europe PMC](https://europepmc.org/article/MED/38772884)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11110577/)]
+- [*Journal of Clinical Medicine*] **Identifying Novel Subtypes of Functional Gastrointestinal Disorder by Analyzing Nonlinear Structure in Integrative Biopsychosocial Questionnaire Data** 研究将韩国医学问卷、消化道症状问卷和健康调查合并，选出 50 道题探索分群，并检验模型能否复现这些分组。 [[DOI](https://doi.org/10.3390/jcm13102821)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38792363/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11122158/)]
 - [*Sci Data*] **A tree-based corpus annotated with Cyber-Syndrome, symptoms, and acupoints** 作者手工标注 448 份文本，整理症状、疾病与穴位之间的树状关系。三轮修订标注指南后，标注者一致性为 86.05%。 [[DOI](https://doi.org/10.1038/s41597-024-03321-0)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38730023/)] [[Europe PMC](https://europepmc.org/article/MED/38730023)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11087536/)] [[项目](https://github.com/Xiduoduosci/CS_A_corpus)] [[数据](https://doi.org/10.6084/m9.figshare.c.7030580.v1)]
 - [*Front Bioeng Biotechnol*] **Tongue feature recognition to monitor rehabilitation: deep neural network with visual attention mechanism** 模型沿用 VGG16 的前五个卷积模块，加入注意力机制，与 VGG16、ResNet18 等网络比较舌象分类表现。 [[DOI](https://doi.org/10.3389/fbioe.2024.1392513)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38784768/)] [[Europe PMC](https://europepmc.org/article/MED/38784768)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11112418/)]
 - [*Integr Med Res*] **Open science practices in traditional, complementary, and integrative medicine research: A path to enhanced transparency and collaboration** 文章讨论如何用共享平台、透明报告和协作机制让其他团队复核传统、补充与整合医学研究。作者把开放数据与人工智能结合列为未来方向。 [[DOI](https://doi.org/10.1016/j.imr.2024.101047)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38799120/)] [[Europe PMC](https://europepmc.org/article/MED/38799120)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11127209/)]
