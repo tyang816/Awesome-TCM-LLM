@@ -499,7 +499,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（334）
+## 针灸 · Acupuncture（336）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -525,6 +525,7 @@
 | 2026 | 工具 | Meridian Bridge 离线穴位检索工具 | [DOI](<https://doi.org/10.5281/zenodo.24554027>) |
 | 2026 | 研究 | A method for detecting key points of back acupoints based on deep learning | [DOI](<https://doi.org/10.1007/s00530-026-02270-5>) |
 | 2026 | 研究 | 一种基于视觉感知的针刺手法建模与针灸机器人轨迹控制方法 | [DOI](<https://doi.org/10.13703/j.0255-2930.20260528-0002>) |
+| 2026 | 研究 | 知识图谱驱动下针灸学教学模式创新研究 | [DOI](<https://doi.org/10.12677/ae.2026.163534>) |
 | 2026 | 研究 | Lee H 等 2026：基于网络科学与可解释机器学习解析原发性痛经腧穴配伍与镇痛疗效（Complementary Therapies in Medicine） | [DOI](<https://doi.org/10.1016/j.ctim.2026.103520>) |
 | 2026 | 研究 | MRATTS: An MR-Based Acupoint Therapy Training System with Real-Time Acupoint Detection and Evaluation Standards | [论文](<https://arxiv.org/abs/2603.23445>) |
 | 2026 | 研究 | Training needs for acupuncturists in supporting patients’ healthy behaviours and lifestyles: A UK Delphi study | [DOI](<https://doi.org/10.1016/j.eujim.2026.102670>) |
@@ -753,6 +754,7 @@
 | 2022 | 研究 | Analysis of Acupoints Combination for Cancer-Related Anorexia Based on Association Rule Mining | [DOI](<https://doi.org/10.1155/2022/4251458>) |
 | 2022 | 研究 | 基于偏序结构的老年痴呆古籍针灸知识可视化及应用方法探究 | [DOI](<https://doi.org/10.13703/j.0255-2930.20210907-0001>) |
 | 2022 | 研究 | The Future of Laser Acupuncture-Robot-Assisted Laser Stimulation and Evaluation | [DOI](<https://doi.org/10.3390/life13010096>) |
+| 2022 | 综述 | The Use of Artificial Intelligence in Complementary and Alternative Medicine: A Systematic Scoping Review | [论文](<https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2022.826044/full>) · [DOI](<https://doi.org/10.3389/fphar.2022.826044>) |
 | 2022 | 综述 | Artificial intelligence-directed acupuncture: a review | [DOI](<https://doi.org/10.1186/s13020-022-00636-1>) |
 | 2021 | 数据 | 针灸哮喘研究选穴分析的配套图表 | [DOI](<https://doi.org/10.6084/m9.figshare.17134775.v1>) |
 | 2021 | 数据 | 郄门穴与周围位置的血流灌注记录 | [DOI](<https://doi.org/10.6084/m9.figshare.16968352.v1>) |

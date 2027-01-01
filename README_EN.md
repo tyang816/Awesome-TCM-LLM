@@ -2,20 +2,20 @@
 
 [中文](README.md) · English ｜ [TCMLM](https://tcmlm.cn/en/) · [Browse guides](https://tcmlm.cn/en/topics/#guides) · [Start here](wiki/Getting-Started_EN.md) · [Search](https://tcmlm.cn/catalog/?lang=en) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**7,272 entries** · Updated 2026-12-31 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**7,355 entries** · Updated 2027-01-01 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 3037](wiki/Papers_EN.md) · [Surveys 395](wiki/Surveys_EN.md) · [With code 83](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/?lang=en) |
+| **Research** | [Papers and tools 3060](wiki/Papers_EN.md) · [Surveys 398](wiki/Surveys_EN.md) · [With code 83](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/?lang=en) |
 | **Check studies** | [Registrations and papers](wiki/ClinicalStudies_EN.md) | [Compare samples and dates](https://tcmlm.cn/en/topics/study-registrations/) |
-| **Datasets** | [All datasets 787](wiki/Datasets_EN.md) · [Versions and access 787](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/?lang=en) |
+| **Datasets** | [All datasets 791](wiki/Datasets_EN.md) · [Versions and access 791](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/?lang=en) |
 | **Models** | [Models and products 196](wiki/Models_EN.md) · [TCM checkpoints 97](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/?lang=en) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks_EN.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks_EN.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/?lang=en) |
 | **People** | [By region and institution 808](wiki/People_EN.md) · [Experts and standards](wiki/Expert_EN.md) | [Browse](https://tcmlm.cn/people/?lang=en) |
 | **Learn** | [Courses 223](wiki/Courses_EN.md) · [Getting started](wiki/Getting-Started_EN.md) | [Browse](https://tcmlm.cn/materials/?lang=en) |
-| **Updates** | [Patents 1056](wiki/Patents_EN.md) · [News 162](wiki/News_EN.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
+| **Updates** | [Patents 1074](wiki/Patents_EN.md) · [News 162](wiki/News_EN.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
-**Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 323](wiki/Topics.md#catalog-topic-2) · [Pulse signals 98](wiki/Topics.md#catalog-topic-3) · [Acupuncture 334](wiki/Topics.md#catalog-topic-4) · [Safety 103](wiki/Topics.md#catalog-topic-5)
+**Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 323](wiki/Topics.md#catalog-topic-2) · [Pulse signals 98](wiki/Topics.md#catalog-topic-3) · [Acupuncture 336](wiki/Topics.md#catalog-topic-4) · [Safety 103](wiki/Topics.md#catalog-topic-5)
 
 Check citations and primary links here. [TCMLM](https://tcmlm.cn/en/) adds bilingual guides, links papers to models and compares dataset versions. The two collections update separately. Some details require sign-in.
 
@@ -454,17 +454,17 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 3037 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 3060 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (30)
 - **Multimodal** (184)
-- **RAG / knowledge graphs** (145)
+- **RAG / knowledge graphs** (146)
 - **Prescription** (293)
 - **Extraction / PLM** (35)
-- **Evaluation** (194)
+- **Evaluation** (197)
 - **Platforms / tools** (52)
-- **Other methods** (689)
-- **Before LLMs** (1415)
+- **Other methods** (699)
+- **Before LLMs** (1424)
 
 
 </details>
@@ -474,9 +474,9 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 <summary>Datasets</summary>
 
 
-Full list of 787 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks_EN.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 791 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks_EN.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (214) · Formula / extract databases (73) · Clinical structured / prescription sets (30) · General Chinese medical data (19) · East Asian traditional medicine (263) · Books / pretraining corpora (31) · Benchmarks (62) · Exam datasets (14) · Instruction / dialogue datasets (25) · Knowledge graphs (49) · Other (4) · Retrieval training corpora (3)
+- **By category**: Curated lists (218) · Formula / extract databases (73) · Clinical structured / prescription sets (30) · General Chinese medical data (19) · East Asian traditional medicine (263) · Books / pretraining corpora (31) · Benchmarks (62) · Exam datasets (14) · Instruction / dialogue datasets (25) · Knowledge graphs (49) · Other (4) · Retrieval training corpora (3)
 
 
 </details>
@@ -486,7 +486,7 @@ Full list of 787 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wik
 <summary>Surveys</summary>
 
 
-Full list of 395 surveys is on [Wiki · Surveys](wiki/Surveys_EN.md). The five latest entries follow.
+Full list of 398 surveys is on [Wiki · Surveys](wiki/Surveys_EN.md). The five latest entries follow.
 
 - [*Spectrochim Acta A Mol Biomol Spectrosc*] **Machine learning algorithms empower traditional Chinese medicine: Breakthrough approaches from chemical component analysis to pharmacological mechanism research** This review compares machine learning for compound identification, processing analysis and mechanism studies, drawing on work published from 2022 through 2026. [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42830003/)] [[Europe PMC](https://europepmc.org/article/MED/42830003)] [[DOI](https://doi.org/10.1016/j.saa.2026.128859)]
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Natural product research (2026.12.19) TCM review: Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease. [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
@@ -585,15 +585,15 @@ Start with a task. Compare how universities teach language models, how a clinica
 <summary>Expert references</summary>
 
 
-[Browse 617 references](wiki/Expert_EN.md) by topic, including terminology, devices, herbal materials, testing, pharmacopoeias, historical texts and projects. Relevant news items link to their existing records.
+[Browse 652 references](wiki/Expert_EN.md) by topic, including terminology, devices, herbal materials, testing, pharmacopoeias, historical texts and projects. Relevant news items link to their existing records.
 
 | Category | Count |
 | --- | ---: |
 | Clinical norms | 28 |
-| Standards | 310 |
-| Pharmacopoeia & quality | 31 |
+| Standards | 337 |
+| Pharmacopoeia & quality | 38 |
 | Insurance & drug lists | 7 |
-| Classic formulas & preparations | 6 |
+| Classic formulas & preparations | 7 |
 | Ancient texts & cases | 30 |
 | Inheritance & talent | 16 |
 | Research & programs | 155 |
@@ -608,7 +608,7 @@ Start with a task. Compare how universities teach language models, how a clinica
 <summary>Patents</summary>
 
 
-[Browse 1056 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
+[Browse 1074 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
 
 - [*CN123299704A*] **基于超图与多视图融合的中药推荐方法及系统** The proposal combines symptom co-occurrence, herb co-occurrence and links between the two. It was filed on 10 October 2026 and published on 15 December in family 102385543. Family 102385543 [[Publication](https://patents.google.com/patent/CN123299704A/zh)] [[Link](https://eureka.patsnap.com/patent/CN123299704A)]
 - [*CN123277786A*] **一种基于证候锚点与药理靶点的中药组方筛选方法及系统** The proposal organizes pattern features and herb attributes to compare candidate combinations and trace their selection. Family 102363531 [[Publication](https://patents.google.com/patent/CN123277786A/zh)] [[Patent family](https://patents.google.com/patent/CN123277786A/en)]

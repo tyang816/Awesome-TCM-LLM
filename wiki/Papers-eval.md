@@ -2,14 +2,14 @@
 
 [全部方向](Papers.md) · [English](Papers-eval_EN.md) · [主站案例](https://tcmlm.cn/topics/tcm-assessment/)
 
-194 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
+197 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
 
-[2026 · 121](#year-2026) · [2025 · 37](#year-2025) · [2024 · 24](#year-2024) · [2023 · 12](#year-2023)
+[2026 · 122](#year-2026) · [2025 · 38](#year-2025) · [2024 · 24](#year-2024) · [2023 · 13](#year-2023)
 
 <a name="year-2026"></a>
 
 <details>
-<summary>2026 · 121</summary>
+<summary>2026 · 122</summary>
 
 - [*Zenodo*] **Domain-Specific LoRA Fine-Tuning of Open Multimodal LLMs for Korean Medicine: A Seven-Model Evaluation and Comparison of Two Dataset Versions** 研究者用 517 道韩医师与韩药师考题、450 道对照题和留出问答比较七种模型。三个模型用第二版语料重训后，方药问答的表现改善，考试得分与第一版的差异未达到统计显著。 [[DOI](https://doi.org/10.5281/zenodo.25782961)] [[登记页](https://zenodo.org/records/25782961)] [[数据集](https://huggingface.co/datasets/jonpark0/korean-medicine-sft-ko)] [[模型合集](https://huggingface.co/collections/jonpark0/lora-6b33d9b7a52a093d065fa8db)] [[系列 DOI](https://doi.org/10.5281/zenodo.25782960)]
 - [*Zenodo*] **中药化合物与靶点记录补全的图模型评测包** 存档分为代码、数据和预计算特征三个压缩包。作者列出模型训练、校准和图上评测程序，并提供去重后的配对表与软件环境版本。 [[版本 DOI](https://doi.org/10.5281/zenodo.25551787)] [[版本页](https://zenodo.org/records/25551787)] [[系列 DOI](https://doi.org/10.5281/zenodo.25551786)]
@@ -49,6 +49,7 @@
 - [*OSF Registries*] **Evaluation methods for LLM applications in TCM electronic health records: a scoping review with a taxonomy and acupuncture-specific agenda** 计划从六个数据库检索中医电子病历相关研究，整理大模型评测指标，并单列针灸场景尚缺的评价方法。 [[DOI](https://doi.org/10.17605/osf.io/tya6x)] [[登记页](https://osf.io/tya6x/)] [[项目](https://osf.io/3t4xe)]
 - [*Zenodo*] **中药转录组图谱第六版的可靠性检查程序** 该版本提供检查程序、测试和环境版本清单。两种预设分析方法均未通过校准，作者仅报告描述性结果。配套结果表和所用图谱另有存档。 [[版本 DOI](https://doi.org/10.5281/zenodo.22030212)] [[版本页](https://zenodo.org/records/22030212)] [[系列 DOI](https://doi.org/10.5281/zenodo.22030211)] [[数据 DOI](https://doi.org/10.6084/m9.figshare.31094347.v6)] [[结果存档](https://doi.org/10.5281/zenodo.22046332)]
 - [*BMC Complement Med Ther*] **Formulating and piloting assessment criteria for filiform needle manipulation techniques in acupuncture education: a sequential e-Delphi and feasibility study** 团队先整理待评分的项目，再用两轮线上专家咨询完善标准，最后用小规模试评检查流程能否实施。 [[DOI](https://doi.org/10.1186/s12906-026-05527-8)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43015755/)] [[Europe PMC](https://europepmc.org/article/MED/43015755)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13756876/)]
+- [*临床医学进展*] **ChatGPT辅助大学生中医体质辨别的可行性研究** 研究者用一所高校 500 名学生的自评问卷，检查 ChatGPT 能否复现中医体质量表的判读。学生同时符合多种体质时，模型与量表的一致性较低。 [[DOI](https://doi.org/10.12677/acm.2026.1682874)] [[原刊](https://www.hanspub.org/journal/paperinformation?paperid=148368)] [[原刊 PDF](https://pdf.hanspub.org/acm_8109862.pdf)]
 - [*Front Med Technol*] **Intelligent data governance and quality control for chest Bi syndrome/coronary heart disease across the prevention-treatment-rehabilitation continuum: integrating a standardized framework, adversarially-optimized trigger engine, and domain-adaptive AI** 以胸痹（冠心病）为例，按 HL7 FHIR 和 SNOMED CT 建了 9 个子集、352 个数据元，其中 42.6% 是中医专用。触发引擎有 128 条规则。前瞻对照纳入 972 人。 [[DOI](https://doi.org/10.3389/fmedt.2026.1759773)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42656872/)] [[Europe PMC](https://europepmc.org/article/MED/42656872)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13508055/)]
 - [*Tokai J Exp Clin Med*] **Accuracy of Kampo Diagnostic Support System: Comparison With Certified Physicians of the Japan Society for Oriental Medicine** 两家医院共 20 人参加研究。系统与医生在虚实、寒热及方剂选择上的一致率不同，适合查阅不同任务如何分别评分。小样本结果不宜外推。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42366780/)] [[Europe PMC](https://europepmc.org/article/MED/42366780)]
 - **liulun0826-oss/TCM-Chain** TCM-Chain 论文官方开源实现，提供面向可解释中医推理的大规模评测基准与神经符号基线方法。 [liulun0826-oss] [[代码](https://github.com/liulun0826-oss/TCM-Chain)]
@@ -139,11 +140,12 @@
 <a name="year-2025"></a>
 
 <details>
-<summary>2025 · 37</summary>
+<summary>2025 · 38</summary>
 
 - [*JMIR Formative Research*] **Large Language Model Evaluation in Traditional Chinese Medicine for Stroke: Quantitative Benchmarking Study** 研究用 203 道中医卒中题比较 GPT-4o 和 DeepSeek-R1，分为选择、简答和论述三类。论文数据可用性声明指向作者按题型整理的三份结果表。 [成都中医药大学] [[DOI](https://doi.org/10.2196/81545)] [[预印本](https://doi.org/10.2196/preprints.81545)] [[期刊原文](https://formative.jmir.org/2025/1/e81545/)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41380151/)] [[作者结果表](https://github.com/LongHL0729/TCM-SED/tree/145ef11c92fe106268191eb8e84e3cf49988df19)]
 - [*arXiv*] **Conveying Imagistic Thinking in Traditional Chinese Medicine Translation: A Prompt Engineering and LLM-Based Evaluation Framework** 作者用《黄帝内经》四段原文比较不同英译方法。两种模型模拟三类读者，从五个角度打分。结果只反映模型评分，不能代替真实读者的理解测试。请引用 2511.23059，重复上传的另一份已撤回。 [[论文](https://arxiv.org/abs/2511.23059)] [[修订版](https://arxiv.org/abs/2511.23059v2)] [[DOI](https://doi.org/10.48550/arxiv.2511.23059)]
 - [*Healthcare (Basel)*] **MetaAcuPoint: MetaHuman-Generated Synthetic Data for Hand Acupoint Localization** 论文使用虚拟人体构建 900 张手部图像，提供五个穴位的定位信息，用来研究自动定位。 [[DOI](https://doi.org/10.3390/healthcare13233093)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41373314/)] [[Europe PMC](https://europepmc.org/article/MED/41373314)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12691809/)]
+- [*JMIR Human Factors*] **Redesigning Telemedicine for Traditional Chinese Medicine: Service Design Approach to Digital Transformation** 一家泰国中医门诊重新设计远程问诊服务，分别记录患者和工作人员在注册、预约及沟通时需要完成的步骤。 [[DOI](https://doi.org/10.2196/76752)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41150848/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12560961/)]
 - [*J Integr Complement Med*] **Artificial Intelligence in Acupuncture: Recommendations from the Society for Acupuncture Research Special Interest Group Artificial Intelligence and Digital Health** 针灸研究学会人工智能与数字健康小组发表的建议文章，共 11 名作者。2025 年 10 月在线发表，收录于 12 月卷期。核对具体建议请查第 1012 至 1020 页。 [[DOI](https://doi.org/10.1177/27683605251389440)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41182266/)] [[Europe PMC](https://europepmc.org/article/MED/41182266)] [[苏黎世大学题录](https://doi.org/10.5167/uzh-281546)]
 - [*Bulletin of the World Health Organization*] **International Statistical Classification of Diseases and data gaps in traditional medicine** 文章讨论 ICD-11 第 26 章允许在常规诊断之外另记传统医学病证。各地是否记录、如何编码，会影响研究者能从常规数据中看到哪些信息。 [[DOI](https://doi.org/10.2471/blt.25.293540)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41180267/)] [[Europe PMC](https://europepmc.org/article/MED/41180267)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12578526/)]
 - [*Computers in Biology and Medicine*] **Understanding clinical decision-making in traditional East Asian medicine through dimensionality reduction: An empirical investigation** 研究从《伤寒论》提取症状与方剂记录，比较八纲中哪些信息能跨情境复用。作者发现，表里分类能用较少的信息概括不同症状。研究依据是古籍记录，未做前瞻性临床验证。 [[DOI](https://doi.org/10.1016/j.compbiomed.2025.111081)] [[预印本](https://arxiv.org/abs/2409.19531)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40946676/)]
@@ -218,11 +220,12 @@
 <a name="year-2023"></a>
 
 <details>
-<summary>2023 · 12</summary>
+<summary>2023 · 13</summary>
 
 - [*PLOS Digit Health*] **GPT-4 can pass the Korean National Licensing Examination for Korean Medicine Doctors** 研究比较多种提示方式下的考试成绩。论文于 2025 年更正作者姓名和研究者标识，引用时应采用更正后的署名。考试表现不能代替临床评价。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/38100393/)] [[DOI](https://doi.org/10.1371/journal.pdig.0000416)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10723673/)] [[更正](https://doi.org/10.1371/journal.pdig.0001000)] [[Europe PMC](https://europepmc.org/article/MED/38100393)] [[更正题录](https://pubmed.ncbi.nlm.nih.gov/40901813/)] [[预印本 v2](https://arxiv.org/abs/2303.17807v2)] [[版本登记](https://api.datacite.org/dois/10.48550/arxiv.2303.17807)]
 - [*Chinese Medicine*] **A quality-comprehensive-evaluation-index-based model for evaluating traditional Chinese medicine quality** 作者以甘草为例，将产地、生长年限和采收季节相关指标纳入加权质量评价，并与单项指标的评价结果比较。 [[DOI](https://doi.org/10.1186/s13020-023-00782-0)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37501143/)] [[论文附表](https://doi.org/10.6084/m9.figshare.23797295.v1)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10375775/)]
 - [*Journal of Educational Evaluation for Health Professions*] **Implementation strategy for introducing a clinical skills examination to the Korean Oriental Medicine Licensing Examination: a mixed-method modified Delphi study** 21 名韩医教育专家通过三轮德尔菲调查，讨论资格考试应怎样考查临床技能。论文分别记录考站时长、评分安排等建议，以及未达成共识的实施年份。 [[DOI](https://doi.org/10.3352/jeehp.2023.20.23)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37455242/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10432826/)]
+- [*JMIR mHealth and uHealth*] **The Effectiveness of a Traditional Chinese Medicine–Based Mobile Health App for Individuals With Prediabetes: Randomized Controlled Trial** 一项三组随机试验比较常规照护、普通健康应用和增加中医体质内容的应用。121 名糖尿病前期参与者接受了随访。 [[DOI](https://doi.org/10.2196/41099)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37338977/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10337399/)]
 - [*J Vis Exp*] **Objectification of Tongue Diagnosis in Traditional Medicine, Data Analysis, and Study Application** 比较多种图像分割模型。可对照像素准确率、召回率和平均交并比的不同含义，并关注复杂拍摄环境下的限制。PubMed 将这项工作列为视频资料。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37125807/)] [[DOI](https://doi.org/10.3791/65140)] [[Europe PMC](https://europepmc.org/article/MED/37125807)]
 - [*World Journal of Traditional Chinese Medicine*] **中医脉诊重测信度与评分者一致性** 两名印度中医执业者对300名受试者做双侧脉诊，评估重测信度和评分者之间是否一致。 [[DOI](https://doi.org/10.4103/2311-8571.388728)]
 - **中医新冠文献 LLM 命名实体识别** 大语言模型用于中医新冠文献命名实体识别的比较研究（预印本） [[DOI](https://doi.org/10.2196/preprints.54346)]

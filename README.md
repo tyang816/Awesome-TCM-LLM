@@ -2,20 +2,20 @@
 
 中文 · [English](README_EN.md) ｜ [主站阅读](https://tcmlm.cn/) · [按任务查找](https://tcmlm.cn/topics/#guides) · [新手指南](wiki/Getting-Started.md) · [站内搜索](https://tcmlm.cn/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)
 
-**7,272 条资料** · 更新于 2026-12-31 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
+**7,355 条资料** · 更新于 2027-01-01 · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)
 
 | 目标 | GitHub 目录 | 官网 |
 | --- | --- | --- |
-| **查论文** | [论文与工具 3037](wiki/Papers.md) · [综述 395](wiki/Surveys.md) · [附代码 83](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
+| **查论文** | [论文与工具 3060](wiki/Papers.md) · [综述 398](wiki/Surveys.md) · [附代码 83](wiki/QuickFind.md#catalog-topic-2) | [筛选](https://tcmlm.cn/papers/) |
 | **核查临床研究** | [登记号、方案与论文](wiki/ClinicalStudies.md) | [对读样本与时间](https://tcmlm.cn/topics/study-registrations/) |
-| **找数据** | [完整目录 787](wiki/Datasets.md) · [版本与访问 787](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
+| **找数据** | [完整目录 791](wiki/Datasets.md) · [版本与访问 791](wiki/QuickFind.md#catalog-topic-3) | [筛选](https://tcmlm.cn/datasets/) |
 | **选模型** | [模型与产品 196](wiki/Models.md) · [中医权重入口 97](wiki/QuickFind.md#catalog-topic-1) | [筛选](https://tcmlm.cn/models/) |
 | **做评测** | [评测集](wiki/Benchmarks.md#catalog-topic-1) · [评测论文](wiki/Benchmarks.md#catalog-topic-2) | [筛选](https://tcmlm.cn/benchmarks/) |
 | **找导师** | [按地区与机构 808](wiki/People.md) · [专家与规范](wiki/Expert.md) | [筛选](https://tcmlm.cn/people/) |
 | **学中医** | [课程与大纲 223](wiki/Courses.md) · [入门指南](wiki/Getting-Started.md) | [筛选](https://tcmlm.cn/materials/) |
-| **追踪进展** | [专利 1056](wiki/Patents.md) · [新闻 162](wiki/News.md) · [期刊更正 16](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
+| **追踪进展** | [专利 1074](wiki/Patents.md) · [新闻 162](wiki/News.md) · [期刊更正 16](wiki/QuickFind.md#catalog-topic-4) | [专利](https://tcmlm.cn/patents/) · [新闻](https://tcmlm.cn/news/) |
 
-**按研究方向** · [智能体 49](wiki/Topics.md#catalog-topic-1) · [舌像 323](wiki/Topics.md#catalog-topic-2) · [脉象 98](wiki/Topics.md#catalog-topic-3) · [针灸 334](wiki/Topics.md#catalog-topic-4) · [安全评价 103](wiki/Topics.md#catalog-topic-5)
+**按研究方向** · [智能体 49](wiki/Topics.md#catalog-topic-1) · [舌像 323](wiki/Topics.md#catalog-topic-2) · [脉象 98](wiki/Topics.md#catalog-topic-3) · [针灸 336](wiki/Topics.md#catalog-topic-4) · [安全评价 103](wiki/Topics.md#catalog-topic-5)
 
 在这里核对题录和原始出处。在 [TCMLM](https://tcmlm.cn/) 读中英文解读、追踪论文与模型的关系、比较数据版本。两端分批更新，部分详情需登录。
 
@@ -454,17 +454,17 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>论文</summary>
 
 
-收方法、评测、系统与重要中医药论文（领域大模型在「中医模型与权重」）。完整列表共 3037 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
+收方法、评测、系统与重要中医药论文（领域大模型在「中医模型与权重」）。完整列表共 3060 篇，写在 [Wiki · 论文](wiki/Papers.md)，也可在 [项目页](https://tcmlm.cn/) 按标签筛选。
 
 - **Agent**（30）：问诊流程、多智能体
 - **多模态 / 四诊**（184）：舌、面、脉
-- **RAG / 知识图谱**（145）：检索和医案、方剂图谱
+- **RAG / 知识图谱**（146）：检索和医案、方剂图谱
 - **处方 / 组方**（293）：荐药、组方、药对
 - **抽取 / 编码器**（35）：NER、关系抽取、BERT 类编码器
-- **评测论文**（194）：基准和考试；要下载评测集走「数据集」
+- **评测论文**（197）：基准和考试；要下载评测集走「数据集」
 - **平台 / 工具**（52）：编目、门户、可运行工具
-- **其他方法**（689）：对齐、提示、专科任务
-- **更早的工作**（1415）：专家系统、舌脉、本体、早期编码器
+- **其他方法**（699）：对齐、提示、专科任务
+- **更早的工作**（1424）：专家系统、舌脉、本体、早期编码器
 
 
 </details>
@@ -474,9 +474,9 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>数据集</summary>
 
 
-完整列表共 787 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
+完整列表共 791 个，写在 [Wiki · 数据集](wiki/Datasets.md) 与 [Wiki · 评测基准](wiki/Benchmarks.md)，按用途分组；也可在 [项目页](https://tcmlm.cn/) 检索。
 
-- **分类统计**：公开资料整理（214） · 中药组方 / 提取物（73） · 临床结构化 / 处方（30） · 通用中文医疗（19） · 东亚传统医学（263） · 原始书籍 / 预训练语料（31） · 评测基准（62） · 考试数据集（14） · 指令/对话数据集（25） · 知识图谱（49） · 其他（4） · 语料/指令（3）
+- **分类统计**：公开资料整理（218） · 中药组方 / 提取物（73） · 临床结构化 / 处方（30） · 通用中文医疗（19） · 东亚传统医学（263） · 原始书籍 / 预训练语料（31） · 评测基准（62） · 考试数据集（14） · 指令/对话数据集（25） · 知识图谱（49） · 其他（4） · 语料/指令（3）
 
 
 </details>
@@ -486,7 +486,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>综述</summary>
 
 
-完整列表共 395 篇，写在 [Wiki · 综述](wiki/Surveys.md)，按年份收着；这里列最近 5 篇。
+完整列表共 398 篇，写在 [Wiki · 综述](wiki/Surveys.md)，按年份收着；这里列最近 5 篇。
 
 - [*Spectrochim Acta A Mol Biomol Spectrosc*] **Machine learning algorithms empower traditional Chinese medicine: Breakthrough approaches from chemical component analysis to pharmacological mechanism research** 作者回顾 2022 至 2026 年的研究，按成分鉴定、加工过程分析和药理机制研究三类用途比较机器学习方法，讨论各环节的数据限制。 [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42830003/)] [[Europe PMC](https://europepmc.org/article/MED/42830003)] [[DOI](https://doi.org/10.1016/j.saa.2026.128859)]
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Muhammad F、Ren H、Chen Z、Li H 等于 2026.12.19 发表在 Natural product research 的中医药综述论文，围绕“Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease”展开系统研究… [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
@@ -585,15 +585,15 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>专家资料</summary>
 
 
-[专业资料与标准](wiki/Expert.md) 共 617 条。按术语与数据模型、仪器、药材和检测等主题查标准，也可查药典、古籍与项目。相关新闻指向原有记录。
+[专业资料与标准](wiki/Expert.md) 共 652 条。按术语与数据模型、仪器、药材和检测等主题查标准，也可查药典、古籍与项目。相关新闻指向原有记录。
 
 | 分类 | 数量 |
 | --- | ---: |
 | 临床规范 | 28 |
-| 标准 | 310 |
-| 药典与质量规范 | 31 |
+| 标准 | 337 |
+| 药典与质量规范 | 38 |
 | 医保与药品目录 | 7 |
-| 经典名方与制剂 | 6 |
+| 经典名方与制剂 | 7 |
 | 古籍与医案 | 30 |
 | 传承与人才 | 16 |
 | 科研与项目 | 155 |
@@ -608,7 +608,7 @@ Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 <summary>专利</summary>
 
 
-[查看 1056 条专利题录和同族链接](wiki/Patents.md)，涵盖中医大模型、问诊、处方分析及舌脉采集。下列为最近 5 条。
+[查看 1074 条专利题录和同族链接](wiki/Patents.md)，涵盖中医大模型、问诊、处方分析及舌脉采集。下列为最近 5 条。
 
 - [*CN123299704A*] **基于超图与多视图融合的中药推荐方法及系统** 方案把症状共现、中药共现和症状与中药的对应关系放在一起比较。2026 年 10 月 10 日提交，12 月 15 日公开，同族号为 102385543。 [北京大学，北京博雅全健智算科技有限公司] 同族 102385543 [[公开](https://patents.google.com/patent/CN123299704A/zh)] [[公开记录核对](https://eureka.patsnap.com/patent/CN123299704A)]
 - [*CN123277786A*] **一种基于证候锚点与药理靶点的中药组方筛选方法及系统** 将证候拆成可以比较的要素，结合药材属性筛选候选组合。可沿记录追查筛选依据。 [江西中医药大学] 同族 102363531 [[公开](https://patents.google.com/patent/CN123277786A/zh)] [[同族记录](https://patents.google.com/patent/CN123277786A/en)]

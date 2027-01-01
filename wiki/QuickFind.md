@@ -182,7 +182,7 @@
 | 2024 | ViHerbQA: A Robust QA Model for Vietnamese Traditional Herbal Medicine | [代码](<https://github.com/queenley/ViHerbQA>) · [论文](<https://aclanthology.org/2024.paclic-1.45/>) |
 | 2024 | ABL-TCM: An Abductive Framework for Named Entity Recognition in Traditional Chinese Medicine | [代码](<https://github.com/Zshiner/ABL-TCM>) · [论文](<https://doi.org/10.1109/access.2024.3454278>) |
 | 2024 | A joint entity Relation Extraction method for document level Traditional Chinese Medicine texts | [代码](<https://github.com/xxxxwx/TCMERE/tree/8d69994a5c7d95789a16af8737257a98a4ab1e26/TCMERE/TCMERE-main>) · [论文](<https://doi.org/10.1016/j.artmed.2024.102915>) |
-| 2024 | HTINet2: herb-target prediction via knowledge graph embedding and residual-like graph neural network | [代码](<https://github.com/2020MEAI/HTINet2>) · [论文](<https://doi.org/10.1093/bib/bbae414>) |
+| 2024 | HTINet2: herb–target prediction via knowledge graph embedding and residual-like graph neural network | [代码](<https://github.com/2020MEAI/HTINet2>) · [论文](<https://doi.org/10.1093/bib/bbae414>) |
 | 2024 | TCMLLM-PR: evaluation of large language models for prescription recommendation in traditional Chinese medicine | [代码](<https://github.com/2020MEAI/TCMLLM>) · [论文](<https://doi.org/10.1016/j.dcmed.2025.01.007>) |
 | 2024 | PresRecRF | [代码](<https://github.com/2020MEAI/PresRecRF>) · [论文](<https://doi.org/10.1016/j.phymed.2024.156116>) |
 | 2024 | PresRecST | [代码](<https://github.com/2020MEAI/PresRecST>) · [论文](<https://doi.org/10.1093/jamia/ocae066>) |
@@ -206,7 +206,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 数据版本与访问（787）
+## 数据版本与访问（791）
 
 短版本号对应仓库提交。文件可见仅说明发布页列出了文件，下载、再分发和商用条件需分别确认。
 
@@ -479,6 +479,7 @@
 | 2026 | LEAF · 呼吸系统病历筛选脚本与症状特征表 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.22994254>) · [出处](<https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1990580/full>) |
 | 2026 | LingLanMedBench 多任务中医评测基准 · ce9d6819 · 文件可见 | [记录](<https://github.com/TCMAI-BJTU/LingLan>) · [版本](<https://huggingface.co/datasets/TCMLLM/LingLan/tree/ce9d6819df59691b20916ac18554fec46cbf761d>) · [出处](<https://arxiv.org/abs/2602.01779v2>) |
 | 2026 | 灵枢症状中心上下文知识图谱 · 可在线查阅 | [记录](<https://www.tcmkg.com/>) · [出处](<https://arxiv.org/abs/2608.20402>) |
+| 2026 | 澳门中成药及天然药物查询 · 核对发布页 | [记录](<https://app.isaf.gov.mo/pubisafweb/Daf/frmMTCDafWeb.aspx>) |
 | 2026 | 代谢相关脂肪性肝病的中成药与文献挖掘资料 · 1.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.23202043>) |
 | 2026 | 代谢相关脂肪性肝病中医试验 · 结局报告资料 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.23934545>) |
 | 2026 | 药用植物种子分类原图、预处理图像与前景掩膜 · 1.0.0 · 文件可见 | [记录](<https://doi.org/10.5281/zenodo.21537568>) |
@@ -866,6 +867,7 @@
 | 2022 | 韩医处方预测研究的 KDC 样本 · 向作者申请 | [记录](<https://www.mdpi.com/2218-273X/12/11/1604>) |
 | 2022 | 韩国韩医学研究院临床信息库 KDC · 核对发布页 | [记录](<https://kiom.re.kr/board.es?bid=0002&mid=a10205000000>) |
 | 2022 | LTM-TCM 中西医分子表型链接库 · 仅核到论文 | [记录](<https://doi.org/10.1016/j.phrs.2022.106185>) |
+| 2022 | 澳门中药材与协调制度编号参考对照表 · 在线阅读 | [记录](<https://www.isaf.gov.mo/services/guide/%E4%B8%AD%E8%97%A5%E8%97%A5%E4%BA%8B%E6%B4%BB%E5%8B%95%E5%87%86%E7%85%A7%E8%88%87%E4%B8%AD%E8%97%A5%E6%8C%87%E5%BC%95>) |
 | 2022 | 韩国韩药与药物相互作用研究数据库（KDIDB） · 核对发布页 | [记录](<https://nikom.or.kr/nckm/module/drugGuide/index.do?menu_idx=201>) |
 | 2022 | 国家中医药古籍数字图书馆 · 公开入口 | [记录](<http://www.cintcm.com/>) |
 | 2022 | 藏药材资源数据库 · 公开入口 | [记录](<https://nwipb.cas.cn/zy/zyc/index.html>) |
@@ -894,6 +896,7 @@
 | 2021 | OASIS 矿物药名称与性状表 · 2021-08-13 · 核对发布页 | [记录](<https://www.data.go.kr/data/15086077/fileData.do>) |
 | 2021 | OASIS 韩医学课题书目与摘要 · 2021-08-13 · 核对发布页 | [记录](<https://www.data.go.kr/data/15086069/fileData.do>) |
 | 2021 | 传统医学统计来源目录 · 核对发布页 | [记录](<https://policy.kiom.re.kr/sub0302>) |
+| 2021 | 澳门特别行政区所用中药材表 · 在线阅读 | [记录](<https://www.isaf.gov.mo/legal/instructions>) |
 | 2021 | MLEC-QA 中医与中西医结合试题 · 69091283 · 公开入口 | [记录](<https://github.com/Judenpech/MLEC-QA>) · [出处](<https://aclanthology.org/2021.emnlp-main.698/>) |
 | 2021 | 韩国国家韩医临床信息门户指南库 · 核对发布页 | [记录](<https://nikom.or.kr/nckm/module/practiceGuide/index.do?menu_idx=14>) |
 | 2021 | 医保中医病证新旧代码映射表（2021 年附件 3） · 医保办函〔2021〕19号附件3 · 在线阅读 | [记录](<https://www.nhsa.gov.cn/art/2021/12/28/art_53_7611.html>) |
@@ -910,6 +913,7 @@
 | 2020 | 中药材图像集，95 类 · 1 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.13073087.v1>) |
 | 2020 | 加拿大天然健康产品成分库（NHPID） · 在线阅读 | [记录](<https://www.canada.ca/en/health-canada/services/drugs-health-products/natural-non-prescription/applications-submissions/online-solution/ingredients-database.html>) |
 | 2020 | 失眠医案 · 一位医师的 654 例记录 · 核对发布页 | [记录](<https://doi.org/10.21227/ge6y-rz90>) |
+| 2020 | 齿痕舌分类图像资料 · 1 · 核对发布页 | [记录](<https://www.kaggle.com/datasets/clearhanhui/biyesheji>) |
 | 2020 | 韩医古籍中的食材功效与出处表 · 核对发布页 | [记录](<https://www.bigdata-forest.kr/product/TKM002001>) |
 | 2020 | 韩国药材炮制和加工术语表 · 核对发布页 | [记录](<https://www.bigdata-forest.kr/product/TKM002201>) |
 | 2020 | 韩医儿科德尔菲调查表与问卷草稿 · 在线阅读 | [记录](<https://doi.org/10.6084/m9.figshare.c.4819377.v1>) · [出处](<https://doi.org/10.1186/s12906-019-2796-x>) |
