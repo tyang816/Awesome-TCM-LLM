@@ -257,8 +257,10 @@ def valid_member_source(member: dict, links: dict) -> bool:
         return True
     # A journal issue lists many unrelated applications. Require a keyed link,
     # the Hong Kong application number, the publication date and a page locator.
-    if (links.get(number) != source or not re.fullmatch(r"HK\d{7}B", number)
-            or not re.fullmatch(r"HK\d{8}\.\dA", str(member.get("application_number", "")))):
+    app = str(member.get("application_number", ""))
+    legacy = re.fullmatch(r"HK[0-9]{7}B", number) and re.fullmatch(r"HK[0-9]{8}\.[0-9]A", app)
+    modern = re.fullmatch(r"HK4[0-9]{7}[AB]", number) and re.fullmatch(r"HK[46][0-9]{10}\.[0-9]A", app)
+    if links.get(number) != source or not (legacy or modern):
         return False
     published = str(member.get("date", ""))
     try:
@@ -268,8 +270,12 @@ def valid_member_source(member: dict, links: dict) -> bool:
     if published != day.isoformat():
         return False
     issue = day.strftime("%d%m%Y")
-    if re.fullmatch(rf"https://www\.ipd\.gov\.hk/hkipjournal/{issue}/Patent_{issue}\.pdf#page=[1-9]\d{{0,3}}", source):
+    if re.fullmatch(rf"https://www\.ipd\.gov\.hk/hkipjournal/{issue}/Patent_{issue}\.pdf#page=[1-9][0-9]{{0,3}}", source):
         return True
+    # The newer series uses the journal. Verify the page and application
+    # against the dated entry in the issue when cataloguing each member.
+    if modern:
+        return False
     return bool(re.fullmatch(
         rf"https://patentimages\.storage\.googleapis\.com/(?:[0-9a-f]{{2}}/){{3}}[0-9a-f]{{14}}/{suffix}\.pdf#page=1",
         source,

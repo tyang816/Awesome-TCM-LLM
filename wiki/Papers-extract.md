@@ -70,8 +70,8 @@
 <summary>2023 · 4</summary>
 
 - [*2023 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)*] **Research on Named Entity Recognition in Traditional Chinese Medicine Herbal Texts** 团队用 BIO 方式标注本草文献，再用 BERT 识别实体。论文报告精确率 71.49%、召回率 72.33%、F1 为 71.91%。 [[DOI](https://doi.org/10.1109/bibm58861.2023.10385768)]
+- [*CCL 2023*] **中医临床切诊信息抽取与词法分析语料构建及联合建模方法** 研究者为 10,594 条中医记录标注切诊片段、词界和词性。三项任务共享一个编码器后，词性标注进步较多，切诊片段抽取的分数只略有变化。 [成都信息工程大学，成都中医药大学] [[论文](https://aclanthology.org/2023.ccl-1.31/)] [[PDF](https://aclanthology.org/2023.ccl-1.31.pdf)]
 - [*医学信息学杂志*] **融合汉字部首的BERT-BiLSTM-CRF中医医案命名实体识别模型** 研究把部首信息加入 BERT-BiLSTM-CRF，报告测试集 F1 为 84.81%。可与纯文本特征的模型对照阅读。 [[DOI](https://doi.org/10.3969/j.issn.1673-6036.2023.06.008)] [[期刊](https://www.yxxxx.ac.cn/yxxxx/article/abstract/20230608)]
-- [*CCL 2023*] **中医临床切诊信息抽取与词法分析语料构建及联合建模方法(On Corpus Construction and Joint Modeling for Clinical Pulse Feeling and Palpation Information Extraction and Lexical Analysis of Traditional Chinese Medicine)** 研究以一万多条中医临床记录为基础，同时标注切诊信息、分词和词性，并在三个任务间共享编码器。可用来比较不同标注任务怎样相互补充。 [[论文](https://aclanthology.org/2023.ccl-1.31/)]
 - [*Computers in Biology and Medicine*] **Research on named entity recognition of Traditional Chinese Medicine chest discomfort cases incorporating domain vocabulary features** 胸痹医案研究区分证候、症状、病因病机、治法、用药和方剂六类实体。模型引入可更新词典后，作者报告测试集 F1 为 92.59%，验证集为 93.23%。 [[DOI](https://doi.org/10.1016/j.compbiomed.2023.107466)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37742417/)]
 
 </details>

@@ -2,20 +2,20 @@
 
 [中文](README.md) · English ｜ [TCMLM](https://tcmlm.cn/en/) · [Browse guides](https://tcmlm.cn/en/topics/#guides) · [Start here](wiki/Getting-Started_EN.md) · [Search](https://tcmlm.cn/catalog/?lang=en) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**7,530 entries** · Updated 2027-01-01 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**7,585 entries** · Updated 2027-01-01 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 3087](wiki/Papers_EN.md) · [Surveys 398](wiki/Surveys_EN.md) · [With code 84](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/?lang=en) |
+| **Research** | [Papers and tools 3109](wiki/Papers_EN.md) · [Surveys 400](wiki/Surveys_EN.md) · [With code 85](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/?lang=en) |
 | **Check studies** | [Registrations and papers](wiki/ClinicalStudies_EN.md) | [Compare samples and dates](https://tcmlm.cn/en/topics/study-registrations/) |
 | **Datasets** | [All datasets 795](wiki/Datasets_EN.md) · [Versions and access 795](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/?lang=en) |
 | **Models** | [Models and products 196](wiki/Models_EN.md) · [TCM checkpoints 97](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/?lang=en) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks_EN.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks_EN.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/?lang=en) |
 | **People** | [By region and institution 808](wiki/People_EN.md) · [Experts and standards](wiki/Expert_EN.md) | [Browse](https://tcmlm.cn/people/?lang=en) |
 | **Learn** | [Courses 227](wiki/Courses_EN.md) · [Getting started](wiki/Getting-Started_EN.md) | [Browse](https://tcmlm.cn/materials/?lang=en) |
-| **Updates** | [Patents 1152](wiki/Patents_EN.md) · [News 162](wiki/News_EN.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
+| **Updates** | [Patents 1174](wiki/Patents_EN.md) · [News 162](wiki/News_EN.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
-**Topics** · [Agents 49](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 324](wiki/Topics.md#catalog-topic-2) · [Pulse signals 98](wiki/Topics.md#catalog-topic-3) · [Acupuncture 336](wiki/Topics.md#catalog-topic-4) · [Safety 103](wiki/Topics.md#catalog-topic-5)
+**Topics** · [Agents 50](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 330](wiki/Topics.md#catalog-topic-2) · [Pulse signals 99](wiki/Topics.md#catalog-topic-3) · [Acupuncture 339](wiki/Topics.md#catalog-topic-4) · [Safety 103](wiki/Topics.md#catalog-topic-5)
 
 Check citations and primary links here. [TCMLM](https://tcmlm.cn/en/) adds bilingual guides, links papers to models and compares dataset versions. The two collections update separately. Some details require sign-in.
 
@@ -27,7 +27,7 @@ Check citations and primary links here. [TCMLM](https://tcmlm.cn/en/) adds bilin
 
 Yang Tan et al. · *Computers in Biology and Medicine* · 2024 · 172, 108290
 
-The team continued pretraining Baichuan-7B on Chinese medicine books and then fine-tuned it on medical instructions. The paper reports better results than several Chinese dialogue models on a real-world medical dialogue dataset.
+MedChatZH builds on Baichuan-7B through continued training on Chinese medicine books and instruction tuning on general and medical dialogue. Model weights and dialogue data have separate releases.
 
 [Read the paper and file guide](https://tcmlm.cn/en/topics/medchatzh/) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/38503097/) · [BibTeX](data/citations/medchatzh.bib) · [RIS](data/citations/medchatzh.ris) · [Code](https://github.com/tyang816/MedChatZH) · [Dialogue data](https://huggingface.co/datasets/tyang816/MedChatZH) · [Weights](https://huggingface.co/tyang816/MedChatZH) · [Replication guide](data/research/2026-12-27-medchatzh.md#english) · [Citing papers](data/research/2026-12-27-medchatzh.md#find-citing-papers-by-topic) · [Model record (sign-in)](https://tcmlm.cn/items/medchatzh/)
 
@@ -183,7 +183,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 | **Baize-TCM-LLM** | 2025 | Institute of Chinese Materia Medica | Baize combines Qwen3-based TCM dialo… | [Weights](https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model) · [Data](https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3) |
 | **BianCang** | 2025 | Qilu University of Technology | BianCang offers six releases. Select… | [Paper](https://arxiv.org/abs/2411.11027) · [Weights](https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-7B-Instruct) · [Code](https://github.com/QLU-NLP/BianCang) |
 | **ShizhenGPT** | 2025 | The Chinese University of Hong Kong | MM | [Published](https://aclanthology.org/2026.findings-emnlp.2037/) · [Preprint](https://arxiv.org/abs/2508.14706) · [Weights](https://huggingface.co/FreedomIntelligence/ShizhenGPT-7B-Omni) · [Code](https://github.com/FreedomIntelligence/ShizhenGPT) · [Pretraining data](https://huggingface.co/datasets/FreedomIntelligence/TCM-Pretrain-Data-ShizhenGPT) · [SFT data](https://huggingface.co/datasets/FreedomIntelligence/TCM-Instruction-Tuning-ShizhenGPT) |
-| **MedChatZH** | 2024 | East China University of Science and Technology | The team continued pretraining Baich… | [Paper](https://doi.org/10.1016/j.compbiomed.2024.108290) · [Code](https://github.com/tyang816/MedChatZH) · [Weights](https://huggingface.co/tyang816/MedChatZH) · [Data](https://huggingface.co/datasets/tyang816/MedChatZH) |
+| **MedChatZH** | 2024 | East China University of Science and Technology | MedChatZH builds on Baichuan-7B thro… | [Paper](https://doi.org/10.1016/j.compbiomed.2024.108290) · [Code](https://github.com/tyang816/MedChatZH) · [Weights](https://huggingface.co/tyang816/MedChatZH) · [Data](https://huggingface.co/datasets/tyang816/MedChatZH) |
 | **Lingdan** | 2024 | Beijing Jiaotong University | Lingdan studies TCM knowledge encodi… | [Paper](https://doi.org/10.1093/jamia/ocae087) · [Weights](https://huggingface.co/TCMLLM/Lingdan-13B-Base) · [Code](https://github.com/TCMAI-BJTU/LingdanLLM) |
 | **仲景（CMtMedQA 线，Yang et al.）** | 2024 | — | Chinese medical dialogue project bas… | [Paper](https://doi.org/10.1609/aaai.v38i17.29907) · [Weights](https://huggingface.co/Suprit/Zhongjing-LLaMA-base) · [Code](https://github.com/SupritYoung/Zhongjing) · [Data](https://huggingface.co/datasets/Suprit/CMtMedQA) |
 | **TCMChat** | 2024 | — | TCMChat studies herbal knowledge que… | [Paper](https://doi.org/10.1016/j.phrs.2024.107530) · [Weights](https://huggingface.co/ZJUFanLab/TCMChat-600k) · [Code](https://github.com/ZJUFanLab/TCMChat) · [Data](https://huggingface.co/datasets/ZJUFanLab/TCMChat-dataset-600k) |
@@ -223,6 +223,8 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - [*Chinese Medicine*] **XuanHuGPT** XuanHuGPT fine-tunes ChatGLM2-6B with LoRA or P-Tuning v2 on 100,000 examples including ShenNong questions and answers. [Hebei North University] [[DOI](https://doi.org/10.1186/s13020-025-01200-3)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41291896/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12648848/)]
 - [*Chinese Medicine*] **TCM-DS** TCM-DS combines low-rank tuning and retrieval. The methods identify DeepSeek-LLM-7B and the abstract names DeepSeek R1. Check the checkpoint before replication. [Macau University of Science and Technology] [[DOI](https://doi.org/10.1186/s13020-025-01249-0)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41243110/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12621383/)] [[Link](https://doi.org/10.6084/m9.figshare.30633005.v1)] [[Link](https://doi.org/10.6084/m9.figshare.c.8150720.v1)]
 - [*Expert Systems with Applications*] **Qibo** The team used continued pretraining and supervised fine-tuning to develop Qibo and created Qibo-Benchmark to test question answering and other language tasks in Chinese medicine. [Tianjin University, Tianjin University of Traditional Chinese Medicine] [[Published](https://doi.org/10.1016/j.eswa.2025.127672)] [[Paper](https://arxiv.org/abs/2403.16056)] [[DOI](https://doi.org/10.1016/j.eswa.2025.127672)] [[Journal page](https://www.sciencedirect.com/science/article/pii/S0957417425012941)]
+- [*arXiv*] **DoPI** DoPI uses one model to guide follow-up questions and a Sunsimiao-based component to classify each case. The paper assesses their interaction in simulated dialogue. [Tianjin University, The Chinese University of Hong Kong et al.] [[Paper](https://arxiv.org/abs/2507.04877)] [[Link](https://doi.org/10.48550/arxiv.2507.04877)] [[1](https://arxiv.org/abs/2507.04877v1)] [[1  PDF](https://arxiv.org/pdf/2507.04877v1)]
+- [*arXiv*] **RACE-Align** RACE-Align builds paired responses from ShenNong questions and tunes Qwen3-1.7B on those preferences. The authors compare automatic scores with blinded human judgments. [ShanghaiTech University, Henan University, Liaoning University of Traditional Chinese Medicine] [[arXiv](https://arxiv.org/abs/2506.02726)] [[Link](https://doi.org/10.48550/arxiv.2506.02726)] [[1](https://arxiv.org/abs/2506.02726v1)] [[1  PDF](https://arxiv.org/pdf/2506.02726v1)]
 - [*Applied Sciences*] **Gen-SynDi** A Korean team designed 28 virtual fatigue cases to practice history taking, syndrome differentiation and disease diagnosis. [College of Korean Medicine, Wonkwang University, Iksan 54538, Republic of Korea, College of Korean Medicine, Woosuk University, Jeon-Ju 54987, Republic of Korea, Dongje Medical Co., Ltd., Daegu 42187, Republic of Korea, College of Medicine, Yeungnam University, Daegu 42415, Republic of Korea] [[DOI](https://doi.org/10.3390/app15094862)]
 - [*Computers in Biology and Medicine*] **TCM-KLLaMA** KG-fused LLM for intelligent TCM formula generation. PubMed 40056842 lists Zhejiang Gongshang University and Hangzhou First People's Hospital (Westlake University School of Medicin… [Zhejiang Gongshang University, Hangzhou First People's Hospital, Westlake University School of Medicine] [[DOI](https://doi.org/10.1016/j.compbiomed.2025.109887)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/40056842)] [[Europe PMC](https://europepmc.org/article/MED/40056842)]
 - **Xinhuo Zhongguoyao** Beijing University of Chinese Medicine describes Xinhuo Zhongguoyao as an education and research service. University notices distinguish classroom uses from the service filing. [Beijing University of Chinese Medicine, iFLYTEK, China Press of Traditional Chinese Medicine] [[Website](https://www.bucm.edu.cn/xwgl/6762cbff37ae4939829bbd3efae96225.htm)] [[Website](https://www.bucm.edu.cn/bzyyw/1c0b0fe535764fcc886c87b560caa0ee.htm)] [[News](https://www.beijing.gov.cn/fuwu/lqfw/gggs/202604/t20260423_4605343.html)]
@@ -236,10 +238,8 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 - **Yiyin model for Chinese medical classics** The Yiyin model from Zhongyi Online draws on Chinese medical classics and traditional formulas. A report on the project describes use at primary care facilities in Song County. [Zhongyi Online, Zhongyuan Pharmaceutical Valley] [[News](https://www.cntcm.com.cn/content/202509/17/c284139.html)]
 - **Rendu Suwen** Transn’s announcement uses Rendu Suwen, while its product page uses Transn Suwen. Both describe an interactive medical history workflow and services for different users. [Transn] [[Release](https://www.transn.com/mobile/about_us/consult/article/1924766101036437505)] [[Product](https://www.transn.com/ai/suwen)] [[Website](https://www.transn.com/about_us/consult/article/1965645664716955649)]
 - **Hengqin-R1** Guangzhou University of Chinese Medicine reports that the Guangdong laboratory built three agents on Hengqin-R1 for Chinese medicine, Western medicine and combined medication revie… [Guangdong Laboratory of Chinese Medicine (Hengqin Laboratory)] [[Website](https://www.gzucm.edu.cn/info/1621/109561.htm)] [[Website](https://www.hengqin.gov.cn/macao_zh_hans/hzqgl/dtyw/dtxx/content/post_3807664.html)]
-- [*arXiv*] **RACE-Align** RACE-Align: retrieval-augmented, CoT-style DPO alignment of a compact Qwen3-1.7B for TCM reasoning. [ShanghaiTech University, Henan University, Liaoning University of Traditional Chinese Medicine] [[arXiv](https://arxiv.org/abs/2506.02726)]
 - [*IEEE ICIP 2025*] **MCM** Multi-agent collaborative multimodal TCM diagnosis framework (IEEE ICIP 2025). [Shanghai Computer Software Technology Development Center] [[Code](https://github.com/JerryMazeyu/MCM)] [[Published](https://doi.org/10.1109/icip55913.2025.11084334)]
 - [*arXiv*] **Ladder-base (GRPO-TCM)** First GRPO reinforcement-learning-aligned TCM LLM, from the TCM-Ladder team. arXiv PDF authors at University of Missouri and Shanghai University of TCM et al. [University of Missouri, Shanghai University of Traditional Chinese Medicine et al.] [[Paper](https://arxiv.org/abs/2510.17402)]
-- [*arXiv*] **DoPI** Proactive inquiry system combining guidance and expert models; DoPI-7B achieves 84.68% final diagnostic accuracy in the paper's simulated-consultation evaluation. [Tianjin University, The Chinese University of Hong Kong et al.] [[Paper](https://arxiv.org/abs/2507.04877)]
 - [*IEEE BIBM 2025*] **ChatGLM-FGIDs-TCM** Knowledge-fused ChatGLM clinical decision-support model for functional gastrointestinal disorders (FGIDs). [CAMS / Peking Union Medical College] [[DOI](https://doi.org/10.1109/BIBM66473.2025.11356283)]
 - [*arXiv*] **BenCao** Instruction-aligned multimodal TCM assistant (ChatGPT/GPTs Store) with tongue APIs and knowledge bases (distinct from HuaTuo/BenCao). [University of Missouri, Shanghai University of Traditional Chinese Medicine et al.] [[Paper](https://arxiv.org/abs/2510.17415)]
 
@@ -454,17 +454,17 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 3087 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 3109 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
 
 - **Agents** (30)
 - **Multimodal** (185)
-- **RAG / knowledge graphs** (146)
-- **Prescription** (293)
+- **RAG / knowledge graphs** (148)
+- **Prescription** (295)
 - **Extraction / PLM** (35)
-- **Evaluation** (209)
+- **Evaluation** (215)
 - **Platforms / tools** (55)
-- **Other methods** (702)
-- **Before LLMs** (1432)
+- **Other methods** (706)
+- **Before LLMs** (1440)
 
 
 </details>
@@ -486,7 +486,7 @@ Full list of 795 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wik
 <summary>Surveys</summary>
 
 
-Full list of 398 surveys is on [Wiki · Surveys](wiki/Surveys_EN.md). The five latest entries follow.
+Full list of 400 surveys is on [Wiki · Surveys](wiki/Surveys_EN.md). The five latest entries follow.
 
 - [*Spectrochim Acta A Mol Biomol Spectrosc*] **Machine learning algorithms empower traditional Chinese medicine: Breakthrough approaches from chemical component analysis to pharmacological mechanism research** This review compares machine learning for compound identification, processing analysis and mechanism studies, drawing on work published from 2022 through 2026. [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42830003/)] [[Europe PMC](https://europepmc.org/article/MED/42830003)] [[DOI](https://doi.org/10.1016/j.saa.2026.128859)]
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Natural product research (2026.12.19) TCM review: Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease. [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]
@@ -585,18 +585,18 @@ Start with a task. Compare how universities teach language models, how a clinica
 <summary>Expert references</summary>
 
 
-[Browse 714 references](wiki/Expert_EN.md) by topic, including terminology, devices, herbal materials, testing, pharmacopoeias, historical texts and projects. Relevant news items link to their existing records.
+[Browse 723 references](wiki/Expert_EN.md) by topic, including terminology, devices, herbal materials, testing, pharmacopoeias, historical texts and projects. Relevant news items link to their existing records.
 
 | Category | Count |
 | --- | ---: |
 | Clinical norms | 28 |
-| Standards | 392 |
+| Standards | 399 |
 | Pharmacopoeia & quality | 38 |
 | Insurance & drug lists | 7 |
 | Classic formulas & preparations | 7 |
 | Ancient texts & cases | 30 |
 | Inheritance & talent | 19 |
-| Research & programs | 159 |
+| Research & programs | 161 |
 | Ethnic medicine & international | 27 |
 | Materia medica & industry | 7 |
 
@@ -608,7 +608,7 @@ Start with a task. Compare how universities teach language models, how a clinica
 <summary>Patents</summary>
 
 
-[Browse 1152 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
+[Browse 1174 patent records and family links](wiki/Patents_EN.md) covering language models, consultations, prescriptions, tongue imaging and pulse sensing. The five latest records appear below.
 
 - [*CN123299704A*] **基于超图与多视图融合的中药推荐方法及系统** The proposal combines symptom co-occurrence, herb co-occurrence and links between the two. It was filed on 10 October 2026 and published on 15 December in family 102385543. Family 102385543 [[Publication](https://patents.google.com/patent/CN123299704A/zh)] [[Link](https://eureka.patsnap.com/patent/CN123299704A)]
 - [*CN123277786A*] **一种基于证候锚点与药理靶点的中药组方筛选方法及系统** The proposal organizes pattern features and herb attributes to compare candidate combinations and trace their selection. Family 102363531 [[Publication](https://patents.google.com/patent/CN123277786A/zh)] [[Patent family](https://patents.google.com/patent/CN123277786A/en)]

@@ -4,7 +4,7 @@
 
 中文 · [English](Expert_EN.md)
 
-705 份专业资料，另附 9 条已收录的相关新闻。
+714 份专业资料，另附 9 条已收录的相关新闻。
 
 [按研究设计与入组人数查登记和关联论文](ClinicalStudies.md)
 
@@ -49,9 +49,9 @@
 
 ## 标准
 
-392 条。
+399 条。
 
-[术语、编码与信息模型 (43)](#standards-data) · [诊断、针灸与器具 (36)](#standards-devices) · [药材、种苗与加工品 (68)](#standards-materials) · [检测、生产与流通 (29)](#standards-quality) · [其他标准与指南 (216)](#standards-other)
+[术语、编码与信息模型 (43)](#standards-data) · [诊断、针灸与器具 (36)](#standards-devices) · [药材、种苗与加工品 (68)](#standards-materials) · [检测、生产与流通 (29)](#standards-quality) · [其他标准与指南 (223)](#standards-other)
 
 ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso_deliverables_metadata](https://www.iso.org/open-data.html#iso_deliverables_metadata) 整理，采用 [ODC-By 1.0](https://opendatacommons.org/licenses/by/1-0/)。标准正文的获取和使用条件请查各出版页。
 
@@ -268,13 +268,17 @@ ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso
 - **GB/T 33414-2026 穴位贴敷用药规范** (2026) — 推荐性国家标准《穴位贴敷用药规范》（GB/T 33414-2026），2026年3月31日发布、2026年10月1日实施，主管部门与归口为国家中医药局。全国标准信息公共服务平台标准详情页可核验标准号、中英文名称、状态与日期。 [[国家标准信息公共服务平台](https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6301701FEE180E9FB749CB74DB75D0BB)]
 - **GB/T 20348-2026 中医基础理论术语** (2026) — 2026 年 7 月实施，替代 GB/T 20348-2006。用旧版术语标注的语料应保留原版号，以便回查概念差异。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=CD9F14D738093AED0C76FE33A1ACB702)] [[标准详情](https://std.samr.gov.cn//gb/search/gbDetailed?id=4E64ADE731018554E06397BE0A0AB633)]
 - **GB/Z 112-2026 中医药 中西医结合临床术语系统分类框架** (2026) — 国家标准化指导性技术文件。用于参考中西医结合临床术语的类别设置，具体词义和对应关系仍须逐项核对。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=FD1825357CDE255B6247162D58D2D4A4)] [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=48438D1A4CEA5363E06397BE0A0AD12F)]
+- **韩国药典外韩药（生药）标准集（2024 年修订英译本）** (2026) — 用英文字母或韩文索引查药材与制剂，再按印刷页翻到三册正文。英译本收至 2024 年修订，麝香等品种另见 2026 年韩文公告。 [[英文版及九个分册](https://www.mfds.go.kr/eng/brd/m_27/view.do?seq=71888)] [[2024 年韩文依据](https://www.law.go.kr/admRulLsInfoP.do?admRulSeq=2100000251420)] [[后续韩文修订](https://www.law.go.kr/admRulLsInfoP.do?admRulSeq=2100000285740)]
+- **韩国药典外韩药（生药）标准修订公告（2026 年第 68 号）** (2026) — 核对麝香纯度检查的术语和十项制剂标准的变化。第 3 页列出实施日及适用范围，第 4 页起对照麝香条文。 [[食药处第 68 号公告](https://www.mfds.go.kr/brd/m_207/view.do?seq=15197)] [[韩文施行版本](https://www.law.go.kr/admRulLsInfoP.do?admRulSeq=2100000285740)] [[前版](https://www.law.go.kr/admRulLsInfoP.do?admRulSeq=2100000251420)]
 - **澳大利亚中医远程服务问答** (2026) — 远程问诊与面诊时使用语音转文字有什么区别？还可按问题查看服务范围和跨境场景。 [[中医远程服务问答](https://www.chinesemedicineboard.gov.au/Codes-Guidelines/FAQ/FAQs-for-Chinese-medicine-practitioners-who-provide-virtual-care)] [[规范目录](https://www.chinesemedicineboard.gov.au/codes-guidelines.aspx)] [[跨专业指引](https://www.ahpra.gov.au/Resources/Information-for-practitioners-who-provide-virtual-care.aspx)]
 - **澳大利亚中医执业者电子健康档案系统使用指引** (2026) — 介绍中医执业者使用澳大利亚电子健康档案系统所需的个人执业标识和机构授权，以及查阅病历的用途限制。 [[使用指引](https://www.chinesemedicineboard.gov.au/Codes-Guidelines/FAQ/My-Health-Record)] [[第 38 期简报](https://www.chinesemedicineboard.gov.au/News/Newsletters/December-2026)]
 - **新西兰中医执业人工智能使用指南（2026 年 12 月修订）** (2026) — 中医问诊用了人工智能转写，谁来检查记录？第 3–4 页讨论转写和翻译，第 5 页讲工具选择，第 6 页列出使用前的八个问题。 [[政策与指南](https://www.chinesemedicinecouncil.org.nz/Public/Practitioners/Council-policies-and-guidelines.aspx)] [[执业标准](https://www.chinesemedicinecouncil.org.nz/Public/Public/Practitioners/Practice-Standards.aspx)] [[修订公告](https://www.chinesemedicinecouncil.org.nz/Public/Public/News.aspx)]
+- **国际疾病分类第十一版传统医学编码日语指南** (2026) — 查国际疾病分类第十一版的传统医学第一模块，可先读《ICDのABC》第 8、21 页。日语参考指南第 225 页讲电子病历与辅助编码，第 273 页解释如何区分同名术语。 [[厚生劳动省原书和入门读物](https://www.mhlw.go.jp/stf/toukei/goriyou/sippei.html)]
 - **加拿大卑诗省病历记录专业标准问答** (2026) — 第 2 页讨论谁来提供中医和针灸病历的认证译本。第 3 页讲多人共用病历时的阅读权限，第 5 页讲数字签名与存储。 [[专业标准与配套问答](https://cchpbc.ca/for-professionals/)] [[实施公告](https://cchpbc.ca/introducing-new-professional-standards-and-clinical-practice-standards-in-force-on-april-1-2026/)]
 - **加拿大卑诗省病历记录专业标准** (2026) — 第 3 页讲纸质和电子病历，第 4 页说明怎样签署记录，并单列中医和针灸病历的英文译本要求。 [[专业标准与配套问答](https://cchpbc.ca/for-professionals/)] [[实施公告](https://cchpbc.ca/introducing-new-professional-standards-and-clinical-practice-standards-in-force-on-april-1-2026/)]
 - **加拿大卑诗省中医与针灸监管问答（2026 年 4 月版）** (2026) — 五个问题介绍卑诗省中医与针灸监管。第 2 页讲中药复方和执业范围，第 3 页解释加拿大卫生部在天然健康产品监管中的角色。 [[省政府中医及针灸专题](https://www2.gov.bc.ca/gov/content/health/practitioner-professional-resources/professional-regulation/traditional-chinese-medicine-and-acupuncture)] [[引用问答的执业范围说明](https://cchpbc.ca/for-professionals/)]
 - **加拿大卑诗省中医与针灸执业范围说明** (2026) — 第 3 页介绍中医与针灸服务的范围，第 5–6 页区分执业类别，并指明中药标签规则在安全手册中的位置。 [[执业范围说明](https://cchpbc.ca/for-professionals/)] [[中药执业说明](https://cchpbc.ca/using-tcm-herbal-therapies-and-natural-health-products-in-practice/)]
+- **《韩国药典》第十三版生药专论与修订公告** (2026) — 附表 4 按韩文名排列，可和第十二版的英文题名对读。查乌梅、草果时，先看公告中的实施日期，再看各自的修订条文。 [[食药处公告和正式附表](https://www.mfds.go.kr/brd/m_207/view.do?seq=15174)] [[国家法令信息中心](https://www.law.go.kr/admRulLsInfoP.do?admRulSeq=2100000281436)] [[第十二版英文资料](https://www.mfds.go.kr/eng/brd/m_18/view.do?seq=71538)]
 - **GB/T 46946-2025 藏医疾病分类与代码** (2025) — 用于核对藏医疾病的分类和代码。中文标准于 2025 年发布，2026 年另有外文版发布报道。 [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=qSfDjIMXgnw%3D&mode=p)] [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=041DB33E009F6134437E4006D6CB67D0&refer=outter)]
 - **GB/T 46940-2025 中医药 中医临床术语系统分类框架** (2025) — 关注临床术语系统如何分类。用于跨库对齐时，可先比较类别边界，再逐词核对。2026 年 4 月实施。 [[国家标准](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=422C459E72161A195B68B2DAF45EC791)] [[标准详情](https://std.samr.gov.cn/gb/search/gbDetailed?id=473EBB99D72A455EE06397BE0A0ABB9A)]
 - **T/CIATCM 143—2025 中医药科技成果转化评价技术规范** (2025) — 中医药研究成果准备转化时，可按评价目标、方法和流程整理需要说明的材料。 [[国家标准馆](https://ndls.cnis.ac.cn/standard/detail/37925d568e85c39139ea2a92156c4b7d)]
@@ -325,9 +329,11 @@ ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso
 - **GB/T 44036-2024 中药饮片自动调剂系统技术规范** (2024) — 规定对象是饮片自动调剂系统。2024 年 5 月 28 日发布，12 月 1 日实施，归口单位为全国中药标准化技术委员会。 [[国家标准目录](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=60361410C589F6932A9A07D4B7F168F1)] [[标准信息平台](https://std.samr.gov.cn/gb/search/gbDetailedCNF?id=19B8508AED974286E06397BE0A0A616D)]
 - **香港医健通中医系统过敏记录字段规范（附件 A-XXVI）** (2024) — 第 3–6 页分列过敏原类别、药品或物质的术语表、过敏判断的确定程度和反应类型。 [[附件 A-XXVI 所在目录](https://www.ehealth.gov.hk/tc/healthcare-provider-and-professional/resources/information-standards/information-standard-document.html)] [[英文目录](https://www.ehealth.gov.hk/en/healthcare-provider-and-professional/resources/information-standards/information-standard-document.html?print=1)] [[版权说明](https://www.ehealth.gov.hk/en/important-notices/index.html)]
 - **香港医健通中医系统药物不良反应字段规范（附件 A-XXV）** (2024) — 第 2 页说明不良反应记录要填哪些字段，第 3 页列疑似相关药物的术语系统，第 4 页列反应严重程度的代码。 [[附件 A-XXV 所在目录](https://www.ehealth.gov.hk/tc/healthcare-provider-and-professional/resources/information-standards/information-standard-document.html)] [[英文目录](https://www.ehealth.gov.hk/en/healthcare-provider-and-professional/resources/information-standards/information-standard-document.html?print=1)] [[版权说明](https://www.ehealth.gov.hk/en/important-notices/index.html)]
+- **韩国药典外韩药（生药）标准修订公告（2024 年第 85 号）** (2024) — 查第 2 部制剂专论和生药试验法的修改。第 6 个文件页右半页开始列出新旧条文，左半页是生效日期。 [[食药处第 85 号公告](https://www.mfds.go.kr/brd/m_207/view.do?seq=15038)] [[韩文施行版本](https://www.law.go.kr/admRulLsInfoP.do?admRulSeq=2100000251420)] [[英文分册](https://www.mfds.go.kr/eng/brd/m_27/view.do?seq=71888)]
 - **澳大利亚医疗人工智能执业责任指南** (2024) — 通用医疗案例展示了人工智能转写问诊时擅自添加诊断的风险。澳大利亚中医管理局和新西兰中医管理局都引用了这份医疗行业指南。 [[医疗人工智能指南](https://www.ahpra.gov.au/Resources/Artificial-Intelligence-in-healthcare.aspx)] [[人工智能案例](https://www.ahpra.gov.au/Resources/Artificial-Intelligence-in-healthcare/Case-studies)] [[术语与背景](https://www.ahpra.gov.au/Resources/Artificial-Intelligence-in-healthcare/Further-information-about-AI.aspx)] [[中医管理局简报](https://www.chinesemedicineboard.gov.au/News/Newsletters/November-2024.aspx)] [[新西兰中医指南](https://www.chinesemedicinecouncil.org.nz/Public/Practitioners/Council-policies-and-guidelines.aspx)]
 - **国家二级公立中医医院绩效考核操作手册（2024版）** (2024) — 第 47 至 49 页解释二级中医医院的电子病历分级。第 16 至 18 页展示如何从病案首页费用项目统计中药饮片和院内制剂的使用情况。 [[湖南省中医药局附件 10](https://tcm.hunan.gov.cn/tcm/bsfw/ggfw/xzfq/202401/t20240104_32618733.html)]
 - **国家三级公立中医医院绩效考核操作手册（2024版）** (2024) — 第 88 至 90 页解释三级中医医院怎样按功能、使用范围和数据质量评价电子病历。第 21 至 23 页示范如何用病案首页计算出院患者中药饮片使用率。 [[湖南省中医药局附件 9](https://tcm.hunan.gov.cn/tcm/bsfw/ggfw/xzfq/202401/t20240104_32618733.html)]
+- **《韩国药典》第十二版英文版生药专论与索引** (2024) — 按英文药名查第 2 部开头的 179 条生药及制剂专论。第 08 册可查英文和韩文索引，黄芪等条目可直接翻到正文。 [[食药处英文版](https://www.mfds.go.kr/eng/brd/m_18/view.do?seq=71538)] [[第十三版公告](https://www.mfds.go.kr/brd/m_207/view.do?seq=15174)] [[药典外标准集](https://www.mfds.go.kr/eng/brd/m_27/view.do?seq=71888)]
 - **WS/T 364.12—2023 卫生健康信息数据元值域代码 第12部分：计划与干预** (2023) — 第 4 页列中药使用情况的代码。第 25 页和第 27 页分别列中医药保健指导和健康管理服务代码，便于辨别两种记录。 [[卫健委原件](https://www.nhc.gov.cn/fzs/c100048/202310/16a32e2b1c0b42e99480b945ef10c0dc/files/1733821985886_87475.pdf)] [[发布通告](https://wsbz.nhc.gov.cn/wsbzw/article/7/2023/10/409002818aac250b018b5f46522b001f.html)]
 - **WS/T 364.10—2023 卫生健康信息数据元值域代码 第10部分：医学诊断** (2023) — 第 6 页表 5 列出九种中医体质及“其他”的两位代码。可据此核对体质分类字段中的数值和中文名称是否对应。 [[卫健委原件](https://www.nhc.gov.cn/fzs/c100048/202310/16a32e2b1c0b42e99480b945ef10c0dc/files/1733821986220_57440.pdf)] [[发布通告](https://wsbz.nhc.gov.cn/wsbzw/article/7/2023/10/409002818aac250b018b5f46522b001f.html)]
 - **WS/T 363.6—2023 卫生健康信息数据元目录 第6部分：主诉与症状** (2023) — 第 28 页用一个数值字段记录中医体质辨识得分。要查体质类型和判定结果，可接着看同系列的医学诊断分册。 [[卫健委原件](https://www.nhc.gov.cn/fzs/c100048/202310/16a32e2b1c0b42e99480b945ef10c0dc/files/1733821986813_74043.pdf)] [[发布通告](https://wsbz.nhc.gov.cn/wsbzw/article/7/2023/10/409002818aac250b018b5f46522b001f.html)]
@@ -464,6 +470,7 @@ ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso
 - **世界卫生组织推拿培训基准（2010 年版）** (2010) — 早期推拿培训文件可作为历史参照。比较课程时，记录所用版本，再核对后续文件对培训对象和内容的划分。 [[馆藏](https://iris.who.int/handle/10665/44358)] [[出版页](https://www.who.int/publications/i/item/9789241599689)]
 - **世界卫生组织中医培训基准（2010 年版）** (2010) — 这份文件分别讨论中医从业者、中药调配人员和流通人员的培训。设计知识问答时，可先按岗位筛选题目。 [[馆藏](https://iris.who.int/handle/10665/44353)] [[出版页](https://qualityhealthservices.who.int/quality-toolkit/qt-catalog-item/benchmarks-for-training-in-traditional-complementary-and-alternative-medicine-benchmarks-for-training-in-traditional-chinese-medicine)]
 - **日本汉方处方名罗马字写法（第 1.0 版）** (2005) — PDF 第 8 页起按汉字、片假名和罗马字对照方名。主表列 210 方，末页附表再列 18 方。 [[学会原文目录](https://www.jsom.or.jp/magazine/standard.html)] [[结构写法](https://www.jsom.or.jp/magazine/notation.html)]
+- **世界卫生组织西太平洋地区传统医学教育质量保障指南** (2005) — 了解传统医学院校怎样评估数字教学。第 50 页讲信息技术政策，第 67 页列出评估问题。第 31、32 页介绍课程资料库和实地访视的用途。 [[世界卫生组织出版页](https://www.who.int/publications/i/item/9290611995)] [[机构库原书](https://iris.who.int/handle/10665/207491)]
 - **世界卫生组织草药安全监测指南** (2004) — 这份 2004 年指南讨论怎样在药物警戒系统中记录草药产品、收集报告并开展调查。 [[出版页](https://www.who.int/publications/i/item/9241592214)]
 - **世界卫生组织传统、补充和替代医学公众信息编写指南** (2004) — 编写公众读物时，可查怎样介绍疗法的用途、风险和信息来源。 [[馆藏](https://iris.who.int/handle/10665/42957)] [[出版页](https://www.who.int/publications/i/item/9241591706)]
 - **世界卫生组织针灸基础培训与安全指南（1999 年版）** (1999) — 按学员背景对照早期针灸课程，再看后续培训基准怎样调整要求。 [[馆藏](https://iris.who.int/handle/10665/66007)] [[培训基准说明](https://www.who.int/publications/i/item/9789240017962)]
@@ -612,7 +619,7 @@ ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso
 
 ## 科研与项目
 
-159 条。
+161 条。
 
 - **国际传统医学临床试验注册平台（ITMCTR）** (2026) — 国际传统医学临床试验注册平台（ITMCTR）为世界卫生组织国际临床试验注册平台（ICTRP）一级注册机构，承接传统医学领域临床试验注册与检索。官网可核验机构定位、注册入口与公告。核验日期记为2026-12-12。 [[官网](https://itmctr.ccebtcm.org.cn/)]
 - [NCT07985380](https://clinicaltrials.gov/study/NCT07985380) · **用中西医信息预测溃疡性结肠炎病变范围** (2026) · 实际 704
@@ -730,6 +737,7 @@ ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso
 - [NCT04747288](https://clinicaltrials.gov/study/NCT04747288) · **干眼与自身免疫病的证候和舌象观察** (2021) · 预计 1,800
 - [NCT04717661](https://clinicaltrials.gov/study/NCT04717661) · **早孕人群桡动脉声音信号研究** (2021) · 预计 152
 - [NCT04708743](https://clinicaltrials.gov/study/NCT04708743) · **中国医药大学的慢性肾病舌象研究** (2021) · 预计 400
+- **千叶大学的舌面多维成像研究** (2021) — 千叶大学把光谱、舌面形状和时间变化放在一起测量。第 1 页介绍用模型评估测量精度的方法，第 4 页可接着查舌苔、舌体与舌下静脉的图像研究。 [[KAKEN 项目](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-19K12817/)] [[结题报告](https://kaken.nii.ac.jp/ja/report/KAKENHI-PROJECT-19K12817/19K12817seika/)] [[研究资料使用条件](https://support.nii.ac.jp/ja/kaken/about/terms)]
 - [NCT04675424](https://clinicaltrials.gov/study/NCT04675424) · **重症监护中的脉象分析** (2020) · 实际 45
 - [NCT04661605](https://clinicaltrials.gov/study/NCT04661605) · **用循环神经网络分析滑脉波形** (2020) · 预计 80
 - [NCT04559958](https://clinicaltrials.gov/study/NCT04559958) · **长庚医院的慢性肾病自动舌诊研究** (2020) · 实际 120
@@ -753,6 +761,7 @@ ISO 题录依据 [ISO 开放数据](https://www.iso.org/open-data.html) 的 [iso
 - [NCT03187782](https://clinicaltrials.gov/study/NCT03187782) · **痛经期间的桡动脉脉波测量** (2017) · 实际 15
 - [NCT03169504](https://clinicaltrials.gov/study/NCT03169504) · **慢阻肺针灸研究中的步行距离** (2017) · 预计 150
 - [NCT03091634](https://clinicaltrials.gov/study/NCT03091634) · **气滞血瘀证的多中心安慰剂对照研究** (2017) · 实际 120
+- **北里大学舌象数据库项目的图像采集与舌色量化** (2017) — 北里大学研究怎样在拍摄时还原舌色，再用图像分析量化舌象。第 3、4 页列出舌色分类和舌体分割论文。公开材料是项目报告，未提供受试者照片库。 [[KAKEN 项目](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-26860420/)] [[结题报告](https://kaken.nii.ac.jp/ja/report/KAKENHI-PROJECT-26860420/26860420seika/)] [[研究资料使用条件](https://support.nii.ac.jp/ja/kaken/about/terms)]
 - [NCT03005301](https://clinicaltrials.gov/study/NCT03005301) · **智能电针仪与颈痛评分** (2016) · 实际 160
 - [NCT02996604](https://clinicaltrials.gov/study/NCT02996604) · **功能性消化不良针灸研究的症状与影像** (2016) · 实际 105
 - [NCT02594397](https://clinicaltrials.gov/study/NCT02594397) · **糖尿病胃轻瘫的针灸研究** (2015) · 预计 210

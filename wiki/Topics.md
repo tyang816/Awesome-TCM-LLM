@@ -8,7 +8,7 @@
 
 <a name="catalog-topic-1"></a>
 
-## 智能体 · Agents（49）
+## 智能体 · Agents（50）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -53,6 +53,7 @@
 | 2025 | 模型 | 固生堂中医大脑 | [原站](<https://www.gstzy.cn/news/detail/10/14125.html>) |
 | 2025 | 模型 | 中医横琴 (Hengqin-R1) | [原站](<https://www.gzucm.edu.cn/info/1621/109561.htm>) |
 | 2025 | 模型 | 众星·长白岐黄 | [来源](<https://www.jlbtc.edu.cn/info/1042/93113.htm>) |
+| 2025 | 研究 | DoPI: Doctor-like Proactive Interrogation LLM for Traditional Chinese Medicine | [DOI](<https://doi.org/10.48550/arxiv.2507.04877>) |
 | 2025 | 研究 | LUMIR: an LLM-driven unified agent framework for multi-task infrared spectroscopy reasoning | [DOI](<https://doi.org/10.1016/j.aca.2025.344857>) |
 | 2025 | 工具 | 仁术AI (RenShu-AI) | [代码](<https://github.com/yanlinPeng-code/RenShu-AI>) |
 | 2025 | 工具 | APUS 医疗问答 MCP 服务 | [代码](<https://github.com/quafulz/apus-medical-mcp-server>) |
@@ -64,7 +65,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 舌像 · Tongue imaging（324）
+## 舌像 · Tongue imaging（330）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -119,6 +120,7 @@
 | 2025 | 数据 | 舌像分割和分类研究资料 | [DOI](<https://doi.org/10.5281/zenodo.15240589>) |
 | 2025 | 数据 | TonguExpert 舌象数据库与在线分析平台 | [原站](<https://www.biosino.org/TonguExpert/index>) |
 | 2025 | 数据 | 模拟舌象特征 · 乳腺癌六种证候分类 | [DOI](<https://doi.org/10.5281/zenodo.17066415>) |
+| 2025 | 研究 | 均匀面光源中医舌诊仪（京械注准20242200580） | [来源](<https://yjj.beijing.gov.cn/yjj/zwgk20/gszl/10888345/9f0d6d04-2.html>) |
 | 2025 | 模型 | AttenUNet 舌体分割 | [来源](<https://huggingface.co/Jiahao123/tongue_segmentation_attenunet>) |
 | 2025 | 研究 | Memory-SAM: Human-Prompt-Free Tongue Segmentation via Retrieval-to-Prompt | [论文](<https://arxiv.org/abs/2510.15849>) · [代码](<https://github.com/jw-chae/memory-sam>) · [数据](<https://huggingface.co/datasets/Mark-CHAE/SM-Tongue-Public-Original512>) |
 | 2025 | 研究 | 基于多元Logistic回归的结直肠癌术后中医证型舌象特征研究 | [DOI](<https://doi.org/10.19879/j.cnki.1005-5304.202501024>) |
@@ -272,12 +274,14 @@
 | 2020 | 研究 | Research about Tongue Image of Traditional Chinese Medicine(TCM) Based on Artificial Intelligence Technology | [DOI](<https://doi.org/10.1109/itoec49072.2020.9141557>) |
 | 2020 | 研究 | Using convolutional neural network for diabetes mellitus diagnosis based on tongue images | [DOI](<https://doi.org/10.1049/joe.2019.1151>) |
 | 2020 | 研究 | Classifying Tongue Images using Deep Transfer Learning | [DOI](<https://doi.org/10.1109/iccia49625.2020.00027>) |
+| 2020 | 研究 | Extraction of tongue coating area from tongue image for automated tongue diagnosis | [来源](<https://www.jergotech.com/issues/index.cgi?page=3>) |
 | 2020 | 研究 | Multi-Task Joint Learning Model for Segmenting and Classifying Tongue Images Using a Deep Neural Network | [DOI](<https://doi.org/10.1109/jbhi.2020.2986376>) |
 | 2020 | 研究 | Tongue diagnosis indices for gastroesophageal reflux disease: A cross-sectional, case-controlled observational study | [DOI](<https://doi.org/10.1097/md.0000000000020471>) |
 | 2020 | 研究 | Tongue features of patients with coronavirus disease 2019: a retrospective cross-sectional study | [DOI](<https://doi.org/10.1016/j.imr.2020.100493>) |
 | 2020 | 研究 | TISNet-Enhanced Fully Convolutional Network with Encoder-Decoder Structure for Tongue Image Segmentation in Traditional Chinese Medicine | [DOI](<https://doi.org/10.1155/2020/6029258>) |
 | 2020 | 研究 | An annotated dataset of tongue images supporting geriatric disease diagnosis | [DOI](<https://doi.org/10.1016/j.dib.2020.106153>) · [数据](<https://doi.org/10.7910/dvn/cojzmq>) |
 | 2020 | 研究 | Grouping attributes zero-shot learning for tongue constitution recognition | [DOI](<https://doi.org/10.1016/j.artmed.2020.101951>) |
+| 2020 | 研究 | Learning-based tongue detection for automatic tongue color diagnosis system | [DOI](<https://doi.org/10.1007/s10015-020-00623-5>) |
 | 2020 | 研究 | TDCCN: A Two-Phase Deep Color Correction Network for Traditional Chinese Medicine Tongue Images | [论文](<https://www.mdpi.com/2076-3417/10/5/1784>) · [DOI](<https://doi.org/10.3390/app10051784>) |
 | 2020 | 研究 | Correlation between tongue body colour, as quantified by machine learning, and clinical indices | [DOI](<https://doi.org/10.1016/j.aimed.2019.01.005>) |
 | 2020 | 研究 | 基于深度学习的舌象智能诊断研究与应用 | [来源](<https://wmzx.shutcm.edu.cn/2024/0119/c1262a158200/page.htm>) |
@@ -293,6 +297,8 @@
 | 2019 | 研究 | Association between tongue coating thickness and ultraviolet fluorescence in patients with functional dyspepsia: A prospective observational study | [DOI](<https://doi.org/10.1097/md.0000000000016106>) |
 | 2019 | 研究 | Metabolomic Markers in Tongue-Coating Samples from Damp Phlegm Pattern Patients of Coronary Heart Disease and Chronic Renal Failure | [DOI](<https://doi.org/10.1155/2019/4106293>) |
 | 2019 | 研究 | Automatic Tongue Image Segmentation For Real-Time Remote Diagnosis | [DOI](<https://doi.org/10.1109/bibm47256.2019.8982947>) |
+| 2019 | 研究 | Pyramid Predictive Attention Network for Medical Image Segmentation | [DOI](<https://doi.org/10.1587/transfun.e102.a.1225>) |
+| 2019 | 研究 | Synergistic attention U-Net for sublingual vein segmentation | [DOI](<https://doi.org/10.1007/s10015-019-00547-9>) |
 | 2019 | 综述 | Advances in automated tongue diagnosis techniques | [DOI](<https://doi.org/10.1016/j.imr.2018.03.001>) |
 | 2018 | 研究 | Tongue diagnosis indices for upper gastrointestinal disorders: Protocol for a cross-sectional, case-controlled observational study | [DOI](<https://doi.org/10.1097/md.0000000000009607>) |
 | 2018 | 研究 | Tongue Image Database Construction Based on the Expert Opinions: Assessment for Individual Agreement and Methods for Expert Selection | [DOI](<https://doi.org/10.1155/2018/8491057>) |
@@ -358,6 +364,7 @@
 | 2011 | 研究 | Regional image analysis of the tongue color spectrum | [DOI](<https://doi.org/10.1007/s11548-010-0492-x>) |
 | 2011 | 研究 | Principal component vector rotation of the tongue color spectrum to predict "Mibyou" (disease-oriented state) | [DOI](<https://doi.org/10.1007/s11548-010-0506-8>) |
 | 2011 | 研究 | Objectified study on tongue images of patients with lung cancer of different syndromes | [DOI](<https://doi.org/10.1007/s11655-011-0702-6>) |
+| 2011 | 工具 | 舌画像撮影・解析システムTIAS | [来源](<https://nlab.tms.chiba-u.jp/research/topic-tias1/>) |
 | 2010 | 研究 | The recognition of the teeth marks of tongue based on the improved level set in TCM | [DOI](<https://doi.org/10.1109/cisp.2010.5647477>) |
 | 2010 | 研究 | Tongue image classification based on Universum SVM | [DOI](<https://doi.org/10.1109/bmei.2010.5640046>) |
 | 2010 | 研究 | An optimized tongue image color correction scheme | [DOI](<https://doi.org/10.1109/titb.2010.2076378>) |
@@ -395,7 +402,7 @@
 
 <a name="catalog-topic-3"></a>
 
-## 脉象 · Pulse signals（98）
+## 脉象 · Pulse signals（99）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -412,6 +419,7 @@
 | 2026 | 综述 | ỨNG DỤNG TRÍ TUỆ NHÂN TẠO TRONG CHẨN ĐOÁN VÀ ĐIỀU TRỊ Y HỌC CỔ TRUYỀN: TỔNG QUAN CHUYÊN ĐỀ | [DOI](<https://doi.org/10.69956/vam.v0i4.178>) |
 | 2026 | 研究 | 上海中医药大学 VR 与大模型脉诊、问诊训练项目 | [来源](<https://tw.shutcm.edu.cn/_t41/2026/1020/c844a176788/page.htm>) |
 | 2025 | 数据 | 血管年龄研究的短时脉搏信号与处理参数 | [DOI](<https://doi.org/10.6084/m9.figshare.28287185.v1>) |
+| 2025 | 研究 | 多通道中医脉诊仪（京械注准20242200576） | [来源](<https://yjj.beijing.gov.cn/yjj/zwgk20/gszl/10888345/9f0d6d04-2.html>) |
 | 2025 | 研究 | 基于脉图参数的原发性高血压伴左心室肥厚风险预测机器学习模型构建及分析 | [DOI](<https://doi.org/10.19879/j.cnki.1005-5304.202411097>) |
 | 2025 | 研究 | Traditional Chinese Medicine (TCM)-Inspired Fully Printed Soft Pressure Sensor Array with Self-Adaptive Pressurization for Highly Reliable Individualized Long-Term Pulse Diagnostics | [DOI](<https://doi.org/10.1002/adma.202410312>) |
 | 2025 | 研究 | Research and development of the pulse acquisition system and the pulse biomimetic reproduction system | [DOI](<https://doi.org/10.19852/j.cnki.jtcm.2025.01.021>) |
@@ -428,7 +436,7 @@
 | 2024 | 研究 | Prediction of hypertension risk based on multiple feature fusion | [DOI](<https://doi.org/10.1016/j.jbi.2024.104701>) |
 | 2024 | 研究 | Objective Analysis of Traditional Chinese Medicine Syndrome Differentiation of Patients With Diabetes and Prediabetes: Protocol for a Nonrandomized, Exploratory, Observational Case-Control Study Using Digitalized Traditional Chinese Medicine Diagnostic Tools | [DOI](<https://doi.org/10.2196/56024>) |
 | 2024 | 研究 | Pulse signal may be a key bridge connecting cardiology and pulse diagnosis of TCM | [DOI](<https://doi.org/10.1016/j.heliyon.2024.e36785>) |
-| 2023 | 研究 | 中医临床切诊信息抽取与词法分析语料构建及联合建模方法(On Corpus Construction and Joint Modeling for Clinical Pulse Feeling and Palpation Information Extraction and Lexical Analysis of Traditional Chinese Medicine) | [论文](<https://aclanthology.org/2023.ccl-1.31/>) |
+| 2023 | 研究 | 中医临床切诊信息抽取与词法分析语料构建及联合建模方法 | [论文](<https://aclanthology.org/2023.ccl-1.31/>) |
 | 2023 | 数据 | 滑脉、弦脉与沉脉的 2,758 条记录 | [DOI](<https://doi.org/10.57760/sciencedb.09756>) · [原站](<https://www.scidb.cn/detail?dataSetId=05669defa1344275b6f4557c771d131c>) |
 | 2023 | 综述 | 中医脉象智能分析方法研究述评 | [DOI](<https://doi.org/10.19879/j.cnki.1005-5304.202210136>) |
 | 2023 | 研究 | Towards Generating Realistic Wrist Pulse Signals Using Enhanced One Dimensional Wasserstein GAN | [DOI](<https://doi.org/10.3390/s23031450>) |
@@ -500,7 +508,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（336）
+## 针灸 · Acupuncture（339）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -540,6 +548,7 @@
 | 2026 | 研究 | Common auricular acupoint patterns for postoperative recovery across laparoscopic surgeries: a data mining-based systematic analysis | [DOI](<https://doi.org/10.3389/fmed.2026.1708106>) |
 | 2026 | 研究 | Data Mining of Acupuncture Prescriptions for Lateral Epicondylitis: A Literature-Based Analysis of Acupoint Patterns and Parameters | [DOI](<https://doi.org/10.2147/jpr.s583466>) |
 | 2026 | 研究 | [Design of an Automated Multi-Point Acupoint Moxibustion Robot] | [DOI](<https://doi.org/10.12455/j.issn.1671-7104.250582>) |
+| 2026 | 研究 | An embodied cognition based model of medical experts’ tacit knowledge: structure, hierarchies, and transformation | [DOI](<https://doi.org/10.3389/fdgth.2026.1779044>) |
 | 2026 | 研究 | Portable Moxibustion Robot With Intelligent Acupoint Positioning Guided by Visual Sensing | [DOI](<https://doi.org/10.1002/rcs.70177>) |
 | 2026 | 研究 | 基于真实世界数据的针灸联合常规治疗对PCOS-IR疗效的预测：机器学习与可解释性分析 | [DOI](<https://doi.org/10.13703/j.0255-2930.20250530-k0003>) |
 | 2026 | 研究 | 基于可解释性机器学习算法构建针刺干预腰椎间盘突出症预后评估模型 | [DOI](<https://doi.org/10.13703/j.0255-2930.20250510-k0001>) |
@@ -551,6 +560,7 @@
 | 2026 | 研究 | Development and validation of a clinical prediction model for acupuncture response in community-dwelling patients with chronic low back pain: a retrospective cohort study | [DOI](<https://doi.org/10.1186/s12913-026-15077-x>) |
 | 2026 | 研究 | Combining electroacupuncture and transcutaneous electrical acupoint stimulation for psychiatric disorders in women victims of domestic violence: An assessor-blinded, randomised controlled trial | [DOI](<https://doi.org/10.1002/gps3.70035>) |
 | 2026 | 研究 | Core Acupoints and Acupoint Combination Patterns for Acupuncture Treatment of Discogenic Low Back Pain: A Data Mining Study | [DOI](<https://doi.org/10.2147/jpr.s624742>) |
+| 2026 | 研究 | Large language models versus expert clinicians in optimizing Chinese patient education materials for temporomandibular disorders: a mixed-methods study integrating readability, accuracy, actionability, and cultural adaptability | [DOI](<https://doi.org/10.3389/fpubh.2026.1923536>) |
 | 2026 | 研究 | 基于AI4S范式探索针灸精准调控情志病新模式 | [DOI](<https://doi.org/10.13703/j.0255-2930.20250804-k0004>) |
 | 2026 | 综述 | Evidence-based precision in TCM: A systematic review and Meta-Analysis of data mining for syndrome-specific acupoint combinations in acute asthma exacerbations | [DOI](<https://doi.org/10.1097/md.0000000000050394>) |
 | 2026 | 研究 | 针灸治疗干预下脑梗死恢复期患者并发肺部感染的列线图预测模型构建及验证 | [DOI](<https://doi.org/10.12182/20260760504>) |
@@ -772,6 +782,7 @@
 | 2021 | 研究 | 针灸治疗抑郁症文献的知识结构及配穴规律可视化分析 | [DOI](<https://doi.org/10.13703/j.0255-2930.20210122-k0003>) |
 | 2021 | 研究 | An Association Rule Analysis of the Acupressure Effect on Sleep Quality | [DOI](<https://doi.org/10.1155/2021/1399258>) |
 | 2021 | 研究 | A Combined Deep Learning and Anatomical Inch Measurement Approach to Robotic Acupuncture Points Positioning | [DOI](<https://doi.org/10.1109/embc46164.2021.9629761>) |
+| 2021 | 综述 | Overview of Artificial Intelligence Applications in Chinese Medicine Therapy | [DOI](<https://doi.org/10.1155/2021/6678958>) |
 | 2020 | 研究 | Traditional Chinese Medicine: A Qualitative Study for Reconsidering Nursing Care in the United States | [DOI](<https://doi.org/10.1177/0898010120903167>) |
 | 2020 | 研究 | Efficacy of electroacupuncture on acute abdomen emergency care: study protocol for a randomized controlled trial | [DOI](<https://doi.org/10.1186/s13063-020-4071-3>) |
 | 2020 | 研究 | [Knowledge structure of lumbago's symptoms and employed acupoints in book A-B Classic of Acupuncture and Moxibustion and Compendium of Acupuncture and Moxibustion based on Weka preprocessing association rules] | [DOI](<https://doi.org/10.13702/j.1000-0607.1803016>) |

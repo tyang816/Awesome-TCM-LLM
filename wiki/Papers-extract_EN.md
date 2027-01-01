@@ -70,8 +70,8 @@
 <summary>2023 · 4</summary>
 
 - [*2023 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)*] **Research on Named Entity Recognition in Traditional Chinese Medicine Herbal Texts** The team built a BIO-tagged herbal corpus and evaluated BERT. Reported precision was 71.49%, recall 72.33% and F1 71.91%. [[DOI](https://doi.org/10.1109/bibm58861.2023.10385768)]
+- [*CCL 2023*] **中医临床切诊信息抽取与词法分析语料构建及联合建模方法** The team annotated palpation spans, word boundaries and parts of speech in 10,594 records. Sharing an encoder helped part-of-speech tagging more than it helped extract whole palpat… [[Paper](https://aclanthology.org/2023.ccl-1.31/)] [[PDF](https://aclanthology.org/2023.ccl-1.31.pdf)]
 - [*医学信息学杂志*] **融合汉字部首的BERT-BiLSTM-CRF中医医案命名实体识别模型** The model adds Chinese radical information to BERT-BiLSTM-CRF. The paper reports test F1 of 84.81% and compares variants without radical features. [[DOI](https://doi.org/10.3969/j.issn.1673-6036.2023.06.008)] [[Journal](https://www.yxxxx.ac.cn/yxxxx/article/abstract/20230608)]
-- [*CCL 2023*] **中医临床切诊信息抽取与词法分析语料构建及联合建模方法(On Corpus Construction and Joint Modeling for Clinical Pulse Feeling and Palpation Information Extraction and Lexical Analysis of Traditional Chinese Medicine)** The study builds annotation guidelines for palpation findings, word segmentation and part-of-speech tagging using over 10,000 clinical records. [[Paper](https://aclanthology.org/2023.ccl-1.31/)]
 - [*Computers in Biology and Medicine*] **Research on named entity recognition of Traditional Chinese Medicine chest discomfort cases incorporating domain vocabulary features** This study labels six entity types in chest discomfort case reports. A vocabulary-enhanced BiLSTM-CRF achieved 92.59% test F1 and 93.23% validation F1. [[DOI](https://doi.org/10.1016/j.compbiomed.2023.107466)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37742417/)]
 
 </details>

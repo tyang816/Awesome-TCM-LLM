@@ -142,7 +142,7 @@
 <summary>2025 · 35</summary>
 
 - [2025.12.20] 吉林发布**众星·长白岐黄1.0** AI原生多模态中医药大模型 [[链接](https://www.chinanews.com.cn/cj/2025/12-20/10537422.shtml)]
-- [2025.12.18] 香港特别行政区政府于2025年12月18日公布首份《中医药发展蓝图》。政府新闻公报（HTTP 200）载明，蓝图由医务卫生局发布，勾划香港中医药发展愿景：传承中医药智慧，背靠国家发展经验和资源，利用中医药让市民享有更优质及更全面的医疗服务，同时建设香港成为中医及中药走向世界的桥头堡。 [[政府新闻公报](https://www.info.gov.hk/gia/general/202512/18/P2025121800499.htm)] [[蓝图PDF（简体）](https://www.healthbureau.gov.hk/CMDevBlueprint/pdf/CMDevBlueprint_sc.pdf)] [[蓝图PDF（繁体）](https://www.healthbureau.gov.hk/CMDevBlueprint/pdf/CMDevBlueprint_tc.pdf)] [[专题网站](https://www.healthbureau.gov.hk/CMDevBlueprint/sc/blueprint.html)]
+- [2025.12.18] 香港公布首份《中医药发展蓝图》，列出八项目标和二十项行动。三种语言版本的第 11、34 页可查医健通与中西医电子健康纪录研究，第 24、38 页可查中药材标准和检测合作。 [[政府新闻公报](https://www.info.gov.hk/gia/general/202512/18/P2025121800499.htm)] [[蓝图PDF（简体）](https://www.healthbureau.gov.hk/CMDevBlueprint/pdf/CMDevBlueprint_sc.pdf)] [[蓝图PDF（繁体）](https://www.healthbureau.gov.hk/CMDevBlueprint/pdf/CMDevBlueprint_tc.pdf)] [[专题网站](https://www.healthbureau.gov.hk/CMDevBlueprint/sc/blueprint.html)] [[政府英文公报](https://www.info.gov.hk/gia/general/202512/18/P2025121800500.htm)] [[繁体专题](https://www.healthbureau.gov.hk/CMDevBlueprint/tc/blueprint.html)] [[英文蓝图](https://www.healthbureau.gov.hk/CMDevBlueprint/en/blueprint.html)] [[版权公告](https://www.healthbureau.gov.hk/CMDevBlueprint/tc/notice.html)]
 - [2025.12] **智明堂ZMT-M1**在国家中医执业医师资格考试模拟测试中以96.26分获得该领域最佳成绩，已在全国100余间诊室试点应用 [[链接](https://m.tech.china.com/redian/2025/1229/122025_1789291.html)]
 - [2025.12] 广安门医院官网称广医·岐智取得国家级深度合成算法备案，并称是国内首家完成该项备案的中医院 [[链接](https://www.gamyy.cn/gzb/news/big/114632.html)]
 - [2025.12] 固生堂发布“中医大脑”及国医大师施杞教授AI数字分身，已累计发布14位顶级专家数字分身。八大专科出自另一则十大分身报道，本页未写 [[链接](https://www.jjckb.cn/20251231/693ca93b14ff4f57adc359959dc0320d/c.html)]

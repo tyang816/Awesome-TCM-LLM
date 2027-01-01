@@ -48,7 +48,7 @@
 | 2026 | TCM-Qwen2.5-7B-SFT | [主版本](<https://huggingface.co/Xxiao2023/TCM-Qwen2.5-7B-SFT-V1>) · [第三方 GGUF](<https://huggingface.co/mradermacher/TCM-Qwen2.5-7B-SFT-V1-GGUF>) |
 | 2026 | TCM-Qwen3.5-9B-SFT-R2 | [权重](<https://huggingface.co/Xxiao2023/TCM-Qwen3.5-9B-SFT-R2>) |
 | 2026 | 杏核 (Xinghe) | [Xinghe1.2-9B](<https://huggingface.co/zsyjsld/Xinghe1.2-9B>) · [Xinghe1.2-9B-GGUF](<https://huggingface.co/zsyjsld/Xinghe1.2-9B-GGUF>) · [数据](<https://huggingface.co/datasets/zsyjsld/neijing-sft-v1.2>) |
-| 2026 | 知方丹台 (ZhiFangDanTai) | [模型](<https://huggingface.co/tczzx6/ZhiFangDanTai1.0>) · [论文](<https://arxiv.org/abs/2509.05867>) |
+| 2026 | 知方丹台 | [模型](<https://huggingface.co/tczzx6/ZhiFangDanTai1.0>) · [论文](<https://arxiv.org/abs/2509.05867>) |
 | 2026 | 仲景 (ZhongJing) · 增量权重 | [ZhongjingGPT1_13B（需授权）](<https://huggingface.co/CMLM/ZhongjingGPT1_13B>) · [ZhongJing-2-1_8b](<https://huggingface.co/CMLM/ZhongJing-2-1_8b>) · [代码](<https://github.com/pariskang/CMLM-ZhongJing>) · [论文](<https://doi.org/10.26599/TST.2025.9010046>) |
 | 2025 | 白泽 (Baize-TCM-LLM) | [Baize-Traditional-Chinese-Medicine-Large-Language-Model](<https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model>) · [V3 · 16bit](<https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V3-16bit>) · [V3 · 4bit](<https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V3-4bit>) · [V2 · 16bit](<https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V2-16bit>) · [V2 · 4bit](<https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V2-4bit>) · [V1 · 16bit](<https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V1-16bit>) · [V1 · 4bit](<https://huggingface.co/DigitalIntelligenceCenter-of-ICMM/Baize-Traditional-Chinese-Medicine-Large-Language-Model-V1-4bit>) · [数据](<https://huggingface.co/datasets/DigitalIntelligenceCenter-of-ICMM/Baize-TCM-Corpus-for-Large-Language-Models-V3>) |
 | 2025 | 扁仓 (BianCang) | [BianCang-Qwen2.5-7B-Instruct](<https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-7B-Instruct>) · [BianCang-Qwen2.5-14B-Instruct](<https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-14B-Instruct>) · [Qwen2-7B](<https://huggingface.co/QLU-NLP/BianCang-Qwen2-7B>) · [Qwen2-7B-Instruct](<https://huggingface.co/QLU-NLP/BianCang-Qwen2-7B-Instruct>) · [Qwen2.5-7B](<https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-7B>) · [Qwen2.5-14B](<https://huggingface.co/QLU-NLP/BianCang-Qwen2.5-14B>) · [代码](<https://github.com/QLU-NLP/BianCang>) · [论文](<https://arxiv.org/abs/2411.11027>) |
@@ -114,7 +114,7 @@
 
 <a name="catalog-topic-2"></a>
 
-## 附代码的研究（84）
+## 附代码的研究（85）
 
 按年份查方法和实现。遇到数据链接时，请另查下载条件和训练测试划分。
 
@@ -182,6 +182,7 @@
 | 2024 | Lingdan: enhancing encoding of traditional Chinese medicine knowledge for clinical reasoning tasks with large language models | [代码](<https://github.com/TCMAI-BJTU/LingdanLLM>) · [论文](<https://doi.org/10.1093/jamia/ocae087>) |
 | 2024 | ViHerbQA: A Robust QA Model for Vietnamese Traditional Herbal Medicine | [代码](<https://github.com/queenley/ViHerbQA>) · [论文](<https://aclanthology.org/2024.paclic-1.45/>) |
 | 2024 | ABL-TCM: An Abductive Framework for Named Entity Recognition in Traditional Chinese Medicine | [代码](<https://github.com/Zshiner/ABL-TCM>) · [论文](<https://doi.org/10.1109/access.2024.3454278>) |
+| 2024 | MedChatZH: A tuning LLM for traditional Chinese medicine consultations | [代码](<https://github.com/tyang816/MedChatZH>) · [数据](<https://huggingface.co/datasets/tyang816/MedChatZH>) · [论文](<https://doi.org/10.1016/j.compbiomed.2024.108290>) |
 | 2024 | A joint entity Relation Extraction method for document level Traditional Chinese Medicine texts | [代码](<https://github.com/xxxxwx/TCMERE/tree/8d69994a5c7d95789a16af8737257a98a4ab1e26/TCMERE/TCMERE-main>) · [论文](<https://doi.org/10.1016/j.artmed.2024.102915>) |
 | 2024 | HTINet2: herb–target prediction via knowledge graph embedding and residual-like graph neural network | [代码](<https://github.com/2020MEAI/HTINet2>) · [论文](<https://doi.org/10.1093/bib/bbae414>) |
 | 2024 | TCMLLM-PR: evaluation of large language models for prescription recommendation in traditional Chinese medicine | [代码](<https://github.com/2020MEAI/TCMLLM>) · [论文](<https://doi.org/10.1016/j.dcmed.2025.01.007>) |

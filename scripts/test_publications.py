@@ -206,6 +206,37 @@ class PatentLinkTests(unittest.TestCase):
                 {"patent": [item]}, lang, {"wo": {"family_note_en": "Registration of unitary effect"}})
             self.assertIn(phrase, page)
 
+    def test_hong_kong_journal_uses_consistent_number_series(self):
+        from validate_catalog import valid_member_source
+
+        for number, app, date, issue, page in [
+            ("HK40090187A", "HK42023079312.7A", "2023-11-03", "03112023", 186),
+            ("HK40090187B", "HK42023079312.7A", "2024-01-05", "05012024", 496),
+            ("HK40111908A", "HK62024098375.4A", "2025-01-10", "10012025", 120),
+        ]:
+            url = f"https://www.ipd.gov.hk/hkipjournal/{issue}/Patent_{issue}.pdf#page={page}"
+
+            def check(pub=number, application=app, source=url, published=date, key=None):
+                member = dict(publication=pub, application_number=application, source=source, date=published)
+                return valid_member_source(member, {key or pub: source})
+
+            self.assertTrue(check())
+            self.assertFalse(check(pub="HK1181114B"))
+            self.assertFalse(check(pub=number[:-1] + "C"))
+            self.assertFalse(check(pub=number.replace("HK4", "HK5")))
+            self.assertFalse(check(application="HK13108441.3A"))
+            self.assertFalse(check(application=app[:-1]))
+            self.assertFalse(check(application=app.replace(".", "")))
+            self.assertFalse(check(application="HK5" + app[3:]))
+            self.assertFalse(check(published="2025-01-11"))
+            self.assertFalse(check(key="issue"))
+            self.assertFalse(check(source=url.replace(".gov.hk/", ".gov.hk.example.org/")))
+            self.assertFalse(check(source=url.split("#")[0]))
+            for bad_page in ("0", "012", "10000", "1３", "89&x=1"):
+                self.assertFalse(check(source=url.split("=")[0] + "=" + bad_page))
+            self.assertFalse(check(source="https://patentimages.storage.googleapis.com/aa/18/ff/"
+                                   f"5da21c3456a2c2/{number}.pdf#page=1"))
+
     def test_hong_kong_journal_identifies_the_publication(self):
         number = "HK1181114B"
         source = "https://www.ipd.gov.hk/hkipjournal/06012017/Patent_06012017.pdf#page=188"
