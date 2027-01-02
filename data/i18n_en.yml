@@ -8781,7 +8781,7 @@ meridian-bridge-offline:
   summary_en: Offline acupoint search by code, Chinese name, pinyin or English. The six bilingual tables bundled with the tool are indexed separately and contain 1,294 records altogether.
 ds-bodleian-pifu-xinbian:
   title_en: Pi fu xin bian and bilingual medical terms · Transcription
-  summary_en: A Guangzhou imprint from 1874, Bodleian Sinica 1790. The transcription links Chinese and English terms to table positions and flags uncertain readings. Source images are separate. Double proofreading is incomplete.
+  summary_en: A Guangzhou imprint from 1874, Bodleian Sinica 1790. The transcription links Chinese and English terms to table positions and flags uncertain readings. Source images are separate. Double proofreading is incomplete. Version 0.2.2 incorporates 18 earlier corrections and adds three more, for 21 in total.
 ds-kyoto-shinpukuji:
   title_en: Medical excerpts from papers at Ōsu Shinpukuji · Transcription
   summary_en: Undated manuscript about illness and religious care. The edition maps 13 images and marks an omission on the right of image 7. Check the original before quoting. 0.2.1 records 6 corrections against scans.
@@ -9502,7 +9502,7 @@ ds-kyoto-rb00004575:
 ds-kyoto-rb00000295:
   name_en: Seisekiroku · Kyoto transcription
   title_en: Seisekiroku · Kyoto transcription
-  summary_en: The compiler assembled cases from Yoshimasu Nangai’s practice. This copy has an 1821 preface and separates case narratives from reference material.
+  summary_en: The compiler assembled cases from Yoshimasu Nangai’s practice. This copy has an 1821 preface and separates case narratives from reference material. Revision 0.2.1 corrects one reading against the scan.
   orgs_en: []
 ds-kyoto-rb00004270:
   name_en: Tenkankyō keikenhen · Kyoto transcription
@@ -10636,7 +10636,7 @@ ds-kyoto-rb00005046:
   name_en: Oral accounts recorded by Nakagawa · Kyoto transcription
   title_en: Oral accounts recorded by Nakagawa · Kyoto transcription
 ds-kyoto-rb00003851:
-  summary_en: Ōhashi combines explanations of historical terms with first-person and case narratives.
+  summary_en: Ōhashi combines explanations of historical terms with first-person and case narratives. Revision 0.2.1 corrects one reading against the scan.
   name_en: Historical disease terms and case narratives · Kyoto transcription
   title_en: Historical disease terms and case narratives · Kyoto transcription
 ds-kyoto-rb00001001:
@@ -27893,3 +27893,195 @@ paper-pmid-31856802:
 ds-cjim-pulmonary-2015:
   name_en: Database of respiratory medicine in the published writings of senior Chinese medicine practitioners
   summary_en: The authors used 123 fields to organise 34,414 entries from books spanning 1911 to 2011. These include cases, observations and accounts of experience. No complete public export was found.
+paper-pmid-12067089:
+  summary_en: The authors ran INVDOCK against a library of protein structures and checked which predicted targets had prior evidence for either activity or toxicity.
+paper-pmid-19529131:
+  summary_en: The authors compared pattern recognition methods on infrared spectra from 53 Danshen samples. Performance on new growing regions or instruments remains an open question.
+paper-pmid-16884871:
+  summary_en: Two algorithms used herb properties to distinguish 1,161 classical formulas from 11,202 comparison recipes. This classification task measures how recipes differ and cannot establish efficacy.
+paper-pmid-17929800:
+  summary_en: The study maps 8,411 compounds from 240 herbs. Random forests estimate how each compound relates to 28 herb categories, and a self-organising map groups similar profiles.
+paper-pmid-18443208:
+  summary_en: The database links traditional descriptions and modern pharmacology to observations in zebrafish. The paper illustrates how to look up herbs by a recorded biological response.
+paper-pmid-18955285:
+  summary_en: This case study follows the RMIT Chinese Medicine Portal in Australia, showing how a shared database and editorial workflow brought together research findings and practitioner experience.
+paper-pmid-19174238:
+  summary_en: Using Coptis rhizome, the authors modelled retention and peak shape to compare separation conditions and identify overlapping signals in a chromatogram.
+paper-pmid-19745544:
+  summary_en: The study examines near-infrared spectra from 150 Liuwei Dihuang pill samples made by five manufacturers, testing which continuous wavelength ranges help distinguish the makers.
+surv-pmid-20222858:
+  summary_en: This review of English-language studies compares the information available in herbal databases and explains how researchers use it for virtual screening and target identification.
+paper-pmid-20713146:
+  summary_en: The study organises liver and kidney expression profiles from mice exposed to 15 formulas. It shows how the resulting database supports comparisons across formulas.
+paper-pmid-21058887:
+  summary_en: The paper traces how Chinese medicine information moves from collection to analysis, explaining where data sources, shared standards and information systems each matter.
+paper-pmid-20658292:
+  summary_en: The authors compared gene expression in immune cells from 20 people with rheumatoid arthritis grouped by cold or heat pattern. The small sample makes this an exploratory comparison.
+paper-pmid-22305245:
+  summary_en: The authors compare 21 people classified with a cold pattern and 12 with a hot pattern, all with rheumatoid arthritis. They then map connections among genes with different expression levels.
+paper-pmid-22693535:
+  summary_en: Measurements at both Hegu points let the researchers model how the blood flow signal on one side changed over time when the opposite side was stimulated.
+surv-pmid-23818932:
+  summary_en: The review compares compound and protein databases, then follows screening results into networks that can link one ingredient to several candidate targets.
+surv-pmid-24223063:
+  summary_en: The authors searched five English and three Chinese databases for trials of Chinese herbs in coronary artery disease. Of 119 eligible trials, 115 were found only in Chinese databases.
+paper-pmid-25417417:
+  summary_en: The authors organise questions around symptoms, patterns, herbs and outcomes, showing how sample size, variable types, labels and parameters influence the choice of mining method.
+paper-pmid-27048407:
+  summary_en: The study compares prescription clusters from K-means with a method combining the firefly algorithm and simulated annealing to address sensitivity to initial choices.
+paper-pmid-27200105:
+  summary_en: A practitioner questionnaire informed the symptom criteria for a Sini Decoction pattern. The study then compared these groups with gene expression profiles in 24 participants.
+paper-pmid-27400470:
+  summary_en: The authors paired tongue photographs with questionnaires from 200 women and examined whether different raters obtained consistent colour values after exposure and white balance correction.
+paper-pmid-27789874:
+  summary_en: The web system lets learners trace relationships between concepts used in Western and traditional Chinese medicine to describe disease. The paper explains its role in training and research.
+surv-pmid-28454110:
+  summary_en: Using acute myeloid leukaemia as an example, the review groups 415 herbs from the Traditional Chinese Medicine Integrated Database into eight categories and compares their molecular profiles.
+paper-pmid-29295177:
+  summary_en: The study applies biclustering to 212 prescriptions for kidney conditions, identifying 87 groups of dose patterns and examining how absent ingredients affect the analysis.
+paper-pmid-29295254:
+  summary_en: Two years of workflow analysis across 14 hospitals informed a system that connects Chinese medicine nursing pathways with nursing orders. The paper describes how it suggests subsequent steps.
+paper-pmid-32188231:
+  summary_en: The authors examine three decades of literature on Parkinson’s disease and use frequency analysis and clustering to identify patterns that recur across publications.
+surv-pmid-29401671:
+  summary_en: This review compares how ten English-language studies classified cold, heat and deficiency patterns in rheumatoid arthritis and which biomarkers each study measured.
+surv-pmid-29426601:
+  summary_en: The review examines how quality markers are chosen and how measurements, quality standards and data analysis might be brought together to compare herbal materials.
+surv-pmid-29691189:
+  summary_en: The review examines historical accounts of tongue inspection before antibiotics became widely available. It considers how the setting of infectious disease shaped what practitioners observed.
+paper-pmid-29801696:
+  summary_en: A seven-layer deep belief network learns features for a support vector classifier. The study tests the approach on expert-indexed text and structured hypertension records.
+paper-pmid-30657351:
+  summary_en: Survey data from 14 centres in eastern China were analysed using mutual information and Markov clustering. The authors identified six groups of symptoms after stroke in people with cognitive impairment.
+paper-pmid-30832524:
+  summary_en: The authors propose a three-dimensional model built from noninvasive cardiac electrical recordings. The paper describes how signals become computable features. Clinical classification still needs validation.
+paper-pmid-31853512:
+  summary_en: This viewpoint proposes recording breathing patterns during Qigong practice and comparing them with machine learning. Its proposed vitality score still needs independent evaluation.
+paper-pmid-32186017:
+  summary_en: The authors analyse 274 visits in Professor Xu Runsan’s practice for chronic pelvic pain, using frequency, clustering and network methods to identify recurring herb combinations.
+paper-pmid-32952990:
+  summary_en: The study links examination records from 950 people to constitution types. With the full set of indicators, the authors report 88% accuracy in training and 53% in testing.
+paper-pmid-35027931:
+  summary_en: The article follows case records across three historical periods, examining changes in their content and form and the problems involved in standardising case reports.
+paper-pmid-36938964:
+  summary_en: The prototype combines practitioner rules with deep learning on paediatric asthma records. The reported similarity compares generated prescriptions with recorded ones. It does not measure patient outcomes.
+paper-pmid-37829008:
+  summary_en: This commentary explains how TCMBank connects herbs, ingredients and targets for screening. The original database paper has a separate entry.
+paper-pmid-37777031:
+  summary_en: The study uses chemical structures from 354 herbs and 5,471 compounds to predict multiple meridian labels. Read the linked journal correction alongside the paper.
+paper-pmid-39889683:
+  summary_en: The authors compare ways to relate chemical fingerprints of Xuefu Zhuyu Oral Liquid to experimental observations and assess the feasibility of non-destructive quality testing.
+surv-pmid-41322006:
+  summary_en: The review compares AI methods in network pharmacology across molecules, cells, tissues and patients. It explains how noise and mismatched data scales complicate interpretation.
+surv-pmid-41389153:
+  summary_en: The review examines how AI methods handle noisy mass spectra when identifying compounds in Chinese medicinal materials and tracing their metabolism.
+paper-pmid-41828868:
+  summary_en: Electronic nose and tongue measurements were used for two tasks with different evaluation measures, grading Atractylodes rhizome and estimating multiple quality indicators.
+surv-pmid-42564957:
+  summary_en: The review maps uses of molecular dynamics in Chinese medicine research. It discusses how simulation timescales and limited experimental confirmation affect the interpretation of predictions.
+paper-pmid-42948412:
+  summary_en: This perspective maps where AI tools enter natural product research, from proposing potential targets to screening candidates that require experimental follow-up.
+paper-pmid-43086210:
+  summary_en: This retrospective study compares tongue image brightness with tissue loss severity in 66 patients. The authors describe an exploratory association that does not establish diagnostic use.
+ds-kyoto-rb00002351:
+  name_en: Kōka shūyō · Kyoto transcription
+  summary_en: An undated copy attributed to Aoki Baiken interleaves case notes with accounts of lip, tooth, gum and throat complaints. Read the kanbun and katakana alongside the index of uncertain characters.
+ds-kyoto-rb00001126:
+  name_en: Ihō engenkō · Kyoto transcription
+  summary_en: 喜多村直寛 traces the history of medical formulas through quotations from the Neijing and Shiji. Shared column numbers join the main text to katakana readings and notes in paired lines.
+ds-kyoto-rb00001041:
+  name_en: Iseishi boki · Kyoto transcription
+  summary_en: Prefaces and accounts of Zhang Zhongjing’s shrine and tomb sit alongside Japanese reading marks and a handwritten final note. Column references help trace quotations from local histories.
+ds-kyoto-rb00000881:
+  name_en: Igaku suchi · Kyoto transcription
+  summary_en: 堀元厚 discusses study and medical practice. Short notes and book titles help separate quoted medical arguments from advice on professional conduct.
+ds-kyoto-rb00001142:
+  name_en: Ihō sanki tsūkō · Kyoto transcription
+  summary_en: The manuscript compares historical measures of length, capacity and weight. Small notes and stacked sections stay with their columns so a unit can be read in context.
+ds-kyoto-rb00001000:
+  name_en: Ishitsuryō-ho · Kyoto transcription
+  summary_en: Follow the duties, training and examinations for medicine and acupuncture. Small annotations and a closing copyist’s note document how this text was read and transmitted.
+ds-kyoto-rb00001074:
+  name_en: Idanhyō · Kyoto transcription
+  summary_en: Medical passages are followed by Tsuruta’s comments. Read the two voices together to trace disagreements over pulse examination, disease names and the use of formulas.
+ds-kyoto-rb00001051:
+  name_en: Yi xian (Isen) · Kyoto transcription
+  summary_en: Attributed to Wang Wenlu, the text opens with the physician, patient and illness. Transcriptions of the spine, covers, surviving title slip and end matter help identify variant titles.
+ds-kyoto-rb00000991:
+  name_en: Iji zatsuroku · Kyoto transcription
+  summary_en: Frame 11 shows square and round measures with dimensions. Column references connect each label to its diagram. Other entries mix drug names, conditions and quotations.
+ds-kyoto-rb00001143:
+  name_en: Ihōshi · Kyoto transcription
+  summary_en: This list of formulas, ingredients and quantities mixes kanji and cursive kana. Check the divided layout in frames 14–15 and ink stains at the foot of frames 18–19 before quoting.
+ds-kyoto-rb00002087:
+  name_en: Guan ryōji bon · Kyoto transcription
+  summary_en: The colophon dates to 1666. The main text runs from the left of frame 6 to the right of frame 56. Compare terms for illnesses with marginal notes in this copy attributed to Furukawa Sanki.
+ds-kyoto-rb00000988:
+  name_en: Ishizakaryū shinji jūnijō teiyō · Kyoto transcription
+  summary_en: Notes on the Ishizaka acupuncture school preserve oral teaching in numbered sections. Check the ink colour, small script and katakana on the image before separating notes from the main text.
+ds-kyoto-rb00000976:
+  name_en: Ijikai · Kyoto transcription
+  summary_en: Ogasawara’s preface precedes twelve sections and a closing waka. Look above the text in frame 8 for a reader’s note. The preface alone cannot date the surviving copy.
+ds-kyoto-rb00001106:
+  name_en: Idō himitsuden · Kyoto transcription
+  summary_en: Parallel red and black passages appear separately in the transcription. Check for repeated text before counting terms. A line drawing appears on the left of frame 6.
+ds-kyoto-rb00000905:
+  name_en: Igaku ryakusoku · Kyoto transcription
+  summary_en: This 1873 print combines kanji and katakana. Try both 畧 in the printed title and 略 in the library record when looking for other copies.
+ds-kyoto-rb00000907:
+  name_en: Ika shokun · Kyoto transcription
+  summary_en: Find the copyist’s date on the left of frame 36. The insert in frame 12 reappears on the right of frame 13. Count it once when preparing a text recognition test.
+ds-kyoto-rb00000948:
+  name_en: Ikei senmon · Kyoto transcription
+  summary_en: The library’s date of 1829 refers to the afterword. Separate column references for the preface, main text, afterword and final additions help investigate the printing date.
+ds-kyoto-rb00003651:
+  name_en: Sukunahikonanomikoto sanjūroppō wayaku denhisho · Kyoto transcription
+  summary_en: The cover, title slip and opening give different titles. Across 347 columns the editor flags 226 uncertain readings and 12 gaps. Compare phonetic uses of Chinese characters with the smaller kana notes. The file is marked as a draft. Verify quotations against the images.
+ds-kyoto-rb00000856:
+  name_en: Igaku ken'yo · Kyoto transcription
+  summary_en: The library credits Hu Wenhuan as editor and gives no printing date. The afterword questions whether this copy contains extracts. Cite the extent of the Kyoto volume when comparing editions.
+ds-kyoto-rb00001075:
+  name_en: Ichiji yakumeikō · Kyoto transcription
+  summary_en: Shibue Chūsai groups single-character drug names by section. Follow each headword to its cited source and note to compare how a character was used in different texts.
+ds-kyoto-rb00001180:
+  name_en: Imeishō · Kyoto transcription
+  summary_en: The catalogue gives no author or copying date. Red marks order the entries. Use the column references to inspect small script, holes in the paper and uncertain characters.
+ds-kyoto-rb00000865:
+  name_en: Igaku jii · Kyoto transcription
+  summary_en: Sections discuss the four qi, wind, cold damage and pulse examination. The catalogue dates the preface to Kan’en 2. Consult the imprint separately for the printing date.
+ds-kyoto-rb00001238:
+  name_en: Inbyōhen · Kyoto transcription
+  summary_en: The library attributes the manuscript to 新井保之 and leaves it undated. A date in frame 7 belongs to the text. Compare its wording with surrounding entries and handwritten disease names.
+ds-kyoto-rb00005514:
+  name_en: Yūshin-ryū kyōsho · Kyoto transcription
+  summary_en: Search diagram titles and labelled regions to locate small inscriptions and marginal notes. Consult the images for lines and point positions. The copy is anonymous and undated.
+ds-kyoto-rb00001011:
+  name_en: Iji mondō · Kyoto transcription
+  summary_en: Medical arguments unfold as questions and answers with Japanese reading marks. The preface, afterword and book list are indexed too. Read each exchange with the small notes in its column.
+ds-kyoto-rb00004652:
+  name_en: Nisshin kyūri gankasho · Kyoto transcription
+  summary_en: In frame 10, labels sit inside and outside a circle. Use the separate captions, annotations and text to reconstruct the reading order. The editor flags 581 uncertain readings across the volume. The file is marked as a draft. Verify quotations against the images.
+ds-kyoto-rb00004669:
+  name_en: Nyōsho · Kyoto transcription
+  summary_en: Compare circled numbers with disease names in frame 22 and an ownership inscription in frame 39. The editor marked 921 uncertain readings and 37 gaps across 769 columns. The file is marked as a draft. Verify quotations against the images.
+ds-kyoto-rb00001078:
+  name_en: Ichirankō · Kyoto transcription
+  summary_en: The wrapper mentions two volumes. This transcription covers shelfmark イ/225 alone. The other copy, イ/226, is outside its scope. Follow the kana and numbered entries to study the layout of formulas.
+ds-kyoto-rb00001231:
+  name_en: Inji yōjōkai · Kyoto transcription
+  summary_en: The text ends with a date of 1815 in frame 29. The bookseller’s catalogue in frame 30 bears a date of 1819. Cite the two parts separately when studying the book’s circulation.
+ds-kyoto-rb00001255:
+  name_en: Uba kagami · Kyoto transcription
+  summary_en: An undated Japanese print discusses wet nurses, feeding and milk. The library credits 岡了叔 as editor. Compare the main text with kana glosses and uncertain readings by column.
+ds-kyoto-rb00005394:
+  name_en: Meimon no denju, jin seisetsu sōden · Kyoto transcription
+  summary_en: This bound manuscript brings together texts on the kidney, mingmen, the triple burner and channels. Compare terminology across sections using the column references. Check diagram lines against the images.
+ds-kyoto-rb00000959:
+  name_en: Ikeda Sensei shinzetsuzu · Kyoto transcription
+  summary_en: Frames 6–13 show lip and tongue illustrations in a folding manuscript. Use region labels to match text with drawings. For colour comparisons, consult the library images directly.
+ds-kyoto-rb00004703:
+  name_en: Haijikō · Kyoto transcription
+  summary_en: The manuscript examines the parts, pronunciations and meanings of 肺. Locate a passage by column, then inspect the image for fine differences between handwritten forms.
+ds-kyoto-rb00000940:
+  name_en: Ikujiron · Kyoto transcription
+  summary_en: The cover marks this illustrated text on infant care as a draft. Captions and following text have separate column references. Use RB00000940 to distinguish it from the similarly pronounced 育子論.

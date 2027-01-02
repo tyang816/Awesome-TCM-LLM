@@ -546,7 +546,7 @@
 
 <a name="catalog-topic-4"></a>
 
-## 针灸 · Acupuncture（346）
+## 针灸 · Acupuncture（347）
 
 | 年份 | 类型 | 研究或资料 | 来源 |
 | --- | --- | --- | --- |
@@ -871,6 +871,7 @@
 | 2013 | 研究 | 风池穴针刺的力反馈研究 | [DOI](<https://doi.org/10.13703/j.0255-2930.2013.10.001>) |
 | 2012 | 研究 | Acupuncture point localization varies among acupuncturists | [DOI](<https://doi.org/10.1159/000335825>) |
 | 2012 | 研究 | Acupuncture points are large fields: the fuzziness of acupuncture point localization by doctors in practice | [DOI](<https://doi.org/10.1002/j.1532-2149.2012.00145.x>) |
+| 2012 | 研究 | System Identification Algorithm Analysis of Acupuncture Effect on Mean Blood Flux of Contralateral Hegu Acupoint | [DOI](<https://doi.org/10.1155/2012/951928>) |
 | 2011 | 研究 | Low inter-rater reliability in traditional Chinese medicine for female infertility | [DOI](<https://doi.org/10.1136/aim.2010.003186>) |
 | 2011 | 研究 | Neural specificity of acupuncture stimulation from support vector machine classification analysis | [DOI](<https://doi.org/10.1016/j.mri.2011.03.003>) |
 | 2011 | 研究 | Locating the Acupoint Baihui (GV20) Beneath the Cerebral Cortex with MRI Reconstructed 3D Neuroimages | [DOI](<https://doi.org/10.1093/ecam/neq047>) |

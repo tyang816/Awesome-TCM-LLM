@@ -5,6 +5,10 @@
 **收集中 · In progress**　这里统计目录已有记录与可查字段。未收录的资料总量未知，无法据此计算全球覆盖率。
 Counts describe the catalogue and its metadata. The size of the undiscovered collection is unknown.
 
+[JSON 索引](../data/catalog.json)有 7,795 行，目录去重后有 **7,780 条资料**。为保留旧链接，索引另存 8 个论文、5 个数据集和 2 个人物旧编号。论文与工具栏含软件，综述单列。主站按已核实的学术文献统计年度发文量。
+
+The [JSON index](../data/catalog.json) contains 7,795 rows for **7,780 listings**. Older links use 8 publication, 5 dataset and 2 person aliases. The papers section includes tools. Reviews are separate. TCMLM counts verified scholarly publications in its [annual trends](https://tcmlm.cn/en/topics/paper-trends/).
+
 [核查进度 · Evidence](#catalog-topic-1) · [同族待查 · Missing family IDs](#catalog-topic-2) · [来源与下一批 · Sources and next searches](#catalog-topic-3) · [数据待查 · Dataset checks](#catalog-topic-4)
 
 <a name="catalog-topic-1"></a>
@@ -13,13 +17,14 @@ Counts describe the catalogue and its metadata. The size of the undiscovered col
 
 | 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |
 | --- | ---: | --- | --- |
-| [数据 · Data](Datasets.md) | 796 | 获取条件 Access 796 · 许可备注 Licence notes 796 | 缺访问说明 0 · 缺许可备注 0 |
+| [数据 · Data](Datasets.md) | 830 | 获取条件 Access 830 · 许可备注 Licence notes 830 | 缺访问说明 0 · 缺许可备注 0 |
 | [模型与产品 · Models](Models.md) | 196 | HF 目录 87 条，87 条有版本号 | 核实底座、分片和独立评测 |
 | [专利 · Patents](Patents.md) | 1174 | 同族号 1033 | 族号待查 141 |
 | [人物 · People](People.md) | 808 | 单列校方导师依据 388 | 按年度核招生目录及团队变动 |
-| [论文与工具 · Studies and tools](Papers.md) | 3222 | 附代码 85 | 补正式版、撤稿与更正 |
-| [综述 · Reviews](Surveys.md) | 402 | 保留来源与年份 | 查更新版本与检索截止日 |
+| [论文与工具 · Studies and tools](Papers.md) | 3257 | 附代码 85 | 补正式版、撤稿与更正 |
+| [综述 · Reviews](Surveys.md) | 412 | 保留来源与年份 | 查更新版本与检索截止日 |
 | [课程](Courses.md) · [Courses](Courses_EN.md) | 227 | 日期含义 197 · 所列学期 173 | [核课程版本与访问条件](../data/research/2026-12-30-course-catalogue.md) |
+| [新闻 · News](News.md) | 162 | 事件与来源分列 | 跟进后续公告与更正 |
 | [专业资料 · References](Expert.md) | 714 | 专业资料单独计数 | 复核标准替代关系和古籍版次 |
 
 许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。

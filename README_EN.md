@@ -2,20 +2,20 @@
 
 [中文](README.md) · English ｜ [TCMLM](https://tcmlm.cn/en/) · [Browse guides](https://tcmlm.cn/en/topics/#guides) · [Start here](wiki/Getting-Started_EN.md) · [Search](https://tcmlm.cn/catalog/?lang=en) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)
 
-**7,701 entries** · Updated 2027-01-01 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)
+**7,780 entries** · Updated 2027-01-02 · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Counts and coverage](wiki/Coverage.md)
 
 | Task | GitHub collections | Website |
 | --- | --- | --- |
-| **Research** | [Papers and tools 3222](wiki/Papers_EN.md) · [Surveys 402](wiki/Surveys_EN.md) · [With code 85](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/?lang=en) |
+| **Research** | [Papers and tools 3257](wiki/Papers_EN.md) · [Surveys 412](wiki/Surveys_EN.md) · [With code 85](wiki/QuickFind.md#catalog-topic-2) | [Browse](https://tcmlm.cn/papers/?lang=en) |
 | **Check studies** | [Registrations and papers](wiki/ClinicalStudies_EN.md) | [Compare samples and dates](https://tcmlm.cn/en/topics/study-registrations/) |
-| **Datasets** | [All datasets 796](wiki/Datasets_EN.md) · [Versions and access 796](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/?lang=en) |
+| **Datasets** | [All datasets 830](wiki/Datasets_EN.md) · [Versions and access 830](wiki/QuickFind.md#catalog-topic-3) | [Browse](https://tcmlm.cn/datasets/?lang=en) |
 | **Models** | [Models and products 196](wiki/Models_EN.md) · [TCM checkpoints 97](wiki/QuickFind.md#catalog-topic-1) | [Browse](https://tcmlm.cn/models/?lang=en) |
 | **Evaluation** | [Benchmarks](wiki/Benchmarks_EN.md#catalog-topic-1) · [Evaluation papers](wiki/Benchmarks_EN.md#catalog-topic-2) | [Browse](https://tcmlm.cn/benchmarks/?lang=en) |
 | **People** | [By region and institution 808](wiki/People_EN.md) · [Experts and standards](wiki/Expert_EN.md) | [Browse](https://tcmlm.cn/people/?lang=en) |
 | **Learn** | [Courses 227](wiki/Courses_EN.md) · [Getting started](wiki/Getting-Started_EN.md) | [Browse](https://tcmlm.cn/materials/?lang=en) |
-| **Updates** | [Patents 1174](wiki/Patents_EN.md) · [News 162](wiki/News_EN.md) · [Corrections 16](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
+| **Updates** | [Patents 1174](wiki/Patents_EN.md) · [News 162](wiki/News_EN.md) · [Corrections 17](wiki/QuickFind.md#catalog-topic-4) | [Patents](https://tcmlm.cn/patents/) · [News](https://tcmlm.cn/news/) |
 
-**Topics** · [Agents 50](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 353](wiki/Topics.md#catalog-topic-2) · [Pulse signals 114](wiki/Topics.md#catalog-topic-3) · [Acupuncture 346](wiki/Topics.md#catalog-topic-4) · [Safety 103](wiki/Topics.md#catalog-topic-5)
+**Topics** · [Agents 50](wiki/Topics.md#catalog-topic-1) · [Tongue imaging 353](wiki/Topics.md#catalog-topic-2) · [Pulse signals 114](wiki/Topics.md#catalog-topic-3) · [Acupuncture 347](wiki/Topics.md#catalog-topic-4) · [Safety 103](wiki/Topics.md#catalog-topic-5)
 
 Check citations and primary links here. [TCMLM](https://tcmlm.cn/en/) adds bilingual guides, links papers to models and compares dataset versions. The two collections update separately. Some details require sign-in.
 
@@ -198,7 +198,7 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <details>
 <summary>2026 · 16</summary>
 
-- [*Zenodo*] **Herbal cross-section classifiers · checkpoints** Five architectures, two settings, three seeds and five folds yield 150 trained states. Zenodo lists 12 outer files for this release. [[DOI](https://doi.org/10.5281/zenodo.23934271)] [[Files](https://zenodo.org/records/23934271)] [[DOI](https://doi.org/10.5281/zenodo.23934270)]
+- [*Zenodo*] **Herbal cross-section classifiers · checkpoints** Five architectures, two settings, three seeds and five folds yield 150 trained states. Zenodo lists 12 outer files for this release. [[DOI](https://doi.org/10.5281/zenodo.23934271)] [[Files](https://zenodo.org/records/23934271)] [[Concept DOI](https://doi.org/10.5281/zenodo.23934270)]
 - [*Chinese Medicine*] **DFGLM-TCM** DFGLM-TCM separates general knowledge from practitioner experience. It uses a 22 GB corpus, roughly 5,000 outpatient records and 2,000 reviewed augmented cases. [Beijing University of Chinese Medicine, Zhipu AI] [[DOI](https://doi.org/10.1186/s13020-026-01512-y)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42665833/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13523272/)] [[Link](https://doi.org/10.6084/m9.figshare.33384091.v1)] [[Link](https://doi.org/10.6084/m9.figshare.c.8681263.v1)] [[Europe PMC](https://europepmc.org/article/MED/42665833)]
 - [*JMIR Medical Informatics*] **TongueVLM** TongueVLM combines visual encoding and language generation for tongue descriptions and constitution reasoning. Report each evaluation task separately. [Hefei University of Technology, Anhui University of Chinese Medicine et al.] [[Paper](https://doi.org/10.2196/87237)] [[JMIR](https://medinform.jmir.org/2026/1/e87237)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41818740/)] [[Preprint](https://doi.org/10.2196/preprints.87237)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13022551/)]
 - [*Chinese Medicine*] **GastroTCM** The team adapted Llama3-8B for TCM gastroenterology using about 20 million tokens. The paper evaluates single and multi-turn answers and tests how retrieval affects unsupported sta… [Tsinghua University, China-Japan Friendship Hospital] [[Paper](https://link.springer.com/article/10.1186/s13020-025-01295-8)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/41566401/)] [[PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12825222/)] [[DOI](https://doi.org/10.1186/s13020-025-01295-8)]
@@ -454,17 +454,17 @@ The table above is a shortlist. Expand the folds for public checkpoints, paper-o
 <summary>Papers</summary>
 
 
-Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of 3222 papers is on [Wiki · Papers](wiki/Papers.md) and searchable on the [project page](https://tcmlm.cn/).
+[Papers and research tools](wiki/Papers_EN.md) lists 3,257 records, including methods, evaluations, systems and software. Reviews are separate. [Annual trends](https://tcmlm.cn/en/topics/paper-trends/) count scholarly publications.
 
 - **Agents** (30)
 - **Multimodal** (185)
 - **RAG / knowledge graphs** (148)
-- **Prescription** (295)
+- **Prescription** (296)
 - **Extraction / PLM** (35)
 - **Evaluation** (215)
 - **Platforms / tools** (55)
-- **Other methods** (706)
-- **Before LLMs** (1553)
+- **Other methods** (712)
+- **Before LLMs** (1581)
 
 
 </details>
@@ -474,9 +474,9 @@ Methods, evaluations, systems, and key TCM papers (named domain LLMs live under 
 <summary>Datasets</summary>
 
 
-Full list of 796 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks_EN.md), also searchable on the [project page](https://tcmlm.cn/).
+Full list of 830 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wiki · Benchmarks](wiki/Benchmarks_EN.md), also searchable on the [project page](https://tcmlm.cn/).
 
-- **By category**: Curated lists (218) · Formula / extract databases (77) · Clinical structured / prescription sets (31) · General Chinese medical data (19) · East Asian traditional medicine (263) · Books / pretraining corpora (31) · Benchmarks (62) · Exam datasets (14) · Instruction / dialogue datasets (25) · Knowledge graphs (49) · Other (4) · Retrieval training corpora (3)
+- **By category**: Curated lists (218) · Formula / extract databases (77) · Clinical structured / prescription sets (31) · General Chinese medical data (19) · East Asian traditional medicine (297) · Books / pretraining corpora (31) · Benchmarks (62) · Exam datasets (14) · Instruction / dialogue datasets (25) · Knowledge graphs (49) · Other (4) · Retrieval training corpora (3)
 
 
 </details>
@@ -486,7 +486,7 @@ Full list of 796 datasets is on [Wiki · Datasets](wiki/Datasets_EN.md) and [Wik
 <summary>Surveys</summary>
 
 
-Full list of 402 surveys is on [Wiki · Surveys](wiki/Surveys_EN.md). The five latest entries follow.
+Full list of 412 surveys is on [Wiki · Surveys](wiki/Surveys_EN.md). The five latest entries follow.
 
 - [*Spectrochim Acta A Mol Biomol Spectrosc*] **Machine learning algorithms empower traditional Chinese medicine: Breakthrough approaches from chemical component analysis to pharmacological mechanism research** This review compares machine learning for compound identification, processing analysis and mechanism studies, drawing on work published from 2022 through 2026. [[PubMed](https://pubmed.ncbi.nlm.nih.gov/42830003/)] [[Europe PMC](https://europepmc.org/article/MED/42830003)] [[DOI](https://doi.org/10.1016/j.saa.2026.128859)]
 - [*Natural product research*] **Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease** Natural product research (2026.12.19) TCM review: Repurposing traditional Chinese medicine as a therapeutic strategy in Alzheimer's disease. [[DOI](https://doi.org/10.1080/14786419.2026.2776595)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/43216119/)]

@@ -2,9 +2,9 @@
 
 [全部方向](Papers.md) · [English](Papers-prescription_EN.md) · [主站案例](https://tcmlm.cn/topics/prescription-ranking/)
 
-295 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
+296 条记录。点年份定位，展开看来源。题名与作者请以论文或项目发布页为准。
 
-[2027 · 10](#year-2027) · [2026 · 113](#year-2026) · [2025 · 75](#year-2025) · [2024 · 51](#year-2024) · [2023 · 46](#year-2023)
+[2027 · 10](#year-2027) · [2026 · 113](#year-2026) · [2025 · 75](#year-2025) · [2024 · 51](#year-2024) · [2023 · 47](#year-2023)
 
 <a name="year-2027"></a>
 
@@ -294,7 +294,7 @@
 <a name="year-2023"></a>
 
 <details>
-<summary>2023 · 46</summary>
+<summary>2023 · 47</summary>
 
 - [*中国药房*] **生成式人工智能GPT-4驱动的中药处方生成研究** 研究比较专家共识、GPT-4 与联网模型生成的中药处方，由三名专家盲评。评分来自小样本处方评阅，未检验患者结局。 [三明市中西医结合医院药学部] [[DOI](https://doi.org/10.6039/j.issn.1001-0408.2023.23.02)] [[论文](https://journal.china-pharmacy.com/zh/article/doi/10.6039/j.issn.1001-0408.2023.23.02/)] [[期刊PDF](https://wap.china-pharmacy.com/attached/wenjian/14/202323/20231210_202918_2_519.pdf)]
 - [*Sci Rep*] **Research on image recognition of three Fritillaria cirrhosa species based on deep learning** 论文用三类贝母图片训练识别网络，每类随机抽取 160 张做验证。 [[DOI](https://doi.org/10.1038/s41598-023-46191-z)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37945637/)] [[Europe PMC](https://europepmc.org/article/MED/37945637)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10636039/)] [[预印本匹配线索](https://europepmc.org/article/PPR/PPR652369)]
@@ -316,6 +316,7 @@
 - [*Multimedia Tools and Applications*] **TCM2Vec: a detached feature extraction deep learning approach of traditional Chinese medicine for formula efficacy prediction** 作者先用 31,114 首无标签方剂学习药物之间的关系，再用两组有标签的方剂检验分类效果。1,036 首用于单标签多分类，1,723 首允许一方多种功效。模型预测的是文献中的功效标签。 [[DOI](https://doi.org/10.1007/s11042-023-14701-w)] [[论文](https://link.springer.com/article/10.1007/s11042-023-14701-w)] [[代码](https://github.com/Gao-WQ/TCM2Vec)] [[资料登记](https://doi.org/10.60692/wk07k-f0521)] [[登记系列](https://doi.org/10.60692/e150n-n9657)]
 - [*Plant Genome*] **IGTCM: An integrative genome database of traditional Chinese medicine plants** 论文介绍怎样把植物、药材和成分信息关联起来。原版收集了 83 份带注释的基因组，另有 68 味药材的成分记录，两个数字的统计对象不同。 [[DOI](https://doi.org/10.1002/tpg2.20317)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36896476/)] [[Europe PMC](https://europepmc.org/article/MED/36896476)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12807295/)]
 - [*中国中药杂志*] **藏族药方剂信息库构建及知识发现的探索与实践** 论文从《四部医典》等 11 部藏医药典籍中收集 11,316 首方剂，用编号、出处、方名、组成、功效、附录和备注组织方剂信息，讨论数据采集、翻译与标准化。 [[DOI](https://doi.org/10.19540/j.cnki.cjcmm.20221126.601)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/37005856/)] [[Europe PMC](https://europepmc.org/article/MED/37005856)] [[机构题录](https://gszy.irtree.com/articles/article_detail.aspx?id=e8a479464e49400280aaa4fb9065993a)] [[原刊目录](https://www.tcmjc.com/zgzy/issue/48/6)]
+- [*Journal of Evidence-Based Medicine*] **The intelligent experience inheritance system for Traditional Chinese Medicine** 研究用小儿哮喘医案测试名医经验传承系统，把医师规则与深度学习结合。论文报告的相似度比较的是生成方与医师原方，不能据此判断疗效。 [[DOI](https://doi.org/10.1111/jebm.12517)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36938964/)]
 - [*PLoS One*] **Origin identification of Cornus officinalis based on PCA-SVM combined model** 研究获取 11 个产地的山茱萸光谱，用主成分分析压缩信息，再训练支持向量机识别产地。 [[DOI](https://doi.org/10.1371/journal.pone.0282429)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36854014/)] [[Europe PMC](https://europepmc.org/article/MED/36854014)] [[全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC9974136/)] [[预印本匹配线索](https://europepmc.org/article/PPR/PPR521848)]
 - [*Brief Bioinform*] **Exploring pharmacological active ingredients of traditional Chinese medicine by pharmacotranscriptomic map in ITCM** ITCM 用统一入口整理中药成分、转录组研究与文献线索，论文介绍了平台的数据组织方式。 [[DOI](https://doi.org/10.1093/bib/bbad027)] [[PubMed](https://pubmed.ncbi.nlm.nih.gov/36719094/)] [[Europe PMC](https://europepmc.org/article/MED/36719094)]
 - [*亚太传统医药*] **基于数据挖掘分析含藏药黄精方剂的配伍规律** 研究从两部藏医药文献汇集 124 首含黄精方剂，统一异名后比较常用药材，以关联规则和聚类图显示哪些药材常一起入方。 [[DOI](https://doi.org/10.11954/ytctyy.202301039)] [[原刊](https://www.aptm.com.cn/CN/10.11954/ytctyy.202301039)] [[SinoMed](https://www.sinomed.ac.cn/article.do?ui=2023187523)] [[出版方原文](https://www.aptm.com.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=22681)]

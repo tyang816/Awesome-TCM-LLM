@@ -208,6 +208,13 @@ LINK_LABEL_EN = {
     "配套工具": "Companion tool",
     "WHO 原书": "WHO publication",
     "馆藏原书": "Library copy",
+    "馆藏 DOI": "Library DOI",
+    "系列 DOI": "Concept DOI",
+    "项目发布": "Project release",
+    "国书目录": "Kokusho catalogue",
+    "会议目录": "Proceedings",
+    "更正题录": "Correction record",
+    "数据库论文": "Database paper",
     "发布版本": "Release",
     "对读本": "Comparison copy",
     "数字化公告": "Digitisation notice",
@@ -566,6 +573,8 @@ def format_links(links: dict | None, lang: str = "zh") -> str:
             continue
         if lang == "en":
             label = LINK_LABEL_EN.get(key, key)
+            if match := re.fullmatch(r"修订本 (\d+\.\d+\.\d+)", key):
+                label = f"Revision {match[1]}"
             if re.search(r"[\u4e00-\u9fff]", label):
                 label = re.sub(r"[\u4e00-\u9fff]+", "", label).strip() or "Link"
         else:
@@ -707,6 +716,8 @@ def format_news_line(entry: dict, lang: str) -> str:
 def format_dataset_line(entry: dict, lang: str, edition: str = "") -> str:
     title = display_name(entry, lang)
     blurb = entry_blurb(entry, lang)
+    if edition and lang == "en" and entry.get("summary_en"):
+        blurb = compact_blurb(entry["summary_en"], "en", max_len=310)
     mark = issue_mark(entry, lang)
     extra = ""
     if blurb and blurb not in {title, entry.get("name", "")}:
@@ -1286,7 +1297,28 @@ def dataset_review_queue(datasets: list[dict]) -> list[str]:
     return lines
 
 
-def build_coverage(buckets: dict[str, list[dict]]) -> str:
+def listing_counts(buckets: dict[str, list[dict]], items: list[dict]) -> list[str]:
+    """Reconcile the downloadable index with what readers see in the directory."""
+    rows = export_json({"items": items})["items"]
+    aliases = [sum(bool(row.get(key)) for row in rows) for key in
+               ("same_publication_as", "same_dataset_as", "same_person_as")]
+    total = len(catalog_index(buckets))
+    if len(rows) != total + sum(aliases):
+        raise ValueError("Public records do not reconcile with listings and retained aliases")
+    works, data, people = aliases
+    return [
+        f"[JSON 索引](../data/catalog.json)有 {len(rows):,} 行，目录去重后有 **{total:,} 条资料**。"
+        f"为保留旧链接，索引另存 {works} 个论文、{data} 个数据集和 {people} 个人物旧编号。"
+        "论文与工具栏含软件，综述单列。主站按已核实的学术文献统计年度发文量。", "",
+        f"The [JSON index](../data/catalog.json) contains {len(rows):,} rows for **{total:,} listings**. "
+        f"Older links use {works} publication, {data} dataset and {people} person aliases. "
+        "The papers section includes tools. Reviews are separate. "
+        "TCMLM counts verified scholarly publications in its [annual trends](https://tcmlm.cn/en/topics/paper-trends/).",
+        "",
+    ]
+
+
+def build_coverage(buckets: dict[str, list[dict]], items: list[dict] | None = None) -> str:
     """Show documented fields, without estimating the number of undiscovered records."""
     counts = count_pack(buckets)
     datasets = buckets["dataset"]
@@ -1305,6 +1337,7 @@ def build_coverage(buckets: dict[str, list[dict]]) -> str:
         "**收集中 · In progress**　这里统计目录已有记录与可查字段。未收录的资料总量未知，无法据此计算全球覆盖率。",
         "Counts describe the catalogue and its metadata. The size of the undiscovered collection is unknown.",
         "",
+        *(listing_counts(buckets, items) if items is not None else []),
         "## 核查进度 · Evidence",
         "",
         "| 类别 · Section | 条目 · Records | 已记录 · Documented | 待核对 · Next checks |",
@@ -1316,6 +1349,7 @@ def build_coverage(buckets: dict[str, list[dict]]) -> str:
         f"| [论文与工具 · Studies and tools](Papers.md) | {counts['papers']} | 附代码 {len(quick[1])} | 补正式版、撤稿与更正 |",
         f"| [综述 · Reviews](Surveys.md) | {counts['surveys']} | 保留来源与年份 | 查更新版本与检索截止日 |",
         f"| [课程](Courses.md) · [Courses](Courses_EN.md) | {counts['courses']} | 日期含义 {sum(bool(x.get('course_info')) for x in buckets['course'])} · 所列学期 {sum((x.get('course_info') or dict()).get('date_basis') == 'term' for x in buckets['course'])} | [核课程版本与访问条件](../data/research/2026-12-30-course-catalogue.md) |",
+        f"| [新闻 · News](News.md) | {counts['news']} | 事件与来源分列 | 跟进后续公告与更正 |",
         f"| [专业资料 · References](Expert.md) | {counts['experts']} | 专业资料单独计数 | 复核标准替代关系和古籍版次 |",
         "",
         "许可备注可能提示未确认或仅有样本。一个模型系列可以包含多个规模。人物档案也包括研究人员，导师身份不能推出招生名额。新闻转列、同族链接和保留的论文别名不重复相加。",
@@ -2877,9 +2911,9 @@ def build_paper_section(buckets: dict[str, list[dict]], lang: str) -> list[str]:
     title = "## 论文" if lang == "zh" else "## Papers"
     total = sum(len(buckets.get(k) or []) for k, *_ in PAPER_SPECS)
     intro = (
-        f"收方法、评测、系统与重要中医药论文（领域大模型在「中医模型与权重」）。完整列表共 {total} 篇，写在 [Wiki · 论文]({WIKI_PAPERS})，也可在 [项目页]({PORTAL_ZH}) 按标签筛选。"
+        f"[论文与研究工具]({WIKI_PAPERS})共 {total:,} 条，含方法、评测、系统和软件。综述单列。[主站发文趋势](https://tcmlm.cn/topics/paper-trends/)按学术文献统计。"
         if lang == "zh"
-        else f"Methods, evaluations, systems, and key TCM papers (named domain LLMs live under Open models). Full list of {total} papers is on [Wiki · Papers]({WIKI_PAPERS}) and searchable on the [project page]({PORTAL_ZH})."
+        else f"[Papers and research tools](wiki/Papers_EN.md) lists {total:,} records, including methods, evaluations, systems and software. Reviews are separate. [Annual trends](https://tcmlm.cn/en/topics/paper-trends/) count scholarly publications."
     )
     lines = [title, "", intro, ""]
     for key, zh, en, hint in PAPER_SPECS:
@@ -2965,8 +2999,8 @@ def build_readme(catalog: dict, lang: str, i18n_en: dict | None = None) -> str:
         (f" ｜ [主站阅读]({portal}/) · [按任务查找]({portal}/topics/#guides) · [新手指南](wiki/Getting-Started.md) · [站内搜索]({portal}/catalog/) · [资料速查](wiki/QuickFind.md) · [贡献指南](CONTRIBUTING.md) · [更新记录](data/research/)"
          if zh else f" ｜ [TCMLM]({portal}/en/) · [Browse guides]({portal}/en/topics/#guides) · [Start here](wiki/Getting-Started_EN.md) · [Search]({portal}/catalog/?lang=en) · [Quick lookup](wiki/QuickFind.md) · [Contribute](CONTRIBUTING.md) · [Updates](data/research/)"),
         "",
-        (f"**{total:,} 条资料** · 更新于 {day} · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [收录进度与缺口](wiki/Coverage.md)"
-         if zh else f"**{total:,} entries** · Updated {day} · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Coverage and gaps](wiki/Coverage.md)"),
+        (f"**{total:,} 条资料** · 更新于 {day} · [分类总览](wiki/Home.md) · [JSON 索引](data/catalog.json) · [计数与收录进度](wiki/Coverage.md)"
+         if zh else f"**{total:,} entries** · Updated {day} · [Browse all](wiki/Home.md) · [JSON index](data/catalog.json) · [Counts and coverage](wiki/Coverage.md)"),
         "",
     ]
     lines += reading_paths(buckets, lang, portal)
@@ -3100,17 +3134,24 @@ def build_wiki_models(buckets: dict[str, list[dict]], lang: str = "zh", i18n: di
     return render_catalog_page(lines, lang)
 
 
+TRANSCRIPTION_GROUPS = {
+    "医案与叙事": "Case histories and narrative",
+    "医家与书目": "Physicians and bibliographies",
+    "术语与分类": "Terminology and classification",
+    "古籍识读与标注": "Document recognition and annotation",
+    "医学问答与外来词": "Medical dialogue and borrowed terms",
+    "医学教育与医政": "Medical education and administration",
+    "经典引文与校勘": "Classical sources and textual criticism",
+    "专科与养生": "Specialties and health writing",
+    "针灸与图解": "Acupuncture and diagrams",
+}
+
+
 def build_wiki_datasets(buckets: dict[str, list[dict]], lang: str = "zh", i18n: dict | None = None) -> str:
     """Use the same canonical records, section order and anchor numbers for both editions."""
     zh = lang == "zh"
     datasets = buckets["dataset"]
-    topics = {
-        "医案与叙事": "Case histories and narrative",
-        "医家与书目": "Physicians and bibliographies",
-        "术语与分类": "Terminology and classification",
-        "古籍识读与标注": "Document recognition and annotation",
-        "医学问答与外来词": "Medical dialogue and borrowed terms",
-    }
+    topics = TRANSCRIPTION_GROUPS
     editions: dict[str, list[dict]] = defaultdict(list)
     by_section: dict[str, list[dict]] = defaultdict(list)
     for entry in datasets:
@@ -3118,7 +3159,7 @@ def build_wiki_datasets(buckets: dict[str, list[dict]], lang: str = "zh", i18n: 
         if section == HF_SECTION:
             continue
         record = entry if zh else apply_i18n(entry, i18n or {})
-        topic = entry.get("transcription_topic")
+        topic = entry.get("transcription_group") or entry.get("transcription_topic")
         if topic in topics:
             editions[topic].append(record)
         else:
@@ -3158,8 +3199,8 @@ def build_wiki_datasets(buckets: dict[str, list[dict]], lang: str = "zh", i18n: 
     if editions:
         lines += [
             "## 古医籍 AI 辅助转录" if zh else "## AI-assisted medical transcriptions", "",
-            "按研究任务找版本。幅数指发布者记录的原图数量。同一页可能含多则医案，也可能有缺字。引用请对照馆藏，转录版和原图的许可分别核对。"
-            if zh else "Find editions by research task. Counts refer to source images reported by depositors. Check uncertain readings against the scans and verify rights for each layer separately.",
+            "每份转录只列一次，修订版跟在原版后。幅数按馆藏图像计，可能包括封面、夹页和重拍。引用时请回看原图，分别核对转录与影像的许可。"
+            if zh else "Each transcription appears once, with revisions alongside the original release. Image counts may include covers, inserts and repeated shots. Check readings against the library copy and review rights for the text and images separately.",
             "",
         ]
         groups = [(i, k, k if zh else v) for i, (k, v) in enumerate(topics.items(), 1) if editions.get(k)]
@@ -3169,8 +3210,12 @@ def build_wiki_datasets(buckets: dict[str, list[dict]], lang: str = "zh", i18n: 
             for entry in editions[topic]:
                 count = entry.get("source_canvases")
                 edition = f"v{entry['version']}" if entry.get("version") else ""
+                for revision in entry.get("edition_updates", []):
+                    edition += f" → v{revision['version']}"
                 if count:
                     edition += f" · {count} 幅" if zh else f" · {count} images"
+                if pages := entry.get("transcription_pdf_pages"):
+                    edition += f" · 转录 PDF {pages} 页" if zh else f" · Transcription PDF, {pages} pages"
                 lines.append(format_dataset_line(entry, lang, edition))
             lines.append("")
     return render_catalog_page(lines, lang)
@@ -3756,8 +3801,8 @@ def build_wiki_papers(buckets: dict[str, list[dict]], lang: str = "zh") -> str:
         (f"目录有 {total:,} 条论文和工具记录。先选方向，再按年份查看题名、出处与链接。综述单列，论文和配套代码可能各有一条记录。"
          if zh else f"Browse {total:,} paper and tool records by topic and year. Reviews have a separate index. Articles and associated software can have distinct records."),
         "",
-        (f"[主站检索](https://tcmlm.cn/papers/) · [免登录论文趋势]({root}/topics/paper-trends/) · [核对检索范围]({root}/about/methodology/)"
-         if zh else f"[Search papers](https://tcmlm.cn/papers/?lang=en) · [Public subset trends]({root}/topics/paper-trends/) · [Coverage and methods]({root}/about/methodology/)"),
+        (f"[主站检索](https://tcmlm.cn/papers/) · [主站年度发文趋势]({root}/topics/paper-trends/) · [核对检索范围]({root}/about/methodology/)"
+         if zh else f"[Search papers](https://tcmlm.cn/papers/?lang=en) · [TCMLM publication trends]({root}/topics/paper-trends/) · [Coverage and methods]({root}/about/methodology/)"),
         "",
         "| 方向 | 记录数 | 年份范围 | 主站导读 |" if zh else "| Topic | Records | Years | On TCMLM |",
         "| --- | ---: | --- | --- |",
@@ -3871,7 +3916,7 @@ def write_wiki_generated(buckets: dict[str, list[dict]], all_items: list[dict] |
     WIKI_DIR.mkdir(exist_ok=True)
     mapping = {
         "QuickFind.md": build_quick_find(buckets),
-        "Coverage.md": build_coverage(buckets),
+        "Coverage.md": build_coverage(buckets, all_items),
         "Topics.md": build_topics(buckets),
         "Models.md": build_wiki_models(buckets),
         "Models_EN.md": build_wiki_models(buckets, "en", i18n),

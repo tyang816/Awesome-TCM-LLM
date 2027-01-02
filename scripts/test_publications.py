@@ -5,7 +5,7 @@ import unittest
 import build_readme
 from validate_catalog import valid_isbn, validate_book_identifiers, validate_source_status
 from validate_catalog import validate_kyoto_records, validate_conversions, dataset_alias_matches, validate_publications, validate_related_ids
-from validate_catalog import validate_study_references
+from validate_catalog import validate_study_references, validate_transcriptions
 
 
 class RegistrationLinks(unittest.TestCase):
@@ -306,6 +306,31 @@ class PatentLinkTests(unittest.TestCase):
 
 
 class TranscriptionIndexTests(unittest.TestCase):
+    def test_revision_stays_with_edition_and_page_counts_are_distinct(self):
+        change = dict(version="0.2.1", date="2026-12-18", doi="10.5281/zenodo.5", corrections=0)
+        item = dict(id="a", name="Book", type="dataset", version="0.2.0", verified_at="2026-12-18",
+                    doi="10.5281/zenodo.4", concept_doi="10.5281/zenodo.3", edition_updates=[change],
+                    links={"修订本 0.2.1": "https://doi.org/10.5281/zenodo.5"}, source_canvases=7,
+                    transcription_pdf_pages=12, transcription_topic="细分", transcription_group="针灸与图解")
+
+        def problems(*rows):
+            errors = []
+            validate_transcriptions(list(rows), errors)
+            return errors
+
+        self.assertEqual(problems(item), [])
+        english = build_readme.build_wiki_datasets({"dataset": [item]}, "en")
+        self.assertEqual(english.count("**Book**"), 1)
+        self.assertIn("v0.2.0 → v0.2.1 · 7 images · Transcription PDF, 12 pages", english)
+        self.assertIn("[Revision 0.2.1]", english)
+        self.assertIn("Acupuncture and diagrams", english)
+        self.assertTrue(problems(item, dict(id="other", type="dataset", doi=change["doi"])))
+        for patch in ({"links": {}}, {"transcription_group": "typo"}, {"transcription_pdf_pages": True}):
+            self.assertTrue(problems(dict(item, **patch)))
+        for patch in ({"version": "0.1.0"}, {"date": "2026-12-19"}, {"date": "not a date"},
+                      {"doi": item["concept_doi"]}, {"corrections": -1}):
+            self.assertTrue(problems(dict(item, edition_updates=[dict(change, **patch)])))
+
     def test_each_edition_once_with_stable_navigation(self):
         entry = dict(id="one", type="dataset", name="Book", links={"DOI": "https://doi.org/10.1234/book"},
                      transcription_topic="医案与叙事", version="0.3.1", source_canvases=12)
@@ -334,6 +359,37 @@ class PaperIdentityTests(unittest.TestCase):
 
     def test_conflicting_ids_across_sections(self):
         self.assertTrue(self.errors(self.legacy, self.paper))
+
+    def test_primary_ids_without_a_doi(self):
+        original = dict(self.paper, pmid="1234", pmcid="PMC5321")
+        for label, url, kind in (
+            ("PubMed", "https://pubmed.ncbi.nlm.nih.gov/1234/?lang=en", "PMID"),
+            ("PMC", "https://pmc.ncbi.nlm.nih.gov/articles/PMC5321/", "PMCID"),
+            ("全文", "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5321/#abstract", "PMCID"),
+            ("PMC", "https://europepmc.org/article/PMC/PMC5321", "PMCID"),
+            ("PMC全文", "https://europepmc.org/articles/PMC5321", "PMCID"),
+        ):
+            with self.subTest(url=url):
+                other = dict(self.legacy, year=2021, links={label: url})
+                self.assertIn("duplicate publication " + kind, " ".join(self.errors(other, original)))
+        for key, value in (("pmid", "PMC5321"), ("pmcid", "1234"), ("pmid", "012")):
+            self.assertTrue(self.errors(dict(self.paper, **{key: value})))
+
+    def test_link_disagreement_and_distinct_supporting_records(self):
+        record = "https://pubmed.ncbi.nlm.nih.gov/4321/"
+        text = "https://pmc.ncbi.nlm.nih.gov/articles/PMC1234/"
+        paper = dict(self.paper, pmid="4321", pmcid="PMC1234")
+        for key, value in (("pmid", "4322"), ("pmcid", "PMC1235")):
+            other = dict(paper, links={"PubMed": record, "PMC": text}, **{key: value})
+            self.assertIn("conflicting primary", " ".join(self.errors(other)))
+        related = dict(self.legacy, pmid="1234", pmcid="PMC4321", links={
+            "更正题录": record, "配套论文": text, "PubMed": "https://pubmed.ncbi.nlm.nih.gov/?term=4321",
+            "全文": "https://example.org/articles/PMC1234/"
+        })
+        self.assertEqual(self.errors(paper, related), [])
+        self.assertEqual(self.errors(paper, dict(self.legacy, same_publication_as="main", pmid="4321")), [])
+        for patch in ({"type": "dataset"}, {"tags": ["course"]}, {"tags": ["model"]}):
+            self.assertEqual(self.errors(paper, dict(self.legacy, links={"PubMed": record}, **patch)), [])
 
     def test_arxiv_duplicate_preserves_the_surviving_work(self):
         notice = dict(arxiv_id="2512.01198", notice="https://arxiv.org/abs/2512.01198",
@@ -991,6 +1047,22 @@ class QuickFindTests(unittest.TestCase):
         self.assertIn("People](People.md) | 3 | 单列校方导师依据 1", page)
         self.assertIn("Reviews](Surveys.md) | 1", page)
         self.assertIn("Studies and tools](Papers.md) | 0", page)
+
+    def test_counts_include_old_links_only_in_the_download(self):
+        rows = [
+            dict(id="work", type="survey"), dict(id="link", type="survey", same_publication_as="work"),
+            dict(id="ms", type="dataset"), dict(id="copy", type="dataset", same_dataset_as="ms"),
+            dict(id="author", type="person"), dict(id="profile", type="person", same_person_as="author"),
+            dict(id="withdrawn", type="resource", status="archived"), dict(id="news", type="news"),
+        ]
+        rows = [dict(x, verified_at="2026-12-31") for x in rows]
+        buckets = build_readme.classify_items(rows)
+        text = build_readme.build_coverage(buckets, rows)
+        self.assertIn("7 rows for **4 listings**", text)
+        self.assertIn("1 publication, 1 dataset and 1 person", text)
+        self.assertIn("News](News.md) | 1 |", text)
+        with self.assertRaises(ValueError):
+            build_readme.listing_counts(buckets, rows[:-1])
 
     def test_conversion_table_separates_auxiliary_files_and_validates_origin(self):
         source = "team/StudyModel"

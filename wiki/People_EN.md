@@ -1513,7 +1513,7 @@ Profiles are grouped by the first listed institution and campus. Each shows one 
 
 ### Kyushu Institute of Technology · 九州工业大学 (1)
 
-- **Michio Iwata (岩田通夫)** Iwata co-authored the KampoDB article. His lab models gene activity and drug response to screen candidates. [Kyushu Institute of Technology] [[Laboratory](https://www.iizuka.kyutech.ac.jp/bio/m-iwata)] [[Link](https://www.kyutech.ac.jp/whats-new/press/entry-5698.html)]
+- **Michio Iwata (岩田通夫)** Iwata co-authored the KampoDB article. His lab models gene activity and drug response to screen candidates. [Kyushu Institute of Technology] [[Laboratory](https://www.iizuka.kyutech.ac.jp/bio/m-iwata)] [[Project release](https://www.kyutech.ac.jp/whats-new/press/entry-5698.html)]
 
 ### Okayama University · 冈山大学 (1)
 
@@ -1525,7 +1525,7 @@ Profiles are grouped by the first listed institution and campus. Each shows one 
 
 ### Nagoya University · 名古屋大学 (1)
 
-- **Yoshihiro Yamanishi (山西芳裕)** Yamanishi works in bioinformatics and cheminformatics. The KampoDB announcement documents his Kyushu Institute of Technology affiliation at the time. [Nagoya University] [[Link](https://tamatebako.i.nagoya-u.ac.jp/10069/)] [[Link](https://www.kyutech.ac.jp/whats-new/press/entry-5698.html)]
+- **Yoshihiro Yamanishi (山西芳裕)** Yamanishi works in bioinformatics and cheminformatics. The KampoDB announcement documents his Kyushu Institute of Technology affiliation at the time. [Nagoya University] [[Link](https://tamatebako.i.nagoya-u.ac.jp/10069/)] [[Project release](https://www.kyutech.ac.jp/whats-new/press/entry-5698.html)]
 
 ### International University of Health and Welfare · 国际医疗福祉大学成田校区药学部 (1)
 

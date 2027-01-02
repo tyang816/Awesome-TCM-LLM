@@ -183,6 +183,60 @@ def dataset_alias_matches(item: dict, target: dict | None) -> bool:
                 and all(type(n) is int and n > 0 for n in split.values()))
 
 
+def validate_transcriptions(items: list[dict], errors: list[str]) -> None:
+    """A revision belongs to its source edition, with its own linked and dated DOI."""
+    datasets = [x for x in build_readme.published(items) if x.get("type") == "dataset"]
+    primary = {x["doi"]: x.get("id") for x in datasets if isinstance(x.get("doi"), str)}
+    updates = set()
+    groups = tuple(build_readme.TRANSCRIPTION_GROUPS)
+
+    def version(value):
+        if isinstance(value, str) and re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", value):
+            return tuple(map(int, value.split(".")))
+        return ()
+
+    for item in datasets:
+        key = item.get("id")
+        if "transcription_group" in item and item["transcription_group"] not in groups:
+            errors.append(f"{key}: unknown transcription reading group")
+        if "transcription_pdf_pages" in item:
+            pages = item["transcription_pdf_pages"]
+            if type(pages) is not int or pages <= 0:
+                errors.append(f"{key}: check the transcription PDF page count")
+        if "edition_updates" not in item:
+            continue
+        revisions = item["edition_updates"]
+        current = version(item.get("version"))
+        if (not current or not item.get("concept_doi") or not item.get("doi")
+                or not isinstance(revisions, list) or not revisions):
+            errors.append(f"{key}: a revision needs a source edition, concept DOI and release list")
+            continue
+        day = str(item.get("date") or "").replace(".", "-")
+        for rev in revisions:
+            if not isinstance(rev, dict):
+                errors.append(f"{key}: invalid edition update")
+                continue
+            doi, released = rev.get("doi"), rev.get("date")
+            number = version(rev.get("version"))
+            count = rev.get("corrections")
+            if (not isinstance(doi, str) or not re.fullmatch(r"10\.5281/zenodo\.[0-9]+", doi)
+                    or doi in primary or doi in updates or doi == item["concept_doi"]):
+                errors.append(f"{key}: missing or reused revision DOI {doi!r}")
+                continue
+            updates.add(doi)
+            if ((item.get("links") or {}).get("修订本 " + str(rev.get("version"))) != "https://doi.org/" + doi
+                    or number <= current or type(count) is not int or count < 0):
+                errors.append(f"{key}: check revision order, correction count and link for {doi}")
+            try:
+                released = date.fromisoformat(released).isoformat()
+            except (TypeError, ValueError):
+                errors.append(f"{key}: invalid revision date")
+                continue
+            if released < day or released > str(item.get("verified_at", "")):
+                errors.append(f"{key}: revision date outside the verified release history")
+            day, current = released, number
+
+
 def validate_kyoto_records(items: list[dict], errors: list[str]) -> None:
     """Keep the library holding, deposited edition and edition family distinct."""
     concepts = {}
@@ -601,8 +655,52 @@ def validate_source_status(item: dict, errors: list[str]) -> None:
         errors.append(f"{label}: check the online-first and issue dates")
 
 
+def paper_archive_ids(item: dict, errors: list[str]) -> set[tuple[str, str]]:
+    """Read primary IDs from fields and labelled article links, including legacy entries."""
+    tags = item.get("tags") or []
+    if (item.get("type") not in {"resource", "survey"} or not isinstance(tags, list)
+            or "course" in tags or "model" in tags):
+        return set()
+    found = set()
+    for key, pattern in (("pmid", r"[1-9][0-9]*"), ("pmcid", r"PMC[1-9][0-9]*")):
+        if key not in item:
+            continue
+        value = item[key]
+        if not isinstance(value, str) or not re.fullmatch(pattern, value):
+            errors.append(f"{item.get('id')}: invalid {key.upper()} {value!r}")
+        else:
+            found.add((key, value))
+    links = item.get("links") or {}
+    for label, url in links.items() if isinstance(links, dict) else ():
+        if not isinstance(url, str):
+            continue
+        try:
+            link = urlsplit(url)
+        except ValueError:
+            continue
+        path = unquote(link.path).rstrip("/")
+        label = str(label).casefold()
+        if label == "pubmed" and link.hostname == "pubmed.ncbi.nlm.nih.gov":
+            if match := re.fullmatch(r"/([1-9][0-9]*)", path):
+                found.add(("pmid", match[1]))
+        elif label in {"pmc", "全文", "pmc全文", "pubmed central"}:
+            # Exclude links to a correction, commentary, author profile or search result.
+            if link.hostname in {"pmc.ncbi.nlm.nih.gov", "www.ncbi.nlm.nih.gov"}:
+                match = re.fullmatch(r"/(?:pmc/)?articles/(PMC[1-9][0-9]*)", path)
+            elif link.hostname == "europepmc.org":
+                match = re.fullmatch(r"/(?:articles|article/PMC)/(PMC[1-9][0-9]*)", path)
+            else:
+                continue
+            if match:
+                found.add(("pmcid", match[1]))
+    for key in ("pmid", "pmcid"):
+        if len({value for kind, value in found if kind == key}) > 1:
+            errors.append(f"{item.get('id')}: conflicting primary {key.upper()} identifiers")
+    return found
+
+
 def validate_publications(items: list[dict], errors: list[str]) -> None:
-    """Keep old IDs resolvable, but require one public listing per paper DOI."""
+    """Keep old IDs resolvable, with one public listing per primary paper identifier."""
     # An archived withdrawal remains a guard against adding the paper again under a new ID.
     check_arxiv_notices(items, errors)
     blocked = {}
@@ -621,10 +719,16 @@ def validate_publications(items: list[dict], errors: list[str]) -> None:
     public = build_readme.published(items)
     by_id = {item["id"]: item for item in public if item.get("id")}
     seen = {}
+    archived_ids = {}
     for item in public:
         item_id = item.get("id")
         doi = publication_doi(item)
         validate_source_status(item, errors)
+        owner = item.get("same_publication_as", item_id)
+        for key, value in sorted(paper_archive_ids(item, errors)):
+            prior = archived_ids.setdefault((key, value), owner)
+            if prior != owner:
+                errors.append(f"duplicate publication {key.upper()} {value}: {prior} and {owner}")
         if doi in blocked:
             errors.append(f"{item_id}: retracted DOI {doi} already archived as {blocked[doi]}")
         if "same_person_as" in item:
@@ -705,7 +809,7 @@ def validate_generated_outputs(catalog: dict, i18n: dict, errors: list[str]) -> 
         + "\n",
         ROOT / "wiki" / "Topics.md": build_readme.build_topics(buckets),
         ROOT / "wiki" / "QuickFind.md": build_readme.build_quick_find(buckets),
-        ROOT / "wiki" / "Coverage.md": build_readme.build_coverage(buckets),
+        ROOT / "wiki" / "Coverage.md": build_readme.build_coverage(buckets, catalog.get("items") or []),
         ROOT / "wiki" / "Models.md": build_readme.build_wiki_models(buckets),
         ROOT / "wiki" / "Models_EN.md": build_readme.build_wiki_models(buckets, "en", i18n),
         ROOT / "wiki" / "Datasets.md": build_readme.build_wiki_datasets(buckets),
@@ -785,6 +889,7 @@ def main() -> int:
     validate_study_references(items, errors)
     validate_courses(items, errors)
     validate_kyoto_records(items, errors)
+    validate_transcriptions(items, errors)
     item_ids = set(ids)
     missing_i18n = sorted(
         item["id"] for item in items
